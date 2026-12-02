@@ -1,0 +1,383 @@
+{
+    "chunks": [
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 0.0,
+            "end": 17.72,
+            "text": " We have read about different lists in HTML  We have seen that there is an ordered list, an unordered list, a definition list, and list items  If you are making a website, then navigation bar for example  You will have to put list items in an unordered list  There you have to change a lot of things"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 17.72,
+            "end": 35.42,
+            "text": " I will tell you in this video that on the list item  And along with that, how can you change the CSS properties on their list  It is going to be fun, we are going to reach this course very quickly  By completing all these properties  So in the comment section below, do write down sigma batch OP"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 35.42,
+            "end": 53.12,
+            "text": " Let's go to the computer screen  Let's roll the intro  So guys, I have come to my computer screen  And I will do the first thing  I will make video 25"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 53.14,
+            "end": 64.14,
+            "text": " And by just writing shift right here  I will open with code  Look, people celebrate the century  Celebrate the 50th and half century  I will celebrate the quarter century too"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 64.14,
+            "end": 79.14,
+            "text": " There are 25 videos, congratulations  Now here, while making index.html  I will tell you how to style a list  Look, the styling of the list is so important  If you want to make a new bar"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 79.16,
+            "end": 91.14,
+            "text": " You will use the list item in that  You will do it at 70-80% time  Now here, I will quickly toggle the word wrap  And let's turn on the screen card  So that you can see what I am doing"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 91.14,
+            "end": 101.14,
+            "text": " And I will write the CSS list  You know, I am making a new bar  I will start with a typical example  Which you will actually use  After writing the nav, I will say, make an unordered list"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 101.14,
+            "end": 113.14,
+            "text": " Make an ally, write there  And along with that, make some more allies  And write about here  And write contact here  So I have written about here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 113.14,
+            "end": 123.14,
+            "text": " And I have written contact here  First of all, access your playlist  Or else I will come to your house  And I will take your computer and access it  And I will bookmark it in your computer"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 123.14,
+            "end": 133.14,
+            "text": " You will like it, won't you?  So you do it yourself  Now here you can see  In kithab.com, slash code  In the web-dev course, I have given you all the source code"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 133.14,
+            "end": 143.14,
+            "text": " You can access it too  But you see, I will open it in the browser  And you can see here  It is rendered like this  Which is a default behavior"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 143.14,
+            "end": 153.14,
+            "text": " Now you can do some stylings in the list  Which is the biggest use  That you want to show it as a nav bar  Now see  Whenever a bi-deployed list is made"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 153.14,
+            "end": 163.14,
+            "text": " I am talking about this list  I will inspect it and hide it  So that you can see below  What I am pointing at  Now see here, its display property"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 163.14,
+            "end": 173.14,
+            "text": " List item  We have read about display block  We have read about display inline  We have read about display flex  And grade"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 173.14,
+            "end": 183.14,
+            "text": " Its display value is list item  Which means  There will be a marker and an item  Okay?  Now if you want to change its display"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 183.14,
+            "end": 193.14,
+            "text": " You can do it  If I block its display  Then its display will be blocked  But that is not a good approach  If you want to remove its marker"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 193.14,
+            "end": 203.14,
+            "text": " Then how will you do it?  See, there is a marker in the li  And one which contains content  In the other li, there is a marker  And one is this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 203.14,
+            "end": 213.14,
+            "text": " So how does it get it?  Its display is a list item  So you can get it  There are two things in it  It comprises of a marker and list item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 213.14,
+            "end": 223.14,
+            "text": " Now we will talk about some properties  The most important property  Is the list style  If you will none the list style  Then you will see that this marker will disappear"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 223.14,
+            "end": 233.14,
+            "text": " If you  Keep the list style  Let us say  You keep any value from it  See how it changes"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 233.14,
+            "end": 243.14,
+            "text": " See above, I will circle  Here you can use all the values  There is also a Dev Nagri  If you do this, you can do this  But usually we do"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 243.14,
+            "end": 253.14,
+            "text": " That we target it  Let us target this list item  Here I will write style  And in the nav, the li in the ul  What you do?"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 253.14,
+            "end": 263.14,
+            "text": " Do the list style  List style  See if I want to make a new bar  Then I will none the list style  But I will just show you the Dev Nagri"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 263.14,
+            "end": 273.14,
+            "text": " Like I did it  Dev Nagri  I think  Dev Nagri  I have done the spelling of Dev Nagri"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 273.14,
+            "end": 283.14,
+            "text": " And you see here, like I will do it  Dev Nagri  Dev Nagri  Dev Nagri  Now you see here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 283.14,
+            "end": 293.14,
+            "text": " 1 2 3  You will get it  You can change the list style  By changing the property  Here you see the marker"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 293.14,
+            "end": 303.14,
+            "text": " And the content of it  Now I will show you one thing  If I yellow the background  I say background color  Yellow"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 303.14,
+            "end": 313.14,
+            "text": " I have yellowed the background color  So you see the marker is left  The marker means the list item  It is not in the list item  But I want the marker to be in the list item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 313.14,
+            "end": 323.14,
+            "text": " How I will do it?  By using the list style position  So I will come here and say  The list style position  Inside it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 323.14,
+            "end": 333.14,
+            "text": " The marker should be inside  And now the marker is inside  That means any background  Should be on the border  I will show you the border"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 333.14,
+            "end": 343.14,
+            "text": " Yellow border  2 pixels  Solid  Black  And here you see"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 343.14,
+            "end": 353.14,
+            "text": " As soon as I put the 2 pixels black border  Your marker is inside  Because I have inside the list style position  And whenever I will  Inside the list style position"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 353.14,
+            "end": 363.14,
+            "text": " That means the marker is inside my ally  Can I replace it with an image?  Yes I can  So I can use the list style  Image property"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 363.14,
+            "end": 373.14,
+            "text": " And here I can  Put an image URL  URL  And here I can put an image URL  Let us say I am"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 373.14,
+            "end": 383.14,
+            "text": " An image URL  I want to show you  If I want to use it  So here we have  Forbidden"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 383.14,
+            "end": 393.14,
+            "text": " Actually that image is not accessible  So I have used this image  And you can see  That this image is inside the marker  I will show you one more thing"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 393.14,
+            "end": 403.14,
+            "text": " I will comment it and it will go from here  Obviously  What I can do here  I have made the list style  I can set an emoji"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 403.14,
+            "end": 413.14,
+            "text": " And suppose I set this  The monkey emoji  And you see here the monkey is here  So if you want to put this monkey  You can put this monkey"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 413.14,
+            "end": 423.14,
+            "text": " Now I want to tell you about a syntax  For example, I want to disk this  And after that  I want to put the position  Inside"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 423.14,
+            "end": 433.14,
+            "text": " And I want to set this  URL  I can do this together  You see here  As I did this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 433.14,
+            "end": 443.14,
+            "text": " And I will comment it  So you can see here  If I remove this URL  Then only disk will come here  And if I remove this disk"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 443.14,
+            "end": 453.14,
+            "text": " Then inside will come here  If you want to use disk  Or you want to use URL  Obviously  You should know this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 453.14,
+            "end": 463.14,
+            "text": " But for the syntax sake  I will keep it like this  Either you will use these two  Or these two  For obvious reasons"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 463.14,
+            "end": 473.14,
+            "text": " Or your image will be seen  I hope you understood this  And you will understand the list style image  How to use the short end property  I will comment it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 473.14,
+            "end": 483.14,
+            "text": " And I will let it be disk  In fact, I like this monkey  If I put a smiley  Or if I put fire  I can put fire too"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 483.14,
+            "end": 493.14,
+            "text": " It looks pretty good  The list is used a lot  For making a new bar  We usually do this  I will show you"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 493.14,
+            "end": 503.14,
+            "text": " I will remove all the things  I have put on my li  And I will remove this border border  We do this  In fact, I will do this in li"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 503.14,
+            "end": 513.14,
+            "text": " So that everything is applied  When you write something  In element.style  As  I will close this video"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 513.14,
+            "end": 523.14,
+            "text": " Add as inline style  You see, I will type whatever  I will add or remove  Whatever will be written in element.style  Will be added here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 523.14,
+            "end": 533.14,
+            "text": " As inline css  You should know this  I will not write here  I will write here  And you can see that the list style is gone"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 533.14,
+            "end": 543.14,
+            "text": " Then usually we flex the display  So that it becomes horizontal  And we do it on its container  On UL  So the display flexes on its container"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 543.14,
+            "end": 553.14,
+            "text": " So that all its items become flex  And the list item  What we usually do  The padding is set  I did not do it in 23 pixels"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 553.14,
+            "end": 563.14,
+            "text": " So our new bar is like this  In the next videos  We will make a great idea  Don't worry  Just access the playlist"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 563.14,
+            "end": 587.14,
+            "text": " Click here to bookmark  Click here to save  Thank you so much for watching this video  And I will see you next time  Thank you for watching"
+        }
+    ],
+    "text": " We have read about different lists in HTML We have seen that there is an ordered list, an unordered list, a definition list, and list items If you are making a website, then navigation bar for example You will have to put list items in an unordered list There you have to change a lot of things I will tell you in this video that on the list item And along with that, how can you change the CSS properties on their list It is going to be fun, we are going to reach this course very quickly By completing all these properties So in the comment section below, do write down sigma batch OP Let's go to the computer screen Let's roll the intro So guys, I have come to my computer screen And I will do the first thing I will make video 25 And by just writing shift right here I will open with code Look, people celebrate the century Celebrate the 50th and half century I will celebrate the quarter century too There are 25 videos, congratulations Now here, while making index.html I will tell you how to style a list Look, the styling of the list is so important If you want to make a new bar You will use the list item in that You will do it at 70-80% time Now here, I will quickly toggle the word wrap And let's turn on the screen card So that you can see what I am doing And I will write the CSS list You know, I am making a new bar I will start with a typical example Which you will actually use After writing the nav, I will say, make an unordered list Make an ally, write there And along with that, make some more allies And write about here And write contact here So I have written about here And I have written contact here First of all, access your playlist Or else I will come to your house And I will take your computer and access it And I will bookmark it in your computer You will like it, won't you? So you do it yourself Now here you can see In kithab.com, slash code In the web-dev course, I have given you all the source code You can access it too But you see, I will open it in the browser And you can see here It is rendered like this Which is a default behavior Now you can do some stylings in the list Which is the biggest use That you want to show it as a nav bar Now see Whenever a bi-deployed list is made I am talking about this list I will inspect it and hide it So that you can see below What I am pointing at Now see here, its display property List item We have read about display block We have read about display inline We have read about display flex And grade Its display value is list item Which means There will be a marker and an item Okay? Now if you want to change its display You can do it If I block its display Then its display will be blocked But that is not a good approach If you want to remove its marker Then how will you do it? See, there is a marker in the li And one which contains content In the other li, there is a marker And one is this So how does it get it? Its display is a list item So you can get it There are two things in it It comprises of a marker and list item Now we will talk about some properties The most important property Is the list style If you will none the list style Then you will see that this marker will disappear If you Keep the list style Let us say You keep any value from it See how it changes See above, I will circle Here you can use all the values There is also a Dev Nagri If you do this, you can do this But usually we do That we target it Let us target this list item Here I will write style And in the nav, the li in the ul What you do? Do the list style List style See if I want to make a new bar Then I will none the list style But I will just show you the Dev Nagri Like I did it Dev Nagri I think Dev Nagri I have done the spelling of Dev Nagri And you see here, like I will do it Dev Nagri Dev Nagri Dev Nagri Now you see here 1 2 3 You will get it You can change the list style By changing the property Here you see the marker And the content of it Now I will show you one thing If I yellow the background I say background color Yellow I have yellowed the background color So you see the marker is left The marker means the list item It is not in the list item But I want the marker to be in the list item How I will do it? By using the list style position So I will come here and say The list style position Inside it The marker should be inside And now the marker is inside That means any background Should be on the border I will show you the border Yellow border 2 pixels Solid Black And here you see As soon as I put the 2 pixels black border Your marker is inside Because I have inside the list style position And whenever I will Inside the list style position That means the marker is inside my ally Can I replace it with an image? Yes I can So I can use the list style Image property And here I can Put an image URL URL And here I can put an image URL Let us say I am An image URL I want to show you If I want to use it So here we have Forbidden Actually that image is not accessible So I have used this image And you can see That this image is inside the marker I will show you one more thing I will comment it and it will go from here Obviously What I can do here I have made the list style I can set an emoji And suppose I set this The monkey emoji And you see here the monkey is here So if you want to put this monkey You can put this monkey Now I want to tell you about a syntax For example, I want to disk this And after that I want to put the position Inside And I want to set this URL I can do this together You see here As I did this And I will comment it So you can see here If I remove this URL Then only disk will come here And if I remove this disk Then inside will come here If you want to use disk Or you want to use URL Obviously You should know this But for the syntax sake I will keep it like this Either you will use these two Or these two For obvious reasons Or your image will be seen I hope you understood this And you will understand the list style image How to use the short end property I will comment it And I will let it be disk In fact, I like this monkey If I put a smiley Or if I put fire I can put fire too It looks pretty good The list is used a lot For making a new bar We usually do this I will show you I will remove all the things I have put on my li And I will remove this border border We do this In fact, I will do this in li So that everything is applied When you write something In element.style As I will close this video Add as inline style You see, I will type whatever I will add or remove Whatever will be written in element.style Will be added here As inline css You should know this I will not write here I will write here And you can see that the list style is gone Then usually we flex the display So that it becomes horizontal And we do it on its container On UL So the display flexes on its container So that all its items become flex And the list item What we usually do The padding is set I did not do it in 23 pixels So our new bar is like this In the next videos We will make a great idea Don't worry Just access the playlist Click here to bookmark Click here to save Thank you so much for watching this video And I will see you next time Thank you for watching"
+}

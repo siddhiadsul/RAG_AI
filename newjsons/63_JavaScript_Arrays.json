@@ -1,0 +1,1223 @@
+{
+    "chunks": [
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 0.0,
+            "end": 18.580000000000002,
+            "text": " We have to keep an entity in a particular name, so we use array.  In JavaScript, there are array, collection of multiple data types.  You can add numbers, strings, or objects.  You can add different data types in each array.  I will tell you where the array will be used and how you can use it."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 18.580000000000002,
+            "end": 40.82,
+            "text": " You can also write down a sigma in the comment section below,  if you are enjoying sigma batches, let's go to the computer screen.  Let's roll the intro.  Don't forget to subscribe to our channel.  If you haven't downloaded the notes yet, then go to codewithhorry.com"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 40.82,
+            "end": 57.6,
+            "text": " and download it.  After accessing the notes here, you can enter chapter 5.  Why do you use array?  It's because you store multiple values in one name.  For example, I can make an array called fruits."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 57.6,
+            "end": 71.94,
+            "text": " I can add banana, apple, grapes.  I want to make a collection of 7 Harry and Falls.  You can also make a different data type.  I want to tell you that when we develop a web,  where will the arrays be used?"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 71.94,
+            "end": 93.88,
+            "text": " You will use this array when you are making a component in React.  I will show you a block example of a component like 50.  Let us see this block.  Let's write a block tag crunch technology.  You can see the cards in this website."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 93.88,
+            "end": 106.32,
+            "text": " This is a card.  This is a card.  These are all similar.  You will have an array in which you will write down the objects.  You will write down the block articles."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 106.32,
+            "end": 121.82,
+            "text": " You will write down a title of an object.  Should I become a technology specialist or a journalist?  You will write down the category and description.  You will be given an array of objects.  You will have to display it using React."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 121.82,
+            "end": 136.82,
+            "text": " We will see all these later.  Let's see what are the arrays.  I will come here quickly and make a folder called video number 3.  I have made a folder called video 63.  I will shift it and open it with code."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 136.82,
+            "end": 151.82,
+            "text": " I will close the other folders so that my focus is on this folder.  I will make index.html.  I will add a script here.  I can also use Node.js.  I have given you both the choices."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 151.82,
+            "end": 165.82,
+            "text": " If you want to use Node.js, then use Node.js.  If you want to make these things from a website,  you can use index.js.  I have said that let A is equal to or let A R is equal to.  I can give any name."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 165.82,
+            "end": 181.82,
+            "text": " I have made an array called A R.  I can say 4, 5, 7.  I have made an array.  After making this array, if I log in console.log,  it will look like this."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 181.82,
+            "end": 196.82,
+            "text": " How will it look like?  Let me show you.  It has 5 elements.  If you click on this, you will see 5 elements.  It has 5 length."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 196.82,
+            "end": 214.82,
+            "text": " If I want to print the length of this array,  I can log in console.log and make it length.  I have also told you in the string that we can print the length of the string.  Similarly, to find out the length of the array,  we will use the name of the array.length."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 214.82,
+            "end": 224.82,
+            "text": " Note that this is not a function.  It is just a dot length.  This is the basic form of the array.  If you want to change this array,  you can do it."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 224.82,
+            "end": 235.82,
+            "text": " String is immutable.  You must have seen that when we were operating on string,  it was returning a new string.  That is, when I change something in a string,  the original string will be intact."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 235.82,
+            "end": 246.82,
+            "text": " But if I want an array,  I can change it.  This is called the mutability of arrays.  Strings are immutable.  Arrays are immutable."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 246.82,
+            "end": 256.82,
+            "text": " As simple as that.  You can find out from this method.  If you are not accessing the notes  and you have not printed them,  print them out."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 256.82,
+            "end": 266.82,
+            "text": " I have no benefit in this.  The profit of the nearest Xerox store is there.  But I want to make it useful.  And you will also benefit from it.  If I do arr0, I will get 1."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 266.82,
+            "end": 276.82,
+            "text": " If I do arr1, I will get 2.  If I do arr3, I will count from 0.  If I do arr3, I will get 5.  If I write something like this below this,  I will write 0."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 276.82,
+            "end": 286.82,
+            "text": " If I write 1, I will write 2.  If I write 3, I will write 4.  So, you can see here,  the numbers I have written  are the index of the array."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 286.82,
+            "end": 298.82,
+            "text": " If I write an index like this,  and I will comment it out.  So, you can see the index is 0  and 1 is 2.  And 2 is 4."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 298.82,
+            "end": 308.82,
+            "text": " If I do arr0, I will get 1.  If I do arr1, I will get 2.  Because the count starts from 0.  So, if I write like this,  I will write ar0,"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 308.82,
+            "end": 318.82,
+            "text": " ar2, and then ar4.  If I write ar4, I will get 7.  If I write ar0, I will get 1.  If I write ar2, I will get 4.  And when I will access ar4,"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 318.82,
+            "end": 328.82,
+            "text": " I will access the 4th index element.  So, I will get 7.  What will be the output of this?  The output of this is 1, 4, 7.  So, you can see here,"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 328.82,
+            "end": 338.82,
+            "text": " 1, 4, and 7.  And I have written 5 from the length of the array.  And you can also change the array value.  As I told you,  you can't do this in string."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 338.82,
+            "end": 348.82,
+            "text": " If you try to do something like this in string,  you can't do that.  Because string is immutable.  Suppose I do 566,  566,"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 348.82,
+            "end": 358.82,
+            "text": " arr0.  So, will my array change?  Yes, it will change.  Suppose I did ar0, 0, 0, 566.  Now, the array will not be here."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 358.82,
+            "end": 368.82,
+            "text": " 566 will come here.  So, 566 will come here.  I have said it very simple.  And 566 will come here.  So, if you see here,"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 368.82,
+            "end": 378.82,
+            "text": " 566 will come here.  4, 7, ok.  So, you can do something like this.  I hope you understand.  And the arrays are mutable."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 378.82,
+            "end": 388.82,
+            "text": " If you try to do this in string,  you will not be able to do it.  I will show you a little.  Let a is equal to, suppose I say,  Harry, ok."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 388.82,
+            "end": 398.82,
+            "text": " So, do ar0, a0.  Suppose, I try to do this.  And after this, I write a.  So, it will not change.  Here, Harry is writing."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 398.82,
+            "end": 408.82,
+            "text": " So, a0 is equal to k.  So, you can see that here,  Harry is writing.  The first element will not change.  So, the string did not change."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 408.82,
+            "end": 418.82,
+            "text": " So, you saw that you can't do this.  Which I also tried to do here.  So, in this way,  the array works.  There are many methods."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 418.82,
+            "end": 428.82,
+            "text": " There are many methods.  And you can change the array from those methods.  By the way, if I lock type of array here.  So, let's say an object.  So, array, type of array"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 428.82,
+            "end": 438.82,
+            "text": " tells the object.  Let's reload JavaScript.  Oops, what happened? Ok, I printed here.  Type of array, array and type of array.  So, the object is printed."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 438.82,
+            "end": 448.82,
+            "text": " So, when you print type of array,  then the object is in JavaScript.  So, JavaScript arrays are objects.  So, you can find out the type of array.  There are some methods"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 448.82,
+            "end": 458.82,
+            "text": " that I want to tell you quickly.  The rest of the notes are with you.  We will make more time here.  In the coming time.  There are some important array methods."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 458.82,
+            "end": 468.82,
+            "text": " For example, two string.  If you want to convert this array into string.  Two string.  So, if I comment out this array length  and comment out this all."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 468.82,
+            "end": 478.82,
+            "text": " And if I say this array here.  Arr.2 string.  I will lock console.  Two string.  And run like this."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 478.82,
+            "end": 488.82,
+            "text": " So, you can see this array as a string.  Comma separated string.  So, this is a string.  So, if I want to convert an array into string.  I can do something like this."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 488.82,
+            "end": 498.82,
+            "text": " Why we want to do this?  When we make projects, you will know.  But we can do this.  Then there is a join method.  If you consider that I have an array element."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 498.82,
+            "end": 508.82,
+            "text": " In which, you can consider some numbers.  I want to print this.  1, 2, 4, 5, and 7.  So, I can do something like this.  I can say console.log."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 508.82,
+            "end": 518.8199999999999,
+            "text": " And I can say arr.join.  And after writing join.  I will write end in double quotes.  And I will give this spaces.  So, this array will join with end."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 518.8199999999999,
+            "end": 528.8199999999999,
+            "text": " This means, where there were commas.  There will be end.  And these array elements will come in this way.  When web development is done.  On frontend UI."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 528.82,
+            "end": 538.82,
+            "text": " You will try to display some.  You will need to do this.  And when you need to do this.  You will remember this.  And if you don't know."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 538.82,
+            "end": 548.82,
+            "text": " That there is a join method.  Then you will have problem.  So, here there is another method.  Pop.  So, I have an array."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 548.82,
+            "end": 558.82,
+            "text": " I will do this.  If I have an array.  And I write this array.  1, 2, 3, 4, 5, 6.  Then I will do a.pop."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 558.82,
+            "end": 568.82,
+            "text": " I will run this function.  And after this, I will look at one.  The last element of one is gone.  So, a.pop is a method.  On array."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 568.82,
+            "end": 578.82,
+            "text": " Which returns.  Pop element.  Which is in my case 6.  So, it will return 6.  And it will alter the original array."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 578.82,
+            "end": 588.82,
+            "text": " And it will remove it.  Pop means, pop out.  Remove.  I hope you understood.  I don't think there is any big rocket in this."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 588.82,
+            "end": 598.82,
+            "text": " One thing is done.  Now I will tell you the rest of the methods.  One method is push.  Very important method.  Now, see our a looks like this."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 598.82,
+            "end": 608.82,
+            "text": " If I push a.push.  And I push 100.  So, a will look like this.  If I say a.push.  And I do a.hadi."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 608.82,
+            "end": 618.82,
+            "text": " Can I do this? Tell me in the comment section.  I have given the answer in this video.  I want to give you a comment.  Two interaction.  I hope you have commented."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 618.82,
+            "end": 628.82,
+            "text": " Yes, I can push.  And as I will write here.  a.push.  And it returns a.push.  It returns a.push."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 628.82,
+            "end": 638.82,
+            "text": " It is an updated length.  It says that array is of 7 lengths.  So, you can push in array.  And you can use the shift method.  You can use the shift method."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 638.82,
+            "end": 648.82,
+            "text": " It removes the first element.  And it returns it.  Like if I say a.shift.  It has returned 1.  And if I print a.push."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 648.82,
+            "end": 658.82,
+            "text": " It will remove the last element.  And shift will remove the first element.  First, it will unshift.  Which adds in the beginning.  So, if I say a.unshift."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 658.82,
+            "end": 668.82,
+            "text": " And I write  Jack.  And now I see a.  So, it will add Jack.  So, the unshift."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 668.82,
+            "end": 678.82,
+            "text": " It is a.push.  And the shift.  It is a.pop.  All of you write in the comments.  So that we all remember."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 678.82,
+            "end": 688.82,
+            "text": " Including myself.  Because forgetting syntax is a habit of every developer.  And every developer forgets syntax.  So, write this in the comments.  What will you write?"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 688.82,
+            "end": 698.82,
+            "text": " Write.  The shift.  It is a.pop.  And the unshift.  It is a.push."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 698.82,
+            "end": 708.82,
+            "text": " So, write this in the comments.  I hope you all will write.  It will be better than your heart.  Now, delete element.  Which will delete the area element."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 708.82,
+            "end": 718.82,
+            "text": " You can use delete operator.  Like if I write delete.  And write a.6.  So, the last element will be deleted.  So, if I do a."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 718.82,
+            "end": 728.82,
+            "text": " Then, the last element is empty.  Means, it is deleted.  But, if I  do a.  length."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 728.82,
+            "end": 738.82,
+            "text": " Then, you can see here.  And if I try to print a.6.  Then, it is undefined.  Means, memory is allocated in the area.  But, there is no value there."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 738.82,
+            "end": 748.82,
+            "text": " So, this can be asked in interviews.  Which you should know.  Now, here you see a concat method.  Which helps to join two arrays.  If you have three arrays."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 748.82,
+            "end": 758.82,
+            "text": " You can see on the screen.  It is a1, a2, a3.  I will not show it. I want you to do it.  Because, if you do it.  You will understand. I will do it."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 758.82,
+            "end": 768.82,
+            "text": " So, you write a1, a2, a3.  Okay.  Like this.  If you write a1.concat and a2, a3.  Then, the concatenation of these three arrays will be returned."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 768.82,
+            "end": 778.82,
+            "text": " This means, concatenate a1 in a2 and a3.  And return whatever comes.  Okay.  Now, here this existing area  does not change."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 778.82,
+            "end": 788.82,
+            "text": " Remember this.  This is the area which does not change the existing area.  A1 will remain the same.  A2 will remain the same.  And A3 will remain the same."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 788.82,
+            "end": 798.82,
+            "text": " So, this thing you have to note here.  A1, A2, A3 will remain the same.  Okay.  Now, here there is a sort method.  Which helps to sort the elements."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 798.82,
+            "end": 808.82,
+            "text": " Which you have to try.  Okay. So, this modifies the original area.  So, the sort also takes an optional argument.  Which is compare function.  So, if you give compare function to the sort."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 808.82,
+            "end": 818.82,
+            "text": " So, it sort according to the compare function.  Okay.  This is a little advanced usage.  But, let's come to splice.  What does splice do?"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 818.82,
+            "end": 828.82,
+            "text": " It helps to take out elements from one position.  Or, it helps to insert them.  Now, look, I have these numbers.  1, 2, 3, 4, 5.  So, let me write here."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 828.82,
+            "end": 838.82,
+            "text": " Let numbers is equal to  1, 2, 3, 4, 5.  Okay. Now, I write here  numbers.splice.  And, I write here 1."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 838.82,
+            "end": 848.82,
+            "text": " Where you want to start.  How much you want to delete. I write 2.  And, I enter. So, look here.  The numbers.  It is 1, 4, 5."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 848.82,
+            "end": 858.82,
+            "text": " What happened?  2 and 3.  Two elements disappeared from index 1.  If I made these numbers like this.  I would have done numbers.splice.1.3."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 858.82,
+            "end": 868.82,
+            "text": " So, what would have done?  Return would have done 3 elements.  Which has taken out from numbers.  If I print numbers, it would have been 1 and 5.  So, from here, it has taken out 3 elements."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 868.82,
+            "end": 878.82,
+            "text": " From 1 index. 1, 2, 3.  It has taken out 3 elements.  Can you see my arrow?  Can you see my arrow? I hope.  From 1 index."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 878.82,
+            "end": 888.82,
+            "text": " From here. 2, 3, 4.  It has taken out 3 elements. So, splice is used like this.  If you give 2 numbers here.  These elements will be added.  On that index."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 888.82,
+            "end": 898.82,
+            "text": " So, let me do this.  So, if you see my numbers like this.  If you add numbers.splice.1.3.  And add 2, 2, 2, 3, 3.  So, these 3 items will be added."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 898.82,
+            "end": 908.82,
+            "text": " These 3 items will be removed.  So, how will I see my arrow?  2, 3 and 4 have been removed.  But, if I look at the original arrow.  So, 2, 2, 3, 3 has been added."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 908.82,
+            "end": 918.82,
+            "text": " Most of the cases, you won't remember.  How splice works.  That's why I have written clearly in the notes.  How it works.  See, it has been made."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 918.82,
+            "end": 928.82,
+            "text": " So, I say print out the notes.  It will be useful.  It has taken out the notes of spiral bending.  It has been made.  You can effort it."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 928.82,
+            "end": 938.82,
+            "text": " You can print out the color.  If you have a printer, you can print it out.  Or, you can print out the black and white.  It's not a big deal.  You can print out the color."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 938.82,
+            "end": 948.82,
+            "text": " Now, what is the slice function?  Slice out a piece.  If I see my number here.  I say number.slice2.  So, what will happen?"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 948.82,
+            "end": 958.82,
+            "text": " A new arrow will return.  Start from 2 index.  Go to 0, 1, 2, 3 and 4.  I will do 1, 3.  Start from 1 index."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 958.82,
+            "end": 968.82,
+            "text": " Go to 3 index.  So, 0, 1, 2, 3.  You don't have to include it.  You have to start from 1.  You can see it."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 968.82,
+            "end": 978.82,
+            "text": " This is the slice method.  Then, reverse element.  Which reverse the source.  You can use it.  Loops are very important in the context of arrays."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 978.82,
+            "end": 988.82,
+            "text": " So, if I have given you all the code.  I will copy it.  Control A, Control C.  Just so that you have the code.  Just so that you have the code."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 988.82,
+            "end": 998.82,
+            "text": " I will have to clean up a little.  So, I have told you the numbers.splice.  I have told you all these.  Let numbers is equal to this.  So, I have to type all the code."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 998.82,
+            "end": 1008.82,
+            "text": " You have the nodes.  But, just so that it becomes easy for you.  But, just so that it becomes easy for you.  I have told you the splice.  I have kept the code here."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1008.82,
+            "end": 1018.82,
+            "text": " I have cleared it again and again.  So, I will remove it.  And, I will comment it.  So, you will know why I have told you all these.  Now, I will do one more."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1018.82,
+            "end": 1028.8200000000002,
+            "text": " I will make it in the name of loops.js.  I will include it.  I am detaching this JavaScript from my HTML.  Don't think that this is the one.  I will not include it."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1028.8200000000002,
+            "end": 1038.82,
+            "text": " I will not include it.  I will not include it.  Don't think that this is the one.  All the console logs and content  are displaying the same."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1038.82,
+            "end": 1048.82,
+            "text": " I am not displaying it.  I have detached it.  Now, I will come to loops.  And, I will make an array here.  I will say 1, 3, 5, 6"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1048.82,
+            "end": 1058.82,
+            "text": " and 88.  And, maybe I will do 93.  Just so that my array is not sorted.  Now, if I want to run a classical for loop.  Which you can see here."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1058.82,
+            "end": 1068.82,
+            "text": " If I enter, you see index is equal to 0.  And, I will tap the array.  I will enter the name of the array.  Then, I will tap the array.  Here,"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1068.82,
+            "end": 1078.82,
+            "text": " this element is  I will do console log.  So, if I enter 193, 5, 6, 8  then I can do anything with this element.  So, if I show you all these."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1078.82,
+            "end": 1088.82,
+            "text": " See, all these elements are printed.  This is loops.js.  This is printed.  So, this is a classical for loop on array.  You know this."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1088.82,
+            "end": 1098.82,
+            "text": " This is a length.  You know this is a length of the array.  And, it is simple.  But, I will tell you about for each loop.  Which you can give."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1098.82,
+            "end": 1108.82,
+            "text": " In this way, you can add an arrow function.  And, you can give this function value index and array.  So, you can write here.  Value  Value"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1108.82,
+            "end": 1118.82,
+            "text": " Index  And, array.  So, if you lock these three things.  Or, lock any of them.  This is ARR."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1118.82,
+            "end": 1128.82,
+            "text": " So, this is value.  Which is 1 for first element.  Index is 0 for first element.  And, this will give you the entire array.  So, if I show you all these things."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1128.82,
+            "end": 1138.82,
+            "text": " See, this is value index.  And, array.  This is value index.  I hope this will be clear for you.  And, you will understand what this is."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1138.82,
+            "end": 1148.82,
+            "text": " Why we used it for each loop.  I will come here.  And, map filter and reduce.  But, before that.  I want to tell you about for off and for in loop."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1148.82,
+            "end": 1158.82,
+            "text": " So,  For off loop.  I am commenting this.  If I write for off.  So, if I tell you about for in loop."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1158.82,
+            "end": 1168.82,
+            "text": " Then, it is used in the context of object.  And, what is in this?  Suppose, I have an object.  Suppose, let OBJ is equal to.  And, this is like this."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1168.82,
+            "end": 1178.82,
+            "text": " A is 1, B is 2, C is 3.  I have taken very basic array.  I have changed the name of this object.  And, here,  you can see an if statement."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1178.82,
+            "end": 1188.82,
+            "text": " This means, sometimes,  there are built-in objects.  There are some properties in them.  That are not the properties of the object.  But, there are added properties."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1188.82,
+            "end": 1198.82,
+            "text": " So, I don't want that.  I just want the same properties.  Which are relevant.  So, if you want that properties.  Which are not inherited."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1198.82,
+            "end": 1208.82,
+            "text": " Then, you write A1, B2, C3.  Write it like this.  Because, it automatically gives you VS code.  If you will do console.log element.  Then, you will get this."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1208.82,
+            "end": 1218.82,
+            "text": " So, you see here.  Object is not defined. Where is the object?  Where the object is written, you have to do OBJ.  You have to do OBJ.  And, you see, 1, 2, 3."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1218.82,
+            "end": 1228.82,
+            "text": " So, here, 1, 2, 3 is done.  A1, B2, C3.  And, here, you can see.  As I did OBJ.  I got this element."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1228.82,
+            "end": 1238.82,
+            "text": " If I want to get only key.  I want to print both keys and elements.  Then, it will also be A1, B2, C3.  So, you can print it like this.  Now, after this, we have"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1238.82,
+            "end": 1248.82,
+            "text": " A for off loop.  Which is directly for arrays.  So, if I write for off and enter.  So, see here.  Const, Iterator of"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1248.82,
+            "end": 1258.82,
+            "text": " ARR.  And, if I write console.log  Iterator.  So, you will see.  Here, I am"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1258.82,
+            "end": 1268.82,
+            "text": " ARR is not defined.  What is my array? A is my array name.  Okay.  My array name is A.  So, here, you see."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1268.82,
+            "end": 1278.82,
+            "text": " I got all these elements.  You can call it for const value.  It is your choice.  You can call it element.  Whatever you say."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1278.82,
+            "end": 1288.82,
+            "text": " You will get it in this loop.  So, this is very simple.  You will understand.  So, I hope you are all clear.  Okay."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1288.82,
+            "end": 1298.82,
+            "text": " Let's move ahead.  Let's see Map Filter and Reduce.  Very important concept.  Now, see what happens.  Sometimes, we have to make a new array."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1298.82,
+            "end": 1308.82,
+            "text": " We can make it through Map.  So, I say, use the original array.  And make a new array.  And write at least line of code.  So, you will say, I will put for loop."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1308.82,
+            "end": 1318.82,
+            "text": " And make a new array.  I will add things in it.  But you have one line for that.  Let me explain it better.  So, I will make Map Filter, Reduce.js."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1318.82,
+            "end": 1328.82,
+            "text": " MFR.js  And MFR.js  I will include it.  And you see, here is my array.  So, I will say, let ar is equal to"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1328.82,
+            "end": 1340.82,
+            "text": " 1, 3, 5, 7, 11.  And here, I will make 13.  And you know, I want to make a new array.  Which will contain  its squared values."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1340.82,
+            "end": 1350.82,
+            "text": " So, I will use classical for loop.  And I will say, make a new array.  Let newAr is equal to  1, 3, 5, 7, 11.  And what to do?"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1350.82,
+            "end": 1360.82,
+            "text": " Push in it, newAr.push  and element  star, star, 2  means, element square.  And finally, lock it."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1360.82,
+            "end": 1370.82,
+            "text": " Sorry, newAr.  That's it.  And it says, Arrays not defined.  Where did it go?  OK, you have to make ar here."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1370.82,
+            "end": 1380.82,
+            "text": " I used multi-cursor functionality  for all the backers.  And now, you see, it has squared values.  5's square, 25's square  49."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1380.82,
+            "end": 1390.82,
+            "text": " And 11's 1, 2, 1.  If you don't remember, then write in the comment section.  I confess that I don't know  that 11's square is 1, 2, 1.  I should write it."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1390.82,
+            "end": 1400.82,
+            "text": " I confess that I didn't know  that 11's square is 1, 2, 1.  OK, write it.  Please, write it.  If you will write it, then comment."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1400.82,
+            "end": 1410.82,
+            "text": " Now, here we have printed  the squares.  Was it necessary to work so hard?  Was it an easy way to do it? Yes.  So, what will I do here?"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1410.82,
+            "end": 1420.82,
+            "text": " I will do let newAr.  And here I will say, map the ar.  Take its element.  By the way, in arrow function, if we have to give  only one argument, then we don't need"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1420.82,
+            "end": 1430.82,
+            "text": " to put a bracket.  I didn't tell you in the video of arrow function.  Instead of writing this,  you can remove this first curly  braces."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1430.82,
+            "end": 1440.82,
+            "text": " I took an element here.  I will write return  E star star 2.  And this will work.  See, our output hasn't changed."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1440.82,
+            "end": 1450.82,
+            "text": " So, we can do this.  This is our map.  In most of the cases, we only need  value in the map.  But if you want index and array, then you can take that too."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1450.82,
+            "end": 1460.82,
+            "text": " You will get index and array here.  Sometimes we need to use  index and array here.  In very few cases, you can do it.  I will write you index."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1460.82,
+            "end": 1470.82,
+            "text": " I will write you index and array.  So, element, index and array.  You can call it array,  A, ARR, it is our original.  You can call anything."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1470.82,
+            "end": 1480.82,
+            "text": " So, you get it.  So, I hope you understood  how to work in the map and  solve the problem.  Filter is a very interesting function."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1480.82,
+            "end": 1490.82,
+            "text": " When we make UI, you will know  how important it is.  It is very useful if you are writing a reactor.  So, I want to say that  I only need"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1490.82,
+            "end": 1500.82,
+            "text": " those elements  which are 5 to bigger.  So, what I will do?  First, I will give it a predicate.  Which will be a function."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1500.82,
+            "end": 1510.82,
+            "text": " So, I will say  greater than  7. This is a function.  I can add function directly here.  I don't want to complicate"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1510.82,
+            "end": 1520.82,
+            "text": " all these things.  So, I will say that greater than 7 is a function.  Which will return  true if  the element"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1520.82,
+            "end": 1530.82,
+            "text": " I will write it as a syntax.  Which will return true  if  I will add a ternary operator here.  I will not confuse you."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1530.82,
+            "end": 1540.82,
+            "text": " If is greater than 7  then what should I do?  Return true.  Return false.  I don't need to add else."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1540.82,
+            "end": 1550.82,
+            "text": " Because if the function returns, the execute will not be there.  If it is not there  then it will return directly.  Simple.  So, I have written return true or false."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1550.82,
+            "end": 1560.82,
+            "text": " Now, I have said new arar.filter  and greater than 7.  Then, I will do a new return.  I will have to log console.  In some way."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1560.82,
+            "end": 1570.82,
+            "text": " You will see that when I will  log console.log in some way.  This will be only the element.  New arar.filter.  In fact, I run this from arar."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1570.82,
+            "end": 1580.82,
+            "text": " So, the element is greater than 7.  So, you see that element is greater than 7.  So, this function  can be made complex.  And in most of the cases, we write this function"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1580.82,
+            "end": 1590.82,
+            "text": " directly here.  We don't make a variable.  We enter this directly here.  Arar.filter and the function here.  But you will understand that I have made a variable."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1590.82,
+            "end": 1600.82,
+            "text": " And then I used it here.  So, if I don't do this.  Even if I do this.  But it doesn't look so good.  So, I will add control."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1600.82,
+            "end": 1610.82,
+            "text": " The thing is, make a constant.  Which is a function.  Then, put it in the filter.  Or directly use it in the filter function.  It is equal."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1610.82,
+            "end": 1620.82,
+            "text": " I hope it is clear to everyone.  And I am enjoying it a lot.  Because I am excited to make projects.  It will be fun.  So, here you see the reduced method."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1620.82,
+            "end": 1630.82,
+            "text": " Let's see how it works.  What is the reduced method?  I have an array of 18711.  If I give it a function.  It will first put it on the Indo elements."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1630.82,
+            "end": 1640.82,
+            "text": " It will put the result with it.  It will put the result with it.  For example, an add name.  It is a function.  Which I will show you."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1640.82,
+            "end": 1650.82,
+            "text": " I have an array 2 name.  It has very simple numbers.  1, 2, 3, 4, 5, 6.  And I say that it is a reduced function.  I make it in the name of RED."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1650.82,
+            "end": 1660.82,
+            "text": " And this reduced function does nothing.  It returns A multiplied by B.  And obviously A and B take A.  So, nothing is doing.  It is multiplying both the numbers."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1660.82,
+            "end": 1670.82,
+            "text": " That's it.  What will I do?  I will say, lock the console.  Such an array.  Which I get."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1670.82,
+            "end": 1680.82,
+            "text": " When we  Apply the red function.  On all its elements.  What will happen?  It will not return an array."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1680.82,
+            "end": 1690.82,
+            "text": " It will return a number.  It will put it on 1, 2.  2 into 3.  It will get 6.  6 into 4 is 24."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1690.82,
+            "end": 1700.82,
+            "text": " It will multiply  5.  It will multiply 6.  The final value will get 720.  If I add A plus."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1700.82,
+            "end": 1714.82,
+            "text": " It will add from here.  And it will add up to here.  It is a simple thing.  1 and 2 is 3, 3, 3, 6, 6, 4, 10, 10, 5, 5, 6, 15, 6, 20.  It is clear."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1714.82,
+            "end": 1728.82,
+            "text": " So, we can use Reduce like this.  When we want to run any function.  And we want the function to run on these values.  So, you can run Reduce.  So, Reduce like this."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1728.82,
+            "end": 1738.82,
+            "text": " It gives you facility.  Is it used?  It is not used more than normal filter.  I have made my own projects.  I have used the most on the map and filter."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1738.82,
+            "end": 1748.82,
+            "text": " I have not used Reduce that much.  And the reason for that is that  people like to manually do it.  I don't know why but  I have seen all the code bases."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1748.82,
+            "end": 1758.82,
+            "text": " If you want to make it factorial,  people make it like this.  They don't use Reduce.  But maybe they don't understand Reduce.  But I will say,"
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1758.82,
+            "end": 1768.82,
+            "text": " use Reduce.  Write at least  more than the code.  Now, there is an array.from method.  And we will see this when we apply it in HTML."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1768.82,
+            "end": 1778.82,
+            "text": " So, I am just telling you what will be an array.from.  If you want to make an array of another object.  Which can be an array.  Like this is a HTML collection.  If you want to make an array.from."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1778.82,
+            "end": 1788.82,
+            "text": " You can make it by doing array.from.  You want to make an string of array.from.  You will do a Harry.  I will show you this.  I have written array.from."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1788.82,
+            "end": 1798.82,
+            "text": " I have put a string.  I will enter.  This is how it will be an array.  So, if you want to convert any object to an array.  You can use array.from."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1798.82,
+            "end": 1808.82,
+            "text": " And your array will be made.  So, I hope you understood.  It is clear.  You are making yourself strong in JavaScript.  Write in the comment section."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1808.82,
+            "end": 1818.82,
+            "text": " Write JavaScript.  It makes you happy when you write comments.  The people who are watching this video.  I understand that someone is watching.  If I am making videos."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1818.82,
+            "end": 1828.82,
+            "text": " Someone is learning from them.  So, please write comments.  My day is coming.  That's all for now.  Please access the playlist."
+        },
+        {
+            "number": "63",
+            "title": "JavaScript Arrays",
+            "start": 1828.82,
+            "end": 1848.82,
+            "text": " Thank you so much for watching this video.  And I will see you next time.  Thank you."
+        }
+    ],
+    "text": " We have to keep an entity in a particular name, so we use array. In JavaScript, there are array, collection of multiple data types. You can add numbers, strings, or objects. You can add different data types in each array. I will tell you where the array will be used and how you can use it. You can also write down a sigma in the comment section below, if you are enjoying sigma batches, let's go to the computer screen. Let's roll the intro. Don't forget to subscribe to our channel. If you haven't downloaded the notes yet, then go to codewithhorry.com and download it. After accessing the notes here, you can enter chapter 5. Why do you use array? It's because you store multiple values in one name. For example, I can make an array called fruits. I can add banana, apple, grapes. I want to make a collection of 7 Harry and Falls. You can also make a different data type. I want to tell you that when we develop a web, where will the arrays be used? You will use this array when you are making a component in React. I will show you a block example of a component like 50. Let us see this block. Let's write a block tag crunch technology. You can see the cards in this website. This is a card. This is a card. These are all similar. You will have an array in which you will write down the objects. You will write down the block articles. You will write down a title of an object. Should I become a technology specialist or a journalist? You will write down the category and description. You will be given an array of objects. You will have to display it using React. We will see all these later. Let's see what are the arrays. I will come here quickly and make a folder called video number 3. I have made a folder called video 63. I will shift it and open it with code. I will close the other folders so that my focus is on this folder. I will make index.html. I will add a script here. I can also use Node.js. I have given you both the choices. If you want to use Node.js, then use Node.js. If you want to make these things from a website, you can use index.js. I have said that let A is equal to or let A R is equal to. I can give any name. I have made an array called A R. I can say 4, 5, 7. I have made an array. After making this array, if I log in console.log, it will look like this. How will it look like? Let me show you. It has 5 elements. If you click on this, you will see 5 elements. It has 5 length. If I want to print the length of this array, I can log in console.log and make it length. I have also told you in the string that we can print the length of the string. Similarly, to find out the length of the array, we will use the name of the array.length. Note that this is not a function. It is just a dot length. This is the basic form of the array. If you want to change this array, you can do it. String is immutable. You must have seen that when we were operating on string, it was returning a new string. That is, when I change something in a string, the original string will be intact. But if I want an array, I can change it. This is called the mutability of arrays. Strings are immutable. Arrays are immutable. As simple as that. You can find out from this method. If you are not accessing the notes and you have not printed them, print them out. I have no benefit in this. The profit of the nearest Xerox store is there. But I want to make it useful. And you will also benefit from it. If I do arr0, I will get 1. If I do arr1, I will get 2. If I do arr3, I will count from 0. If I do arr3, I will get 5. If I write something like this below this, I will write 0. If I write 1, I will write 2. If I write 3, I will write 4. So, you can see here, the numbers I have written are the index of the array. If I write an index like this, and I will comment it out. So, you can see the index is 0 and 1 is 2. And 2 is 4. If I do arr0, I will get 1. If I do arr1, I will get 2. Because the count starts from 0. So, if I write like this, I will write ar0, ar2, and then ar4. If I write ar4, I will get 7. If I write ar0, I will get 1. If I write ar2, I will get 4. And when I will access ar4, I will access the 4th index element. So, I will get 7. What will be the output of this? The output of this is 1, 4, 7. So, you can see here, 1, 4, and 7. And I have written 5 from the length of the array. And you can also change the array value. As I told you, you can't do this in string. If you try to do something like this in string, you can't do that. Because string is immutable. Suppose I do 566, 566, arr0. So, will my array change? Yes, it will change. Suppose I did ar0, 0, 0, 566. Now, the array will not be here. 566 will come here. So, 566 will come here. I have said it very simple. And 566 will come here. So, if you see here, 566 will come here. 4, 7, ok. So, you can do something like this. I hope you understand. And the arrays are mutable. If you try to do this in string, you will not be able to do it. I will show you a little. Let a is equal to, suppose I say, Harry, ok. So, do ar0, a0. Suppose, I try to do this. And after this, I write a. So, it will not change. Here, Harry is writing. So, a0 is equal to k. So, you can see that here, Harry is writing. The first element will not change. So, the string did not change. So, you saw that you can't do this. Which I also tried to do here. So, in this way, the array works. There are many methods. There are many methods. And you can change the array from those methods. By the way, if I lock type of array here. So, let's say an object. So, array, type of array tells the object. Let's reload JavaScript. Oops, what happened? Ok, I printed here. Type of array, array and type of array. So, the object is printed. So, when you print type of array, then the object is in JavaScript. So, JavaScript arrays are objects. So, you can find out the type of array. There are some methods that I want to tell you quickly. The rest of the notes are with you. We will make more time here. In the coming time. There are some important array methods. For example, two string. If you want to convert this array into string. Two string. So, if I comment out this array length and comment out this all. And if I say this array here. Arr.2 string. I will lock console. Two string. And run like this. So, you can see this array as a string. Comma separated string. So, this is a string. So, if I want to convert an array into string. I can do something like this. Why we want to do this? When we make projects, you will know. But we can do this. Then there is a join method. If you consider that I have an array element. In which, you can consider some numbers. I want to print this. 1, 2, 4, 5, and 7. So, I can do something like this. I can say console.log. And I can say arr.join. And after writing join. I will write end in double quotes. And I will give this spaces. So, this array will join with end. This means, where there were commas. There will be end. And these array elements will come in this way. When web development is done. On frontend UI. You will try to display some. You will need to do this. And when you need to do this. You will remember this. And if you don't know. That there is a join method. Then you will have problem. So, here there is another method. Pop. So, I have an array. I will do this. If I have an array. And I write this array. 1, 2, 3, 4, 5, 6. Then I will do a.pop. I will run this function. And after this, I will look at one. The last element of one is gone. So, a.pop is a method. On array. Which returns. Pop element. Which is in my case 6. So, it will return 6. And it will alter the original array. And it will remove it. Pop means, pop out. Remove. I hope you understood. I don't think there is any big rocket in this. One thing is done. Now I will tell you the rest of the methods. One method is push. Very important method. Now, see our a looks like this. If I push a.push. And I push 100. So, a will look like this. If I say a.push. And I do a.hadi. Can I do this? Tell me in the comment section. I have given the answer in this video. I want to give you a comment. Two interaction. I hope you have commented. Yes, I can push. And as I will write here. a.push. And it returns a.push. It returns a.push. It is an updated length. It says that array is of 7 lengths. So, you can push in array. And you can use the shift method. You can use the shift method. It removes the first element. And it returns it. Like if I say a.shift. It has returned 1. And if I print a.push. It will remove the last element. And shift will remove the first element. First, it will unshift. Which adds in the beginning. So, if I say a.unshift. And I write Jack. And now I see a. So, it will add Jack. So, the unshift. It is a.push. And the shift. It is a.pop. All of you write in the comments. So that we all remember. Including myself. Because forgetting syntax is a habit of every developer. And every developer forgets syntax. So, write this in the comments. What will you write? Write. The shift. It is a.pop. And the unshift. It is a.push. So, write this in the comments. I hope you all will write. It will be better than your heart. Now, delete element. Which will delete the area element. You can use delete operator. Like if I write delete. And write a.6. So, the last element will be deleted. So, if I do a. Then, the last element is empty. Means, it is deleted. But, if I do a. length. Then, you can see here. And if I try to print a.6. Then, it is undefined. Means, memory is allocated in the area. But, there is no value there. So, this can be asked in interviews. Which you should know. Now, here you see a concat method. Which helps to join two arrays. If you have three arrays. You can see on the screen. It is a1, a2, a3. I will not show it. I want you to do it. Because, if you do it. You will understand. I will do it. So, you write a1, a2, a3. Okay. Like this. If you write a1.concat and a2, a3. Then, the concatenation of these three arrays will be returned. This means, concatenate a1 in a2 and a3. And return whatever comes. Okay. Now, here this existing area does not change. Remember this. This is the area which does not change the existing area. A1 will remain the same. A2 will remain the same. And A3 will remain the same. So, this thing you have to note here. A1, A2, A3 will remain the same. Okay. Now, here there is a sort method. Which helps to sort the elements. Which you have to try. Okay. So, this modifies the original area. So, the sort also takes an optional argument. Which is compare function. So, if you give compare function to the sort. So, it sort according to the compare function. Okay. This is a little advanced usage. But, let's come to splice. What does splice do? It helps to take out elements from one position. Or, it helps to insert them. Now, look, I have these numbers. 1, 2, 3, 4, 5. So, let me write here. Let numbers is equal to 1, 2, 3, 4, 5. Okay. Now, I write here numbers.splice. And, I write here 1. Where you want to start. How much you want to delete. I write 2. And, I enter. So, look here. The numbers. It is 1, 4, 5. What happened? 2 and 3. Two elements disappeared from index 1. If I made these numbers like this. I would have done numbers.splice.1.3. So, what would have done? Return would have done 3 elements. Which has taken out from numbers. If I print numbers, it would have been 1 and 5. So, from here, it has taken out 3 elements. From 1 index. 1, 2, 3. It has taken out 3 elements. Can you see my arrow? Can you see my arrow? I hope. From 1 index. From here. 2, 3, 4. It has taken out 3 elements. So, splice is used like this. If you give 2 numbers here. These elements will be added. On that index. So, let me do this. So, if you see my numbers like this. If you add numbers.splice.1.3. And add 2, 2, 2, 3, 3. So, these 3 items will be added. These 3 items will be removed. So, how will I see my arrow? 2, 3 and 4 have been removed. But, if I look at the original arrow. So, 2, 2, 3, 3 has been added. Most of the cases, you won't remember. How splice works. That's why I have written clearly in the notes. How it works. See, it has been made. So, I say print out the notes. It will be useful. It has taken out the notes of spiral bending. It has been made. You can effort it. You can print out the color. If you have a printer, you can print it out. Or, you can print out the black and white. It's not a big deal. You can print out the color. Now, what is the slice function? Slice out a piece. If I see my number here. I say number.slice2. So, what will happen? A new arrow will return. Start from 2 index. Go to 0, 1, 2, 3 and 4. I will do 1, 3. Start from 1 index. Go to 3 index. So, 0, 1, 2, 3. You don't have to include it. You have to start from 1. You can see it. This is the slice method. Then, reverse element. Which reverse the source. You can use it. Loops are very important in the context of arrays. So, if I have given you all the code. I will copy it. Control A, Control C. Just so that you have the code. Just so that you have the code. I will have to clean up a little. So, I have told you the numbers.splice. I have told you all these. Let numbers is equal to this. So, I have to type all the code. You have the nodes. But, just so that it becomes easy for you. But, just so that it becomes easy for you. I have told you the splice. I have kept the code here. I have cleared it again and again. So, I will remove it. And, I will comment it. So, you will know why I have told you all these. Now, I will do one more. I will make it in the name of loops.js. I will include it. I am detaching this JavaScript from my HTML. Don't think that this is the one. I will not include it. I will not include it. I will not include it. Don't think that this is the one. All the console logs and content are displaying the same. I am not displaying it. I have detached it. Now, I will come to loops. And, I will make an array here. I will say 1, 3, 5, 6 and 88. And, maybe I will do 93. Just so that my array is not sorted. Now, if I want to run a classical for loop. Which you can see here. If I enter, you see index is equal to 0. And, I will tap the array. I will enter the name of the array. Then, I will tap the array. Here, this element is I will do console log. So, if I enter 193, 5, 6, 8 then I can do anything with this element. So, if I show you all these. See, all these elements are printed. This is loops.js. This is printed. So, this is a classical for loop on array. You know this. This is a length. You know this is a length of the array. And, it is simple. But, I will tell you about for each loop. Which you can give. In this way, you can add an arrow function. And, you can give this function value index and array. So, you can write here. Value Value Index And, array. So, if you lock these three things. Or, lock any of them. This is ARR. So, this is value. Which is 1 for first element. Index is 0 for first element. And, this will give you the entire array. So, if I show you all these things. See, this is value index. And, array. This is value index. I hope this will be clear for you. And, you will understand what this is. Why we used it for each loop. I will come here. And, map filter and reduce. But, before that. I want to tell you about for off and for in loop. So, For off loop. I am commenting this. If I write for off. So, if I tell you about for in loop. Then, it is used in the context of object. And, what is in this? Suppose, I have an object. Suppose, let OBJ is equal to. And, this is like this. A is 1, B is 2, C is 3. I have taken very basic array. I have changed the name of this object. And, here, you can see an if statement. This means, sometimes, there are built-in objects. There are some properties in them. That are not the properties of the object. But, there are added properties. So, I don't want that. I just want the same properties. Which are relevant. So, if you want that properties. Which are not inherited. Then, you write A1, B2, C3. Write it like this. Because, it automatically gives you VS code. If you will do console.log element. Then, you will get this. So, you see here. Object is not defined. Where is the object? Where the object is written, you have to do OBJ. You have to do OBJ. And, you see, 1, 2, 3. So, here, 1, 2, 3 is done. A1, B2, C3. And, here, you can see. As I did OBJ. I got this element. If I want to get only key. I want to print both keys and elements. Then, it will also be A1, B2, C3. So, you can print it like this. Now, after this, we have A for off loop. Which is directly for arrays. So, if I write for off and enter. So, see here. Const, Iterator of ARR. And, if I write console.log Iterator. So, you will see. Here, I am ARR is not defined. What is my array? A is my array name. Okay. My array name is A. So, here, you see. I got all these elements. You can call it for const value. It is your choice. You can call it element. Whatever you say. You will get it in this loop. So, this is very simple. You will understand. So, I hope you are all clear. Okay. Let's move ahead. Let's see Map Filter and Reduce. Very important concept. Now, see what happens. Sometimes, we have to make a new array. We can make it through Map. So, I say, use the original array. And make a new array. And write at least line of code. So, you will say, I will put for loop. And make a new array. I will add things in it. But you have one line for that. Let me explain it better. So, I will make Map Filter, Reduce.js. MFR.js And MFR.js I will include it. And you see, here is my array. So, I will say, let ar is equal to 1, 3, 5, 7, 11. And here, I will make 13. And you know, I want to make a new array. Which will contain its squared values. So, I will use classical for loop. And I will say, make a new array. Let newAr is equal to 1, 3, 5, 7, 11. And what to do? Push in it, newAr.push and element star, star, 2 means, element square. And finally, lock it. Sorry, newAr. That's it. And it says, Arrays not defined. Where did it go? OK, you have to make ar here. I used multi-cursor functionality for all the backers. And now, you see, it has squared values. 5's square, 25's square 49. And 11's 1, 2, 1. If you don't remember, then write in the comment section. I confess that I don't know that 11's square is 1, 2, 1. I should write it. I confess that I didn't know that 11's square is 1, 2, 1. OK, write it. Please, write it. If you will write it, then comment. Now, here we have printed the squares. Was it necessary to work so hard? Was it an easy way to do it? Yes. So, what will I do here? I will do let newAr. And here I will say, map the ar. Take its element. By the way, in arrow function, if we have to give only one argument, then we don't need to put a bracket. I didn't tell you in the video of arrow function. Instead of writing this, you can remove this first curly braces. I took an element here. I will write return E star star 2. And this will work. See, our output hasn't changed. So, we can do this. This is our map. In most of the cases, we only need value in the map. But if you want index and array, then you can take that too. You will get index and array here. Sometimes we need to use index and array here. In very few cases, you can do it. I will write you index. I will write you index and array. So, element, index and array. You can call it array, A, ARR, it is our original. You can call anything. So, you get it. So, I hope you understood how to work in the map and solve the problem. Filter is a very interesting function. When we make UI, you will know how important it is. It is very useful if you are writing a reactor. So, I want to say that I only need those elements which are 5 to bigger. So, what I will do? First, I will give it a predicate. Which will be a function. So, I will say greater than 7. This is a function. I can add function directly here. I don't want to complicate all these things. So, I will say that greater than 7 is a function. Which will return true if the element I will write it as a syntax. Which will return true if I will add a ternary operator here. I will not confuse you. If is greater than 7 then what should I do? Return true. Return false. I don't need to add else. Because if the function returns, the execute will not be there. If it is not there then it will return directly. Simple. So, I have written return true or false. Now, I have said new arar.filter and greater than 7. Then, I will do a new return. I will have to log console. In some way. You will see that when I will log console.log in some way. This will be only the element. New arar.filter. In fact, I run this from arar. So, the element is greater than 7. So, you see that element is greater than 7. So, this function can be made complex. And in most of the cases, we write this function directly here. We don't make a variable. We enter this directly here. Arar.filter and the function here. But you will understand that I have made a variable. And then I used it here. So, if I don't do this. Even if I do this. But it doesn't look so good. So, I will add control. The thing is, make a constant. Which is a function. Then, put it in the filter. Or directly use it in the filter function. It is equal. I hope it is clear to everyone. And I am enjoying it a lot. Because I am excited to make projects. It will be fun. So, here you see the reduced method. Let's see how it works. What is the reduced method? I have an array of 18711. If I give it a function. It will first put it on the Indo elements. It will put the result with it. It will put the result with it. For example, an add name. It is a function. Which I will show you. I have an array 2 name. It has very simple numbers. 1, 2, 3, 4, 5, 6. And I say that it is a reduced function. I make it in the name of RED. And this reduced function does nothing. It returns A multiplied by B. And obviously A and B take A. So, nothing is doing. It is multiplying both the numbers. That's it. What will I do? I will say, lock the console. Such an array. Which I get. When we Apply the red function. On all its elements. What will happen? It will not return an array. It will return a number. It will put it on 1, 2. 2 into 3. It will get 6. 6 into 4 is 24. It will multiply 5. It will multiply 6. The final value will get 720. If I add A plus. It will add from here. And it will add up to here. It is a simple thing. 1 and 2 is 3, 3, 3, 6, 6, 4, 10, 10, 5, 5, 6, 15, 6, 20. It is clear. So, we can use Reduce like this. When we want to run any function. And we want the function to run on these values. So, you can run Reduce. So, Reduce like this. It gives you facility. Is it used? It is not used more than normal filter. I have made my own projects. I have used the most on the map and filter. I have not used Reduce that much. And the reason for that is that people like to manually do it. I don't know why but I have seen all the code bases. If you want to make it factorial, people make it like this. They don't use Reduce. But maybe they don't understand Reduce. But I will say, use Reduce. Write at least more than the code. Now, there is an array.from method. And we will see this when we apply it in HTML. So, I am just telling you what will be an array.from. If you want to make an array of another object. Which can be an array. Like this is a HTML collection. If you want to make an array.from. You can make it by doing array.from. You want to make an string of array.from. You will do a Harry. I will show you this. I have written array.from. I have put a string. I will enter. This is how it will be an array. So, if you want to convert any object to an array. You can use array.from. And your array will be made. So, I hope you understood. It is clear. You are making yourself strong in JavaScript. Write in the comment section. Write JavaScript. It makes you happy when you write comments. The people who are watching this video. I understand that someone is watching. If I am making videos. Someone is learning from them. So, please write comments. My day is coming. That's all for now. Please access the playlist. Thank you so much for watching this video. And I will see you next time. Thank you."
+}

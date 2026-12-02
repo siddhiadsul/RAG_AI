@@ -1,0 +1,579 @@
+{
+    "chunks": [
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 0.0,
+            "end": 19.0,
+            "text": " Sometimes we have to do repetitions in javascript  For example, if I tell you to blend numbers from one to ten, then you will do it by clicking on console.log  But if I tell you that you could not do it by 1 to 1,000 or 1 to 1 billion  And for this, you can use loops in javascript  To automate repetitive tasks of you people"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 19.0,
+            "end": 47.0,
+            "text": " How does it work, what is fore loop, what is while loop, what is do while  Along with this, we are going to see the for in and for off loop in this video  Like this video and write sigma patch up in the comment section below  Let's go to the computer screen, let's roll the intro  So as I told you, if I tell you to blend numbers from one to ten"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 47.0,
+            "end": 64.0,
+            "text": " Then you will do it by using console.log  1, 2, 3, 4, all the way till 10  But if I tell you to blend from one to 1,000, then you could not do it  So I will quickly make a video number 47  I am sorry, I will make a photo in the name of 57"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 64.0,
+            "end": 85.0,
+            "text": " And I will open it in VS code and I guess I have opened it in 56  And here I will quickly make a file in the name of index.js  Note that I am making a javascript file here  I am not making an HTML file but I can put a script in HTML in the entire code  As long as I am using all those things which are in DOM"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 85.0,
+            "end": 101.0,
+            "text": " Which I am using in my browser  But now because we are learning loops, I will quickly put a console.log  And I will write here, I am a tutorial on loops  I will zoom in a little so that you can see  And as soon as I run it, it will open in the terminal"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 101.0,
+            "end": 117.0,
+            "text": " I can also make a tab which I personally prefer  And after this, you can see I am a tutorial on loops  Now here you see one thing  If I write here, let A is equal to 1  And here I write console.log A"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 117.0,
+            "end": 131.0,
+            "text": " After that I write console.log A plus 1  Pick up console.log A plus 2  There is a limit as long as I can do it  I will be tired, my program will get so big that even I will be able to hang my editor  If I write millions of lines"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 131.0,
+            "end": 153.0,
+            "text": " So I don't want my editor to hang and the engine of javascript doesn't want my editor to hang  So in javascript, loop construct is there  What does loop construct do? It helps you  You help people in repeating a repetitive task  We have 5 types of loops in javascript"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 153.0,
+            "end": 169.0,
+            "text": " There is a for loop which is a normal for loop  One is a foreign loop, one is a for off loop  And after that there is a while loop and one is a do while loop  Let's see how these loops work  I will show you the basic for loop"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 169.0,
+            "end": 188.0,
+            "text": " If you want to do this, if I run it, you will see 1,2,3  But I want to plant it to 100 and I will show you after doing it  If you manually do it, 1,2,3,4,5,6, you will be tired  And I don't want you to be tired, I don't want javascript  So this is why loop construct is made"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 188.0,
+            "end": 203.0,
+            "text": " So you say A is equal to 1  And after that you put a for loop here  As I have written for here, you can see here  One is for, one is for each, one is for in, one is for off  So there is a for each loop which we will see later"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 203.0,
+            "end": 220.0,
+            "text": " But now you click on the classical for loop  You can go to arrow keys, if I have written for  You can navigate from arrow keys  If you don't want to take it on your hand, just in case  Now instead of index, if you want to use any other variable"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 220.0,
+            "end": 235.0,
+            "text": " But I will let it be indexed  If you change it, it will change to 1,2,3,4  Suppose I prefer A, I have kept A  So this has changed where it came  Now I will press on my tab, I have pressed on tab"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 235.0,
+            "end": 250.0,
+            "text": " I will press on tab keyboard  As soon as I will press on tab keyboard, here the name of the array will come  Which array's length and which array's item you want to access  But because I don't want to access the length of the array  I will also be dealing with the array"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 250.0,
+            "end": 270.0,
+            "text": " So I will put a number here, which is 100  And I will write here console.lock A plus I  So the value of I will vary all the way from 0 to 100  So here I have spoiled the closing  So you will see here, as soon as I will run it"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 270.0,
+            "end": 283.0,
+            "text": " By the way I can type this code manually  It is not necessary that I am taking this for loop of VS code  So I will enter this from the arrow  I will toggle the screen mode  So I have pressed on the 4, then press on the arrow"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 283.0,
+            "end": 293.0,
+            "text": " Then I have pressed on index, then I have pressed on the fit tab  Then I will remove the name of the array here  And I will put a number here  So see how it works  Let me run it first"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 293.0,
+            "end": 304.0,
+            "text": " I will run it and see how it is done  But how did it do it?  First of all, it runs this part of the code  Just once, when the loop is initialized  It is called initialization"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 304.0,
+            "end": 314.0,
+            "text": " So let I is equal to 0  What will it do? It will zero the value of I  Then comes the condition  Which is checked, if I less than 100  If I less than 100, then it will enter this loop"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 314.0,
+            "end": 327.0,
+            "text": " Or else it will not enter  Now because I is less than 100  0 is less than 100, then it will enter this loop  And here it will execute console.lock A plus I  Which will do 1 plus 100"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 327.0,
+            "end": 337.0,
+            "text": " 101, sorry 1 plus 0  The value of I was 0  Which was 1, it will print it  A plus I is also 1  After that what will it do?"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 337.0,
+            "end": 347.0,
+            "text": " It will run it, and now the value of I will be 1  If we do 0 plus plus, it will be 1  And after this what will it do? check the 1  Ok, and after this if it is true  It will run, then it will run"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 347.0,
+            "end": 357.0,
+            "text": " Then after this, it will check  If it is true, it will come here  Then it will run  After this, it will check  If it is true, then it will run"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 357.0,
+            "end": 367.0,
+            "text": " And the value of I will get updated  And eventually the value of I will be 100  Then when it will run  100 less than 100 is false  100 less than 100 is false"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 367.0,
+            "end": 377.0,
+            "text": " 100 is not less than 100  99 is less than 100  100 is not less than 100  Then it will be false and this loop will be exit  So it works like this"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 377.0,
+            "end": 387.0,
+            "text": " And I have given this in the notes very well  Statement 1 is that it will execute only for the first time  Statement 2 is the condition of the loop  Which will check and the loop will continue  And this statement 3 will continue"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 387.0,
+            "end": 397.0,
+            "text": " So statement 1 will run at the initialization  Then statement 2 will check  If the loop will run, then statement 3 will run  Then after that statement 2 will check  Then statement 3 will run"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 397.0,
+            "end": 407.0,
+            "text": " Then statement 2 will check  Then statement 2 will run  Then statement 3 will run  And so on until statement 2 is false  And sometimes it happens"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 407.0,
+            "end": 417.0,
+            "text": " That statement 2 is never false  And we call it infinite loop  And if you get stuck in infinite loops  Then your browser can also be hanged  And this happens"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 417.0,
+            "end": 427.0,
+            "text": " So never write such a code  That your loop will be converted into infinite loop  So this is our basic for loop  Then what is for in loop  What it does is it gives you the keys of objects"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 427.0,
+            "end": 437.0,
+            "text": " This is our basic for loop  Which I have already told you  Suppose I have an object  Let OBJ is equal to  And I write here"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 437.0,
+            "end": 447.0,
+            "text": " Let us say  Name Harry  And suppose I write here  Names of the tool  Programmer"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 447.0,
+            "end": 457.0,
+            "text": " And suppose I write here  Company  And here I write  Code with Harry  And here I write"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 457.0,
+            "end": 467.0,
+            "text": " AI  Suppose I write here  Now if I run for in loop  For in, I wrote for in  And when I enter for in"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 467.0,
+            "end": 477.0,
+            "text": " Then see which key object is here  I let the key remain key  And this will be changed from all places  See as I wrote OBJ  And after that what I can do"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 477.0,
+            "end": 487.0,
+            "text": " If I write here  Console.lock  Console.lock  So this element will be printed  Now leave it"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 487.0,
+            "end": 497.0,
+            "text": " What is the if statement  I will remove it now  And I will tell you about a basic for loop  But we will also know what is the has on property  What will it do"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 497.0,
+            "end": 507.0,
+            "text": " All these keys will be printed  So if I print key  And print both key and element  So you see here  When it will run"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 507.0,
+            "end": 517.0,
+            "text": " See here name and Harry  And role program are printed  And company code with AI is printed  So key and value  Which I have made in the name of element"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 517.0,
+            "end": 527.0,
+            "text": " If you want only keys of an object  Then you can use for in loop  If I want to print key, I can do this  I will keep this loop very simple  I will keep this loop very simple"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 527.0,
+            "end": 537.0,
+            "text": " And now see name, role and company  Came here  Name, role and company  First key came, then this one came  Then this one came"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 537.0,
+            "end": 547.0,
+            "text": " So these three keys came  For off loop is  An iterable data structure  Like array or string is used  I will show you string example"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 547.0,
+            "end": 557.0,
+            "text": " When we will read array, I will read you from array example  So I have written iterator  I have written Harry and console.lock  I have written care  I have written care"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 557.0,
+            "end": 567.0,
+            "text": " I will run it  So all characters will come  So what does for off loop  Now see this thing never forgets  What is for in"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 567.0,
+            "end": 577.0,
+            "text": " So I will tell you how to remember  I will write for in  Here I can see that this object  I remember  And here if I write for off"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 577.0,
+            "end": 587.0,
+            "text": " And enter, I know  This is iterator, so this is for array  So you can remember this  I will not say that I will not hit it  I will not hit it"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 587.0,
+            "end": 597.0,
+            "text": " So how can I say it to you  I will forget it myself  So how can I say it to you  So I will never do this  I will not keep it in dark"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 597.0,
+            "end": 607.0,
+            "text": " Many people keep it in dark  They will make it appear like they remember everything  I am not one of those people  So I want to tell you this  Things don't remember, people forget"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 607.0,
+            "end": 617.0,
+            "text": " Now the next loop is  For off loop is very important  For off loop is very important  It is a classical loop  And you will get to see it in many code bases"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 617.0,
+            "end": 627.0,
+            "text": " If you write like this  For while condition  I know I write I is equal to 5  Ok, and I will comment  As I told you before"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 627.0,
+            "end": 637.0,
+            "text": " So if I write for I  Let I is equal to 5  I write while I is less than 6  And here  Console.log"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 637.0,
+            "end": 647.0,
+            "text": " And write I  And write I plus plus  What to write  And as I write I plus plus  How will it work"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 647.0,
+            "end": 657.0,
+            "text": " First of all I will get 5  After that I  Less than 6 is true  5 is less than 6  Yes, it is true"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 657.0,
+            "end": 667.0,
+            "text": " It will be printed 5  Ok, then what will happen  I will check again  6 less than 6 is true, not false  It will print only 5"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 667.0,
+            "end": 677.0,
+            "text": " But if I zero the value of I  What will happen  I will zero the value of I  And run it  So you see 0, 1, 2, 3, 4, 5"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 677.0,
+            "end": 687.0,
+            "text": " Ok  Why it happened? Because the first I was 0  0 less than 6 was  True, so 0 printed  Then the value of I is 1"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 687.0,
+            "end": 697.0,
+            "text": " It will run again  Then 1 less than 6 was true  1 was printed, 2 less than 6 was true  2 was printed, all the way till 5  So it was printed"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 697.0,
+            "end": 707.0,
+            "text": " And the while loop works  Don't confuse with for loop  For loop is different, while loop is different  How does the while loop work? First of all  Check the condition"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 707.0,
+            "end": 717.0,
+            "text": " If I don't put this condition, it will get stuck  Which obviously I will not want  And I don't want it to be like this  If I put a very big number here  Suppose I put a very big number"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 717.0,
+            "end": 727.0,
+            "text": " And if I run it, it will continue like this  I shouldn't do this too  So see, it went completely  I printed it  And if I write a big number here"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 727.0,
+            "end": 739.0,
+            "text": " If I write something here, it will continue to print  It will continue to run  Ok, so you have to take very careful with while loops  That if you have such a while loop  Which is running infinitely"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 739.0,
+            "end": 749.0,
+            "text": " You will never want that  After this comes the do while loop  Let me tell you once  It is very less used  People avoid it"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 749.0,
+            "end": 759.0,
+            "text": " Why avoid?  It makes it a little complicated  But some use cases are like this  Where it fits directly  Like if you want, at least once it will run"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 759.0,
+            "end": 769.0,
+            "text": " Use do while loop  Ok, so you write do  And while  And enter  And see this syntax"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 769.0,
+            "end": 779.0,
+            "text": " What happens in do while  If I want to do the same thing  I will comment it out  And here I will copy i is equal to 0  And I will copy these two things"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 779.0,
+            "end": 789.0,
+            "text": " See, the design of this  See from that  What happens here, i is equal to 0  Then condition check is done in while  Then it goes inside"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 789.0,
+            "end": 799.0,
+            "text": " What happens here, i is equal to 0  And it will run once  The condition is not checked  Then condition check will start  If I write i is equal to 0"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 799.0,
+            "end": 809.0,
+            "text": " And condition is my i is less than 6  Suppose  Is i less than 6  Yes, so  If i is equal to 0"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 809.0,
+            "end": 819.0,
+            "text": " It will print  Then condition check  Will print 1, 2, 3  Will print 5  So I will run it from 0 to 5"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 819.0,
+            "end": 829.0,
+            "text": " Oops, I selected it  My bad  I will not run it directly  I will run it directly  And it will print from 0 to 5"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 829.0,
+            "end": 839.0,
+            "text": " So this is like while loop  If I do 10  Then it will run once  And this is a perspective of the condition  This is the difference"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 839.0,
+            "end": 849.0,
+            "text": " Because here i is equal to 10  Then it goes inside the do  Then condition check  If it goes once, then you will get 10  So see, we are getting 10"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 849.0,
+            "end": 859.0,
+            "text": " Simple as that  So this is do while loop  I have told you all the loops  For loop, while loop, do while loop  You will access these nodes"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 859.0,
+            "end": 869.0,
+            "text": " And after accessing these nodes  You will read them  Or I will read them  I want your comment  I want two way interaction"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 869.0,
+            "end": 879.0,
+            "text": " If you are commenting, then you will have to read  Or else you will think that I am bad  And you don't want me to be worse than you  Ok  You should have some logic in your mind"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 879.0,
+            "end": 889.0,
+            "text": " And read it  You have come here to study  And if you read it  You will also have to read it  Ultimately you have achieved your goal"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 889.0,
+            "end": 899.0,
+            "text": " And I also achieved my goal  I want you to understand all these things  So I hope you have understood  All these things  About loops, which loops are there"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 899.0,
+            "end": 909.0,
+            "text": " In the coming time, when I will tell about arrays  Then we will explore these loops  For off  For in object  For off is for I-Tribal"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 909.0,
+            "end": 919.0,
+            "text": " I-Tribal is not just an array  It is a string, so I-Tribal is written  But we call it I-Tribal  Which can be I-Trait  I will not complicate things"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 919.0,
+            "end": 929.0,
+            "text": " I will tell you all these things  So I hope you have enjoyed this video  If you have not yet  Accessed the playlist of the game  Then click here to open it"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 929.0,
+            "end": 939.0,
+            "text": " Or click here to save it  And I am updating the source code on the github  That is all for now  Thank you so much for watching this video  And I will see you next time"
+        },
+        {
+            "number": "57",
+            "title": "JavaScript Loops",
+            "start": 949.0,
+            "end": 951.0,
+            "text": " Bye"
+        }
+    ],
+    "text": " Sometimes we have to do repetitions in javascript For example, if I tell you to blend numbers from one to ten, then you will do it by clicking on console.log But if I tell you that you could not do it by 1 to 1,000 or 1 to 1 billion And for this, you can use loops in javascript To automate repetitive tasks of you people How does it work, what is fore loop, what is while loop, what is do while Along with this, we are going to see the for in and for off loop in this video Like this video and write sigma patch up in the comment section below Let's go to the computer screen, let's roll the intro So as I told you, if I tell you to blend numbers from one to ten Then you will do it by using console.log 1, 2, 3, 4, all the way till 10 But if I tell you to blend from one to 1,000, then you could not do it So I will quickly make a video number 47 I am sorry, I will make a photo in the name of 57 And I will open it in VS code and I guess I have opened it in 56 And here I will quickly make a file in the name of index.js Note that I am making a javascript file here I am not making an HTML file but I can put a script in HTML in the entire code As long as I am using all those things which are in DOM Which I am using in my browser But now because we are learning loops, I will quickly put a console.log And I will write here, I am a tutorial on loops I will zoom in a little so that you can see And as soon as I run it, it will open in the terminal I can also make a tab which I personally prefer And after this, you can see I am a tutorial on loops Now here you see one thing If I write here, let A is equal to 1 And here I write console.log A After that I write console.log A plus 1 Pick up console.log A plus 2 There is a limit as long as I can do it I will be tired, my program will get so big that even I will be able to hang my editor If I write millions of lines So I don't want my editor to hang and the engine of javascript doesn't want my editor to hang So in javascript, loop construct is there What does loop construct do? It helps you You help people in repeating a repetitive task We have 5 types of loops in javascript There is a for loop which is a normal for loop One is a foreign loop, one is a for off loop And after that there is a while loop and one is a do while loop Let's see how these loops work I will show you the basic for loop If you want to do this, if I run it, you will see 1,2,3 But I want to plant it to 100 and I will show you after doing it If you manually do it, 1,2,3,4,5,6, you will be tired And I don't want you to be tired, I don't want javascript So this is why loop construct is made So you say A is equal to 1 And after that you put a for loop here As I have written for here, you can see here One is for, one is for each, one is for in, one is for off So there is a for each loop which we will see later But now you click on the classical for loop You can go to arrow keys, if I have written for You can navigate from arrow keys If you don't want to take it on your hand, just in case Now instead of index, if you want to use any other variable But I will let it be indexed If you change it, it will change to 1,2,3,4 Suppose I prefer A, I have kept A So this has changed where it came Now I will press on my tab, I have pressed on tab I will press on tab keyboard As soon as I will press on tab keyboard, here the name of the array will come Which array's length and which array's item you want to access But because I don't want to access the length of the array I will also be dealing with the array So I will put a number here, which is 100 And I will write here console.lock A plus I So the value of I will vary all the way from 0 to 100 So here I have spoiled the closing So you will see here, as soon as I will run it By the way I can type this code manually It is not necessary that I am taking this for loop of VS code So I will enter this from the arrow I will toggle the screen mode So I have pressed on the 4, then press on the arrow Then I have pressed on index, then I have pressed on the fit tab Then I will remove the name of the array here And I will put a number here So see how it works Let me run it first I will run it and see how it is done But how did it do it? First of all, it runs this part of the code Just once, when the loop is initialized It is called initialization So let I is equal to 0 What will it do? It will zero the value of I Then comes the condition Which is checked, if I less than 100 If I less than 100, then it will enter this loop Or else it will not enter Now because I is less than 100 0 is less than 100, then it will enter this loop And here it will execute console.lock A plus I Which will do 1 plus 100 101, sorry 1 plus 0 The value of I was 0 Which was 1, it will print it A plus I is also 1 After that what will it do? It will run it, and now the value of I will be 1 If we do 0 plus plus, it will be 1 And after this what will it do? check the 1 Ok, and after this if it is true It will run, then it will run Then after this, it will check If it is true, it will come here Then it will run After this, it will check If it is true, then it will run And the value of I will get updated And eventually the value of I will be 100 Then when it will run 100 less than 100 is false 100 less than 100 is false 100 is not less than 100 99 is less than 100 100 is not less than 100 Then it will be false and this loop will be exit So it works like this And I have given this in the notes very well Statement 1 is that it will execute only for the first time Statement 2 is the condition of the loop Which will check and the loop will continue And this statement 3 will continue So statement 1 will run at the initialization Then statement 2 will check If the loop will run, then statement 3 will run Then after that statement 2 will check Then statement 3 will run Then statement 2 will check Then statement 2 will run Then statement 3 will run And so on until statement 2 is false And sometimes it happens That statement 2 is never false And we call it infinite loop And if you get stuck in infinite loops Then your browser can also be hanged And this happens So never write such a code That your loop will be converted into infinite loop So this is our basic for loop Then what is for in loop What it does is it gives you the keys of objects This is our basic for loop Which I have already told you Suppose I have an object Let OBJ is equal to And I write here Let us say Name Harry And suppose I write here Names of the tool Programmer And suppose I write here Company And here I write Code with Harry And here I write AI Suppose I write here Now if I run for in loop For in, I wrote for in And when I enter for in Then see which key object is here I let the key remain key And this will be changed from all places See as I wrote OBJ And after that what I can do If I write here Console.lock Console.lock So this element will be printed Now leave it What is the if statement I will remove it now And I will tell you about a basic for loop But we will also know what is the has on property What will it do All these keys will be printed So if I print key And print both key and element So you see here When it will run See here name and Harry And role program are printed And company code with AI is printed So key and value Which I have made in the name of element If you want only keys of an object Then you can use for in loop If I want to print key, I can do this I will keep this loop very simple I will keep this loop very simple And now see name, role and company Came here Name, role and company First key came, then this one came Then this one came So these three keys came For off loop is An iterable data structure Like array or string is used I will show you string example When we will read array, I will read you from array example So I have written iterator I have written Harry and console.lock I have written care I have written care I will run it So all characters will come So what does for off loop Now see this thing never forgets What is for in So I will tell you how to remember I will write for in Here I can see that this object I remember And here if I write for off And enter, I know This is iterator, so this is for array So you can remember this I will not say that I will not hit it I will not hit it So how can I say it to you I will forget it myself So how can I say it to you So I will never do this I will not keep it in dark Many people keep it in dark They will make it appear like they remember everything I am not one of those people So I want to tell you this Things don't remember, people forget Now the next loop is For off loop is very important For off loop is very important It is a classical loop And you will get to see it in many code bases If you write like this For while condition I know I write I is equal to 5 Ok, and I will comment As I told you before So if I write for I Let I is equal to 5 I write while I is less than 6 And here Console.log And write I And write I plus plus What to write And as I write I plus plus How will it work First of all I will get 5 After that I Less than 6 is true 5 is less than 6 Yes, it is true It will be printed 5 Ok, then what will happen I will check again 6 less than 6 is true, not false It will print only 5 But if I zero the value of I What will happen I will zero the value of I And run it So you see 0, 1, 2, 3, 4, 5 Ok Why it happened? Because the first I was 0 0 less than 6 was True, so 0 printed Then the value of I is 1 It will run again Then 1 less than 6 was true 1 was printed, 2 less than 6 was true 2 was printed, all the way till 5 So it was printed And the while loop works Don't confuse with for loop For loop is different, while loop is different How does the while loop work? First of all Check the condition If I don't put this condition, it will get stuck Which obviously I will not want And I don't want it to be like this If I put a very big number here Suppose I put a very big number And if I run it, it will continue like this I shouldn't do this too So see, it went completely I printed it And if I write a big number here If I write something here, it will continue to print It will continue to run Ok, so you have to take very careful with while loops That if you have such a while loop Which is running infinitely You will never want that After this comes the do while loop Let me tell you once It is very less used People avoid it Why avoid? It makes it a little complicated But some use cases are like this Where it fits directly Like if you want, at least once it will run Use do while loop Ok, so you write do And while And enter And see this syntax What happens in do while If I want to do the same thing I will comment it out And here I will copy i is equal to 0 And I will copy these two things See, the design of this See from that What happens here, i is equal to 0 Then condition check is done in while Then it goes inside What happens here, i is equal to 0 And it will run once The condition is not checked Then condition check will start If I write i is equal to 0 And condition is my i is less than 6 Suppose Is i less than 6 Yes, so If i is equal to 0 It will print Then condition check Will print 1, 2, 3 Will print 5 So I will run it from 0 to 5 Oops, I selected it My bad I will not run it directly I will run it directly And it will print from 0 to 5 So this is like while loop If I do 10 Then it will run once And this is a perspective of the condition This is the difference Because here i is equal to 10 Then it goes inside the do Then condition check If it goes once, then you will get 10 So see, we are getting 10 Simple as that So this is do while loop I have told you all the loops For loop, while loop, do while loop You will access these nodes And after accessing these nodes You will read them Or I will read them I want your comment I want two way interaction If you are commenting, then you will have to read Or else you will think that I am bad And you don't want me to be worse than you Ok You should have some logic in your mind And read it You have come here to study And if you read it You will also have to read it Ultimately you have achieved your goal And I also achieved my goal I want you to understand all these things So I hope you have understood All these things About loops, which loops are there In the coming time, when I will tell about arrays Then we will explore these loops For off For in object For off is for I-Tribal I-Tribal is not just an array It is a string, so I-Tribal is written But we call it I-Tribal Which can be I-Trait I will not complicate things I will tell you all these things So I hope you have enjoyed this video If you have not yet Accessed the playlist of the game Then click here to open it Or click here to save it And I am updating the source code on the github That is all for now Thank you so much for watching this video And I will see you next time Bye"
+}

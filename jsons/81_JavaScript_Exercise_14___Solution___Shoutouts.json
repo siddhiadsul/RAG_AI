@@ -1,0 +1,3232 @@
+{
+    "chunks": [
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 3.4,
+            "text": " Guys, I gave you guys an exercise related to Async Awaits."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 3.4,
+            "end": 6.2,
+            "text": " In this video, I will give you guys the solution first."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 6.2,
+            "end": 11.0,
+            "text": " After that, I will solve the problem of those people and give them shoutouts."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 11.0,
+            "end": 12.4,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 12.4,
+            "end": 14.0,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 22.2,
+            "end": 25.0,
+            "text": " Oh my guys, so hackers, this was our question."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 25.0,
+            "end": 28.8,
+            "text": " And in this, create a hacking simulator which has green background in it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 28.8,
+            "end": 30.400000000000002,
+            "text": " And it shows these messages."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 30.400000000000002,
+            "end": 33.4,
+            "text": " So, what I will do for this exercise is,"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 33.4,
+            "end": 36.8,
+            "text": " First, I will color the background green on the body."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 36.8,
+            "end": 38.8,
+            "text": " And I will color it white."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 38.8,
+            "end": 40.8,
+            "text": " Color it white."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 40.8,
+            "end": 42.4,
+            "text": " Okay, so I will start from here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 42.4,
+            "end": 45.6,
+            "text": " And we have to show these messages by doing this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 45.6,
+            "end": 49.400000000000006,
+            "text": " And initializing, hacking, then reading your files."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 49.400000000000006,
+            "end": 52.400000000000006,
+            "text": " And we have to put random delay of 1 to 7 seconds."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 52.400000000000006,
+            "end": 54.6,
+            "text": " So what I will do is, I will copy this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 54.6,
+            "end": 57.8,
+            "text": " And here I will put my script like this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 57.8,
+            "end": 61.8,
+            "text": " And what I will do is, whatever these things are here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 61.8,
+            "end": 63.8,
+            "text": " I will make an array of this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 63.8,
+            "end": 66.8,
+            "text": " Okay, and I will put it in an array."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 66.8,
+            "end": 69.8,
+            "text": " Okay, so I will write, let text is equal to."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 69.8,
+            "end": 72.8,
+            "text": " And this will be my javascript array."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 72.8,
+            "end": 75.8,
+            "text": " And what I will do while using this javascript array is,"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 75.8,
+            "end": 77.8,
+            "text": " I will make my hackers terminal."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 77.8,
+            "end": 79.8,
+            "text": " So how will I do this work?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 79.8,
+            "end": 81.8,
+            "text": " How will I end this work?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 81.8,
+            "end": 83.8,
+            "text": " You guys see, so what I will do here?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 83.8,
+            "end": 86.8,
+            "text": " I will write for off loop, which is the array."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 86.8,
+            "end": 89.8,
+            "text": " I will write for item of text."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 89.8,
+            "end": 91.8,
+            "text": " And what I will do after this?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 91.8,
+            "end": 94.8,
+            "text": " I will write add item, which will be my function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 94.8,
+            "end": 96.8,
+            "text": " And I will write item here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 96.8,
+            "end": 97.8,
+            "text": " Now what is this add item?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 97.8,
+            "end": 99.8,
+            "text": " Add item is an async function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 99.8,
+            "end": 104.8,
+            "text": " So I will write const add item is equal to async."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 104.8,
+            "end": 107.8,
+            "text": " And here I will write an arrow function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 107.8,
+            "end": 109.8,
+            "text": " Which will be an async arrow function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 109.8,
+            "end": 112.8,
+            "text": " And what will we do here?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 112.8,
+            "end": 114.8,
+            "text": " What will we do here?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 114.8,
+            "end": 116.8,
+            "text": " What will this async function do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 116.8,
+            "end": 118.8,
+            "text": " It will append in our body."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 118.8,
+            "end": 120.8,
+            "text": " What will it append? It will append text."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 120.8,
+            "end": 122.8,
+            "text": " So I will do one thing."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 122.8,
+            "end": 124.8,
+            "text": " I will write div here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 124.8,
+            "end": 126.8,
+            "text": " I will write initializing."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 126.8,
+            "end": 128.8,
+            "text": " I will write hacking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 128.8,
+            "end": 130.8,
+            "text": " And these dots should be blinked."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 130.8,
+            "end": 132.8,
+            "text": " These dots should be blinked."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 132.8,
+            "end": 134.8,
+            "text": " So to make these dots blink,"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 134.8,
+            "end": 136.8,
+            "text": " we will do one class."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 136.8,
+            "end": 138.8,
+            "text": " By blinking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 138.8,
+            "end": 140.8,
+            "text": " I don't know how I will do it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 140.8,
+            "end": 142.8,
+            "text": " I have not made a plan."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 142.8,
+            "end": 144.8,
+            "text": " But I will fix it with the fonts."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 144.8,
+            "end": 146.8,
+            "text": " So I will go to Google Fonts."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 146.8,
+            "end": 148.8,
+            "text": " And I will go to Google Fonts and"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 148.8,
+            "end": 150.8,
+            "text": " I will bring a hacking font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 152.8,
+            "end": 154.8,
+            "text": " Let's see hack anonymous something."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 154.8,
+            "end": 156.8,
+            "text": " At least give something."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 156.8,
+            "end": 158.8,
+            "text": " Hacking font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 158.8,
+            "end": 160.8,
+            "text": " I will write hacking font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 160.8,
+            "end": 162.8,
+            "text": " At least see something."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 162.8,
+            "end": 164.8,
+            "text": " Hacker fonts."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 164.8,
+            "end": 166.8,
+            "text": " Hacker font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 166.8,
+            "end": 168.8,
+            "text": " I am not giving $14 for font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 168.8,
+            "end": 170.8,
+            "text": " I am not giving $14 for font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 170.8,
+            "end": 172.8,
+            "text": " I am not giving $14 for font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 172.8,
+            "end": 174.8,
+            "text": " This font looks good."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 174.8,
+            "end": 176.8,
+            "text": " Let's see if I can find this font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 176.8,
+            "end": 178.8,
+            "text": " Can I find this font?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 178.8,
+            "end": 180.8,
+            "text": " Collect."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 180.8,
+            "end": 182.8,
+            "text": " No, I can't find it here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 182.8,
+            "end": 184.8,
+            "text": " Hacked on Google Font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 184.8,
+            "end": 186.8,
+            "text": " There is no font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 186.8,
+            "end": 188.8,
+            "text": " Nothing."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 188.8,
+            "end": 190.8,
+            "text": " I will write developer."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 190.8,
+            "end": 192.8,
+            "text": " Developer."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 192.8,
+            "end": 194.8,
+            "text": " I got something."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 194.8,
+            "end": 196.8,
+            "text": " You know what I am doing?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 196.8,
+            "end": 203.8,
+            "text": " I am taking this font, I will select all the variants and import it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 203.8,
+            "end": 206.8,
+            "text": " I will import it and apply it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 206.8,
+            "end": 209.8,
+            "text": " I will apply this font family here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 209.8,
+            "end": 213.8,
+            "text": " I will come here and import it in my style."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 213.8,
+            "end": 216.8,
+            "text": " I have imported many fonts."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 216.8,
+            "end": 217.8,
+            "text": " I will not use all of them."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 217.8,
+            "end": 219.8,
+            "text": " If you are not using all of them, then don't import them."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 219.8,
+            "end": 222.8,
+            "text": " But again, I want to do it quickly."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 222.8,
+            "end": 227.8,
+            "text": " You can see that this font looks like a very long hacking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 227.8,
+            "end": 230.8,
+            "text": " I will increase the font size."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 230.8,
+            "end": 232.8,
+            "text": " I will increase the font size."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 232.8,
+            "end": 235.8,
+            "text": " I will not use 20 or 30 pixels."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 235.8,
+            "end": 237.8,
+            "text": " It will look better if it is a little bigger."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 237.8,
+            "end": 238.8,
+            "text": " It looks like a terminal."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 238.8,
+            "end": 240.8,
+            "text": " So initializing hacking is coming here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 240.8,
+            "end": 242.8,
+            "text": " Initializing hacking is coming."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 242.8,
+            "end": 244.8,
+            "text": " I want these three dots to blink."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 244.8,
+            "end": 247.8,
+            "text": " You can feel challenging to blink these dots."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 247.8,
+            "end": 258.8,
+            "text": " I will make this add item function first."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 258.8,
+            "end": 262.8,
+            "text": " I will make a function to bring random delay."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 262.8,
+            "end": 264.8,
+            "text": " I will make a function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 264.8,
+            "end": 270.8,
+            "text": " I will say const random delay is equal to an arrow function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 270.8,
+            "end": 283.8,
+            "text": " This will return new promise and resolve reject."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 283.8,
+            "end": 293.8,
+            "text": " I will write set timeout and resolve this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 293.8,
+            "end": 300.8,
+            "text": " Timeout is equal to mad dot random."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 300.8,
+            "end": 305.8,
+            "text": " We need 1 plus 6 into 7 seconds."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 305.8,
+            "end": 310.8,
+            "text": " I have already told you that if you want to make random number between A and B,"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 310.8,
+            "end": 313.8,
+            "text": " then A plus B minus A into 0 and 1 is the random number."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 313.8,
+            "end": 315.8,
+            "text": " This is mad dot random."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 315.8,
+            "end": 317.8,
+            "text": " I will not tell you later."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 317.8,
+            "end": 319.8,
+            "text": " Timeout into 1000 will be required."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 319.8,
+            "end": 321.8,
+            "text": " Because this is in millisecond."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 321.8,
+            "end": 324.8,
+            "text": " Timeout into 1000 will be required."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 324.8,
+            "end": 327.8,
+            "text": " We will wait for random delay."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 327.8,
+            "end": 333.8,
+            "text": " After waiting for random delay, we will add item."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 333.8,
+            "end": 336.8,
+            "text": " This item is an item."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 336.8,
+            "end": 342.8,
+            "text": " We will say document dot body dot append."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 342.8,
+            "end": 344.8,
+            "text": " We will append div here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 344.8,
+            "end": 350.8,
+            "text": " We will say div is equal to document dot create element."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 350.8,
+            "end": 359.8,
+            "text": " We will say div dot inner HTML is equal to item."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 359.8,
+            "end": 362.8,
+            "text": " Let's see what happens."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 362.8,
+            "end": 365.8,
+            "text": " Initializing hacking is done."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 365.8,
+            "end": 370.8,
+            "text": " If we add random delay to 1 to 7, then what is happening?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 370.8,
+            "end": 372.8,
+            "text": " Nothing will happen."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 372.8,
+            "end": 374.8,
+            "text": " You know what?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 374.8,
+            "end": 378.8,
+            "text": " Can not access add item before initialization."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 378.8,
+            "end": 382.8,
+            "text": " I have written add item below and I am using it later."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 382.8,
+            "end": 384.8,
+            "text": " Let's do it above."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 384.8,
+            "end": 386.8,
+            "text": " Now we will write it above."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 386.8,
+            "end": 388.8,
+            "text": " Let text is equal to this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 388.8,
+            "end": 390.8,
+            "text": " Now it will be done."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 390.8,
+            "end": 392.8,
+            "text": " See, everything is happening in a little time."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 392.8,
+            "end": 397.8,
+            "text": " Initializing hacking, password files detected, cleaning up."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 397.8,
+            "end": 397.86,
+            "text": " Then sending all passwords and"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 397.86,
+            "end": 400.86,
+            "text": " reading all your files."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 400.86,
+            "end": 402.86,
+            "text": " Now how to do blinking?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 402.86,
+            "end": 404.86,
+            "text": " You are saying everything is fine."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 404.86,
+            "end": 406.86,
+            "text": " How to do blinking?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 406.86,
+            "end": 408.86,
+            "text": " We have to do blinking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 408.86,
+            "end": 410.86,
+            "text": " To do blinking, I will tell you what you have to do."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 410.86,
+            "end": 413.86,
+            "text": " To do blinking, you have to think a little."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 413.86,
+            "end": 416.86,
+            "text": " First, I will make a set interval to do blinking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 416.86,
+            "end": 421.86,
+            "text": " Set interval will be run at 1000 milliseconds."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 421.86,
+            "end": 423.86,
+            "text": " Or 700 milliseconds."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 423.92,
+            "end": 425.92,
+            "text": " It will run at 1700 milliseconds."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 425.92,
+            "end": 427.92,
+            "text": " naming it simple."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 427.92,
+            "end": 429.92,
+            "text": " Now what I will do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 429.92,
+            "end": 433.92,
+            "text": " Document.body.lastElementChild."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 433.92,
+            "end": 443.92,
+            "text": " I will say that my last element child is my last element child."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 443.92,
+            "end": 447.92,
+            "text": " I will remove all the dots before that."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 447.92,
+            "end": 449.92,
+            "text": " Because these dots will not be deployed."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 449.92,
+            "end": 451.92,
+            "text": " So I will remove these dots."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 451.98,
+            "end": 455.98,
+            "text": " Now if you see, this will look like this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 455.98,
+            "end": 457.98,
+            "text": " This is the result."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 457.98,
+            "end": 459.98,
+            "text": " Then it will be like this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 459.98,
+            "end": 461.98,
+            "text": " So what I want to do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 461.98,
+            "end": 464.98,
+            "text": " If this is a random delay, what is happening here?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 464.98,
+            "end": 466.98,
+            "text": " I may not have waited."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 466.98,
+            "end": 468.98,
+            "text": " I will see what is the problem here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 468.98,
+            "end": 470.98,
+            "text": " I did not wait for it?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 470.98,
+            "end": 472.98,
+            "text": " Yes, I did not wait for it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 472.98,
+            "end": 474.98,
+            "text": " When I am doing an add item, which is an async function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 474.98,
+            "end": 476.98,
+            "text": " I should wait for it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 476.98,
+            "end": 478.98,
+            "text": " So I am doing this in my main function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 479.54,
+            "end": 481.54,
+            "text": " I will have to wait for it to do its main function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 481.54,
+            "end": 483.54,
+            "text": " I will make a main name and function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 483.54,
+            "end": 485.54,
+            "text": " I will make a main name and function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 485.54,
+            "end": 487.54,
+            "text": " I will make a main name and function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 501.54,
+            "end": 503.54,
+            "text": " The main function will be an async function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 503.54,
+            "end": 505.54,
+            "text": " I am going to do this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 505.54,
+            "end": 507.54,
+            "text": " Wait."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 507.54,
+            "end": 512.54,
+            "text": " Now initializing will be done."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 512.54,
+            "end": 514.54,
+            "text": " So let's do this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 514.54,
+            "end": 518.54,
+            "text": " I will remove the initializing hacking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 518.54,
+            "end": 523.54,
+            "text": " And if I show you, initializing hacking will be done with some delay."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 523.54,
+            "end": 525.54,
+            "text": " Or I can do one more thing."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 525.54,
+            "end": 527.54,
+            "text": " I will remove initializing hacking from here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 527.54,
+            "end": 530.54,
+            "text": " I will write initialized hacking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 530.54,
+            "end": 532.54,
+            "text": " Now reading server."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 532.54,
+            "end": 535.54,
+            "text": " Now reading your data."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 535.54,
+            "end": 537.54,
+            "text": " Reading your files."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 537.54,
+            "end": 539.54,
+            "text": " Password files detected."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 539.54,
+            "end": 541.54,
+            "text": " I am writing sending all these types."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 541.54,
+            "end": 543.54,
+            "text": " So let's do format document."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 543.54,
+            "end": 545.54,
+            "text": " Now let's see how it will be done."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 545.54,
+            "end": 547.54,
+            "text": " So I have taken the last element of the body."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 547.54,
+            "end": 549.54,
+            "text": " Now I have taken the last element of the body."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 549.54,
+            "end": 551.54,
+            "text": " What I want to do in the last element."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 551.54,
+            "end": 557.54,
+            "text": " I want to say document.body.lastElementChild"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 557.54,
+            "end": 559.54,
+            "text": " Inner HTML."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 559.54,
+            "end": 561.54,
+            "text": " So I will say last.innerHTML."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 561.54,
+            "end": 564.54,
+            "text": " Last.innerHTML."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 564.54,
+            "end": 568.54,
+            "text": " Last.innerHTML."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 568.54,
+            "end": 570.54,
+            "text": " And I will add a dot in it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 570.54,
+            "end": 572.54,
+            "text": " So a dot will be added."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 572.54,
+            "end": 574.54,
+            "text": " But what will happen if we do this?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 574.54,
+            "end": 576.54,
+            "text": " A dot will be added."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 576.54,
+            "end": 578.54,
+            "text": " Which we don't want."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 578.54,
+            "end": 580.54,
+            "text": " So if I reload it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 580.54,
+            "end": 582.54,
+            "text": " Why is the dot not being added?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 582.54,
+            "end": 584.54,
+            "text": " It is not being added."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 584.54,
+            "end": 586.54,
+            "text": " Now it is being added."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 586.54,
+            "end": 588.54,
+            "text": " So this dot is being added."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 588.54,
+            "end": 590.54,
+            "text": " Which obviously we don't want."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 590.54,
+            "end": 592.54,
+            "text": " We don't want our dot to be added."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 592.54,
+            "end": 594.54,
+            "text": " I want it to be added again."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 594.54,
+            "end": 596.54,
+            "text": " As soon as it is added."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 596.54,
+            "end": 598.54,
+            "text": " So what will I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 598.54,
+            "end": 600.54,
+            "text": " If last.innerHTML."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 600.54,
+            "end": 602.54,
+            "text": " Ends with triple dot."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 602.54,
+            "end": 604.54,
+            "text": " If it ends with triple dot."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 604.54,
+            "end": 606.54,
+            "text": " So what should I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 606.54,
+            "end": 608.54,
+            "text": " Remove its three dots."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 608.54,
+            "end": 610.54,
+            "text": " And if it doesn't end with triple dot."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 610.54,
+            "end": 612.54,
+            "text": " Else what should I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 612.54,
+            "end": 614.54,
+            "text": " So if it ends with triple dot."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 614.54,
+            "end": 616.54,
+            "text": " Then what will I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 616.54,
+            "end": 618.54,
+            "text": " I will write here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 618.54,
+            "end": 620.54,
+            "text": " Last.innerHTML."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 620.54,
+            "end": 622.54,
+            "text": " And I will write here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 622.54,
+            "end": 624.54,
+            "text": " Last.innerHTML."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 624.54,
+            "end": 626.54,
+            "text": " Slice."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 626.54,
+            "end": 628.54,
+            "text": " And I will say."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 628.54,
+            "end": 630.54,
+            "text": " Go from zero."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 630.54,
+            "end": 632.54,
+            "text": " Last.innerHTML."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 632.54,
+            "end": 634.54,
+            "text": " Length."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 634.54,
+            "end": 636.54,
+            "text": " Minus one."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 636.54,
+            "end": 638.54,
+            "text": " In fact, it goes to minus three."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 638.54,
+            "end": 640.54,
+            "text": " So that it ends with three dots."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 640.54,
+            "end": 642.54,
+            "text": " Let's see what will happen."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 642.54,
+            "end": 644.54,
+            "text": " So here initializing."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 644.54,
+            "end": 646.54,
+            "text": " Hacking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 646.54,
+            "end": 648.54,
+            "text": " Now reading your data."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 648.54,
+            "end": 650.54,
+            "text": " This is three dots blinking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 650.54,
+            "end": 652.54,
+            "text": " This is three dots blinking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 652.54,
+            "end": 654.54,
+            "text": " This is three dots blinking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 654.54,
+            "end": 656.54,
+            "text": " It's good."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 656.54,
+            "end": 658.54,
+            "text": " Three dots blinking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 658.54,
+            "end": 660.54,
+            "text": " It's going on three dots."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 660.54,
+            "end": 662.54,
+            "text": " And after that."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 662.54,
+            "end": 664.54,
+            "text": " It's going on like this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 664.54,
+            "end": 666.54,
+            "text": " It seems like something is happening."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 666.54,
+            "end": 668.54,
+            "text": " If you want to increase it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 668.54,
+            "end": 670.54,
+            "text": " So you can do it for 100 milliseconds."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 670.54,
+            "end": 672.54,
+            "text": " It will be like this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 672.54,
+            "end": 674.54,
+            "text": " I don't understand."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 674.54,
+            "end": 676.54,
+            "text": " I don't understand."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 676.54,
+            "end": 678.54,
+            "text": " Why are these three dots not blinking?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 678.54,
+            "end": 680.54,
+            "text": " Let's see why these three dots are not blinking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 680.54,
+            "end": 682.54,
+            "text": " So the thing is."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 682.54,
+            "end": 684.54,
+            "text": " The set interval."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 684.54,
+            "end": 686.54,
+            "text": " This is running."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 686.54,
+            "end": 688.54,
+            "text": " So it should run every 100 milliseconds."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 688.54,
+            "end": 690.54,
+            "text": " And if I run this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 690.54,
+            "end": 692.54,
+            "text": " Set interval."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 692.54,
+            "end": 694.54,
+            "text": " So this should be the dot."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 694.54,
+            "end": 696.54,
+            "text": " But it's not happening."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 696.54,
+            "end": 698.54,
+            "text": " So let me tell you what's going on."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 698.54,
+            "end": 700.54,
+            "text": " When I will do document.body.last element."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 700.54,
+            "end": 702.54,
+            "text": " Then the script will come."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 702.54,
+            "end": 704.54,
+            "text": " Because the script is also in the body."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 704.54,
+            "end": 706.54,
+            "text": " So we will have to write."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 706.54,
+            "end": 708.54,
+            "text": " document.body.querySelector.dev"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 708.54,
+            "end": 710.54,
+            "text": " Now you see."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 710.54,
+            "end": 712.54,
+            "text": " Now we have done our job."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 712.54,
+            "end": 714.54,
+            "text": " Then after that this came."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 714.54,
+            "end": 716.54,
+            "text": " But the problem is that the dev is our first dev."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 716.54,
+            "end": 718.54,
+            "text": " So I want the last dev."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 718.54,
+            "end": 720.54,
+            "text": " So what will I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 720.54,
+            "end": 722.54,
+            "text": " I will write document.getElementsByTagName."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 722.54,
+            "end": 724.54,
+            "text": " Get"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 724.54,
+            "end": 726.54,
+            "text": " elementsBy"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 726.54,
+            "end": 728.54,
+            "text": " tagName"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 728.54,
+            "end": 730.54,
+            "text": " Okay."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 730.54,
+            "end": 732.54,
+            "text": " And I will write the dev."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 732.54,
+            "end": 734.54,
+            "text": " And I want the last one."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 734.54,
+            "end": 736.54,
+            "text": " So what I want the last one."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 736.54,
+            "end": 738.54,
+            "text": " So what will I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 738.54,
+            "end": 740.54,
+            "text": " I will write last is equal to"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 740.54,
+            "end": 742.54,
+            "text": " Last."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 742.54,
+            "end": 744.54,
+            "text": " And I will write"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 744.54,
+            "end": 746.54,
+            "text": " Last."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 746.54,
+            "end": 748.54,
+            "text": " And last."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 748.54,
+            "end": 750.54,
+            "text": " length minus 1."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 750.54,
+            "end": 752.54,
+            "text": " So this is the last element."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 752.54,
+            "end": 754.54,
+            "text": " Now it's initializing."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 754.54,
+            "end": 756.54,
+            "text": " Hacking is coming."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 756.54,
+            "end": 758.54,
+            "text": " After this I get this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 758.54,
+            "end": 760.54,
+            "text": " Then I get this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 760.54,
+            "end": 762.54,
+            "text": " And if you want this to end in 3 dots."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 762.54,
+            "end": 764.54,
+            "text": " Or if this is not in 3 dots."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 764.54,
+            "end": 766.54,
+            "text": " So what will you do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 766.54,
+            "end": 768.54,
+            "text": " Whenever this function is going on."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 768.54,
+            "end": 770.54,
+            "text": " Then what will you do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 770.54,
+            "end": 772.54,
+            "text": " After the add item."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 772.54,
+            "end": 774.54,
+            "text": " All the devs are there."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 774.54,
+            "end": 776.54,
+            "text": " You will check that it should not end with dots."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 776.54,
+            "end": 778.54,
+            "text": " Or it should end with 3 dots."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 778.54,
+            "end": 780.54,
+            "text": " You can do something like that."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 780.54,
+            "end": 782.54,
+            "text": " But I think this is right."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 782.54,
+            "end": 784.54,
+            "text": " If it goes like this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 784.54,
+            "end": 786.54,
+            "text": " I will let it stay like this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 786.54,
+            "end": 788.54,
+            "text": " So let's see what is happening now."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 788.54,
+            "end": 790.54,
+            "text": " So this is a good cleaning up."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 790.54,
+            "end": 792.54,
+            "text": " But I have a problem here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 792.54,
+            "end": 794.54,
+            "text": " Do you know what?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 794.54,
+            "end": 796.54,
+            "text": " This set interval will never be clear."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 796.54,
+            "end": 798.54,
+            "text": " So if I want it to be clear."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 798.54,
+            "end": 800.54,
+            "text": " Then what will I do to clear this?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 800.54,
+            "end": 802.54,
+            "text": " So what will I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 802.54,
+            "end": 804.54,
+            "text": " Whenever our for loop ends."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 804.54,
+            "end": 806.54,
+            "text": " What will I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 806.54,
+            "end": 808.54,
+            "text": " After this for loop ends."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 808.54,
+            "end": 810.54,
+            "text": " I want"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 810.54,
+            "end": 812.54,
+            "text": " that our clear interval is t."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 812.54,
+            "end": 814.54,
+            "text": " So what can I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 814.54,
+            "end": 816.54,
+            "text": " I can say"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 816.54,
+            "end": 818.54,
+            "text": " that as soon as this function is over."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 818.54,
+            "end": 820.54,
+            "text": " What will I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 820.54,
+            "end": 822.54,
+            "text": " I will put another"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 822.54,
+            "end": 824.54,
+            "text": " await here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 824.54,
+            "end": 826.54,
+            "text": " And I will say"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 826.54,
+            "end": 828.54,
+            "text": " to await random delay."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 828.54,
+            "end": 830.54,
+            "text": " We will await random delay here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 830.54,
+            "end": 832.54,
+            "text": " And after that we will clear the interval."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 832.54,
+            "end": 834.54,
+            "text": " Oops!"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 834.54,
+            "end": 836.54,
+            "text": " Clear interval t."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 836.54,
+            "end": 838.54,
+            "text": " So you will see how this will go."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 838.54,
+            "end": 840.54,
+            "text": " Hacking will come."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 840.54,
+            "end": 842.54,
+            "text": " Then something else will come."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 842.54,
+            "end": 844.54,
+            "text": " And maybe I will reduce the number of it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 844.54,
+            "end": 846.54,
+            "text": " But I am not changing this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 846.54,
+            "end": 848.54,
+            "text": " I don't want to shake the question."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 848.54,
+            "end": 850.54,
+            "text": " I want the question to be the same."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 850.54,
+            "end": 852.54,
+            "text": " And you see that this password file is detected."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 852.54,
+            "end": 854.54,
+            "text": " After this our setting all"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 854.54,
+            "end": 856.54,
+            "text": " passwords and personal files to a server."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 856.54,
+            "end": 858.54,
+            "text": " And after this cleaning up."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 858.54,
+            "end": 860.54,
+            "text": " And after this it will stop."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 860.54,
+            "end": 862.54,
+            "text": " After a while."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 862.54,
+            "end": 864.54,
+            "text": " Because I have cleared the interval t."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 864.54,
+            "end": 866.54,
+            "text": " And this is done."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 866.54,
+            "end": 868.54,
+            "text": " So we can do this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 868.54,
+            "end": 870.54,
+            "text": " I hope you enjoyed this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 870.54,
+            "end": 872.54,
+            "text": " I would like to see if someone did it right or not."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 872.54,
+            "end": 874.54,
+            "text": " So if someone did it right."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 874.54,
+            "end": 876.54,
+            "text": " Then I will give it a shout out."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 876.54,
+            "end": 878.54,
+            "text": " So let me"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 878.54,
+            "end": 880.54,
+            "text": " go to the question."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 880.54,
+            "end": 882.54,
+            "text": " And I will scroll down."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 882.54,
+            "end": 884.54,
+            "text": " So shout out to Rohan Das Rd."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 884.54,
+            "end": 886.54,
+            "text": " Shout out to Saffons Rd."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 886.54,
+            "end": 888.54,
+            "text": " And I will see if they"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 888.54,
+            "end": 890.54,
+            "text": " can do this or not."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 890.54,
+            "end": 892.54,
+            "text": " So here they"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 892.54,
+            "end": 894.54,
+            "text": " made a function of bling."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 894.54,
+            "end": 896.54,
+            "text": " I have tried to do something."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 896.54,
+            "end": 898.54,
+            "text": " Let me see."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 898.54,
+            "end": 900.54,
+            "text": " So I will do this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 900.54,
+            "end": 902.54,
+            "text": " And here"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 902.54,
+            "end": 904.54,
+            "text": " I will paste it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 904.54,
+            "end": 906.54,
+            "text": " And here"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 906.54,
+            "end": 908.54,
+            "text": " they have written a lot of things."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 908.54,
+            "end": 910.54,
+            "text": " But"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 910.54,
+            "end": 912.54,
+            "text": " I promise there is a pending."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 912.54,
+            "end": 914.54,
+            "text": " Hacking PC initializing."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 914.54,
+            "end": 916.54,
+            "text": " Hacking reading your files."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 916.54,
+            "end": 918.54,
+            "text": " Okay. Reading your files."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 918.54,
+            "end": 920.54,
+            "text": " They are coming here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 920.54,
+            "end": 922.54,
+            "text": " As terminal. Password files detected."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 922.54,
+            "end": 924.54,
+            "text": " Yes. They have done it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 924.54,
+            "end": 926.54,
+            "text": " They have done it. They have taken a different approach."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 926.54,
+            "end": 928.54,
+            "text": " Now a shout out to"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 928.54,
+            "end": 930.54,
+            "text": " Saffons Rd."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 930.54,
+            "end": 932.54,
+            "text": " And they have solved it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 932.54,
+            "end": 934.54,
+            "text": " And they have shown that this blinking"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 934.54,
+            "end": 936.54,
+            "text": " thing is not that difficult."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 936.54,
+            "end": 938.54,
+            "text": " But they are not getting repeated blink."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 938.54,
+            "end": 940.54,
+            "text": " But that's fine."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 940.54,
+            "end": 942.54,
+            "text": " I am pretty impressed."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 942.54,
+            "end": 944.54,
+            "text": " But you have done it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 944.54,
+            "end": 946.54,
+            "text": " So I will show you the solution."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 946.54,
+            "end": 948.54,
+            "text": " So they have made a bling dot."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 948.54,
+            "end": 950.54,
+            "text": " What will they do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 950.54,
+            "end": 952.54,
+            "text": " First they are taking a paragraph."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 952.54,
+            "end": 954.54,
+            "text": " And along with that"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 954.54,
+            "end": 956.54,
+            "text": " they are taking a resolve function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 956.54,
+            "end": 958.54,
+            "text": " And then they are generating a random number."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 958.54,
+            "end": 960.54,
+            "text": " Okay."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 960.54,
+            "end": 962.54,
+            "text": " And then you are doing a hacking PC"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 962.54,
+            "end": 964.54,
+            "text": " async function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 964.54,
+            "end": 966.54,
+            "text": " And you are doing all the work again."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 966.54,
+            "end": 968.54,
+            "text": " And you are waiting for it to be repeated."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 968.54,
+            "end": 970.54,
+            "text": " Nice. I like it. I like the solution."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 970.54,
+            "end": 972.54,
+            "text": " And they have modified it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 972.54,
+            "end": 974.54,
+            "text": " And they have made these dots blink again."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 974.54,
+            "end": 976.54,
+            "text": " So big shout out to Saffons Rd."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 976.54,
+            "end": 978.54,
+            "text": " And then"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 978.54,
+            "end": 980.54,
+            "text": " the Alkraj."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 980.54,
+            "end": 982.54,
+            "text": " And the developer Pankaj."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 982.54,
+            "end": 984.54,
+            "text": " And the Sahu."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 984.54,
+            "end": 986.54,
+            "text": " shouting out to Arithrik Roy."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 986.54,
+            "end": 988.4599999999999,
+            "text": " the Karak and Felix's users."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 988.4599999999999,
+            "end": 989.54,
+            "text": "у"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 989.54,
+            "end": 992.54,
+            "text": " then Mohammad Solomon."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 992.54,
+            "end": 994.54,
+            "text": " Up next.."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 994.54,
+            "end": 996.54,
+            "text": " to Harjw Sinha"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 996.54,
+            "end": 998.54,
+            "text": " in �The Heart infants finding Tony Aath immediately develops,"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 998.54,
+            "end": 998.62,
+            "text": " they are these III"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 998.62,
+            "end": 1000.54,
+            "text": " ShauxRey Keshry,"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1000.54,
+            "end": 1010.54,
+            "text": " Somnit e Gamer."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1010.54,
+            "end": 1012.54,
+            "text": " and also the Umar 69 150."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1012.54,
+            "end": 1014.54,
+            "text": " Umar6915 shout out"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1014.54,
+            "end": 1016.54,
+            "text": " They have made a great spamming"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1016.54,
+            "end": 1018.54,
+            "text": " And they have put the solution in 1050"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1018.54,
+            "end": 1019.54,
+            "text": " 50%"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1019.54,
+            "end": 1021.54,
+            "text": " Soldier Gaming shout out"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1021.54,
+            "end": 1022.54,
+            "text": " Then Musseeb"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1022.54,
+            "end": 1023.54,
+            "text": " Azir shout out"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1023.54,
+            "end": 1024.54,
+            "text": " Ali Hamza shout out"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1024.54,
+            "end": 1025.54,
+            "text": " CodeWofficials shout out"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1025.54,
+            "end": 1026.54,
+            "text": " Azit the Kumar shout out"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1026.54,
+            "end": 1028.54,
+            "text": " So your terminal"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1028.54,
+            "end": 1031.54,
+            "text": " That is the green color on the black background"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1031.54,
+            "end": 1032.54,
+            "text": " That is also fine"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1032.54,
+            "end": 1034.54,
+            "text": " You can take anything"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1034.54,
+            "end": 1037.54,
+            "text": " But one thing you have to take care of"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1037.54,
+            "end": 1039.54,
+            "text": " That I gave you a green background"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1039.54,
+            "end": 1041.54,
+            "text": " If you have a green background in your question"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1041.54,
+            "end": 1043.54,
+            "text": " Then whatever the background is"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1043.54,
+            "end": 1044.54,
+            "text": " That is not going to matter"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1044.54,
+            "end": 1046.54,
+            "text": " Your wrong solution will be wrong"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1046.54,
+            "end": 1047.54,
+            "text": " So take care of this"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1047.54,
+            "end": 1049.54,
+            "text": " If you ever solve any questions"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1049.54,
+            "end": 1051.54,
+            "text": " I hope you are enjoying these questions"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1051.54,
+            "end": 1053.54,
+            "text": " And in the coming videos"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1053.54,
+            "end": 1055.54,
+            "text": " We will do a very good project"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1055.54,
+            "end": 1057.54,
+            "text": " And build things very quickly"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1057.54,
+            "end": 1059.54,
+            "text": " And from here"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1059.54,
+            "end": 1060.54,
+            "text": " I will say that"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1060.54,
+            "end": 1062.54,
+            "text": " A little bit of an advanced game will start"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1062.54,
+            "end": 1064.54,
+            "text": " I will say that it will not be advanced"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1064.54,
+            "end": 1066.54,
+            "text": " Real world game will start"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1066.54,
+            "end": 1068.54,
+            "text": " Real world game begins now"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1068.54,
+            "end": 1070.54,
+            "text": " And if you are doing it in companies"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1070.54,
+            "end": 1072.54,
+            "text": " We will do that in the course very soon"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1072.54,
+            "end": 1073.54,
+            "text": " So from now on"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1073.54,
+            "end": 1075.54,
+            "text": " See the course very seriously"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1075.54,
+            "end": 1077.54,
+            "text": " Because those people"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1077.54,
+            "end": 1079.54,
+            "text": " Who used to say that this course is very simple"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1079.54,
+            "end": 1081.54,
+            "text": " Seeing the 5 videos"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1081.54,
+            "end": 1082.54,
+            "text": " They will say that"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1082.54,
+            "end": 1084.54,
+            "text": " Yes, the level has increased"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1084.54,
+            "end": 1086.54,
+            "text": " And the bar has been raised"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1086.54,
+            "end": 1088.54,
+            "text": " There will be comments like this"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1088.54,
+            "end": 1090.54,
+            "text": " And please comment if you like"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1090.54,
+            "end": 1092.54,
+            "text": " And also go to the first video"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1092.54,
+            "end": 1094.54,
+            "text": " And do review this course if you have not done so yet"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1094.54,
+            "end": 1095.54,
+            "text": " Thank you so much guys"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1095.54,
+            "end": 1096.54,
+            "text": " For watching this video"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1096.54,
+            "end": 1098.54,
+            "text": " And I will see you next time"
+        }
+    ],
+    "text": " Guys, I gave you guys an exercise related to Async Awaits. In this video, I will give you guys the solution first. After that, I will solve the problem of those people and give them shoutouts. Let's go to the computer screen. Let's roll the intro. Oh my guys, so hackers, this was our question. And in this, create a hacking simulator which has green background in it. And it shows these messages. So, what I will do for this exercise is, First, I will color the background green on the body. And I will color it white. Color it white. Okay, so I will start from here. And we have to show these messages by doing this. And initializing, hacking, then reading your files. And we have to put random delay of 1 to 7 seconds. So what I will do is, I will copy this. And here I will put my script like this. And what I will do is, whatever these things are here. I will make an array of this. Okay, and I will put it in an array. Okay, so I will write, let text is equal to. And this will be my javascript array. And what I will do while using this javascript array is, I will make my hackers terminal. So how will I do this work? How will I end this work? You guys see, so what I will do here? I will write for off loop, which is the array. I will write for item of text. And what I will do after this? I will write add item, which will be my function. And I will write item here. Now what is this add item? Add item is an async function. So I will write const add item is equal to async. And here I will write an arrow function. Which will be an async arrow function. And what will we do here? What will we do here? What will this async function do? It will append in our body. What will it append? It will append text. So I will do one thing. I will write div here. I will write initializing. I will write hacking. And these dots should be blinked. These dots should be blinked. So to make these dots blink, we will do one class. By blinking. I don't know how I will do it. I have not made a plan. But I will fix it with the fonts. So I will go to Google Fonts. And I will go to Google Fonts and I will bring a hacking font. Let's see hack anonymous something. At least give something. Hacking font. I will write hacking font. At least see something. Hacker fonts. Hacker font. I am not giving $14 for font. I am not giving $14 for font. I am not giving $14 for font. This font looks good. Let's see if I can find this font. Can I find this font? Collect. No, I can't find it here. Hacked on Google Font. There is no font. Nothing. I will write developer. Developer. I got something. You know what I am doing? I am taking this font, I will select all the variants and import it. I will import it and apply it. I will apply this font family here. I will come here and import it in my style. I have imported many fonts. I will not use all of them. If you are not using all of them, then don't import them. But again, I want to do it quickly. You can see that this font looks like a very long hacking. I will increase the font size. I will increase the font size. I will not use 20 or 30 pixels. It will look better if it is a little bigger. It looks like a terminal. So initializing hacking is coming here. Initializing hacking is coming. I want these three dots to blink. You can feel challenging to blink these dots. I will make this add item function first. I will make a function to bring random delay. I will make a function. I will say const random delay is equal to an arrow function. This will return new promise and resolve reject. I will write set timeout and resolve this. Timeout is equal to mad dot random. We need 1 plus 6 into 7 seconds. I have already told you that if you want to make random number between A and B, then A plus B minus A into 0 and 1 is the random number. This is mad dot random. I will not tell you later. Timeout into 1000 will be required. Because this is in millisecond. Timeout into 1000 will be required. We will wait for random delay. After waiting for random delay, we will add item. This item is an item. We will say document dot body dot append. We will append div here. We will say div is equal to document dot create element. We will say div dot inner HTML is equal to item. Let's see what happens. Initializing hacking is done. If we add random delay to 1 to 7, then what is happening? Nothing will happen. You know what? Can not access add item before initialization. I have written add item below and I am using it later. Let's do it above. Now we will write it above. Let text is equal to this. Now it will be done. See, everything is happening in a little time. Initializing hacking, password files detected, cleaning up. Then sending all passwords and reading all your files. Now how to do blinking? You are saying everything is fine. How to do blinking? We have to do blinking. To do blinking, I will tell you what you have to do. To do blinking, you have to think a little. First, I will make a set interval to do blinking. Set interval will be run at 1000 milliseconds. Or 700 milliseconds. It will run at 1700 milliseconds. naming it simple. Now what I will do? Document.body.lastElementChild. I will say that my last element child is my last element child. I will remove all the dots before that. Because these dots will not be deployed. So I will remove these dots. Now if you see, this will look like this. This is the result. Then it will be like this. So what I want to do? If this is a random delay, what is happening here? I may not have waited. I will see what is the problem here. I did not wait for it? Yes, I did not wait for it. When I am doing an add item, which is an async function. I should wait for it. So I am doing this in my main function. I will have to wait for it to do its main function. I will make a main name and function. I will make a main name and function. I will make a main name and function. The main function will be an async function. I am going to do this. Wait. Now initializing will be done. So let's do this. I will remove the initializing hacking. And if I show you, initializing hacking will be done with some delay. Or I can do one more thing. I will remove initializing hacking from here. I will write initialized hacking. Now reading server. Now reading your data. Reading your files. Password files detected. I am writing sending all these types. So let's do format document. Now let's see how it will be done. So I have taken the last element of the body. Now I have taken the last element of the body. What I want to do in the last element. I want to say document.body.lastElementChild Inner HTML. So I will say last.innerHTML. Last.innerHTML. Last.innerHTML. And I will add a dot in it. So a dot will be added. But what will happen if we do this? A dot will be added. Which we don't want. So if I reload it. Why is the dot not being added? It is not being added. Now it is being added. So this dot is being added. Which obviously we don't want. We don't want our dot to be added. I want it to be added again. As soon as it is added. So what will I do? If last.innerHTML. Ends with triple dot. If it ends with triple dot. So what should I do? Remove its three dots. And if it doesn't end with triple dot. Else what should I do? So if it ends with triple dot. Then what will I do? I will write here. Last.innerHTML. And I will write here. Last.innerHTML. Slice. And I will say. Go from zero. Last.innerHTML. Length. Minus one. In fact, it goes to minus three. So that it ends with three dots. Let's see what will happen. So here initializing. Hacking. Now reading your data. This is three dots blinking. This is three dots blinking. This is three dots blinking. It's good. Three dots blinking. It's going on three dots. And after that. It's going on like this. It seems like something is happening. If you want to increase it. So you can do it for 100 milliseconds. It will be like this. I don't understand. I don't understand. Why are these three dots not blinking? Let's see why these three dots are not blinking. So the thing is. The set interval. This is running. So it should run every 100 milliseconds. And if I run this. Set interval. So this should be the dot. But it's not happening. So let me tell you what's going on. When I will do document.body.last element. Then the script will come. Because the script is also in the body. So we will have to write. document.body.querySelector.dev Now you see. Now we have done our job. Then after that this came. But the problem is that the dev is our first dev. So I want the last dev. So what will I do? I will write document.getElementsByTagName. Get elementsBy tagName Okay. And I will write the dev. And I want the last one. So what I want the last one. So what will I do? I will write last is equal to Last. And I will write Last. And last. length minus 1. So this is the last element. Now it's initializing. Hacking is coming. After this I get this. Then I get this. And if you want this to end in 3 dots. Or if this is not in 3 dots. So what will you do? Whenever this function is going on. Then what will you do? After the add item. All the devs are there. You will check that it should not end with dots. Or it should end with 3 dots. You can do something like that. But I think this is right. If it goes like this. I will let it stay like this. So let's see what is happening now. So this is a good cleaning up. But I have a problem here. Do you know what? This set interval will never be clear. So if I want it to be clear. Then what will I do to clear this? So what will I do? Whenever our for loop ends. What will I do? After this for loop ends. I want that our clear interval is t. So what can I do? I can say that as soon as this function is over. What will I do? I will put another await here. And I will say to await random delay. We will await random delay here. And after that we will clear the interval. Oops! Clear interval t. So you will see how this will go. Hacking will come. Then something else will come. And maybe I will reduce the number of it. But I am not changing this. I don't want to shake the question. I want the question to be the same. And you see that this password file is detected. After this our setting all passwords and personal files to a server. And after this cleaning up. And after this it will stop. After a while. Because I have cleared the interval t. And this is done. So we can do this. I hope you enjoyed this. I would like to see if someone did it right or not. So if someone did it right. Then I will give it a shout out. So let me go to the question. And I will scroll down. So shout out to Rohan Das Rd. Shout out to Saffons Rd. And I will see if they can do this or not. So here they made a function of bling. I have tried to do something. Let me see. So I will do this. And here I will paste it. And here they have written a lot of things. But I promise there is a pending. Hacking PC initializing. Hacking reading your files. Okay. Reading your files. They are coming here. As terminal. Password files detected. Yes. They have done it. They have done it. They have taken a different approach. Now a shout out to Saffons Rd. And they have solved it. And they have shown that this blinking thing is not that difficult. But they are not getting repeated blink. But that's fine. I am pretty impressed. But you have done it. So I will show you the solution. So they have made a bling dot. What will they do? First they are taking a paragraph. And along with that they are taking a resolve function. And then they are generating a random number. Okay. And then you are doing a hacking PC async function. And you are doing all the work again. And you are waiting for it to be repeated. Nice. I like it. I like the solution. And they have modified it. And they have made these dots blink again. So big shout out to Saffons Rd. And then the Alkraj. And the developer Pankaj. And the Sahu. shouting out to Arithrik Roy. the Karak and Felix's users.у then Mohammad Solomon. Up next.. to Harjw Sinha in �The Heart infants finding Tony Aath immediately develops, they are these III ShauxRey Keshry, Somnit e Gamer. and also the Umar 69 150. Umar6915 shout out They have made a great spamming And they have put the solution in 1050 50% Soldier Gaming shout out Then Musseeb Azir shout out Ali Hamza shout out CodeWofficials shout out Azit the Kumar shout out So your terminal That is the green color on the black background That is also fine You can take anything But one thing you have to take care of That I gave you a green background If you have a green background in your question Then whatever the background is That is not going to matter Your wrong solution will be wrong So take care of this If you ever solve any questions I hope you are enjoying these questions And in the coming videos We will do a very good project And build things very quickly And from here I will say that A little bit of an advanced game will start I will say that it will not be advanced Real world game will start Real world game begins now And if you are doing it in companies We will do that in the course very soon So from now on See the course very seriously Because those people Who used to say that this course is very simple Seeing the 5 videos They will say that Yes, the level has increased And the bar has been raised There will be comments like this And please comment if you like And also go to the first video And do review this course if you have not done so yet Thank you so much guys For watching this video And I will see you next time"
+}

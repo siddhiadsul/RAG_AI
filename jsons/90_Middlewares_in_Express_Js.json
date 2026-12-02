@@ -1,0 +1,3820 @@
+{
+    "chunks": [
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 0.0,
+            "end": 4.0,
+            "text": " Middleware's concept is one of the most confusing concepts."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 4.0,
+            "end": 7.0,
+            "text": " Middleware's role is very important in Express."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 7.0,
+            "end": 11.0,
+            "text": " And every JavaScript backend developer should understand Middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 11.0,
+            "end": 15.0,
+            "text": " Please like this video and write JavaScript in the comment section."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 15.0,
+            "end": 18.0,
+            "text": " Let's go to the mainframe."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 18.0,
+            "end": 28.0,
+            "text": " I have created a folder here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 28.0,
+            "end": 30.0,
+            "text": " I will click Shift and open it with code."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 30.0,
+            "end": 32.0,
+            "text": " And first I will do NPA-Y."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 32.0,
+            "end": 35.0,
+            "text": " In today's video, I want your attention."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 35.0,
+            "end": 39.0,
+            "text": " If you didn't pay attention to this, you might not understand."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 39.0,
+            "end": 41.0,
+            "text": " I am installing Express."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 41.0,
+            "end": 44.0,
+            "text": " And after that I will start my server."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 44.0,
+            "end": 47.0,
+            "text": " Before that, I will create a file called Main.js."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 47.0,
+            "end": 50.0,
+            "text": " This is my minimal express app."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 50.0,
+            "end": 52.0,
+            "text": " I will always use it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 52.0,
+            "end": 54.0,
+            "text": " I will copy it on documentation."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 54.0,
+            "end": 56.0,
+            "text": " Whenever I want to create an express app."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 56.0,
+            "end": 58.0,
+            "text": " And I will paste it here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 58.0,
+            "end": 61.0,
+            "text": " I will write Node-Born-main.js."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 61.0,
+            "end": 63.0,
+            "text": " It will start on the server."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 63.0,
+            "end": 67.0,
+            "text": " And after that I will come to localhost.com."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 67.0,
+            "end": 71.0,
+            "text": " And you can see that I will come to localhost.com."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 71.0,
+            "end": 73.0,
+            "text": " You can see my hello word."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 73.0,
+            "end": 77.0,
+            "text": " My express app is Chalu."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 77.0,
+            "end": 79.0,
+            "text": " Now what we will do is,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 79.0,
+            "end": 81.0,
+            "text": " We will understand Middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 81.0,
+            "end": 83.0,
+            "text": " What is Middleware?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 83.0,
+            "end": 86.0,
+            "text": " The request response cycle works like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 86.0,
+            "end": 88.0,
+            "text": " Your request is here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 88.0,
+            "end": 90.0,
+            "text": " You said you want this slash."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 90.0,
+            "end": 92.0,
+            "text": " This handler is matched."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 92.0,
+            "end": 94.0,
+            "text": " So the express decided that"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 94.0,
+            "end": 97.0,
+            "text": " This handler will handle this function."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 97.0,
+            "end": 99.0,
+            "text": " Because this is a route matching."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 99.0,
+            "end": 104.0,
+            "text": " If there is one more word in it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 104.0,
+            "end": 106.0,
+            "text": " And I will now contact this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 106.0,
+            "end": 108.0,
+            "text": " I will contact this too."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 108.0,
+            "end": 110.0,
+            "text": " I will contact this too."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 110.0,
+            "end": 112.0,
+            "text": " I will contact this here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 112.0,
+            "end": 114.0,
+            "text": " I will contact this here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 114.0,
+            "end": 116.0,
+            "text": " I will contact this here now."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 116.0,
+            "end": 118.0,
+            "text": " And when I write slash about."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 118.0,
+            "end": 120.0,
+            "text": " I will write slash contact."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 120.0,
+            "end": 122.0,
+            "text": " I will write slash contact."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 122.0,
+            "end": 124.0,
+            "text": " I will make it reliable."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 124.0,
+            "end": 126.0,
+            "text": " Now what is Middleware?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 126.0,
+            "end": 130.0,
+            "text": " Middleware modifies your request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 130.0,
+            "end": 132.0,
+            "text": " Let me tell you again."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 132.0,
+            "end": 134.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 134.0,
+            "end": 136.0,
+            "text": " Match is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 136.0,
+            "end": 138.0,
+            "text": " The response is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 138.0,
+            "end": 140.0,
+            "text": " Send the response."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 140.0,
+            "end": 142.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 142.0,
+            "end": 144.0,
+            "text": " Request object."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 144.0,
+            "end": 146.0,
+            "text": " Request response is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 146.0,
+            "end": 148.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 148.0,
+            "end": 150.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 150.0,
+            "end": 152.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 152.0,
+            "end": 154.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 154.0,
+            "end": 156.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 156.0,
+            "end": 158.0,
+            "text": " Middleware modifies your request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 158.0,
+            "end": 160.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 160.0,
+            "end": 162.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 162.0,
+            "end": 164.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 164.0,
+            "end": 166.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 166.0,
+            "end": 168.0,
+            "text": " For example,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 168.0,
+            "end": 170.0,
+            "text": " if I write"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 170.0,
+            "end": 172.0,
+            "text": " arm.use"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 172.0,
+            "end": 174.0,
+            "text": " or"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 174.0,
+            "end": 176.0,
+            "text": " built in middleware"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 176.0,
+            "end": 178.0,
+            "text": " which is express.static"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 178.0,
+            "end": 180.0,
+            "text": " and I write public folder."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 180.0,
+            "end": 182.0,
+            "text": " which I saw in last video."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 182.0,
+            "end": 184.0,
+            "text": " I say Harry dot txt"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 184.0,
+            "end": 186.0,
+            "text": " and I write Harry in it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 186.0,
+            "end": 188.0,
+            "text": " So populated over"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 188.0,
+            "end": 190.0,
+            "text": " slash Harry dot txt"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 190.0,
+            "end": 192.0,
+            "text": " slash"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 192.0,
+            "end": 194.0,
+            "text": " Harry dot txt"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 194.0,
+            "end": 196.0,
+            "text": " So, here because Harry is written"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 196.0,
+            "end": 198.0,
+            "text": " why is it written here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 198.0,
+            "end": 200.0,
+            "text": " Why?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 200.0,
+            "end": 202.0,
+            "text": " That's why it's written here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 202.0,
+            "end": 204.0,
+            "text": " Because when the request is done"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 204.0,
+            "end": 206.0,
+            "text": " before going anywhere"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 206.0,
+            "end": 208.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 208.0,
+            "end": 210.0,
+            "text": " Request is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 210.0,
+            "end": 212.0,
+            "text": " He said"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 212.0,
+            "end": 214.0,
+            "text": " Are you in public folder?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 214.0,
+            "end": 216.0,
+            "text": " Harry dot txt"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 216.0,
+            "end": 218.0,
+            "text": " said yes I am in public folder."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 218.0,
+            "end": 220.0,
+            "text": " So, you go."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 220.0,
+            "end": 222.0,
+            "text": " Go to response."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 222.0,
+            "end": 224.0,
+            "text": " Request response cycle is over."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 224.0,
+            "end": 226.0,
+            "text": " Request response cycle is over."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 226.0,
+            "end": 228.0,
+            "text": " Because it's match."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 228.0,
+            "end": 230.0,
+            "text": " Now, I will comment on this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 230.0,
+            "end": 232.0,
+            "text": " I will let it be."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 232.0,
+            "end": 234.0,
+            "text": " I want to use another middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 234.0,
+            "end": 236.0,
+            "text": " I will come here"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 236.0,
+            "end": 238.0,
+            "text": " and will come to writing middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 238.0,
+            "end": 240.0,
+            "text": " I want to tell you"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 240.0,
+            "end": 242.0,
+            "text": " you can write your middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 242.0,
+            "end": 244.0,
+            "text": " The code to write"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 244.0,
+            "end": 246.0,
+            "text": " any kind of middleware"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 246.0,
+            "end": 248.0,
+            "text": " is like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 248.0,
+            "end": 250.0,
+            "text": " You make a function and put it in app.use."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 250.0,
+            "end": 252.0,
+            "text": " I will tell you again."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 252.0,
+            "end": 254.0,
+            "text": " You make a function and put it in app.use."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 254.0,
+            "end": 256.0,
+            "text": " If you don't make a function"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 256.0,
+            "end": 258.0,
+            "text": " put it like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 258.0,
+            "end": 260.0,
+            "text": " But to organize"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 260.0,
+            "end": 262.0,
+            "text": " it is put in a little size."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 262.0,
+            "end": 264.0,
+            "text": " I make an arrow function."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 264.0,
+            "end": 266.0,
+            "text": " Like we put the second argument function"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 266.0,
+            "end": 268.0,
+            "text": " and put it in middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 268.0,
+            "end": 270.0,
+            "text": " You can do it here too."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 270.0,
+            "end": 272.0,
+            "text": " I will document this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 272.0,
+            "end": 274.0,
+            "text": " I have written this app.use."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 274.0,
+            "end": 276.0,
+            "text": " I have written something like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " So, there is a way to write middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 278.0,
+            "end": 280.0,
+            "text": " First, write app.use."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 280.0,
+            "end": 282.0,
+            "text": " Then, what happens?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 282.0,
+            "end": 284.0,
+            "text": " I will tell you this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 284.0,
+            "end": 286.0,
+            "text": " But first listen to the syntax."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 286.0,
+            "end": 288.0,
+            "text": " Then, take a function."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 288.0,
+            "end": 290.0,
+            "text": " Request, response, and next."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 290.0,
+            "end": 292.0,
+            "text": " What is the request object?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 292.0,
+            "end": 294.0,
+            "text": " What is the response?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 294.0,
+            "end": 296.0,
+            "text": " Now, I will tell you what it means."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 296.0,
+            "end": 298.0,
+            "text": " Why do we do next middleware?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 298.0,
+            "end": 300.0,
+            "text": " What happens?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 300.0,
+            "end": 302.0,
+            "text": " Many middlewares can be made."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 302.0,
+            "end": 304.0,
+            "text": " Suppose, I say this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 304.0,
+            "end": 306.0,
+            "text": " This is my middleware 1."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 306.0,
+            "end": 308.0,
+            "text": " I will comment this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 308.0,
+            "end": 310.0,
+            "text": " And this is my middleware 2."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 310.0,
+            "end": 312.0,
+            "text": " This is my middleware 2."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 312.0,
+            "end": 314.0,
+            "text": " This is my middleware 2."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 314.0,
+            "end": 316.0,
+            "text": " This is my middleware 2."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 316.0,
+            "end": 318.0,
+            "text": " This is my middleware 1."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 318.0,
+            "end": 320.0,
+            "text": " This is my middleware 2."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 320.0,
+            "end": 322.0,
+            "text": " In app.use, I will write"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 322.0,
+            "end": 324.0,
+            "text": " m1 and m2 here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 324.0,
+            "end": 326.0,
+            "text": " Now, if I start my app."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 326.0,
+            "end": 328.0,
+            "text": " I will go here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 328.0,
+            "end": 330.0,
+            "text": " In slash."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 330.0,
+            "end": 332.0,
+            "text": " So, hello word came."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 332.0,
+            "end": 334.0,
+            "text": " But if I show you my console."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 334.0,
+            "end": 336.0,
+            "text": " So, m1 and m2 both work."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 336.0,
+            "end": 338.0,
+            "text": " Before going to request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 338.0,
+            "end": 340.0,
+            "text": " This function also worked."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 340.0,
+            "end": 342.0,
+            "text": " This function also worked."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 342.0,
+            "end": 344.0,
+            "text": " And these two functions also worked."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 344.0,
+            "end": 346.0,
+            "text": " This function also worked."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 346.0,
+            "end": 348.0,
+            "text": " This is my app.get."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " These two functions worked."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " This is a request object."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 352.0,
+            "end": 354.0,
+            "text": " This is a response object."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " And this is a special function."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " Suppose, I don't run this function."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 358.0,
+            "end": 360.0,
+            "text": " I say, I don't give the next middleware control."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 360.0,
+            "end": 362.0,
+            "text": " So, what will happen if I don't run the next?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 362.0,
+            "end": 364.0,
+            "text": " That the request will be stuck here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 364.0,
+            "end": 366.0,
+            "text": " This is the way. This is the syntax of the express."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " You have to follow this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 368.0,
+            "end": 370.0,
+            "text": " Now, if I refresh this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 370.0,
+            "end": 372.0,
+            "text": " Where did it go?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 372.0,
+            "end": 374.0,
+            "text": " Refresh it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 374.0,
+            "end": 376.0,
+            "text": " Request will be hanging."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 376.0,
+            "end": 378.0,
+            "text": " Request will be hanging."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 378.0,
+            "end": 380.0,
+            "text": " Request will be saying, hello express."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " It came here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " Console.log m1 will also be done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 384.0,
+            "end": 386.0,
+            "text": " See, m1 is also done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 386.0,
+            "end": 388.0,
+            "text": " That's it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 388.0,
+            "end": 390.0,
+            "text": " That's it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 390.0,
+            "end": 392.0,
+            "text": " That's it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 392.0,
+            "end": 394.0,
+            "text": " So, the browser is saying, give me a response."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 394.0,
+            "end": 396.0,
+            "text": " No response is coming."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 396.0,
+            "end": 398.0,
+            "text": " Sometimes, it happens."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 398.0,
+            "end": 400.0,
+            "text": " And it is like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 400.0,
+            "end": 402.0,
+            "text": " You eat the food."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 402.0,
+            "end": 404.0,
+            "text": " There are people like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 404.0,
+            "end": 406.0,
+            "text": " Tell me, how did you like it?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 406.0,
+            "end": 408.0,
+            "text": " So,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 408.0,
+            "end": 410.0,
+            "text": " They don't do anything."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 410.0,
+            "end": 412.0,
+            "text": " They don't ignore."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 412.0,
+            "end": 414.0,
+            "text": " They sit like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 414.0,
+            "end": 416.0,
+            "text": " So, here you see."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 416.0,
+            "end": 418.0,
+            "text": " If I do the next."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " So, what did I do?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 420.0,
+            "end": 422.0,
+            "text": " I said, here will be the request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 422.0,
+            "end": 424.0,
+            "text": " Then, you give the control of the function."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 424.0,
+            "end": 426.0,
+            "text": " The control of the request to the next middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 426.0,
+            "end": 428.0,
+            "text": " Then, the control of the request to the next one."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 428.0,
+            "end": 430.0,
+            "text": " The one who is not in the actual middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 430.0,
+            "end": 432.0,
+            "text": " The one who is not in the actual middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 432.0,
+            "end": 434.0,
+            "text": " The one who is not in the actual middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 434.0,
+            "end": 436.0,
+            "text": " And then, the request.send."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 436.0,
+            "end": 438.0,
+            "text": " Hello, what will come?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 438.0,
+            "end": 440.0,
+            "text": " If I say in the first middleware,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 440.0,
+            "end": 442.0,
+            "text": " the request.send"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 442.0,
+            "end": 444.0,
+            "text": " middleware"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 444.0,
+            "end": 446.0,
+            "text": " hacked by middleware 1."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 446.0,
+            "end": 448.0,
+            "text": " I will write something like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 448.0,
+            "end": 450.0,
+            "text": " So, what will happen?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " If I refresh it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 452.0,
+            "end": 454.0,
+            "text": " Then, the request will be made by middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 454.0,
+            "end": 456.0,
+            "text": " And here, the request will stop."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 456.0,
+            "end": 458.0,
+            "text": " Because I have already got the control of the request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 458.0,
+            "end": 460.0,
+            "text": " The middleware 1."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 460.0,
+            "end": 462.0,
+            "text": " And because the middleware 1 got the control of the request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 462.0,
+            "end": 464.0,
+            "text": " The request.send."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 464.0,
+            "end": 466.0,
+            "text": " The request.send is done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 466.0,
+            "end": 468.0,
+            "text": " The response is sent."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 468.0,
+            "end": 470.0,
+            "text": " Now, there is no use in doing the next one."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 470.0,
+            "end": 472.0,
+            "text": " Now, here,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 472.0,
+            "end": 474.0,
+            "text": " it says, cannot set headers after they are sent to the client."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 474.0,
+            "end": 476.0,
+            "text": " Now, what is happening?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 476.0,
+            "end": 478.0,
+            "text": " The response is gone."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 478.0,
+            "end": 480.0,
+            "text": " After that, you are giving the control of the next middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " So, it says, what is going on?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 482.0,
+            "end": 484.0,
+            "text": " You have sent the header."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 484.0,
+            "end": 486.0,
+            "text": " You are saying, send the request again."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 486.0,
+            "end": 488.0,
+            "text": " So, you have done it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 488.0,
+            "end": 490.0,
+            "text": " So, you are not doing this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 490.0,
+            "end": 492.0,
+            "text": " So, you are saying, send the response here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 492.0,
+            "end": 494.0,
+            "text": " So, how will you send it?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 494.0,
+            "end": 496.0,
+            "text": " So, if you want to send the response here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 496.0,
+            "end": 498.0,
+            "text": " Then, don't do the next one."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 498.0,
+            "end": 500.0,
+            "text": " There will be an error."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 500.0,
+            "end": 502.0,
+            "text": " So, if I show you and refresh it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 502.0,
+            "end": 504.0,
+            "text": " Then, it is made by middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 504.0,
+            "end": 506.0,
+            "text": " And you won't get the error here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 506.0,
+            "end": 508.0,
+            "text": " But, we won't do it ideally."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 508.0,
+            "end": 510.0,
+            "text": " Now, you are saying, it is fine."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 510.0,
+            "end": 512.0,
+            "text": " You have told me that the middleware request is changed."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 512.0,
+            "end": 514.0,
+            "text": " You can send it if you want."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 514.0,
+            "end": 516.0,
+            "text": " And then, you give the control to the next middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 516.0,
+            "end": 518.0,
+            "text": " Then, you give the control to the next middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 518.0,
+            "end": 520.0,
+            "text": " Finally, you give the control to the next round."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 520.0,
+            "end": 522.0,
+            "text": " Whatever is matched, it ends."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 522.0,
+            "end": 524.0,
+            "text": " But, I will do it like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 524.0,
+            "end": 526.0,
+            "text": " Why? Why middleware?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 526.0,
+            "end": 528.0,
+            "text": " It was all right."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 528.0,
+            "end": 530.0,
+            "text": " We have been spending such a good life."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 530.0,
+            "end": 532.0,
+            "text": " I will tell you why we need middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 532.0,
+            "end": 534.0,
+            "text": " I will tell the middleware 1."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 534.0,
+            "end": 536.0,
+            "text": " What is this?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 536.0,
+            "end": 538.0,
+            "text": " It tells me that it does logging."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 538.0,
+            "end": 540.0,
+            "text": " Logging."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 540.0,
+            "end": 542.0,
+            "text": " For application logging."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 542.0,
+            "end": 544.0,
+            "text": " What am I doing?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 544.0,
+            "end": 546.0,
+            "text": " I am saying that"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 546.0,
+            "end": 548.0,
+            "text": " My request is"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 548.0,
+            "end": 550.0,
+            "text": " Logging."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 550.0,
+            "end": 552.0,
+            "text": " What time is it coming?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 552.0,
+            "end": 554.0,
+            "text": " I will write $"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 554.0,
+            "end": 556.0,
+            "text": " Date.now"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 556.0,
+            "end": 558.0,
+            "text": " Console.log"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 558.0,
+            "end": 560.0,
+            "text": " Date.now"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 560.0,
+            "end": 562.0,
+            "text": " If I send a request,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 562.0,
+            "end": 564.0,
+            "text": " I will make a new tab."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 564.0,
+            "end": 566.0,
+            "text": " And, here"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 566.0,
+            "end": 568.0,
+            "text": " It came."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 568.0,
+            "end": 570.0,
+            "text": " I will write date.now."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 570.0,
+            "end": 572.0,
+            "text": " I will refresh it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 572.0,
+            "end": 574.0,
+            "text": " I have time stamp."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 574.0,
+            "end": 576.0,
+            "text": " I have time stamp."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 576.0,
+            "end": 578.0,
+            "text": " And, M2 is here because of the second middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 578.0,
+            "end": 580.0,
+            "text": " I want to find all the things here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 580.0,
+            "end": 582.0,
+            "text": " How is the request coming?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 582.0,
+            "end": 584.0,
+            "text": " From where it is coming?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 584.0,
+            "end": 586.0,
+            "text": " I took the time here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 586.0,
+            "end": 588.0,
+            "text": " What can I do with time?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 588.0,
+            "end": 590.0,
+            "text": " I can take it here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 590.0,
+            "end": 592.0,
+            "text": " This is a"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 592.0,
+            "end": 594.0,
+            "text": " I will write request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 594.0,
+            "end": 596.0,
+            "text": " I think"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 596.0,
+            "end": 598.0,
+            "text": " I can do request.method."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 598.0,
+            "end": 600.0,
+            "text": " Request.method if I am not wrong."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 600.0,
+            "end": 602.0,
+            "text": " I can do method."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 602.0,
+            "end": 604.0,
+            "text": " I can reload."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 604.0,
+            "end": 606.0,
+            "text": " And, here"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 606.0,
+            "end": 608.0,
+            "text": " This is a get."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 608.0,
+            "end": 610.0,
+            "text": " I got a get request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 610.0,
+            "end": 612.0,
+            "text": " I can write in a file."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 612.0,
+            "end": 614.0,
+            "text": " I can use fsmod."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 614.0,
+            "end": 616.0,
+            "text": " Const.fs"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 616.0,
+            "end": 618.0,
+            "text": " Is equal to"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 618.0,
+            "end": 620.0,
+            "text": " Require fs."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 620.0,
+            "end": 622.0,
+            "text": " And, here"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 622.0,
+            "end": 624.0,
+            "text": " I can write it in a file."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 624.0,
+            "end": 626.0,
+            "text": " fs.write"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 626.0,
+            "end": 628.0,
+            "text": " FileSync"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 628.0,
+            "end": 630.0,
+            "text": " And, here"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 630.0,
+            "end": 632.0,
+            "text": " In logs.txt"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 632.0,
+            "end": 634.0,
+            "text": " Put this string."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 634.0,
+            "end": 636.0,
+            "text": " Put this string."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 636.0,
+            "end": 638.0,
+            "text": " In logs.txt"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 638.0,
+            "end": 640.0,
+            "text": " Put this string."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 640.0,
+            "end": 642.0,
+            "text": " And, as soon as I put this string"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 642.0,
+            "end": 644.0,
+            "text": " I will reload it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 644.0,
+            "end": 646.0,
+            "text": " There will be a file here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 646.0,
+            "end": 648.0,
+            "text": " Logs.txt and this is it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 648.0,
+            "end": 650.0,
+            "text": " And, I will append it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 650.0,
+            "end": 652.0,
+            "text": " I will not write file sync."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 652.0,
+            "end": 654.0,
+            "text": " I will append file sync."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 654.0,
+            "end": 656.0,
+            "text": " I will refresh it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 656.0,
+            "end": 658.0,
+            "text": " And, here logs add."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 658.0,
+            "end": 660.0,
+            "text": " And, here is a get."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 660.0,
+            "end": 662.0,
+            "text": " And, yes, I know that"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 662.0,
+            "end": 664.0,
+            "text": " By putting backslash,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 664.0,
+            "end": 666.0,
+            "text": " It will be clear."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 666.0,
+            "end": 668.0,
+            "text": " So, I will refresh it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 668.0,
+            "end": 670.0,
+            "text": " As many times as possible,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 670.0,
+            "end": 672.0,
+            "text": " I will keep on seeing logs."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 672.0,
+            "end": 674.0,
+            "text": " So, I am seeing the application logs on timestamp."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 674.0,
+            "end": 676.0,
+            "text": " You can convert this timestamp in time."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 676.0,
+            "end": 678.0,
+            "text": " You can do your work easily."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 678.0,
+            "end": 680.0,
+            "text": " You can use the date object."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 680.0,
+            "end": 682.0,
+            "text": " So, I hope you understand how it is happening."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 682.0,
+            "end": 684.0,
+            "text": " What is the use of middleware?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 684.0,
+            "end": 686.0,
+            "text": " I can modify the request earlier."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 686.0,
+            "end": 688.0,
+            "text": " The request object is here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 688.0,
+            "end": 690.0,
+            "text": " Now, another thing I can do"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 690.0,
+            "end": 692.0,
+            "text": " is, I can do console.log"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 692.0,
+            "end": 694.0,
+            "text": " request.headers"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 694.0,
+            "end": 696.0,
+            "text": " Ok."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 696.0,
+            "end": 698.0,
+            "text": " I can add something in request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 698.0,
+            "end": 700.0,
+            "text": " request.harrie is equal to"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 700.0,
+            "end": 702.0,
+            "text": " 56."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 702.0,
+            "end": 704.0,
+            "text": " I am doing this. Ok."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 704.0,
+            "end": 706.0,
+            "text": " I will show you one thing. I will refresh it as soon as I do it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 706.0,
+            "end": 708.0,
+            "text": " I will get all the headers here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 708.0,
+            "end": 710.0,
+            "text": " Look, I got all the headers."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 710.0,
+            "end": 712.0,
+            "text": " So, the host header,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 712.0,
+            "end": 714.0,
+            "text": " with that, there is a cache control header."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 714.0,
+            "end": 716.0,
+            "text": " I got all the request headers here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 716.0,
+            "end": 718.0,
+            "text": " And,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 718.0,
+            "end": 720.0,
+            "text": " what I did?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 720.0,
+            "end": 722.0,
+            "text": " I said console.log request.headers"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 722.0,
+            "end": 724.0,
+            "text": " request.harrie is equal to"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 724.0,
+            "end": 726.0,
+            "text": " 56. When I did request.harrie is equal to"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 726.0,
+            "end": 728.0,
+            "text": " 56,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 728.0,
+            "end": 730.0,
+            "text": " what happened? I added"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 730.0,
+            "end": 732.0,
+            "text": " harrie in request object."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 732.0,
+            "end": 734.0,
+            "text": " I can get it anywhere."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 734.0,
+            "end": 736.0,
+            "text": " Hello world. And I am writing here"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 736.0,
+            "end": 738.0,
+            "text": " plus request.harrie"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 738.0,
+            "end": 740.0,
+            "text": " Suppose I do something like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 740.0,
+            "end": 742.0,
+            "text": " And I do .to string too."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 742.0,
+            "end": 744.0,
+            "text": " I will do .to string."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 744.0,
+            "end": 746.0,
+            "text": " I am .harrie."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 746.0,
+            "end": 748.0,
+            "text": " I am .harrie."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 748.0,
+            "end": 750.0,
+            "text": " I modify the request"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 750.0,
+            "end": 752.0,
+            "text": " and I can get it anywhere."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 752.0,
+            "end": 754.0,
+            "text": " I can get anything in request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 754.0,
+            "end": 756.0,
+            "text": " So, if I go to slash about,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 756.0,
+            "end": 758.0,
+            "text": " if I go to slash about,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 758.0,
+            "end": 760.0,
+            "text": " then hello about, I am .harrie."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 760.0,
+            "end": 762.0,
+            "text": " Ok."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 762.0,
+            "end": 764.0,
+            "text": " So, what is the use of middleware?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 764.0,
+            "end": 766.0,
+            "text": " You can make middleware"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 766.0,
+            "end": 768.0,
+            "text": " if you want to do something for all requests."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 768.0,
+            "end": 770.0,
+            "text": " You can do it for all requests."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 770.0,
+            "end": 772.0,
+            "text": " If you want all requests to check"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 772.0,
+            "end": 774.0,
+            "text": " whether the user is locked in"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 774.0,
+            "end": 776.0,
+            "text": " or not."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 776.0,
+            "end": 778.0,
+            "text": " So, you can do"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 778.0,
+            "end": 780.0,
+            "text": " middleware run."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 780.0,
+            "end": 782.0,
+            "text": " In the last video, I told you that you can"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 782.0,
+            "end": 784.0,
+            "text": " make routes."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 784.0,
+            "end": 786.0,
+            "text": " You can make routes like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 786.0,
+            "end": 788.0,
+            "text": " We said, make it by blog.js"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 788.0,
+            "end": 790.0,
+            "text": " and then use it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 790.0,
+            "end": 792.0,
+            "text": " If I show you here,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 792.0,
+            "end": 794.0,
+            "text": " taking it to documentation"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 794.0,
+            "end": 796.0,
+            "text": " and I show you in routing."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 796.0,
+            "end": 798.0,
+            "text": " So, we made this kind of a route."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 798.0,
+            "end": 800.0,
+            "text": " We said, make it by blog.js"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 800.0,
+            "end": 802.0,
+            "text": " and then"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 802.0,
+            "end": 804.0,
+            "text": " do it like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 804.0,
+            "end": 806.0,
+            "text": " So, what was this?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 806.0,
+            "end": 808.0,
+            "text": " What was this?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 808.0,
+            "end": 810.0,
+            "text": " We said,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 810.0,
+            "end": 812.0,
+            "text": " we will use app."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 812.0,
+            "end": 814.0,
+            "text": " I will press it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 814.0,
+            "end": 816.0,
+            "text": " We said, app.use"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 816.0,
+            "end": 818.0,
+            "text": " and we said, slash birds."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 818.0,
+            "end": 820.0,
+            "text": " We will use birds and"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 820.0,
+            "end": 822.0,
+            "text": " I will block it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 822.0,
+            "end": 824.0,
+            "text": " I don't know why I changed it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 824.0,
+            "end": 826.0,
+            "text": " Birds are fine, there is no problem."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 826.0,
+            "end": 828.0,
+            "text": " I will write here,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 828.0,
+            "end": 830.0,
+            "text": " blog is equal to"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 830.0,
+            "end": 832.0,
+            "text": " I have to do blog instead."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 832.0,
+            "end": 834.0,
+            "text": " And here,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 834.0,
+            "end": 836.0,
+            "text": " route slash"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 836.0,
+            "end": 838.0,
+            "text": " blog."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 838.0,
+            "end": 840.0,
+            "text": " After doing this,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 840.0,
+            "end": 842.0,
+            "text": " if I go here,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 842.0,
+            "end": 844.0,
+            "text": " slash blog,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 844.0,
+            "end": 846.0,
+            "text": " birds are gone."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 846.0,
+            "end": 848.0,
+            "text": " I want to know"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 848.0,
+            "end": 850.0,
+            "text": " if a middleware works for"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 850.0,
+            "end": 852.0,
+            "text": " these blog routes."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 852.0,
+            "end": 854.0,
+            "text": " So, if you want to"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 854.0,
+            "end": 856.0,
+            "text": " make a middleware for this route,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 856.0,
+            "end": 858.0,
+            "text": " you can do something like this."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 858.0,
+            "end": 860.0,
+            "text": " So, what is middleware?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 860.0,
+            "end": 862.0,
+            "text": " A function that will work before every request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 862.0,
+            "end": 864.0,
+            "text": " In this case, the blog will work before every request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 864.0,
+            "end": 866.0,
+            "text": " And it has a request object."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 866.0,
+            "end": 868.0,
+            "text": " It has a response object."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 868.0,
+            "end": 870.0,
+            "text": " It can send a response."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 870.0,
+            "end": 872.0,
+            "text": " And it also has a request object."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 872.0,
+            "end": 874.0,
+            "text": " So, it has a response object."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 874.0,
+            "end": 876.0,
+            "text": " It has a request object."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 876.0,
+            "end": 878.0,
+            "text": " And it can modify the request here."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 878.0,
+            "end": 880.0,
+            "text": " It can check the request headers."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 880.0,
+            "end": 882.0,
+            "text": " And it can authenticate."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 882.0,
+            "end": 884.0,
+            "text": " And finally, it can send the request on the route handler."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 884.0,
+            "end": 886.0,
+            "text": " So, if you want to do anything"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 886.0,
+            "end": 888.0,
+            "text": " that works for every route,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 888.0,
+            "end": 890.0,
+            "text": " you can use"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 890.0,
+            "end": 892.0,
+            "text": " middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 892.0,
+            "end": 894.0,
+            "text": " So, I hope you understand"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 894.0,
+            "end": 896.0,
+            "text": " the middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 896.0,
+            "end": 898.0,
+            "text": " Now, what is in middleware? Order is very important."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 898.0,
+            "end": 900.0,
+            "text": " First, this middleware worked,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 900.0,
+            "end": 902.0,
+            "text": " then this middleware worked,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 902.0,
+            "end": 904.0,
+            "text": " then this middleware worked."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 904.0,
+            "end": 906.0,
+            "text": " So, the one who modified the request first,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 906.0,
+            "end": 908.0,
+            "text": " like I wrote request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 908.0,
+            "end": 910.0,
+            "text": " If I write"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 910.0,
+            "end": 912.0,
+            "text": " I am Rohan Bhai in middleware 2,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 912.0,
+            "end": 914.0,
+            "text": " then what will happen?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 914.0,
+            "end": 916.0,
+            "text": " So, I will refresh it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 916.0,
+            "end": 918.0,
+            "text": " I will go to the route."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 918.0,
+            "end": 920.0,
+            "text": " I will refresh it. I am Rohan Bhai."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 920.0,
+            "end": 922.0,
+            "text": " So, the middleware"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 922.0,
+            "end": 924.0,
+            "text": " that worked later,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 924.0,
+            "end": 926.0,
+            "text": " that request.herry."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 926.0,
+            "end": 928.0,
+            "text": " You can take the JavaScript code."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 928.0,
+            "end": 930.0,
+            "text": " If you write request.herry"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 930.0,
+            "end": 932.0,
+            "text": " is equal to this, then"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 932.0,
+            "end": 934.0,
+            "text": " then the one that is written later,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 934.0,
+            "end": 936.0,
+            "text": " then ordering is important."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 936.0,
+            "end": 938.0,
+            "text": " So, this is very simple."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 938.0,
+            "end": 940.0,
+            "text": " You have understood this too."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 940.0,
+            "end": 942.0,
+            "text": " Now, I want to tell you"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 942.0,
+            "end": 944.0,
+            "text": " the type of middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 944.0,
+            "end": 946.0,
+            "text": " What are the types of middlewares?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 946.0,
+            "end": 948.0,
+            "text": " So, we have"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 948.0,
+            "end": 950.0,
+            "text": " 5 types of middleware. One is application level middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 950.0,
+            "end": 952.0,
+            "text": " How is application level middleware?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 952.0,
+            "end": 954.0,
+            "text": " What we make using m.dot."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 954.0,
+            "end": 956.0,
+            "text": " We made using m.dot,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 956.0,
+            "end": 958.0,
+            "text": " application level middleware is then router level middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 958.0,
+            "end": 960.0,
+            "text": " What is router level middleware?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 960.0,
+            "end": 962.0,
+            "text": " Router level middleware is"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 962.0,
+            "end": 964.0,
+            "text": " which we made"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 964.0,
+            "end": 966.0,
+            "text": " in a particular router."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 966.0,
+            "end": 968.0,
+            "text": " The router level middleware"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 968.0,
+            "end": 970.0,
+            "text": " which we made in a specific router"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 970.0,
+            "end": 972.0,
+            "text": " is that."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 972.0,
+            "end": 974.0,
+            "text": " Then, the third is"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 974.0,
+            "end": 976.0,
+            "text": " error handling middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 976.0,
+            "end": 978.0,
+            "text": " Listen to this. This is a very good middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 978.0,
+            "end": 980.0,
+            "text": " Suppose, there is an error."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 980.0,
+            "end": 982.0,
+            "text": " So, what do you want"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 982.0,
+            "end": 984.0,
+            "text": " to do by handling that error?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 984.0,
+            "end": 986.0,
+            "text": " You can use this type of middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 986.0,
+            "end": 988.0,
+            "text": " So, this is error handling middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 988.0,
+            "end": 990.0,
+            "text": " Then, built-in middlewares are there."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 990.0,
+            "end": 992.0,
+            "text": " Like we used"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 992.0,
+            "end": 994.0,
+            "text": " express.static."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 994.0,
+            "end": 996.0,
+            "text": " to handle the files."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 996.0,
+            "end": 998.0,
+            "text": " Like we can use express.json"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 998.0,
+            "end": 1000.0,
+            "text": " Similarly, we can use express.url"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1000.0,
+            "end": 1002.0,
+            "text": " encoded."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1002.0,
+            "end": 1004.0,
+            "text": " which will pass incoming request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1004.0,
+            "end": 1006.0,
+            "text": " So, express.static is"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1006.0,
+            "end": 1008.0,
+            "text": " built-in middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1008.0,
+            "end": 1010.0,
+            "text": " Which we had already"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1010.0,
+            "end": 1012.0,
+            "text": " mixed in express package."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1012.0,
+            "end": 1014.0,
+            "text": " After this, let's talk about third party middleware."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1014.0,
+            "end": 1016.0,
+            "text": " Which you can install in npm"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1016.0,
+            "end": 1018.0,
+            "text": " and use it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1018.0,
+            "end": 1020.0,
+            "text": " That means, someone else has written"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1020.0,
+            "end": 1022.0,
+            "text": " middleware for you."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1022.0,
+            "end": 1024.0,
+            "text": " You are importing it in your application."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1024.0,
+            "end": 1026.0,
+            "text": " And you are writing"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1026.0,
+            "end": 1028.0,
+            "text": " app.use and that imported code"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1028.0,
+            "end": 1030.0,
+            "text": " which is imported."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1030.0,
+            "end": 1032.0,
+            "text": " That's it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1032.0,
+            "end": 1034.0,
+            "text": " If you don't understand this"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1034.0,
+            "end": 1036.0,
+            "text": " then you can watch this video again."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1036.0,
+            "end": 1038.0,
+            "text": " And let me tell you that until"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1038.0,
+            "end": 1040.0,
+            "text": " you don't understand the code,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1040.0,
+            "end": 1042.0,
+            "text": " and at times, these types of concepts"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1042.0,
+            "end": 1044.0,
+            "text": " are difficult to grasp."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1044.0,
+            "end": 1046.0,
+            "text": " This is reality."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1046.0,
+            "end": 1048.0,
+            "text": " So, watch the video again if you are"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1048.0,
+            "end": 1050.0,
+            "text": " feeling need."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1050.0,
+            "end": 1052.0,
+            "text": " You will understand what is"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1052.0,
+            "end": 1054.0,
+            "text": " the purpose of this video."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1054.0,
+            "end": 1056.0,
+            "text": " I hope I have explained it correctly."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1056.0,
+            "end": 1058.0,
+            "text": " There are many things."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1058.0,
+            "end": 1060.0,
+            "text": " But it is necessary."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1060.0,
+            "end": 1062.0,
+            "text": " I could skip this video."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1062.0,
+            "end": 1064.0,
+            "text": " But I can't skip this video."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1064.0,
+            "end": 1066.0,
+            "text": " Because when I make projects and use"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1066.0,
+            "end": 1068.0,
+            "text": " these things, you won't know that I won't let it happen."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1068.0,
+            "end": 1070.0,
+            "text": " So, middleware can do"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1070.0,
+            "end": 1072.0,
+            "text": " logging for you."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1072.0,
+            "end": 1074.0,
+            "text": " You can validate"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1074.0,
+            "end": 1076.0,
+            "text": " cookie, user login"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1076.0,
+            "end": 1078.0,
+            "text": " or validate."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1078.0,
+            "end": 1080.0,
+            "text": " This is a function that works for every request."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1080.0,
+            "end": 1082.0,
+            "text": " It becomes easy for you."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1082.0,
+            "end": 1084.0,
+            "text": " I hope you are enjoying it."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1084.0,
+            "end": 1086.0,
+            "text": " And you are able to understand"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1086.0,
+            "end": 1088.0,
+            "text": " how middleware is used."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1088.0,
+            "end": 1090.0,
+            "text": " Keep making it in the playlists of"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1090.0,
+            "end": 1092.0,
+            "text": " Sigma Web Development."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1092.0,
+            "end": 1094.0,
+            "text": " Because we will make projects."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1094.0,
+            "end": 1096.0,
+            "text": " It will be fun. There are many things to be done."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1096.0,
+            "end": 1098.0,
+            "text": " That's it for this video."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1098.0,
+            "end": 1100.0,
+            "text": " If you go to this video"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1100.0,
+            "end": 1102.0,
+            "text": " and review me in the first video,"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1102.0,
+            "end": 1104.0,
+            "text": " then I will feel very happy."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1104.0,
+            "end": 1106.0,
+            "text": " You guys gave me 5 stars."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1106.0,
+            "end": 1108.0,
+            "text": " Are we doing it on a good level?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1108.0,
+            "end": 1110.0,
+            "text": " Or not?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1110.0,
+            "end": 1112.0,
+            "text": " Many people are confused."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1112.0,
+            "end": 1114.0,
+            "text": " Is this just a beginner's course?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1114.0,
+            "end": 1116.0,
+            "text": " Is there a new level?"
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1116.0,
+            "end": 1118.0,
+            "text": " I will be happy."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1118.0,
+            "end": 1120.0,
+            "text": " That's it for this video."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1120.0,
+            "end": 1122.0,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1122.0,
+            "end": 1124.0,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "90",
+            "title": "Middlewares in Express Js",
+            "start": 1136.0,
+            "end": 1138.0,
+            "text": " Subscribe to our channel."
+        }
+    ],
+    "text": " Middleware's concept is one of the most confusing concepts. Middleware's role is very important in Express. And every JavaScript backend developer should understand Middleware. Please like this video and write JavaScript in the comment section. Let's go to the mainframe. I have created a folder here. I will click Shift and open it with code. And first I will do NPA-Y. In today's video, I want your attention. If you didn't pay attention to this, you might not understand. I am installing Express. And after that I will start my server. Before that, I will create a file called Main.js. This is my minimal express app. I will always use it. I will copy it on documentation. Whenever I want to create an express app. And I will paste it here. I will write Node-Born-main.js. It will start on the server. And after that I will come to localhost.com. And you can see that I will come to localhost.com. You can see my hello word. My express app is Chalu. Now what we will do is, We will understand Middleware. What is Middleware? The request response cycle works like this. Your request is here. You said you want this slash. This handler is matched. So the express decided that This handler will handle this function. Because this is a route matching. If there is one more word in it. And I will now contact this. I will contact this too. I will contact this too. I will contact this here. I will contact this here. I will contact this here now. And when I write slash about. I will write slash contact. I will write slash contact. I will make it reliable. Now what is Middleware? Middleware modifies your request. Let me tell you again. Request is done. Match is done. The response is done. Send the response. Request is done. Request object. Request response is done. Request is done. Request is done. Request is done. Request is done. Request is done. Middleware modifies your request. Request is done. Request is done. Request is done. Request is done. For example, if I write arm.use or built in middleware which is express.static and I write public folder. which I saw in last video. I say Harry dot txt and I write Harry in it. So populated over slash Harry dot txt slash Harry dot txt So, here because Harry is written why is it written here. Why? That's why it's written here. Because when the request is done before going anywhere Request is done. Request is done. He said Are you in public folder? Harry dot txt said yes I am in public folder. So, you go. Go to response. Request response cycle is over. Request response cycle is over. Because it's match. Now, I will comment on this. I will let it be. I want to use another middleware. I will come here and will come to writing middleware. I want to tell you you can write your middleware. The code to write any kind of middleware is like this. You make a function and put it in app.use. I will tell you again. You make a function and put it in app.use. If you don't make a function put it like this. But to organize it is put in a little size. I make an arrow function. Like we put the second argument function and put it in middleware. You can do it here too. I will document this. I have written this app.use. I have written something like this. So, there is a way to write middleware. First, write app.use. Then, what happens? I will tell you this. But first listen to the syntax. Then, take a function. Request, response, and next. What is the request object? What is the response? Now, I will tell you what it means. Why do we do next middleware? What happens? Many middlewares can be made. Suppose, I say this. This is my middleware 1. I will comment this. And this is my middleware 2. This is my middleware 2. This is my middleware 2. This is my middleware 2. This is my middleware 1. This is my middleware 2. In app.use, I will write m1 and m2 here. Now, if I start my app. I will go here. In slash. So, hello word came. But if I show you my console. So, m1 and m2 both work. Before going to request. This function also worked. This function also worked. And these two functions also worked. This function also worked. This is my app.get. These two functions worked. This is a request object. This is a response object. And this is a special function. Suppose, I don't run this function. I say, I don't give the next middleware control. So, what will happen if I don't run the next? That the request will be stuck here. This is the way. This is the syntax of the express. You have to follow this. Now, if I refresh this. Where did it go? Refresh it. Request will be hanging. Request will be hanging. Request will be saying, hello express. It came here. Console.log m1 will also be done. See, m1 is also done. That's it. That's it. That's it. So, the browser is saying, give me a response. No response is coming. Sometimes, it happens. And it is like this. You eat the food. There are people like this. Tell me, how did you like it? So, They don't do anything. They don't ignore. They sit like this. So, here you see. If I do the next. So, what did I do? I said, here will be the request. Then, you give the control of the function. The control of the request to the next middleware. Then, the control of the request to the next one. The one who is not in the actual middleware. The one who is not in the actual middleware. The one who is not in the actual middleware. And then, the request.send. Hello, what will come? If I say in the first middleware, the request.send middleware hacked by middleware 1. I will write something like this. So, what will happen? If I refresh it. Then, the request will be made by middleware. And here, the request will stop. Because I have already got the control of the request. The middleware 1. And because the middleware 1 got the control of the request. The request.send. The request.send is done. The response is sent. Now, there is no use in doing the next one. Now, here, it says, cannot set headers after they are sent to the client. Now, what is happening? The response is gone. After that, you are giving the control of the next middleware. So, it says, what is going on? You have sent the header. You are saying, send the request again. So, you have done it. So, you are not doing this. So, you are saying, send the response here. So, how will you send it? So, if you want to send the response here. Then, don't do the next one. There will be an error. So, if I show you and refresh it. Then, it is made by middleware. And you won't get the error here. But, we won't do it ideally. Now, you are saying, it is fine. You have told me that the middleware request is changed. You can send it if you want. And then, you give the control to the next middleware. Then, you give the control to the next middleware. Finally, you give the control to the next round. Whatever is matched, it ends. But, I will do it like this. Why? Why middleware? It was all right. We have been spending such a good life. I will tell you why we need middleware. I will tell the middleware 1. What is this? It tells me that it does logging. Logging. For application logging. What am I doing? I am saying that My request is Logging. What time is it coming? I will write $ Date.now Console.log Date.now If I send a request, I will make a new tab. And, here It came. I will write date.now. I will refresh it. I have time stamp. I have time stamp. And, M2 is here because of the second middleware. I want to find all the things here. How is the request coming? From where it is coming? I took the time here. What can I do with time? I can take it here. This is a I will write request. I think I can do request.method. Request.method if I am not wrong. I can do method. I can reload. And, here This is a get. I got a get request. I can write in a file. I can use fsmod. Const.fs Is equal to Require fs. And, here I can write it in a file. fs.write FileSync And, here In logs.txt Put this string. Put this string. In logs.txt Put this string. And, as soon as I put this string I will reload it. There will be a file here. Logs.txt and this is it. And, I will append it. I will not write file sync. I will append file sync. I will refresh it. And, here logs add. And, here is a get. And, yes, I know that By putting backslash, It will be clear. So, I will refresh it. As many times as possible, I will keep on seeing logs. So, I am seeing the application logs on timestamp. You can convert this timestamp in time. You can do your work easily. You can use the date object. So, I hope you understand how it is happening. What is the use of middleware? I can modify the request earlier. The request object is here. Now, another thing I can do is, I can do console.log request.headers Ok. I can add something in request. request.harrie is equal to 56. I am doing this. Ok. I will show you one thing. I will refresh it as soon as I do it. I will get all the headers here. Look, I got all the headers. So, the host header, with that, there is a cache control header. I got all the request headers here. And, what I did? I said console.log request.headers request.harrie is equal to 56. When I did request.harrie is equal to 56, what happened? I added harrie in request object. I can get it anywhere. Hello world. And I am writing here plus request.harrie Suppose I do something like this. And I do .to string too. I will do .to string. I am .harrie. I am .harrie. I modify the request and I can get it anywhere. I can get anything in request. So, if I go to slash about, if I go to slash about, then hello about, I am .harrie. Ok. So, what is the use of middleware? You can make middleware if you want to do something for all requests. You can do it for all requests. If you want all requests to check whether the user is locked in or not. So, you can do middleware run. In the last video, I told you that you can make routes. You can make routes like this. We said, make it by blog.js and then use it. If I show you here, taking it to documentation and I show you in routing. So, we made this kind of a route. We said, make it by blog.js and then do it like this. So, what was this? What was this? We said, we will use app. I will press it. We said, app.use and we said, slash birds. We will use birds and I will block it. I don't know why I changed it. Birds are fine, there is no problem. I will write here, blog is equal to I have to do blog instead. And here, route slash blog. After doing this, if I go here, slash blog, birds are gone. I want to know if a middleware works for these blog routes. So, if you want to make a middleware for this route, you can do something like this. So, what is middleware? A function that will work before every request. In this case, the blog will work before every request. And it has a request object. It has a response object. It can send a response. And it also has a request object. So, it has a response object. It has a request object. And it can modify the request here. It can check the request headers. And it can authenticate. And finally, it can send the request on the route handler. So, if you want to do anything that works for every route, you can use middleware. So, I hope you understand the middleware. Now, what is in middleware? Order is very important. First, this middleware worked, then this middleware worked, then this middleware worked. So, the one who modified the request first, like I wrote request. If I write I am Rohan Bhai in middleware 2, then what will happen? So, I will refresh it. I will go to the route. I will refresh it. I am Rohan Bhai. So, the middleware that worked later, that request.herry. You can take the JavaScript code. If you write request.herry is equal to this, then then the one that is written later, then ordering is important. So, this is very simple. You have understood this too. Now, I want to tell you the type of middleware. What are the types of middlewares? So, we have 5 types of middleware. One is application level middleware. How is application level middleware? What we make using m.dot. We made using m.dot, application level middleware is then router level middleware. What is router level middleware? Router level middleware is which we made in a particular router. The router level middleware which we made in a specific router is that. Then, the third is error handling middleware. Listen to this. This is a very good middleware. Suppose, there is an error. So, what do you want to do by handling that error? You can use this type of middleware. So, this is error handling middleware. Then, built-in middlewares are there. Like we used express.static. to handle the files. Like we can use express.json Similarly, we can use express.url encoded. which will pass incoming request. So, express.static is built-in middleware. Which we had already mixed in express package. After this, let's talk about third party middleware. Which you can install in npm and use it. That means, someone else has written middleware for you. You are importing it in your application. And you are writing app.use and that imported code which is imported. That's it. If you don't understand this then you can watch this video again. And let me tell you that until you don't understand the code, and at times, these types of concepts are difficult to grasp. This is reality. So, watch the video again if you are feeling need. You will understand what is the purpose of this video. I hope I have explained it correctly. There are many things. But it is necessary. I could skip this video. But I can't skip this video. Because when I make projects and use these things, you won't know that I won't let it happen. So, middleware can do logging for you. You can validate cookie, user login or validate. This is a function that works for every request. It becomes easy for you. I hope you are enjoying it. And you are able to understand how middleware is used. Keep making it in the playlists of Sigma Web Development. Because we will make projects. It will be fun. There are many things to be done. That's it for this video. If you go to this video and review me in the first video, then I will feel very happy. You guys gave me 5 stars. Are we doing it on a good level? Or not? Many people are confused. Is this just a beginner's course? Is there a new level? I will be happy. That's it for this video. Thank you so much for watching this video. And I will see you next time. Subscribe to our channel."
+}

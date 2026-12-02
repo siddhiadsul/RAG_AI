@@ -1,0 +1,2154 @@
+{
+    "chunks": [
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 0.0,
+            "end": 3.3000000000000003,
+            "text": " In today's video, I will tell you about CSS Transforms."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 3.3000000000000003,
+            "end": 5.4,
+            "text": " There are two types of CSS Transforms."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 5.4,
+            "end": 7.8,
+            "text": " One is 2D Transform and the other is 3D Transform."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 7.8,
+            "end": 13.1,
+            "text": " 2D Transform means we want to change any object in two dimensional space."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 13.1,
+            "end": 18.1,
+            "text": " For example, we can increase its scale, we can translate it, we can rotate it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 18.1,
+            "end": 21.1,
+            "text": " 3D Transform works on the other hand, it works on three dimensions."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 21.1,
+            "end": 23.6,
+            "text": " That is, we have an additional axis, z axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 23.6,
+            "end": 27.5,
+            "text": " Because of which, we can manipulate an object in three dimensions."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 27.5,
+            "end": 30.6,
+            "text": " So, how do you do all these things? Don't get confused at all."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 30.6,
+            "end": 33.9,
+            "text": " Just like the video and write a sigma in the comment section."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 33.9,
+            "end": 35.9,
+            "text": " And I will see the rest in this video."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 35.9,
+            "end": 37.1,
+            "text": " I will explain it to you."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 37.1,
+            "end": 38.6,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 38.6,
+            "end": 40.1,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 48.5,
+            "end": 50.3,
+            "text": " So guys, I have come to my computer screen."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 50.3,
+            "end": 53.900000000000006,
+            "text": " And I have already prepared for you here."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 53.900000000000006,
+            "end": 57.400000000000006,
+            "text": " And you will also enjoy what I am going to show you."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 57.4,
+            "end": 59.4,
+            "text": " So first of all, we will take a basic start."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 59.4,
+            "end": 61.1,
+            "text": " I will make an index.html here."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 61.1,
+            "end": 62.699999999999996,
+            "text": " I will put a template on the boiler."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 62.699999999999996,
+            "end": 64.8,
+            "text": " A very basic thing is CSS Transform."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 64.8,
+            "end": 66.4,
+            "text": " So I will tell you about it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 66.4,
+            "end": 69.6,
+            "text": " So, suppose I have a div in which there is a container."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 69.6,
+            "end": 71.1,
+            "text": " There is a box in it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 71.1,
+            "end": 72.7,
+            "text": " I will give some styles to the box."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 72.7,
+            "end": 74.5,
+            "text": " And first of all, I will give it a height."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 74.5,
+            "end": 76.4,
+            "text": " I will give it a 50 pixels width."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 76.4,
+            "end": 79.4,
+            "text": " I will give it a 50 pixels background color."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 79.4,
+            "end": 80.6,
+            "text": " I will give it a bridge."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 80.6,
+            "end": 82.3,
+            "text": " And I will give it a border."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 82.3,
+            "end": 84.0,
+            "text": " 2 pixels solid black."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 84.0,
+            "end": 85.3,
+            "text": " Let's see its preview."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 85.39999999999999,
+            "end": 87.7,
+            "text": " And its preview looks like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 87.7,
+            "end": 91.5,
+            "text": " Now suppose this is the box in which this container is."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 91.5,
+            "end": 94.39999999999999,
+            "text": " So I will give the container a width."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 94.39999999999999,
+            "end": 97.0,
+            "text": " I will give it a height."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 97.0,
+            "end": 100.2,
+            "text": " I will give it a border."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 100.2,
+            "end": 102.0,
+            "text": " Something like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 102.0,
+            "end": 104.5,
+            "text": " I will change the border color."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 104.5,
+            "end": 105.7,
+            "text": " Purple."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 105.7,
+            "end": 110.1,
+            "text": " Okay, so here I have come to the box of the purple color."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 110.1,
+            "end": 112.2,
+            "text": " Very good."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 112.2,
+            "end": 114.0,
+            "text": " Now, what does the Transform property do?"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 114.9,
+            "end": 118.6,
+            "text": " Transform property applies some Transforms in the element."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 118.6,
+            "end": 121.9,
+            "text": " The first Transform you want to show is Rotate."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 121.9,
+            "end": 123.9,
+            "text": " Suppose I want to rotate the box."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 123.9,
+            "end": 125.9,
+            "text": " So I will give you a Transform property."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 125.9,
+            "end": 127.3,
+            "text": " I will say Transform."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 127.3,
+            "end": 128.6,
+            "text": " And I will say Rotate."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 128.6,
+            "end": 130.8,
+            "text": " Now in Rotate, you see Rotate is Rotate."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 130.8,
+            "end": 131.6,
+            "text": " Rotate is 3D."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 131.6,
+            "end": 132.4,
+            "text": " Rotate is X."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 132.4,
+            "end": 133.1,
+            "text": " Rotate is Y."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 133.1,
+            "end": 134.0,
+            "text": " Rotate is Z."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 134.0,
+            "end": 136.6,
+            "text": " First of all, I will show you Rotate."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 136.6,
+            "end": 139.6,
+            "text": " Suppose I want to rotate it from 40 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 139.6,
+            "end": 141.0,
+            "text": " So it will rotate from 40 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 141.0,
+            "end": 141.9,
+            "text": " As you can see."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 141.9,
+            "end": 144.70000000000002,
+            "text": " I will write a box in it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 144.70000000000002,
+            "end": 146.5,
+            "text": " So that you can see this box."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 146.5,
+            "end": 149.0,
+            "text": " And if you want something to be centered in it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 149.0,
+            "end": 150.1,
+            "text": " You know what to do."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 150.1,
+            "end": 151.9,
+            "text": " Display Flex."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 151.9,
+            "end": 153.8,
+            "text": " Justify Content Center."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 153.8,
+            "end": 155.4,
+            "text": " Online Item Center."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 155.4,
+            "end": 157.9,
+            "text": " Okay, so now you see the box that comes in the center."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 157.9,
+            "end": 159.0,
+            "text": " And I have rotated it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 159.0,
+            "end": 161.20000000000002,
+            "text": " If I want it, I can rotate it from 45 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 161.20000000000002,
+            "end": 162.4,
+            "text": " I can rotate it from 48 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 162.4,
+            "end": 163.9,
+            "text": " That is my wish."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 163.9,
+            "end": 166.8,
+            "text": " But there is another unit here which is Turn."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 166.8,
+            "end": 169.20000000000002,
+            "text": " Suppose I say 0.25 Turn."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 169.29999999999998,
+            "end": 171.29999999999998,
+            "text": " That is 360 degrees is 1 Turn."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 171.29999999999998,
+            "end": 173.79999999999998,
+            "text": " So I want to rotate it from 0.25 Turn."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 173.79999999999998,
+            "end": 175.6,
+            "text": " So look, it has rotated from 90 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 175.6,
+            "end": 178.29999999999998,
+            "text": " And here you can see that it has turned 90 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 178.29999999999998,
+            "end": 180.89999999999998,
+            "text": " If I rotate it from 0.5 Turn."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 180.89999999999998,
+            "end": 183.39999999999998,
+            "text": " Then you know that it will rotate from 180 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 183.39999999999998,
+            "end": 188.29999999999998,
+            "text": " And 1 Turn means that it rotates from 360 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 188.29999999999998,
+            "end": 191.39999999999998,
+            "text": " Then here we can rotate an axis around it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 191.39999999999998,
+            "end": 194.1,
+            "text": " Like I can say Transform."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 194.1,
+            "end": 196.39999999999998,
+            "text": " And I can say Transform here."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 196.39999999999998,
+            "end": 197.29999999999998,
+            "text": " Rotate."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 197.3,
+            "end": 198.9,
+            "text": " Suppose I want to rotate it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 198.9,
+            "end": 199.60000000000002,
+            "text": " Rotate X."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 199.60000000000002,
+            "end": 201.4,
+            "text": " Then it will rotate from X axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 201.4,
+            "end": 204.20000000000002,
+            "text": " And suppose I write 40 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 204.20000000000002,
+            "end": 206.20000000000002,
+            "text": " I can write 40deg."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 206.20000000000002,
+            "end": 208.4,
+            "text": " And I will write it from 40 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 208.4,
+            "end": 212.4,
+            "text": " And you see that it will rotate from 40 degrees in X."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 212.4,
+            "end": 213.70000000000002,
+            "text": " I did not put a semicolon."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 213.70000000000002,
+            "end": 216.0,
+            "text": " Look, it has rotated from 40 degrees in X."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 216.0,
+            "end": 217.4,
+            "text": " Now when I say it has rotated from X,"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 217.4,
+            "end": 219.20000000000002,
+            "text": " it has rotated from X axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 219.20000000000002,
+            "end": 221.60000000000002,
+            "text": " That is, if this is my X axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 221.60000000000002,
+            "end": 223.10000000000002,
+            "text": " And this is my Y axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 223.10000000000002,
+            "end": 225.3,
+            "text": " And Z axis is inside this screen."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 225.3,
+            "end": 226.70000000000002,
+            "text": " If I have dug a hole."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 226.79999999999998,
+            "end": 227.79999999999998,
+            "text": " Then that is Z axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 227.79999999999998,
+            "end": 230.79999999999998,
+            "text": " Now here you can understand that this is my box."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 230.79999999999998,
+            "end": 232.6,
+            "text": " Which was kept like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 232.6,
+            "end": 234.89999999999998,
+            "text": " I will show you on the full screen."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 234.89999999999998,
+            "end": 237.2,
+            "text": " If this is my box like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 237.2,
+            "end": 239.1,
+            "text": " And this is my X axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 239.1,
+            "end": 243.5,
+            "text": " Then this will be rotated like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 243.5,
+            "end": 248.1,
+            "text": " So according to that, if I give it 90 degree rotation of X axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 248.1,
+            "end": 250.1,
+            "text": " Then it will become paper thin and you will not see it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 250.1,
+            "end": 252.6,
+            "text": " And in this way, if I rotate Y here."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 252.6,
+            "end": 254.29999999999998,
+            "text": " Then it will rotate about Y axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 254.29999999999998,
+            "end": 255.29999999999998,
+            "text": " Like you can see."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 255.3,
+            "end": 257.90000000000003,
+            "text": " And if I want, I can rotate it just 90 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 257.90000000000003,
+            "end": 260.7,
+            "text": " You see, it will rotate a little like Y axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 260.7,
+            "end": 263.7,
+            "text": " And if you rotate Z axis, then it will also become like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 263.7,
+            "end": 265.1,
+            "text": " You can rotate Z also."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 265.1,
+            "end": 266.8,
+            "text": " And Z axis will rotate."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 266.8,
+            "end": 269.40000000000003,
+            "text": " Z axis is rotating like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 269.40000000000003,
+            "end": 273.1,
+            "text": " Such that your axis Z is going inside this screen."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 273.1,
+            "end": 275.3,
+            "text": " So look, it will rotate on this plane."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 275.3,
+            "end": 278.3,
+            "text": " Because the axis is going inside this screen."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 278.3,
+            "end": 279.8,
+            "text": " I hope you understood this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 279.8,
+            "end": 281.5,
+            "text": " So this is our rotate property."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 281.5,
+            "end": 283.40000000000003,
+            "text": " After this, we have scale property."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 283.5,
+            "end": 285.5,
+            "text": " You can also increase it in scale."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 285.5,
+            "end": 286.5,
+            "text": " You can reduce it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 286.5,
+            "end": 288.0,
+            "text": " Like if I remove it like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 288.0,
+            "end": 289.5,
+            "text": " And then I will write transform."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 289.5,
+            "end": 291.0,
+            "text": " And I will write scale."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 291.0,
+            "end": 293.5,
+            "text": " So look, there are many options in scale."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 293.5,
+            "end": 294.7,
+            "text": " And I have one option."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 294.7,
+            "end": 297.5,
+            "text": " 1.5 or I am scaling it 1.6 times."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 297.5,
+            "end": 299.5,
+            "text": " So look, it has increased 1.6 times."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 299.5,
+            "end": 301.5,
+            "text": " And if I want, I can scale it in X only."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 301.5,
+            "end": 303.0,
+            "text": " Then I can scale X."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 303.0,
+            "end": 306.0,
+            "text": " If I want, I can scale Y only."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 306.0,
+            "end": 310.5,
+            "text": " And in the same way, your property of scale works."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 310.6,
+            "end": 312.6,
+            "text": " You can write scale in scale 3D."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 312.6,
+            "end": 314.6,
+            "text": " And you can do it in scale 3D."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 314.6,
+            "end": 317.6,
+            "text": " When you do scale 3D, then 3D transformation is applied."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 317.6,
+            "end": 320.6,
+            "text": " And now I will tell you about skew."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 320.6,
+            "end": 322.6,
+            "text": " And if I consider skew, I will do it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 322.6,
+            "end": 324.6,
+            "text": " Let us say 5 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 324.6,
+            "end": 326.6,
+            "text": " So I will apply it as a semicolon."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 326.6,
+            "end": 328.6,
+            "text": " And as soon as I will skew, it will skew."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 328.6,
+            "end": 330.6,
+            "text": " Skew means, if you hold it from here and here,"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 330.6,
+            "end": 332.6,
+            "text": " and pull it from here,"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 332.6,
+            "end": 334.6,
+            "text": " and force it like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 334.6,
+            "end": 335.6,
+            "text": " So it will skew."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 335.6,
+            "end": 337.6,
+            "text": " You can also do it in Y axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 337.6,
+            "end": 339.6,
+            "text": " So you can write skew Y here."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 339.70000000000005,
+            "end": 341.70000000000005,
+            "text": " But there is no skew in Z axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 341.70000000000005,
+            "end": 344.70000000000005,
+            "text": " So you have to remember that you cannot do skew in Z axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 344.70000000000005,
+            "end": 346.70000000000005,
+            "text": " So skew is not applied for Z axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 346.70000000000005,
+            "end": 348.70000000000005,
+            "text": " So I will remove skew from here."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 348.70000000000005,
+            "end": 350.70000000000005,
+            "text": " And I will show you that you can translate it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 350.70000000000005,
+            "end": 352.70000000000005,
+            "text": " Translate is the most used property."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 352.70000000000005,
+            "end": 354.70000000000005,
+            "text": " I am telling you from my experience."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 354.70000000000005,
+            "end": 356.70000000000005,
+            "text": " Suppose I say 34 pixels."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 356.70000000000005,
+            "end": 358.70000000000005,
+            "text": " So look, 34 pixels will translate."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 358.70000000000005,
+            "end": 360.70000000000005,
+            "text": " If I say 34%,"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 360.70000000000005,
+            "end": 362.70000000000005,
+            "text": " then the width of it will be translated from 34%."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 362.70000000000005,
+            "end": 364.70000000000005,
+            "text": " If I say 100%,"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 364.70000000000005,
+            "end": 366.70000000000005,
+            "text": " then it will translate from 100%."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 366.8,
+            "end": 368.8,
+            "text": " 100% will be translated."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 368.8,
+            "end": 370.8,
+            "text": " And I can translate it in X and Y."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 370.8,
+            "end": 372.8,
+            "text": " And I can translate it in Y."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 372.8,
+            "end": 374.8,
+            "text": " Now look here, I will translate it in Y."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 374.8,
+            "end": 376.8,
+            "text": " So it will come down."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 376.8,
+            "end": 378.8,
+            "text": " Now sometimes we have to put more than one"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 378.8,
+            "end": 380.8,
+            "text": " transform properties."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 380.8,
+            "end": 382.8,
+            "text": " And when we have to put more than one transform properties,"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 382.8,
+            "end": 384.8,
+            "text": " then what will we do?"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 384.8,
+            "end": 386.8,
+            "text": " Then we can simply put it from the space."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 386.8,
+            "end": 388.8,
+            "text": " Suppose I want to skew it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 388.8,
+            "end": 390.8,
+            "text": " I want to skew X."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 390.8,
+            "end": 392.8,
+            "text": " Let us say 40 degree."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 392.8,
+            "end": 394.8,
+            "text": " And I want to translate it along with that."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 394.90000000000003,
+            "end": 396.90000000000003,
+            "text": " I want to translate X too."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 396.90000000000003,
+            "end": 398.90000000000003,
+            "text": " And I will say translate X."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 398.90000000000003,
+            "end": 400.90000000000003,
+            "text": " And I will say it as 45%."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 400.90000000000003,
+            "end": 402.90000000000003,
+            "text": " So these three transform properties are applied together."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 402.90000000000003,
+            "end": 404.90000000000003,
+            "text": " Look, it has been translated."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 404.90000000000003,
+            "end": 406.90000000000003,
+            "text": " It has skewed in X and Y."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 406.90000000000003,
+            "end": 408.90000000000003,
+            "text": " Whatever I will put here, it will happen."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 408.90000000000003,
+            "end": 412.90000000000003,
+            "text": " I hope you understood how you can put multiple transform properties."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 412.90000000000003,
+            "end": 414.90000000000003,
+            "text": " Now when is the use of transform?"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 414.90000000000003,
+            "end": 417.90000000000003,
+            "text": " Mainly when we are making a nav bar."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 417.90000000000003,
+            "end": 419.90000000000003,
+            "text": " And I want it to hide."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 419.90000000000003,
+            "end": 421.90000000000003,
+            "text": " So I can translate it to minus 100 pixels."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 421.90000000000003,
+            "end": 423.90000000000003,
+            "text": " I can do minus 100%."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 424.0,
+            "end": 426.0,
+            "text": " So it will come out of here."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 426.0,
+            "end": 428.0,
+            "text": " It has gone out of Y."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 428.0,
+            "end": 430.0,
+            "text": " So we can do something like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 430.0,
+            "end": 432.0,
+            "text": " If I star here like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 432.0,
+            "end": 434.0,
+            "text": " I say star and I say M0."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 434.0,
+            "end": 436.0,
+            "text": " And I say P0."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 436.0,
+            "end": 438.0,
+            "text": " And I put margin padding 0."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 438.0,
+            "end": 440.0,
+            "text": " I have done this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 440.0,
+            "end": 442.0,
+            "text": " So it has gone up."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 442.0,
+            "end": 444.0,
+            "text": " You can do something like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 444.0,
+            "end": 446.0,
+            "text": " I have done minus 100% in Translate Y."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 446.0,
+            "end": 448.0,
+            "text": " If I translate X, I will do minus 45%."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 448.0,
+            "end": 450.0,
+            "text": " So it will go in negative direction."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " Where is my minus button keyboard?"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 452.1,
+            "end": 454.1,
+            "text": " I have done it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 454.1,
+            "end": 456.1,
+            "text": " You can do something like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 456.1,
+            "end": 458.1,
+            "text": " Now there is another property."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 458.1,
+            "end": 460.1,
+            "text": " Transform Origin."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 460.1,
+            "end": 462.1,
+            "text": " I have rotated it 0.5 turns."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 462.1,
+            "end": 464.1,
+            "text": " From where it will rotate?"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 464.1,
+            "end": 466.1,
+            "text": " I will rotate it 0.25."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 466.1,
+            "end": 468.1,
+            "text": " So that it turns only 45 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 468.1,
+            "end": 470.1,
+            "text": " Sorry 0.125 will be 45 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 470.1,
+            "end": 472.1,
+            "text": " So it is turning 45 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 472.1,
+            "end": 474.1,
+            "text": " And if I show you that the rotation point is its center."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 474.1,
+            "end": 476.1,
+            "text": " So basically my box is here."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 476.1,
+            "end": 478.1,
+            "text": " The default property of Transform Origin."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 478.1,
+            "end": 480.1,
+            "text": " It is 50-55 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 480.20000000000005,
+            "end": 482.20000000000005,
+            "text": " The center of Transform Origin is 50-50."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 482.20000000000005,
+            "end": 484.20000000000005,
+            "text": " I will do 00."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 484.20000000000005,
+            "end": 486.20000000000005,
+            "text": " I will say that this is my 0."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 486.20000000000005,
+            "end": 488.20000000000005,
+            "text": " And this is my 0."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 488.20000000000005,
+            "end": 490.20000000000005,
+            "text": " So this rotation will be about this point."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 490.20000000000005,
+            "end": 492.20000000000005,
+            "text": " I will show you."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 492.20000000000005,
+            "end": 494.20000000000005,
+            "text": " I will change it to degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 494.20000000000005,
+            "end": 496.20000000000005,
+            "text": " I will do 55 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 496.20000000000005,
+            "end": 498.20000000000005,
+            "text": " So as I increase this number."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 498.20000000000005,
+            "end": 500.20000000000005,
+            "text": " The rotation is about this point."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 500.20000000000005,
+            "end": 502.20000000000005,
+            "text": " It is about 00."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 502.20000000000005,
+            "end": 504.20000000000005,
+            "text": " As this value increases."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 504.20000000000005,
+            "end": 506.20000000000005,
+            "text": " I will do 10%."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 506.20000000000005,
+            "end": 508.20000000000005,
+            "text": " Our origin is going forward."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 508.3,
+            "end": 510.3,
+            "text": " So our rotation will be about this point."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 510.3,
+            "end": 512.3,
+            "text": " As you can see."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 512.3,
+            "end": 514.3,
+            "text": " So our rotation will be about this point."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 514.3,
+            "end": 516.3,
+            "text": " As you can see on your screen."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 516.3,
+            "end": 518.3,
+            "text": " As you can see on your screen."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 518.3,
+            "end": 520.3,
+            "text": " This point is in this box."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 520.3,
+            "end": 522.3,
+            "text": " If I don't put Transform in this box."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 522.3,
+            "end": 524.3,
+            "text": " If I don't put Transform in this box."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 524.3,
+            "end": 526.3,
+            "text": " So from here 10%."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 526.3,
+            "end": 528.3,
+            "text": " And from here, suppose I write 50%."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 528.3,
+            "end": 530.3,
+            "text": " So on the halfway point."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 530.3,
+            "end": 532.3,
+            "text": " The rotation point will come."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 532.3,
+            "end": 534.3,
+            "text": " Where the coordinates will come."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 534.3,
+            "end": 536.3,
+            "text": " It will rotate about that point."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 536.4,
+            "end": 538.4,
+            "text": " So this is what I understood."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 538.4,
+            "end": 540.4,
+            "text": " It is used when you have to rotate about a particular point."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 540.4,
+            "end": 542.4,
+            "text": " But the advanced concept is less used."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 542.4,
+            "end": 544.4,
+            "text": " I will tell you this too."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 544.4,
+            "end": 546.4,
+            "text": " After this, I want to show you a special thing."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 546.4,
+            "end": 548.4,
+            "text": " I hope you understood all these things."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 548.4,
+            "end": 550.4,
+            "text": " Now I have made an exhaustive list of demo."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 550.4,
+            "end": 552.4,
+            "text": " And I have put it in this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 552.4,
+            "end": 554.4,
+            "text": " Style.CSS"
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 554.4,
+            "end": 556.4,
+            "text": " Let's preview it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 556.4,
+            "end": 558.4,
+            "text": " So see this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 558.4,
+            "end": 560.4,
+            "text": " All our Transforms I have tried to cover."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 560.4,
+            "end": 562.4,
+            "text": " So see this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 562.4,
+            "end": 564.4,
+            "text": " Scale X is like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 564.5,
+            "end": 566.5,
+            "text": " Scale Y is like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 566.5,
+            "end": 568.5,
+            "text": " Scale Y is like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 568.5,
+            "end": 570.5,
+            "text": " Scale X and Y is like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 570.5,
+            "end": 572.5,
+            "text": " Translate X is like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 572.5,
+            "end": 574.5,
+            "text": " Translate Y is like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 574.5,
+            "end": 576.5,
+            "text": " Translate Y is like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 576.5,
+            "end": 578.5,
+            "text": " And you have to see the value."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 578.5,
+            "end": 580.5,
+            "text": " So you can see from here."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 580.5,
+            "end": 582.5,
+            "text": " I have not told you the transition."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 582.5,
+            "end": 584.5,
+            "text": " I will tell you."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 584.5,
+            "end": 586.5,
+            "text": " Wait for the transition."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 586.5,
+            "end": 588.5,
+            "text": " Matrix transformation."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 588.5,
+            "end": 590.5,
+            "text": " Rotate."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 590.5,
+            "end": 592.5,
+            "text": " Sq."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 592.6,
+            "end": 594.6,
+            "text": " Sq."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 594.6,
+            "end": 596.6,
+            "text": " Rotate."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 596.6,
+            "end": 598.6,
+            "text": " Y axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 598.6,
+            "end": 600.6,
+            "text": " X axis."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 600.6,
+            "end": 602.6,
+            "text": " When we rotated it 90 degrees."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 602.6,
+            "end": 604.6,
+            "text": " It disappeared."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 604.6,
+            "end": 606.6,
+            "text": " It was paper thin."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 606.6,
+            "end": 608.6,
+            "text": " Translate Z."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 608.6,
+            "end": 610.6,
+            "text": " It goes down."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 610.6,
+            "end": 612.6,
+            "text": " It has been translated in X and Y."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 612.6,
+            "end": 614.6,
+            "text": " So you can see the inside of the screen."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 614.6,
+            "end": 616.6,
+            "text": " But you can see what is going on here."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 616.6,
+            "end": 618.6,
+            "text": " Now our monitor is 2D screen."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 618.6,
+            "end": 620.6,
+            "text": " But the Transform properties."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 620.7,
+            "end": 622.7,
+            "text": " It makes it look like our rotation is in 3D."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 622.7,
+            "end": 624.7,
+            "text": " So the CSS is made like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 624.7,
+            "end": 626.7,
+            "text": " So the CSS is made like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 626.7,
+            "end": 628.7,
+            "text": " So the CSS is made like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 628.7,
+            "end": 630.7,
+            "text": " Such that you have understood the demo."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 630.7,
+            "end": 632.7,
+            "text": " I have put the demo together like this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 632.7,
+            "end": 634.7,
+            "text": " So you can see in the comments."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 634.7,
+            "end": 636.7,
+            "text": " So you can see in the comments."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 636.7,
+            "end": 638.7,
+            "text": " What is going on here."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 638.7,
+            "end": 640.7,
+            "text": " So I hope this demo will be helpful for you."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 640.7,
+            "end": 642.7,
+            "text": " Try it yourself."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 642.7,
+            "end": 644.7,
+            "text": " I hope you will enjoy it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 644.7,
+            "end": 646.7,
+            "text": " After watching this."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 646.7,
+            "end": 648.7,
+            "text": " And if you do not access the Sigma Web Development playlist."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 648.8000000000001,
+            "end": 650.8000000000001,
+            "text": " Then you can access it right now."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 650.8000000000001,
+            "end": 652.8000000000001,
+            "text": " Click here to do it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 652.8000000000001,
+            "end": 654.8000000000001,
+            "text": " Click here to do it."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 654.8000000000001,
+            "end": 656.8000000000001,
+            "text": " Save source code is being updated on GitHub."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 656.8000000000001,
+            "end": 658.8000000000001,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "42",
+            "title": "CSS Transforms MasterClass",
+            "start": 658.8000000000001,
+            "end": 660.8000000000001,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " In today's video, I will tell you about CSS Transforms. There are two types of CSS Transforms. One is 2D Transform and the other is 3D Transform. 2D Transform means we want to change any object in two dimensional space. For example, we can increase its scale, we can translate it, we can rotate it. 3D Transform works on the other hand, it works on three dimensions. That is, we have an additional axis, z axis. Because of which, we can manipulate an object in three dimensions. So, how do you do all these things? Don't get confused at all. Just like the video and write a sigma in the comment section. And I will see the rest in this video. I will explain it to you. Let's go to the computer screen. Let's roll the intro. So guys, I have come to my computer screen. And I have already prepared for you here. And you will also enjoy what I am going to show you. So first of all, we will take a basic start. I will make an index.html here. I will put a template on the boiler. A very basic thing is CSS Transform. So I will tell you about it. So, suppose I have a div in which there is a container. There is a box in it. I will give some styles to the box. And first of all, I will give it a height. I will give it a 50 pixels width. I will give it a 50 pixels background color. I will give it a bridge. And I will give it a border. 2 pixels solid black. Let's see its preview. And its preview looks like this. Now suppose this is the box in which this container is. So I will give the container a width. I will give it a height. I will give it a border. Something like this. I will change the border color. Purple. Okay, so here I have come to the box of the purple color. Very good. Now, what does the Transform property do? Transform property applies some Transforms in the element. The first Transform you want to show is Rotate. Suppose I want to rotate the box. So I will give you a Transform property. I will say Transform. And I will say Rotate. Now in Rotate, you see Rotate is Rotate. Rotate is 3D. Rotate is X. Rotate is Y. Rotate is Z. First of all, I will show you Rotate. Suppose I want to rotate it from 40 degrees. So it will rotate from 40 degrees. As you can see. I will write a box in it. So that you can see this box. And if you want something to be centered in it. You know what to do. Display Flex. Justify Content Center. Online Item Center. Okay, so now you see the box that comes in the center. And I have rotated it. If I want it, I can rotate it from 45 degrees. I can rotate it from 48 degrees. That is my wish. But there is another unit here which is Turn. Suppose I say 0.25 Turn. That is 360 degrees is 1 Turn. So I want to rotate it from 0.25 Turn. So look, it has rotated from 90 degrees. And here you can see that it has turned 90 degrees. If I rotate it from 0.5 Turn. Then you know that it will rotate from 180 degrees. And 1 Turn means that it rotates from 360 degrees. Then here we can rotate an axis around it. Like I can say Transform. And I can say Transform here. Rotate. Suppose I want to rotate it. Rotate X. Then it will rotate from X axis. And suppose I write 40 degrees. I can write 40deg. And I will write it from 40 degrees. And you see that it will rotate from 40 degrees in X. I did not put a semicolon. Look, it has rotated from 40 degrees in X. Now when I say it has rotated from X, it has rotated from X axis. That is, if this is my X axis. And this is my Y axis. And Z axis is inside this screen. If I have dug a hole. Then that is Z axis. Now here you can understand that this is my box. Which was kept like this. I will show you on the full screen. If this is my box like this. And this is my X axis. Then this will be rotated like this. So according to that, if I give it 90 degree rotation of X axis. Then it will become paper thin and you will not see it. And in this way, if I rotate Y here. Then it will rotate about Y axis. Like you can see. And if I want, I can rotate it just 90 degrees. You see, it will rotate a little like Y axis. And if you rotate Z axis, then it will also become like this. You can rotate Z also. And Z axis will rotate. Z axis is rotating like this. Such that your axis Z is going inside this screen. So look, it will rotate on this plane. Because the axis is going inside this screen. I hope you understood this. So this is our rotate property. After this, we have scale property. You can also increase it in scale. You can reduce it. Like if I remove it like this. And then I will write transform. And I will write scale. So look, there are many options in scale. And I have one option. 1.5 or I am scaling it 1.6 times. So look, it has increased 1.6 times. And if I want, I can scale it in X only. Then I can scale X. If I want, I can scale Y only. And in the same way, your property of scale works. You can write scale in scale 3D. And you can do it in scale 3D. When you do scale 3D, then 3D transformation is applied. And now I will tell you about skew. And if I consider skew, I will do it. Let us say 5 degrees. So I will apply it as a semicolon. And as soon as I will skew, it will skew. Skew means, if you hold it from here and here, and pull it from here, and force it like this. So it will skew. You can also do it in Y axis. So you can write skew Y here. But there is no skew in Z axis. So you have to remember that you cannot do skew in Z axis. So skew is not applied for Z axis. So I will remove skew from here. And I will show you that you can translate it. Translate is the most used property. I am telling you from my experience. Suppose I say 34 pixels. So look, 34 pixels will translate. If I say 34%, then the width of it will be translated from 34%. If I say 100%, then it will translate from 100%. 100% will be translated. And I can translate it in X and Y. And I can translate it in Y. Now look here, I will translate it in Y. So it will come down. Now sometimes we have to put more than one transform properties. And when we have to put more than one transform properties, then what will we do? Then we can simply put it from the space. Suppose I want to skew it. I want to skew X. Let us say 40 degree. And I want to translate it along with that. I want to translate X too. And I will say translate X. And I will say it as 45%. So these three transform properties are applied together. Look, it has been translated. It has skewed in X and Y. Whatever I will put here, it will happen. I hope you understood how you can put multiple transform properties. Now when is the use of transform? Mainly when we are making a nav bar. And I want it to hide. So I can translate it to minus 100 pixels. I can do minus 100%. So it will come out of here. It has gone out of Y. So we can do something like this. If I star here like this. I say star and I say M0. And I say P0. And I put margin padding 0. I have done this. So it has gone up. You can do something like this. I have done minus 100% in Translate Y. If I translate X, I will do minus 45%. So it will go in negative direction. Where is my minus button keyboard? I have done it. You can do something like this. Now there is another property. Transform Origin. I have rotated it 0.5 turns. From where it will rotate? I will rotate it 0.25. So that it turns only 45 degrees. Sorry 0.125 will be 45 degrees. So it is turning 45 degrees. And if I show you that the rotation point is its center. So basically my box is here. The default property of Transform Origin. It is 50-55 degrees. The center of Transform Origin is 50-50. I will do 00. I will say that this is my 0. And this is my 0. So this rotation will be about this point. I will show you. I will change it to degrees. I will do 55 degrees. So as I increase this number. The rotation is about this point. It is about 00. As this value increases. I will do 10%. Our origin is going forward. So our rotation will be about this point. As you can see. So our rotation will be about this point. As you can see on your screen. As you can see on your screen. This point is in this box. If I don't put Transform in this box. If I don't put Transform in this box. So from here 10%. And from here, suppose I write 50%. So on the halfway point. The rotation point will come. Where the coordinates will come. It will rotate about that point. So this is what I understood. It is used when you have to rotate about a particular point. But the advanced concept is less used. I will tell you this too. After this, I want to show you a special thing. I hope you understood all these things. Now I have made an exhaustive list of demo. And I have put it in this. Style.CSS Let's preview it. So see this. All our Transforms I have tried to cover. So see this. Scale X is like this. Scale Y is like this. Scale Y is like this. Scale X and Y is like this. Translate X is like this. Translate Y is like this. Translate Y is like this. And you have to see the value. So you can see from here. I have not told you the transition. I will tell you. Wait for the transition. Matrix transformation. Rotate. Sq. Sq. Rotate. Y axis. X axis. When we rotated it 90 degrees. It disappeared. It was paper thin. Translate Z. It goes down. It has been translated in X and Y. So you can see the inside of the screen. But you can see what is going on here. Now our monitor is 2D screen. But the Transform properties. It makes it look like our rotation is in 3D. So the CSS is made like this. So the CSS is made like this. So the CSS is made like this. Such that you have understood the demo. I have put the demo together like this. So you can see in the comments. So you can see in the comments. What is going on here. So I hope this demo will be helpful for you. Try it yourself. I hope you will enjoy it. After watching this. And if you do not access the Sigma Web Development playlist. Then you can access it right now. Click here to do it. Click here to do it. Save source code is being updated on GitHub. Thank you so much guys for watching this video. And I will see you next time."
+}

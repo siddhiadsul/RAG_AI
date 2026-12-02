@@ -1,0 +1,607 @@
+{
+    "chunks": [
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 14.76,
+            "text": " So, some of you guys had solved the exercise 5.  In today's video, I'll first tell you the solution to the exercise 5.  Then, I'll shout out to all of you who solved this question.  Like this video with high energy and write a comment below.  Do you want to know the answer in the comments?"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 14.76,
+            "end": 37.8,
+            "text": " Let's roll the intro.  So guys, I've made a boulder in the name of video 41.  And I'll do the first thing, I'll open it in the VS Code.  And I'll tell you how we can design this layout.  So, I'll name it layout."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 37.8,
+            "end": 52.400000000000006,
+            "text": " And this is the solution to our exercise.  I'll toggle the word wrap and screencast mode for you guys.  So that you can see what I'm pressing.  Now, you can see here that we have to make this layout.  And we can use these colors as well."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 52.400000000000006,
+            "end": 70.6,
+            "text": " So, the first thing I'll do is make a nav bar.  I'll tell you that my body has a header and a footer in my body.  There will be a main content and a footer.  I'm using the HTML's semantic tags.  And my header will have a nav bar in it."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 70.6,
+            "end": 92.67999999999999,
+            "text": " And the nav bar, I won't use the flexbox here.  Because when I gave you guys this exercise, I didn't tell you about the flexbox.  But I'll tell you guys how we can do it.  I'll ping the background color and make the height 133 pixels.  And I'll do one more thing here."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 92.67999999999999,
+            "end": 108.67999999999999,
+            "text": " I've already told you that in the settings,  the live preview extension,  I don't want to open it in the new tab.  I want to open it in the external browser.  So, whenever I click here, I'll open it in the external browser."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 108.67999999999999,
+            "end": 121.76,
+            "text": " I'll do one more thing here.  I'll do 80G pixels here.  And I'll do a universal selector here.  I'll do M0 and P0 here.  The margin will be 0, the padding will be 0."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 121.76,
+            "end": 133.76000000000002,
+            "text": " And the spacing you see here won't be visible.  So, here you guys saw the pink color layout I've made.  And then I'll make a container below.  And I'll add padding in the container.  I'll make a container in the main content."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 133.76000000000002,
+            "end": 149.84,
+            "text": " So, I'll write div.container here.  Now, what I'll do in this container?  I'll give a background color red.  Who gives red color to the background color?  I'll give it for testing."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 149.84,
+            "end": 162.84,
+            "text": " And I'll remove it.  And I'll do margin here.  From top bottom, it's 12 pixels.  And from left to right, it's 34 pixels.  So, you guys see here,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 162.84,
+            "end": 172.92000000000002,
+            "text": " it's not here.  I'll see what's the problem.  I'll add height to the container.  So, I'll add height to it.  233 pixels."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 172.92000000000002,
+            "end": 182.92000000000002,
+            "text": " And you guys can see here,  I've added a little more than left and right.  And from top bottom, I've added something like this.  What's the idea?  The idea is to make this layout green."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 182.92000000000002,
+            "end": 192.92000000000002,
+            "text": " I don't give it green.  By the way, why didn't I give it green?  I should have given it green.  So, I'll make its background green.  And you see, it looks like this."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 192.92000000000002,
+            "end": 203.0,
+            "text": " And there are two boxes in it.  So, I'll write here  div.box1  And along with that,  I'll make a box2 too."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 203.0,
+            "end": 212.0,
+            "text": " So, this one is pink color.  Box1.  And I'll give this box1 css.  And I'll remove its height.  Because it's going to be automatic."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 212.0,
+            "end": 223.0,
+            "text": " So, it's box1.  It's box2.  So, box1 is mine.  What I'll do in it is  that this box1 color will be pink."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 223.08,
+            "end": 233.08,
+            "text": " So, it will be pink.  Background color pink.  Okay, let's take this pink.  And along with that, let's make it blue.  Let's make the background color blue."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 233.08,
+            "end": 243.08,
+            "text": " And obviously,  this will be in the new line.  Sorry, in the new line.  And I'll have to do something about it.  So, if you see here,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 243.08,
+            "end": 253.16000000000003,
+            "text": " I've removed its height.  So, I'll give it height.  And I'll give it height.  Say,  I'll do a work."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 253.16000000000003,
+            "end": 263.16,
+            "text": " I'll give it height of 70 VH.  Okay, 70 VH.  And I'll give it height of 70 VH.  Box2 too.  So, there are many ways to make this layout."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 263.16,
+            "end": 272.16,
+            "text": " To be honest.  And I'll make its width.  I'll make its width 50%.  So, we'll make its width 50%.  And as soon as we make its width 50%,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 272.16,
+            "end": 283.24,
+            "text": " you'll see here,  this is my container.  Inside the container,  there's a box1 and a box2.  And the width of box1 is 50%."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 283.24,
+            "end": 293.24,
+            "text": " It's height is 70 VH.  Now, here, you know what's the problem.  The problem is that it's inside the container.  That is, the pink box.  So, what I'll have to do is"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 293.24,
+            "end": 303.24,
+            "text": " to get it in one line.  There's one way to get it in one line.  I'll make it in this line.  But this is not a good practice.  Okay, I'll tell you."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 303.24,
+            "end": 313.32,
+            "text": " I'm just trying to avoid the flex box.  I could have used Float and Clear.  In fact, I'll block it in this line  and make it open.  Now, you'll see how it looks."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 313.32,
+            "end": 323.32,
+            "text": " And this is visible because  because of the margin padding,  I'll have to reduce its width.  So, I'll make it 45-45.  Instead of 50-50,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 323.32,
+            "end": 333.32,
+            "text": " I'll make it 45-45.  And you'll see how it looks.  And I'll have to add padding in it.  So, I'll do the work.  I'll add padding in both."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 333.32,
+            "end": 343.4,
+            "text": " And I'll write here,  Padding, Top-bottom-0.  I had to give margin.  The spacing around it.  And you'll see how it looks."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 343.4,
+            "end": 353.4,
+            "text": " Okay.  It's not visible like this.  Now, I can increase the margin  so that it can be pushed here.  So, I can set it from here."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 353.4,
+            "end": 363.4,
+            "text": " And to set it,  I'll do it simply.  I'll come here in Box 2.  In Box 1.  In fact, I can add padding in the container."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 363.4,
+            "end": 373.47999999999996,
+            "text": " This is also an option.  So, I'll add two paddings in the container.  Such that,  it looks like this.  And to center it,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 373.47999999999996,
+            "end": 383.47999999999996,
+            "text": " I'll add text-align center.  What will happen with this?  It will come in the center.  As you can see,  it's in the center."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 383.47999999999996,
+            "end": 393.47999999999996,
+            "text": " I'll have to do one more thing.  The container,  I've given margin in it.  I should add padding in the container.  Which will be 0 pixels from the top-bottom."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 393.56,
+            "end": 403.56,
+            "text": " I'll keep it as 0 pixels.  And I want it from the left-right.  So, this should look like this.  In fact, I'll increase it a little.  I'll make it 55 pixels"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 403.56,
+            "end": 413.56,
+            "text": " so that it comes a little higher from the top-bottom.  And you can see that our layout is almost designed.  After that, I have to add  Welcome to Sigma Web Development Express.  And after that, I have to give footer."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 413.56,
+            "end": 423.64,
+            "text": " So, I'll first put my footer.  Okay. And I'll do the footer height.  100 pixels.  And I'll do  the background color."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 423.64,
+            "end": 433.64,
+            "text": " What I'll do?  I'll do this.  Now, look here.  This is my footer.  And"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 433.64,
+            "end": 443.64,
+            "text": " I told you here that  you have to make a sticky.  And your nav bar should be sticky.  I told you when you scroll up.  So, I'll add this too."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 443.64,
+            "end": 453.71999999999997,
+            "text": " Welcome to Sigma Web Development Express.  I'll add a box here.  And in the name of  TextBox.  And what I'll do in this?"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 453.71999999999997,
+            "end": 465.71999999999997,
+            "text": " I'll add a paragraph and write  Welcome to Sigma Web Development Express.  Okay.  And after writing this, what I'll do?  The text box."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 465.71999999999997,
+            "end": 475.71999999999997,
+            "text": " The text box.  I'll give it in the text box.  First, I'll give padding.  Say 34 pixels.  And after that, I'll give border."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 475.71999999999997,
+            "end": 485.8,
+            "text": " Two pixels  Solid white.  And the container  I'll give  the main color in the background."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 485.8,
+            "end": 495.8,
+            "text": " So, I'll give  the main color  in the background.  And text white.  The color will be white."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 495.8,
+            "end": 505.8,
+            "text": " Okay.  Let's see what I've made.  And look here.  Welcome to Sigma Web Development Express.  I'll have to give margin in this."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 505.88,
+            "end": 515.88,
+            "text": " So, I'll give margin in the text box.  I'll give something like this.  I'll say margin and have to give a little more margin.  So, 34 VW.  If I give margin, it will look like this."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 515.88,
+            "end": 525.88,
+            "text": " A little more margin.  I know that.  I'll give margin at the top bottom.  I'll give margin at the left, right.  I'll give border radius in this."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 525.88,
+            "end": 535.96,
+            "text": " And the font size.  I'll give it 2M.  And I'll give border radius.  13 pixels.  Let's see where we are."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 535.96,
+            "end": 545.96,
+            "text": " I've made it for a long time.  I wanted to make it.  Now, I'll give margin at the top bottom.  I've zeroed it.  I'll give it 10 pixels."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 545.96,
+            "end": 555.96,
+            "text": " I want margin at the top bottom.  I've done 10 pixels.  But, I'll have to see what's the problem here.  This is my paragraph.  This is my text box."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 555.96,
+            "end": 566.0400000000001,
+            "text": " If I increase the margin.  Why isn't this black background?  I'll have to see.  I've given black background in the main.  I've given it in the main."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 566.0400000000001,
+            "end": 576.0400000000001,
+            "text": " And this is the margin.  Okay.  This is the margin.  Okay.  I'll give padding in the main."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 576.0400000000001,
+            "end": 586.0400000000001,
+            "text": " I'll have to give padding in the main.  If I want to get.  I'll have to give black color in the main.  So that it comes like this.  Okay."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 586.0400000000001,
+            "end": 596.12,
+            "text": " I can increase the margin here.  I want something like this.  I'll give it 50 pixels.  I'll give it 50 pixels.  I'll tell you again."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 596.12,
+            "end": 606.12,
+            "text": " I'm not making it responsive.  I'm mentioning this.  Because I'm making it just this layout.  Maybe I'll make it responsive later.  You can do that."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 606.12,
+            "end": 616.12,
+            "text": " You can do that.  You can do a lot of things after making it responsive.  But for now, you can understand it.  That we're making it just this layout.  Then after this."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 616.12,
+            "end": 626.2,
+            "text": " This is done.  Now we have to make our navbar as sticky.  So we'll say position.  Stick.  Okay."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 626.2,
+            "end": 636.2,
+            "text": " That's it.  Position is sticky.  And position is not useful to put sticky.  We'll have to put top zero.  Top zero."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 636.2,
+            "end": 646.2,
+            "text": " Okay.  Top zero is not useful.  Now position is not working because I didn't  put it in my parent.  I should put it on the header."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 646.2800000000001,
+            "end": 656.2800000000001,
+            "text": " Now I'll tell you what's the point  of doing another workaround disk.  That is, if I target the header  on my nav.  If I say this thing here."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 656.2800000000001,
+            "end": 666.2800000000001,
+            "text": " Position is top zero.  Then you'll see that this position is  sticky.  My header is sticky.  And after that I have to make this"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 666.2800000000001,
+            "end": 676.36,
+            "text": " orange color circle.  And fix its position.  So what I'll do here is I'll write  div.orangebox.  And after that I can"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 676.36,
+            "end": 686.36,
+            "text": " set the orange box here.  So I'll do this.  I'll come here.  Okay. Where is my orange box?  Here is my orange box."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 686.36,
+            "end": 696.36,
+            "text": " First of all I'll hide it.  12 pixels.  And I'll fit it.  12 pixels.  I'll give background."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 696.36,
+            "end": 706.44,
+            "text": " Orange.  And where did it go?  It's down here.  And I'll write  23 pixels."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 706.44,
+            "end": 716.44,
+            "text": " And border radius  I'll give it 13 pixels.  And if you want  you can increase its height.  It depends on you."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 716.44,
+            "end": 726.44,
+            "text": " I'll give it 32.32.  And look at this.  I'll have to increase the border radius  a little.  I'll increase its border radius"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 726.44,
+            "end": 736.5200000000001,
+            "text": " a little.  I'll also fill its border radius  So I'll have to add this thing here.  And my work is done here.  It's fixed here."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 736.5200000000001,
+            "end": 746.5200000000001,
+            "text": " So whatever I was saying  what I was talking about  it's done.  And orange box  I guess it was called orange box."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 746.5200000000001,
+            "end": 756.5200000000001,
+            "text": " Orange dash box was not orange.  I guess orange dash box is better.  Readable.  Okay.  So it's done. The layout was done."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 756.5200000000001,
+            "end": 766.6,
+            "text": " Look at what I talked about.  The font size.  You have to match it.  And I should have made it white.  You can do white."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 766.6,
+            "end": 776.6,
+            "text": " But again, whatever color  whatever requirement you can make your layouts.  And  I had a lot of fun making layouts.  I have become a hobby."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 776.6,
+            "end": 786.6,
+            "text": " Write CSS.  When exactly things start to happen  I become a hobby.  I have become a hobby to make websites.  Now I want to shout out to all those"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 786.6800000000001,
+            "end": 796.6800000000001,
+            "text": " and solve it.  So I'll scroll down here.  I know a lot of people have solved it.  And also it's not possible to shout everyone out.  But I'll try to give shout out to random people."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 796.6800000000001,
+            "end": 806.6800000000001,
+            "text": " Laxaraj Das,  M.D. Maru,  AI Factual Films,  Digital Connect,  So here I'm doing shout out to SKSK,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 806.6800000000001,
+            "end": 816.76,
+            "text": " Rowmiz,  Elmort, XM,  Developer Pankaj,  Nikhil,  Shubh,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 816.76,
+            "end": 826.76,
+            "text": " Abhishek,  Ratan,  RRC Gaming,  Shakti,  Chandan Singh,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 826.76,
+            "end": 836.76,
+            "text": " Kuldip Sharma,  Oma,  Mansoor Ali,  Mollik,  RFGDN,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 836.76,
+            "end": 846.84,
+            "text": " and random shout outs.  Crazy Neha,  Pranjal,  Nishan,  Rang,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 846.84,
+            "end": 856.84,
+            "text": " I want to tell you that  when you are solving the exercise,  solve it well.  And when you solve it, you will get your own satisfaction.  You shouldn't have to read the difference"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 856.84,
+            "end": 866.84,
+            "text": " from giving or not giving my shout outs.  Because you are here to learn.  I try my best to do everything on my own.  I try to make such a video  that you can understand."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 866.84,
+            "end": 876.9200000000001,
+            "text": " I made a video of Flexbox.  I was trying to do the same in my grade video.  I am trying to take at least some time  to make you understand.  I won't take much time."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 876.9200000000001,
+            "end": 886.9200000000001,
+            "text": " No matter how many people have solved it,  shout out to everyone.  Remember one thing,  this hard work will bring this color.  And it will give you a big contribution"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 886.9200000000001,
+            "end": 896.9200000000001,
+            "text": " to making your life better.  Keep your hard work on your own.  And if you haven't done this playlist yet,  then do bookmark it.  If you want to get a shout out,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 896.9200000000001,
+            "end": 907.0,
+            "text": " then you can turn on notifications  and if you have any questions,  then comment.  You will get a shout out.  But again, as I said,"
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 907.0,
+            "end": 917.0,
+            "text": " your hard work and your work  is more important.  I try to take at least some time  to teach you as much as I can.  So, do access the playlist."
+        },
+        {
+            "number": "40",
+            "title": "Exercise 5 & Solution & Shoutouts",
+            "start": 917.0,
+            "end": 931.0,
+            "text": " And I am updating the resource code.  That's all for now.  Thank you so much for watching this video.  And I will see you next time.  Thank you."
+        }
+    ],
+    "text": " So, some of you guys had solved the exercise 5. In today's video, I'll first tell you the solution to the exercise 5. Then, I'll shout out to all of you who solved this question. Like this video with high energy and write a comment below. Do you want to know the answer in the comments? Let's roll the intro. So guys, I've made a boulder in the name of video 41. And I'll do the first thing, I'll open it in the VS Code. And I'll tell you how we can design this layout. So, I'll name it layout. And this is the solution to our exercise. I'll toggle the word wrap and screencast mode for you guys. So that you can see what I'm pressing. Now, you can see here that we have to make this layout. And we can use these colors as well. So, the first thing I'll do is make a nav bar. I'll tell you that my body has a header and a footer in my body. There will be a main content and a footer. I'm using the HTML's semantic tags. And my header will have a nav bar in it. And the nav bar, I won't use the flexbox here. Because when I gave you guys this exercise, I didn't tell you about the flexbox. But I'll tell you guys how we can do it. I'll ping the background color and make the height 133 pixels. And I'll do one more thing here. I've already told you that in the settings, the live preview extension, I don't want to open it in the new tab. I want to open it in the external browser. So, whenever I click here, I'll open it in the external browser. I'll do one more thing here. I'll do 80G pixels here. And I'll do a universal selector here. I'll do M0 and P0 here. The margin will be 0, the padding will be 0. And the spacing you see here won't be visible. So, here you guys saw the pink color layout I've made. And then I'll make a container below. And I'll add padding in the container. I'll make a container in the main content. So, I'll write div.container here. Now, what I'll do in this container? I'll give a background color red. Who gives red color to the background color? I'll give it for testing. And I'll remove it. And I'll do margin here. From top bottom, it's 12 pixels. And from left to right, it's 34 pixels. So, you guys see here, it's not here. I'll see what's the problem. I'll add height to the container. So, I'll add height to it. 233 pixels. And you guys can see here, I've added a little more than left and right. And from top bottom, I've added something like this. What's the idea? The idea is to make this layout green. I don't give it green. By the way, why didn't I give it green? I should have given it green. So, I'll make its background green. And you see, it looks like this. And there are two boxes in it. So, I'll write here div.box1 And along with that, I'll make a box2 too. So, this one is pink color. Box1. And I'll give this box1 css. And I'll remove its height. Because it's going to be automatic. So, it's box1. It's box2. So, box1 is mine. What I'll do in it is that this box1 color will be pink. So, it will be pink. Background color pink. Okay, let's take this pink. And along with that, let's make it blue. Let's make the background color blue. And obviously, this will be in the new line. Sorry, in the new line. And I'll have to do something about it. So, if you see here, I've removed its height. So, I'll give it height. And I'll give it height. Say, I'll do a work. I'll give it height of 70 VH. Okay, 70 VH. And I'll give it height of 70 VH. Box2 too. So, there are many ways to make this layout. To be honest. And I'll make its width. I'll make its width 50%. So, we'll make its width 50%. And as soon as we make its width 50%, you'll see here, this is my container. Inside the container, there's a box1 and a box2. And the width of box1 is 50%. It's height is 70 VH. Now, here, you know what's the problem. The problem is that it's inside the container. That is, the pink box. So, what I'll have to do is to get it in one line. There's one way to get it in one line. I'll make it in this line. But this is not a good practice. Okay, I'll tell you. I'm just trying to avoid the flex box. I could have used Float and Clear. In fact, I'll block it in this line and make it open. Now, you'll see how it looks. And this is visible because because of the margin padding, I'll have to reduce its width. So, I'll make it 45-45. Instead of 50-50, I'll make it 45-45. And you'll see how it looks. And I'll have to add padding in it. So, I'll do the work. I'll add padding in both. And I'll write here, Padding, Top-bottom-0. I had to give margin. The spacing around it. And you'll see how it looks. Okay. It's not visible like this. Now, I can increase the margin so that it can be pushed here. So, I can set it from here. And to set it, I'll do it simply. I'll come here in Box 2. In Box 1. In fact, I can add padding in the container. This is also an option. So, I'll add two paddings in the container. Such that, it looks like this. And to center it, I'll add text-align center. What will happen with this? It will come in the center. As you can see, it's in the center. I'll have to do one more thing. The container, I've given margin in it. I should add padding in the container. Which will be 0 pixels from the top-bottom. I'll keep it as 0 pixels. And I want it from the left-right. So, this should look like this. In fact, I'll increase it a little. I'll make it 55 pixels so that it comes a little higher from the top-bottom. And you can see that our layout is almost designed. After that, I have to add Welcome to Sigma Web Development Express. And after that, I have to give footer. So, I'll first put my footer. Okay. And I'll do the footer height. 100 pixels. And I'll do the background color. What I'll do? I'll do this. Now, look here. This is my footer. And I told you here that you have to make a sticky. And your nav bar should be sticky. I told you when you scroll up. So, I'll add this too. Welcome to Sigma Web Development Express. I'll add a box here. And in the name of TextBox. And what I'll do in this? I'll add a paragraph and write Welcome to Sigma Web Development Express. Okay. And after writing this, what I'll do? The text box. The text box. I'll give it in the text box. First, I'll give padding. Say 34 pixels. And after that, I'll give border. Two pixels Solid white. And the container I'll give the main color in the background. So, I'll give the main color in the background. And text white. The color will be white. Okay. Let's see what I've made. And look here. Welcome to Sigma Web Development Express. I'll have to give margin in this. So, I'll give margin in the text box. I'll give something like this. I'll say margin and have to give a little more margin. So, 34 VW. If I give margin, it will look like this. A little more margin. I know that. I'll give margin at the top bottom. I'll give margin at the left, right. I'll give border radius in this. And the font size. I'll give it 2M. And I'll give border radius. 13 pixels. Let's see where we are. I've made it for a long time. I wanted to make it. Now, I'll give margin at the top bottom. I've zeroed it. I'll give it 10 pixels. I want margin at the top bottom. I've done 10 pixels. But, I'll have to see what's the problem here. This is my paragraph. This is my text box. If I increase the margin. Why isn't this black background? I'll have to see. I've given black background in the main. I've given it in the main. And this is the margin. Okay. This is the margin. Okay. I'll give padding in the main. I'll have to give padding in the main. If I want to get. I'll have to give black color in the main. So that it comes like this. Okay. I can increase the margin here. I want something like this. I'll give it 50 pixels. I'll give it 50 pixels. I'll tell you again. I'm not making it responsive. I'm mentioning this. Because I'm making it just this layout. Maybe I'll make it responsive later. You can do that. You can do that. You can do a lot of things after making it responsive. But for now, you can understand it. That we're making it just this layout. Then after this. This is done. Now we have to make our navbar as sticky. So we'll say position. Stick. Okay. That's it. Position is sticky. And position is not useful to put sticky. We'll have to put top zero. Top zero. Okay. Top zero is not useful. Now position is not working because I didn't put it in my parent. I should put it on the header. Now I'll tell you what's the point of doing another workaround disk. That is, if I target the header on my nav. If I say this thing here. Position is top zero. Then you'll see that this position is sticky. My header is sticky. And after that I have to make this orange color circle. And fix its position. So what I'll do here is I'll write div.orangebox. And after that I can set the orange box here. So I'll do this. I'll come here. Okay. Where is my orange box? Here is my orange box. First of all I'll hide it. 12 pixels. And I'll fit it. 12 pixels. I'll give background. Orange. And where did it go? It's down here. And I'll write 23 pixels. And border radius I'll give it 13 pixels. And if you want you can increase its height. It depends on you. I'll give it 32.32. And look at this. I'll have to increase the border radius a little. I'll increase its border radius a little. I'll also fill its border radius So I'll have to add this thing here. And my work is done here. It's fixed here. So whatever I was saying what I was talking about it's done. And orange box I guess it was called orange box. Orange dash box was not orange. I guess orange dash box is better. Readable. Okay. So it's done. The layout was done. Look at what I talked about. The font size. You have to match it. And I should have made it white. You can do white. But again, whatever color whatever requirement you can make your layouts. And I had a lot of fun making layouts. I have become a hobby. Write CSS. When exactly things start to happen I become a hobby. I have become a hobby to make websites. Now I want to shout out to all those and solve it. So I'll scroll down here. I know a lot of people have solved it. And also it's not possible to shout everyone out. But I'll try to give shout out to random people. Laxaraj Das, M.D. Maru, AI Factual Films, Digital Connect, So here I'm doing shout out to SKSK, Rowmiz, Elmort, XM, Developer Pankaj, Nikhil, Shubh, Abhishek, Ratan, RRC Gaming, Shakti, Chandan Singh, Kuldip Sharma, Oma, Mansoor Ali, Mollik, RFGDN, and random shout outs. Crazy Neha, Pranjal, Nishan, Rang, I want to tell you that when you are solving the exercise, solve it well. And when you solve it, you will get your own satisfaction. You shouldn't have to read the difference from giving or not giving my shout outs. Because you are here to learn. I try my best to do everything on my own. I try to make such a video that you can understand. I made a video of Flexbox. I was trying to do the same in my grade video. I am trying to take at least some time to make you understand. I won't take much time. No matter how many people have solved it, shout out to everyone. Remember one thing, this hard work will bring this color. And it will give you a big contribution to making your life better. Keep your hard work on your own. And if you haven't done this playlist yet, then do bookmark it. If you want to get a shout out, then you can turn on notifications and if you have any questions, then comment. You will get a shout out. But again, as I said, your hard work and your work is more important. I try to take at least some time to teach you as much as I can. So, do access the playlist. And I am updating the resource code. That's all for now. Thank you so much for watching this video. And I will see you next time. Thank you."
+}

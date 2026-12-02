@@ -1,0 +1,439 @@
+{
+    "chunks": [
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 16.0,
+            "text": " In the exercise line, I had given you a faulty calculator.  Many of you solved it.  Now I will tell you the solution to it.  And after that, I will shout out to everyone who solved it.  Like this video and write a javascript topi in the comment section."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 16.0,
+            "end": 45.0,
+            "text": " If you are enjoying learning javascript, let's go to the computer screen.  Let's roll the intro.  I will make a video number 61 folder and I will show you the solution of exercise 9.  I had given you the solution of exercise 9 in video number 59.  If I am not wrong, it was video number 69."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 45.0,
+            "end": 62.0,
+            "text": " And I have opened this video number 69 index.js.  And I will copy it and close it and make a new file.  Because I am going to solve it here.  This is my question. What do we have to do by 10% of the time?  We have to do wrong operations."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 62.0,
+            "end": 85.0,
+            "text": " So what I will do first is I will make a variable in the name of random.  I will say that this will be used to make a mat.random.  And if this random is greater than 0.1, then do the right calculation.  So what I did here is I made an index.html file.  And I made index.html file because I am going to use the prompt."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 85.0,
+            "end": 101.0,
+            "text": " And I will go to index.js.  And what I will do there is I will take 3 numbers.  I will take 1 first number.  I will say that prompt and I will say enter first number.  And then there will be one B and one C."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 101.0,
+            "end": 117.0,
+            "text": " What will be my B?  My B will be my second number.  And here I will say enter operation.  Which operation you want to perform with A, B and C.  Now what I will do here is I will make an object in the name of OBJ."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 117.0,
+            "end": 131.0,
+            "text": " And if you can think that why are you doing things so complicated.  I am going to tell you the easy way to do things.  So what we have to do is minus plus and what we have to do is minus.  So what we are doing here is we are storing.  I am minusing plus."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 131.0,
+            "end": 140.0,
+            "text": " So what we have to do is storing.  Key value pairs.  So in the same way what I will do is I will do star.  I will say star.  Plus."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 140.0,
+            "end": 153.0,
+            "text": " And in the same way I will make an object.  So what we have to do is I have written it from above.  So plus to minus star plus minus slash slash to exponentiation.  So I have written this here.  And I will remove it from here."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 153.0,
+            "end": 163.0,
+            "text": " I have written it twice.  Now see what I am doing here.  I will say that see C is equal to OBJC.  Now what I did.  I said if we have to perform wrong operations,"
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 163.0,
+            "end": 174.0,
+            "text": " If we have to do wrong things.  So what we will do is first change the operation.  So we will change it according to this object.  So C is equal to OBJC.  Means if C is plus then minus."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 174.0,
+            "end": 187.0,
+            "text": " OBJ plus is minus.  So basically we have to do wrong things.  Now to solve this question you can use these statements.  You can say that if C is our operation.  That is plus."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 187.0,
+            "end": 195.0,
+            "text": " So you add the numbers.  Minus is minus.  So minus the numbers.  Star is multiply.  So you will do all these."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 195.0,
+            "end": 204.0,
+            "text": " But I want to tell you something new.  You have not told me before.  Because you can do this with this A-Fells.  And all the people who have solved this with A-Fells.  They have a big shout out."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 204.0,
+            "end": 213.0,
+            "text": " And this is the correct way.  They are absolutely correct.  But I want to tell you about an eval.  So what is eval in JavaScript?  Eval basically does what?"
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 213.0,
+            "end": 224.0,
+            "text": " Solving this kind of calculation.  So if I write here.  That I am writing an alert.  And I am writing a Bactic.  And the result is."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 224.0,
+            "end": 234.0,
+            "text": " And after that I am putting it in the template literal.  Eval.  And I will simply evaluate what.  I will evaluate here.  I am putting a template literal again."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 234.0,
+            "end": 243.0,
+            "text": " I will say that first A.  And after that I will put dollar.  C is our operation.  And after that I will put dollar.  B."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 243.0,
+            "end": 248.0,
+            "text": " Okay.  So we will get one value.  Suppose one value is 5.  5.  And if C is the value of star."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 248.0,
+            "end": 254.0,
+            "text": " Star.  And if B is the value of 6.  Then 6 will come here.  5 star 6.  And this Eval function is calculated."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 254.0,
+            "end": 265.0,
+            "text": " It works as a calculator.  And with eval a big thing is said.  That eval should never be used in production site.  But the fact that eval exists.  You should know this."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 265.0,
+            "end": 273.0,
+            "text": " And it should never be used.  I have used eval a lot.  In production websites.  In serious websites.  So you should know where to use."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 273.0,
+            "end": 279.0,
+            "text": " You should not use.  Okay.  It is not like this.  Just be careful when you are using.  Okay."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 279.0,
+            "end": 286.0,
+            "text": " So I will copy this and put it here.  And our faulty calculator is done.  Okay.  So sometimes it will be correct.  Sometimes it will be wrong."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 286.0,
+            "end": 294.0,
+            "text": " 90% of the time it will be correct.  Only 10% of the time it will be wrong.  And that is why this is a faulty calculator.  Okay.  So this is what we have seen here."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 294.0,
+            "end": 302.0,
+            "text": " Now I will tell you here.  How to run it.  So we will do this.  By clicking here.  So this is called enter first number 4."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 302.0,
+            "end": 310.0,
+            "text": " Enter second number 6.  And enter operation star.  So here it told me the correct result.  I will reload.  Now I will say 34."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 310.0,
+            "end": 318.0,
+            "text": " And I will do minus here.  And I will do 4.  And it did not tell me anything.  What is wrong?  Let me see what is wrong."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 318.0,
+            "end": 328.0,
+            "text": " Now it is saying that unexpected number.  Index.js is an expected number.  Okay.  So here when I correct.  Maybe I put the space."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 328.0,
+            "end": 337.0,
+            "text": " If I write 34 here.  Then I write minus.  Then I write 4.  So here it is telling me.  And it is saying unexpected number."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 337.0,
+            "end": 347.0,
+            "text": " Let me see what is wrong.  Let me see what is wrong.  So when I am showing 34 minus.  Then it is telling me.  That unexpected number."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 347.0,
+            "end": 354.0,
+            "text": " Let me do one thing.  I will lock the console.  Okay.  I will lock the console.  And I will remove the eval from here."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 354.0,
+            "end": 363.0,
+            "text": " Because I want that my expression.  I will see what I am making.  What am I doing wrong.  Okay.  So what I will do now."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 363.0,
+            "end": 368.0,
+            "text": " I will reload it.  Enter first number 2.  Second number 3.  I am doing minus here.  Result is 0."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 368.0,
+            "end": 378.0,
+            "text": " Result is 0.  I will reload it.  4 minus 45.  Minus.  Now here it is double times minus minus 45."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 378.0,
+            "end": 389.0,
+            "text": " Let me see what is the problem of CR.  So we are operating in C.  We are doing second number in B.  We are doing first number in A.  Let me see what can be the problem of CR."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 389.0,
+            "end": 396.0,
+            "text": " Okay.  So I was making a mistake.  And the mistake was that the second my prompt is.  That is the operation.  And the third problem is my second number."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 396.0,
+            "end": 401.0,
+            "text": " So I was making a mistake.  Okay.  So this was my mistake.  So I will reload it.  I will start again."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 401.0,
+            "end": 408.0,
+            "text": " I will say 34 minus.  Now I have put the operation.  Then I will say 4.  Result is 30.  Okay."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 408.0,
+            "end": 416.0,
+            "text": " After this I will reload.  I will say 55 and I will multiply by 1.  Sorry.  I will enter and say 1.  And you see it is 55."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 416.0,
+            "end": 426.0,
+            "text": " Until now it has not given me a fault calculator.  And if you want to see what is the value of random.  So you can also do console.log random here.  Okay.  So if I do console.log random here."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 426.0,
+            "end": 437.0,
+            "text": " So you see here I will reload it.  I will do it okay.  I will cancel it.  In fact, I will do it like this.  Now see I have reloaded it."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 437.0,
+            "end": 446.0,
+            "text": " What is my first number?  It is 1 minus.  Or 1 minus.  And 1 and here the result is 1.  Okay."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 446.0,
+            "end": 458.0,
+            "text": " So here I changed the operation.  C is equal to OBSC.  So I did 45 minus and 1.  And you see it has given 45 minus and 1.  Because it is bigger than 0.10."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 458.0,
+            "end": 469.0,
+            "text": " So whenever it is smaller than 0.10 it will give a wrong answer.  And whenever it is bigger than 0.10 it will give a correct answer.  Okay.  So I will do the work.  Before taking these numbers I will lock random console."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 469.0,
+            "end": 477.0,
+            "text": " And then I will see whether I have to use it or not.  Okay.  So I will reload it.  If it is 0.16 it will give a correct answer.  Okay."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 477.0,
+            "end": 485.0,
+            "text": " I will cancel it.  I will reload again.  And yes now it will give a wrong operation.  So see I wrote 56 minus.  Okay."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 485.0,
+            "end": 492.0,
+            "text": " And now I am going to write here 12.  56 minus 12 is 34.  It will not give 34.  See it has divided it.  So this is a faulty calculator."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 492.0,
+            "end": 501.0,
+            "text": " It has become our number.  So I had to do something like this.  Now I will close my camera and I will give you shout outs.  Let's go in this video and I will give you shout outs.  By opening that video."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 501.0,
+            "end": 509.0,
+            "text": " So here Rajasdev shout outs.  Ria Zahmik Patan shout outs.  Nishi Kandhar shout outs.  Rohan shout outs.  Then fast design shout outs."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 509.0,
+            "end": 515.0,
+            "text": " Pratik Sharma's Amakshi Joshi.  Then Bilal Sher.  Then Rohan Kashia.  Then Pancake Killer.  Then Codex Buzz."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 515.0,
+            "end": 520.0,
+            "text": " Bug.  Then Rohan Kashia.  Then Diptan Tan Kundo.  Then Kuldeep Sharma.  Shaqeel Ahmed."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 520.0,
+            "end": 525.0,
+            "text": " Then Rakshawala Faraz Khan.  Then Shaqeel Ahmed.  Then Alok Chaudhary.  Then user.  Then Muhammad Tanveer Alam."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 525.0,
+            "end": 530.0,
+            "text": " Then Ujwal Sharma.  User.  Then Sabar Sahr.  Then Alok Chaudhary.  Then Sudesh."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 530.0,
+            "end": 535.0,
+            "text": " Then Muhammad Tanveer.  I will shout outs again.  Now I will shout outs.  Listen.  So this is the video."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 535.0,
+            "end": 572.0,
+            "text": " So this is the video.  So this is the video.  I will do the final challenge except for the title.  But I would like you to solve this question.  Then this is Md."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 572.0,
+            "end": 581.0,
+            "text": " Hamma Tarik's shout out.  Then there is another one who has solved it.  And that is Priyanshu.  And if you want meufact to give you a shout out,  then solve it."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 581.0,
+            "end": 596.0,
+            "text": " And maybe I will give a random shout out to the people who have solved the old  exercise solutions.  And we are going to do this.  So you can do the old exercise solutions.  So I hope you liked thiserez exercise."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 596.0,
+            "end": 606.0,
+            "text": " And you are going to solve it.  So I hope you enjoyed this video.  And you are going to solve the exercises.  Because your understanding increases.  I hope you are enjoying this course."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 606.0,
+            "end": 619.0,
+            "text": " You are going to go to the first video and add a review of this course.  And tell how you liked this course.  Because I am putting the full effort in this course to make it the best web development  course.  And to make this course to reach more people."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 619.0,
+            "end": 627.0,
+            "text": " And to tell them that this course is so good.  You should definitely review it.  Give me 5 stars in the first video.  I will be very happy.  That is all for this video."
+        },
+        {
+            "number": "61",
+            "title": "JavaScript Exercise 9 & Solution & Shoutouts",
+            "start": 627.0,
+            "end": 631.0,
+            "text": " Thank you so much guys for watching this video.  And I will see you next time."
+        }
+    ],
+    "text": " In the exercise line, I had given you a faulty calculator. Many of you solved it. Now I will tell you the solution to it. And after that, I will shout out to everyone who solved it. Like this video and write a javascript topi in the comment section. If you are enjoying learning javascript, let's go to the computer screen. Let's roll the intro. I will make a video number 61 folder and I will show you the solution of exercise 9. I had given you the solution of exercise 9 in video number 59. If I am not wrong, it was video number 69. And I have opened this video number 69 index.js. And I will copy it and close it and make a new file. Because I am going to solve it here. This is my question. What do we have to do by 10% of the time? We have to do wrong operations. So what I will do first is I will make a variable in the name of random. I will say that this will be used to make a mat.random. And if this random is greater than 0.1, then do the right calculation. So what I did here is I made an index.html file. And I made index.html file because I am going to use the prompt. And I will go to index.js. And what I will do there is I will take 3 numbers. I will take 1 first number. I will say that prompt and I will say enter first number. And then there will be one B and one C. What will be my B? My B will be my second number. And here I will say enter operation. Which operation you want to perform with A, B and C. Now what I will do here is I will make an object in the name of OBJ. And if you can think that why are you doing things so complicated. I am going to tell you the easy way to do things. So what we have to do is minus plus and what we have to do is minus. So what we are doing here is we are storing. I am minusing plus. So what we have to do is storing. Key value pairs. So in the same way what I will do is I will do star. I will say star. Plus. And in the same way I will make an object. So what we have to do is I have written it from above. So plus to minus star plus minus slash slash to exponentiation. So I have written this here. And I will remove it from here. I have written it twice. Now see what I am doing here. I will say that see C is equal to OBJC. Now what I did. I said if we have to perform wrong operations, If we have to do wrong things. So what we will do is first change the operation. So we will change it according to this object. So C is equal to OBJC. Means if C is plus then minus. OBJ plus is minus. So basically we have to do wrong things. Now to solve this question you can use these statements. You can say that if C is our operation. That is plus. So you add the numbers. Minus is minus. So minus the numbers. Star is multiply. So you will do all these. But I want to tell you something new. You have not told me before. Because you can do this with this A-Fells. And all the people who have solved this with A-Fells. They have a big shout out. And this is the correct way. They are absolutely correct. But I want to tell you about an eval. So what is eval in JavaScript? Eval basically does what? Solving this kind of calculation. So if I write here. That I am writing an alert. And I am writing a Bactic. And the result is. And after that I am putting it in the template literal. Eval. And I will simply evaluate what. I will evaluate here. I am putting a template literal again. I will say that first A. And after that I will put dollar. C is our operation. And after that I will put dollar. B. Okay. So we will get one value. Suppose one value is 5. 5. And if C is the value of star. Star. And if B is the value of 6. Then 6 will come here. 5 star 6. And this Eval function is calculated. It works as a calculator. And with eval a big thing is said. That eval should never be used in production site. But the fact that eval exists. You should know this. And it should never be used. I have used eval a lot. In production websites. In serious websites. So you should know where to use. You should not use. Okay. It is not like this. Just be careful when you are using. Okay. So I will copy this and put it here. And our faulty calculator is done. Okay. So sometimes it will be correct. Sometimes it will be wrong. 90% of the time it will be correct. Only 10% of the time it will be wrong. And that is why this is a faulty calculator. Okay. So this is what we have seen here. Now I will tell you here. How to run it. So we will do this. By clicking here. So this is called enter first number 4. Enter second number 6. And enter operation star. So here it told me the correct result. I will reload. Now I will say 34. And I will do minus here. And I will do 4. And it did not tell me anything. What is wrong? Let me see what is wrong. Now it is saying that unexpected number. Index.js is an expected number. Okay. So here when I correct. Maybe I put the space. If I write 34 here. Then I write minus. Then I write 4. So here it is telling me. And it is saying unexpected number. Let me see what is wrong. Let me see what is wrong. So when I am showing 34 minus. Then it is telling me. That unexpected number. Let me do one thing. I will lock the console. Okay. I will lock the console. And I will remove the eval from here. Because I want that my expression. I will see what I am making. What am I doing wrong. Okay. So what I will do now. I will reload it. Enter first number 2. Second number 3. I am doing minus here. Result is 0. Result is 0. I will reload it. 4 minus 45. Minus. Now here it is double times minus minus 45. Let me see what is the problem of CR. So we are operating in C. We are doing second number in B. We are doing first number in A. Let me see what can be the problem of CR. Okay. So I was making a mistake. And the mistake was that the second my prompt is. That is the operation. And the third problem is my second number. So I was making a mistake. Okay. So this was my mistake. So I will reload it. I will start again. I will say 34 minus. Now I have put the operation. Then I will say 4. Result is 30. Okay. After this I will reload. I will say 55 and I will multiply by 1. Sorry. I will enter and say 1. And you see it is 55. Until now it has not given me a fault calculator. And if you want to see what is the value of random. So you can also do console.log random here. Okay. So if I do console.log random here. So you see here I will reload it. I will do it okay. I will cancel it. In fact, I will do it like this. Now see I have reloaded it. What is my first number? It is 1 minus. Or 1 minus. And 1 and here the result is 1. Okay. So here I changed the operation. C is equal to OBSC. So I did 45 minus and 1. And you see it has given 45 minus and 1. Because it is bigger than 0.10. So whenever it is smaller than 0.10 it will give a wrong answer. And whenever it is bigger than 0.10 it will give a correct answer. Okay. So I will do the work. Before taking these numbers I will lock random console. And then I will see whether I have to use it or not. Okay. So I will reload it. If it is 0.16 it will give a correct answer. Okay. I will cancel it. I will reload again. And yes now it will give a wrong operation. So see I wrote 56 minus. Okay. And now I am going to write here 12. 56 minus 12 is 34. It will not give 34. See it has divided it. So this is a faulty calculator. It has become our number. So I had to do something like this. Now I will close my camera and I will give you shout outs. Let's go in this video and I will give you shout outs. By opening that video. So here Rajasdev shout outs. Ria Zahmik Patan shout outs. Nishi Kandhar shout outs. Rohan shout outs. Then fast design shout outs. Pratik Sharma's Amakshi Joshi. Then Bilal Sher. Then Rohan Kashia. Then Pancake Killer. Then Codex Buzz. Bug. Then Rohan Kashia. Then Diptan Tan Kundo. Then Kuldeep Sharma. Shaqeel Ahmed. Then Rakshawala Faraz Khan. Then Shaqeel Ahmed. Then Alok Chaudhary. Then user. Then Muhammad Tanveer Alam. Then Ujwal Sharma. User. Then Sabar Sahr. Then Alok Chaudhary. Then Sudesh. Then Muhammad Tanveer. I will shout outs again. Now I will shout outs. Listen. So this is the video. So this is the video. So this is the video. I will do the final challenge except for the title. But I would like you to solve this question. Then this is Md. Hamma Tarik's shout out. Then there is another one who has solved it. And that is Priyanshu. And if you want meufact to give you a shout out, then solve it. And maybe I will give a random shout out to the people who have solved the old exercise solutions. And we are going to do this. So you can do the old exercise solutions. So I hope you liked thiserez exercise. And you are going to solve it. So I hope you enjoyed this video. And you are going to solve the exercises. Because your understanding increases. I hope you are enjoying this course. You are going to go to the first video and add a review of this course. And tell how you liked this course. Because I am putting the full effort in this course to make it the best web development course. And to make this course to reach more people. And to tell them that this course is so good. You should definitely review it. Give me 5 stars in the first video. I will be very happy. That is all for this video. Thank you so much guys for watching this video. And I will see you next time."
+}

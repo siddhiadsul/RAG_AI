@@ -1,0 +1,684 @@
+{
+    "chunks": [
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 0.0,
+            "end": 12.9,
+            "text": " We talked about Selectors in this video.  In this video, we will see the Selectors more closely.  And I will tell you some things about the Selectors.  Which we will actually use when we build websites.  So, do like this video with high energy."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 12.9,
+            "end": 30.400000000000002,
+            "text": " Write a sigma bar in the comment section below.  Let's go to the computer screen.  Let's roll the intro.  So guys, before I move on to this video.  I want to take you guys to the GitHub."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 30.400000000000002,
+            "end": 44.900000000000006,
+            "text": " Where I gave you the source code.  And this time, I won't tell you to access the source code.  But I will show you guys.  Who has already talked about the Selectors.  In this video, I have made a video called 35."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 45.7,
+            "end": 58.2,
+            "text": " Folder and I have CSS more on Selectors.  And let's select it more on CSS.  It will be a little better.  Now I will tell you some other things about the Selectors.  Which is important."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 58.2,
+            "end": 70.10000000000001,
+            "text": " So here I will write the style.  And let's start.  So here I will write Dev.boxes.  And after that I will write Dev.box.  And here I am a box."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 70.10000000000001,
+            "end": 79.9,
+            "text": " Okay.  And I want to replicate it.  And after that, let us say.  I want to see how it looks.  I will open it and browse it."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 79.9,
+            "end": 89.80000000000001,
+            "text": " And it will look like this.  If I want to select the first element.  So I can select the first element.  By first child.  So if I write .boxes."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 89.80000000000001,
+            "end": 98.60000000000001,
+            "text": " And I write here first child.  So I can select the first child.  And red the background color.  If I have to do .box here.  So basically what happens."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 98.60000000000001,
+            "end": 108.60000000000001,
+            "text": " This means that .box.  If it is the first child of your parent.  Then the background color will be red.  You see it will look like the first one.  And I had written the boxes first."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 108.60000000000001,
+            "end": 114.30000000000001,
+            "text": " So what happened?  It was on the whole.  It was on the whole box.  Because the first child of the body is.  Okay."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 114.30000000000001,
+            "end": 121.30000000000001,
+            "text": " So this is how you see it.  Many people get confused in this.  But I hope you understand this.  After this I will say that.  The .box."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 121.30000000000001,
+            "end": 130.5,
+            "text": " I can select the first letter.  In fact, I can select the first line.  If there is much text in it.  And I can say.  Color it yellow."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 130.5,
+            "end": 139.9,
+            "text": " Okay.  And for this I will comment out this one.  And maybe I have to put a big lorem here.  Lorem 455.  I know it's a lot of text."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 139.9,
+            "end": 148.1,
+            "text": " You see the first line of this.  It has come yellow color.  And the rest of the lines are default black color.  So I can select the first line too.  From CSS."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 148.1,
+            "end": 156.89999999999998,
+            "text": " And when I will make it smaller.  You see the first line that is rendered in the device.  That's what it means.  And it doesn't mean that the first line.  So many words."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 156.89999999999998,
+            "end": 163.89999999999998,
+            "text": " Or so many characters.  Or let us say.  So much weight.  The first line of your device.  See I have done this color yellow."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 163.89999999999998,
+            "end": 172.29999999999998,
+            "text": " It's not showing a little.  But you got the point.  Okay.  I am trying to black this color.  And look at this."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 172.29999999999998,
+            "end": 178.9,
+            "text": " It changed to black.  Red.  You see it's changing to red.  If you can see.  It's changing to red."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 178.9,
+            "end": 187.0,
+            "text": " So you can select the first line like this.  If I come back.  We talked about the element selector.  We talked about the class selector.  The ID selector was very simple."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 187.0,
+            "end": 194.1,
+            "text": " We talked about the child selector.  If this is a direct child.  P. Devka.  Then it will be selected like this.  We talked about the descendant selector."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 194.1,
+            "end": 204.1,
+            "text": " If it is somewhere in the Dev.  Then these properties will be added.  Then we select universal selector.  Which selects everything.  You want to show one more thing related to universal selector."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 204.1,
+            "end": 217.5,
+            "text": " If I want to do everything in boxes.  I will control everything in boxes.  I will control and reduce the text a little.  I am first box.  And I will comment on this for now."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 217.5,
+            "end": 225.1,
+            "text": " And I will say.  The box.  I will write here.  Inside the boxes.  Inside the boxes."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 225.1,
+            "end": 230.79999999999998,
+            "text": " All the elements.  What do you do?  Color blue.  Okay.  So what will happen?"
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 230.79999999999998,
+            "end": 238.0,
+            "text": " Dot boxes star means.  All the elements will be applied in the boxes.  And let us say.  Border.  2 pixels."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 238.0,
+            "end": 243.0,
+            "text": " Solid.  Black.  Do something like this.  So you see here.  It will be applied."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 243.0,
+            "end": 248.0,
+            "text": " Border.  2 pixels.  Solid. Black.  Okay.  So in the boxes."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 248.0,
+            "end": 254.0,
+            "text": " You can select the elements.  You can select the dot boxes.  Look.  If I talk about the selector.  So many selectors."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 254.0,
+            "end": 261.0,
+            "text": " I can say that.  But I just want to tell you.  As much as it is necessary.  And to do this.  What I will do is."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 261.0,
+            "end": 272.0,
+            "text": " I will choose only the selectors.  Which will be used more.  When we will make our real world websites.  Now I will tell you about an attribute selector.  I told you in between the different codes."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 272.0,
+            "end": 277.0,
+            "text": " But let us say.  I put here.  In dev.  Let us say.  I put."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 277.0,
+            "end": 282.0,
+            "text": " Data.  Color.  Is equal to primary.  Okay.  I put here."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 282.0,
+            "end": 287.0,
+            "text": " Primary.  Now I want the data color where it is primary.  From there.  Margin top.  Okay."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 287.0,
+            "end": 294.0,
+            "text": " So I can use some attribute selector.  And I can say.  That.  Data color.  Is equal to primary."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 294.0,
+            "end": 301.0,
+            "text": " So what you do.  So you do.  Let us say.  Margin top.  45 pixels."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 301.0,
+            "end": 308.0,
+            "text": " And where the data color is primary.  Margin top will be there.  You can see here.  So if I look at this.  So look at this."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 308.0,
+            "end": 315.0,
+            "text": " Data color was primary.  So margin top is here.  You have seen here.  Margin top is here.  And here the border is also on it."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 315.0,
+            "end": 320.0,
+            "text": " So I put margin.  I put the border.  And I add it.  By the way.  So it will look from inside."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 320.0,
+            "end": 326.0,
+            "text": " Let me tell you.  So you see the border.  So look at this.  Margin top is here.  Because it was data color primary."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 326.0,
+            "end": 334.0,
+            "text": " You can do this for any attribute.  Not necessarily for data attributes.  You can do it for even classes.  For ID.  You can do it for any attribute."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 334.0,
+            "end": 341.0,
+            "text": " For HTML element.  You can group.  For example.  In all the paragraphs.  In all the A's."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 341.0,
+            "end": 350.0,
+            "text": " In all the box classes.  And in all the data color primary.  You can do grouping.  So this is the grouping of the selector.  And its effect will look like this."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 350.0,
+            "end": 356.0,
+            "text": " It will look like this in all the categories.  Because I have selected all the A's.  All the A's.  All the P's.  I have selected all the A's."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 356.0,
+            "end": 365.0,
+            "text": " So this is grouping of the selector.  Now I want to show you.  I will comment on this.  I don't want you to get confused with its effect.  I will write here."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 365.0,
+            "end": 373.0,
+            "text": " The boxes.  Inside the boxes.  Or I will write on the box.  I say.  Nth child."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 373.0,
+            "end": 380.0,
+            "text": " And I say.  If Nth child is even.  Then its background color blue.  Okay.  If Nth child is even."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 380.0,
+            "end": 386.0,
+            "text": " Then the background color blue.  Okay.  So this count starts from 1.  You see.  1, 2, 3."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 386.0,
+            "end": 391.0,
+            "text": " 2 is even.  So here it is blue.  1 and 3 is odd.  So this.  You can do it like this."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 391.0,
+            "end": 397.0,
+            "text": " You can write this odd directly.  This is also something I want to tell you.  See.  It is written here.  Okay."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 397.0,
+            "end": 404.0,
+            "text": " So this was our Nth child selector.  Now what you can do.  You can put a number in the dot box Nth child.  1, 2, 3, 4.  And Nth child."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 404.0,
+            "end": 414.0,
+            "text": " I will write 1 and after that I will write background color red.  So you see.  The first thing from below will be red.  And this thing.  If you do 2 here."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 414.0,
+            "end": 423.0,
+            "text": " Then the second thing from below will be red.  And this means top from below.  I said.  I have topped from below.  So it was about top from below."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 423.0,
+            "end": 428.0,
+            "text": " Okay.  People used to say.  We used to be in school.  We have topped.  But we have done from below."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 428.0,
+            "end": 438.0,
+            "text": " Okay.  So you can do this kind of work.  Then as soon as you write Nth.  Then you will get to see more like this.  So you have to explore them."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 438.0,
+            "end": 445.0,
+            "text": " Okay.  And here you see.  As soon as you take the arrow keys.  It is written about it.  That don't use properties experimental."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 445.0,
+            "end": 457.0,
+            "text": " Then represents an element that has an plus b minus 1 siblings.  Nth child.  When you tell this.  And then some properties are experimental here.  Which I want you to stay away from experimental properties."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 457.0,
+            "end": 464.0,
+            "text": " Okay.  So these are Nth child properties.  Which you can use.  See.  I don't want to make the video more bloated."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 464.0,
+            "end": 471.0,
+            "text": " Useless properties.  In fact useless is nothing.  I will say.  If you are a beginner.  And you are developing a web."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 471.0,
+            "end": 481.0,
+            "text": " So relatively.  I am not discussing the properties that are less used for you.  Because I don't want the video to be bloated.  I want to make a video of 10-20 minutes.  In which I talk about the topic."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 481.0,
+            "end": 489.0,
+            "text": " Instead of talking about everything.  I don't want to make a documentation video.  So I want to tell you about before and after.  If I write you boxes.  And here I write before."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 489.0,
+            "end": 496.0,
+            "text": " So you see.  After doing this.  I can put content here.  And I can say.  Harry is good in content."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 496.0,
+            "end": 505.0,
+            "text": " So what is the point of putting content before these boxes.  Now you see.  When I inspect it here.  I will do it myself.  And you see."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 505.0,
+            "end": 511.0,
+            "text": " When I wrote boxes here.  So here you see.  Before element is inserted.  That is.  In the boxes."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 511.0,
+            "end": 519.0,
+            "text": " Before the main contents of the boxes.  He put an element.  And he has done the content of it.  That is good.  So this way."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 519.0,
+            "end": 528.0,
+            "text": " The element can be inserted dynamically through CSS.  What can be done?  Through CSS.  The element can be inserted dynamically.  And this is before and after."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 528.0,
+            "end": 534.0,
+            "text": " It is a very important point.  Is it used?  It is very much used.  I say it is very much used.  Okay."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 534.0,
+            "end": 541.0,
+            "text": " So what will you do before?  You will insert it before the main content.  Put the content you want.  What will you do after?  I will show you after."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 541.0,
+            "end": 548.0,
+            "text": " If I had done this after.  Can you use both before and after?  Can you do it once?  Yes.  Can you do both?"
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 548.0,
+            "end": 558.0,
+            "text": " And I will write after.  Sigma course is also good.  And if you show it to people.  So here Harry is good.  Sigma course is also good."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 558.0,
+            "end": 565.0,
+            "text": " I can style it by the way.  I will red it.  And its color.  I will blue it.  I can do all that."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 565.0,
+            "end": 570.0,
+            "text": " So I can do styling.  I have blue it.  The after.  Sigma course is also good.  I have red it."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 570.0,
+            "end": 578.0,
+            "text": " And here you see.  Before insert.  After insert.  The main content will be inserted in between.  Sometimes you have to put it dynamically."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 578.0,
+            "end": 586.0,
+            "text": " The content is used before and after.  Cudo elements.  They are called Cudo elements.  They are not called selectors.  Cudo elements."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 586.0,
+            "end": 594.0,
+            "text": " And you can write CSS in it.  Now I have told you about the list of markers.  Now I will tell you about selection.  Okay.  So if I say something like this."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 594.0,
+            "end": 606.0,
+            "text": " Dot boxes selection.  If someone has selected the user.  So I want the letter to be colored.  So I have selected our aqua.  And I will not write it in any element."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 606.0,
+            "end": 612.0,
+            "text": " I will write it like this.  So it will work for all the pages of selection.  It will work.  I will show you this.  So I will select."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 612.0,
+            "end": 617.0,
+            "text": " Look at the color aqua.  The selected text.  I can add background.  I can say background.  Black."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 617.0,
+            "end": 622.0,
+            "text": " Okay.  What should I do with background?  Black.  And color aqua.  And you will select."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 622.0,
+            "end": 630.0,
+            "text": " You will see.  So this is our selector.  He will select selected elements.  He will apply style on it.  You can also look at this."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 630.0,
+            "end": 642.0,
+            "text": " Now I will tell you about the first letter.  So if I want my dot box.  And the first letter.  The first letter.  The color of it."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 642.0,
+            "end": 649.0,
+            "text": " What will happen?  Suppose it will be colored.  I will scroll up.  Scroll.  Suppose it will be purple."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 649.0,
+            "end": 654.0,
+            "text": " Okay.  Or it will be purple.  Okay.  I will apply semi colon.  I will show you."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 654.0,
+            "end": 659.0,
+            "text": " The first letter.  The color of it.  It will be purple.  Okay.  You can also transform."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 659.0,
+            "end": 666.0,
+            "text": " You can also do all that.  Okay.  As I told you earlier.  But you can select the first letter.  And obviously you can increase the font font."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 666.0,
+            "end": 676.0,
+            "text": " If I make the font size 45 pixels.  Which is ridiculously large font size.  So this will be something like this.  Okay.  I will tell you about an input element."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 676.0,
+            "end": 686.0,
+            "text": " So if I write.  Suppose I have a form.  I write input type is equal to text.  And I write in this.  Placeholder is equal to type your name here."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 686.0,
+            "end": 694.0,
+            "text": " Okay.  I have written this.  Now I can say by targeting the input.  Brother.  I want to target the placeholder."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 694.0,
+            "end": 706.0,
+            "text": " And I want to blue the color of its placeholder.  Okay.  So I can blue the color of its placeholder.  I can change the size of its placeholder.  I can do a lot of things in its placeholder."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 706.0,
+            "end": 713.0,
+            "text": " Okay.  So if I know its font size is very big.  I say I want the font size.  56 pixels.  Which is ridiculously large font size."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 713.0,
+            "end": 722.0,
+            "text": " So see.  It will overflow.  And this will look like this.  Sometimes you can do this kind of effect.  So I will correct the placeholder of the input."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 722.0,
+            "end": 732.0,
+            "text": " What is my behavior.  I am blue color.  So let's show it.  Let's start web development.  It seems like this is actually a website."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 732.0,
+            "end": 737.0,
+            "text": " Okay.  It is not working.  Okay.  I know that.  I know that you are waiting for beautiful websites."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 737.0,
+            "end": 747.0,
+            "text": " They will come very soon.  Okay.  So I hope this thing is clear to you.  So this was some of the selectors.  I want to tell you all the elements of the previous selectors."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 747.0,
+            "end": 758.0,
+            "text": " And in my opinion, it is enough.  If anything else is needed, I will tell you.  Okay.  Whenever we will make a project, I will tell you.  I just hope that everyone is enjoying it."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 758.0,
+            "end": 767.0,
+            "text": " Write a comment in the comment section below.  I am enjoying it.  And if you haven't accessed it yet.  Click on the play list of the Sigma web development.  Bookmark it here."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 767.0,
+            "end": 776.0,
+            "text": " Save it here.  And I am also putting the GitHub code.  You will get all the GitHub code.  And I hope that everyone is enjoying it.  I don't know."
+        },
+        {
+            "number": "35",
+            "title": "More on CSS Selectors",
+            "start": 776.0,
+            "end": 804.0,
+            "text": " That's all for this video.  Thank you so much for watching this video.  And I will see you next time.  Thank you."
+        }
+    ],
+    "text": " We talked about Selectors in this video. In this video, we will see the Selectors more closely. And I will tell you some things about the Selectors. Which we will actually use when we build websites. So, do like this video with high energy. Write a sigma bar in the comment section below. Let's go to the computer screen. Let's roll the intro. So guys, before I move on to this video. I want to take you guys to the GitHub. Where I gave you the source code. And this time, I won't tell you to access the source code. But I will show you guys. Who has already talked about the Selectors. In this video, I have made a video called 35. Folder and I have CSS more on Selectors. And let's select it more on CSS. It will be a little better. Now I will tell you some other things about the Selectors. Which is important. So here I will write the style. And let's start. So here I will write Dev.boxes. And after that I will write Dev.box. And here I am a box. Okay. And I want to replicate it. And after that, let us say. I want to see how it looks. I will open it and browse it. And it will look like this. If I want to select the first element. So I can select the first element. By first child. So if I write .boxes. And I write here first child. So I can select the first child. And red the background color. If I have to do .box here. So basically what happens. This means that .box. If it is the first child of your parent. Then the background color will be red. You see it will look like the first one. And I had written the boxes first. So what happened? It was on the whole. It was on the whole box. Because the first child of the body is. Okay. So this is how you see it. Many people get confused in this. But I hope you understand this. After this I will say that. The .box. I can select the first letter. In fact, I can select the first line. If there is much text in it. And I can say. Color it yellow. Okay. And for this I will comment out this one. And maybe I have to put a big lorem here. Lorem 455. I know it's a lot of text. You see the first line of this. It has come yellow color. And the rest of the lines are default black color. So I can select the first line too. From CSS. And when I will make it smaller. You see the first line that is rendered in the device. That's what it means. And it doesn't mean that the first line. So many words. Or so many characters. Or let us say. So much weight. The first line of your device. See I have done this color yellow. It's not showing a little. But you got the point. Okay. I am trying to black this color. And look at this. It changed to black. Red. You see it's changing to red. If you can see. It's changing to red. So you can select the first line like this. If I come back. We talked about the element selector. We talked about the class selector. The ID selector was very simple. We talked about the child selector. If this is a direct child. P. Devka. Then it will be selected like this. We talked about the descendant selector. If it is somewhere in the Dev. Then these properties will be added. Then we select universal selector. Which selects everything. You want to show one more thing related to universal selector. If I want to do everything in boxes. I will control everything in boxes. I will control and reduce the text a little. I am first box. And I will comment on this for now. And I will say. The box. I will write here. Inside the boxes. Inside the boxes. All the elements. What do you do? Color blue. Okay. So what will happen? Dot boxes star means. All the elements will be applied in the boxes. And let us say. Border. 2 pixels. Solid. Black. Do something like this. So you see here. It will be applied. Border. 2 pixels. Solid. Black. Okay. So in the boxes. You can select the elements. You can select the dot boxes. Look. If I talk about the selector. So many selectors. I can say that. But I just want to tell you. As much as it is necessary. And to do this. What I will do is. I will choose only the selectors. Which will be used more. When we will make our real world websites. Now I will tell you about an attribute selector. I told you in between the different codes. But let us say. I put here. In dev. Let us say. I put. Data. Color. Is equal to primary. Okay. I put here. Primary. Now I want the data color where it is primary. From there. Margin top. Okay. So I can use some attribute selector. And I can say. That. Data color. Is equal to primary. So what you do. So you do. Let us say. Margin top. 45 pixels. And where the data color is primary. Margin top will be there. You can see here. So if I look at this. So look at this. Data color was primary. So margin top is here. You have seen here. Margin top is here. And here the border is also on it. So I put margin. I put the border. And I add it. By the way. So it will look from inside. Let me tell you. So you see the border. So look at this. Margin top is here. Because it was data color primary. You can do this for any attribute. Not necessarily for data attributes. You can do it for even classes. For ID. You can do it for any attribute. For HTML element. You can group. For example. In all the paragraphs. In all the A's. In all the box classes. And in all the data color primary. You can do grouping. So this is the grouping of the selector. And its effect will look like this. It will look like this in all the categories. Because I have selected all the A's. All the A's. All the P's. I have selected all the A's. So this is grouping of the selector. Now I want to show you. I will comment on this. I don't want you to get confused with its effect. I will write here. The boxes. Inside the boxes. Or I will write on the box. I say. Nth child. And I say. If Nth child is even. Then its background color blue. Okay. If Nth child is even. Then the background color blue. Okay. So this count starts from 1. You see. 1, 2, 3. 2 is even. So here it is blue. 1 and 3 is odd. So this. You can do it like this. You can write this odd directly. This is also something I want to tell you. See. It is written here. Okay. So this was our Nth child selector. Now what you can do. You can put a number in the dot box Nth child. 1, 2, 3, 4. And Nth child. I will write 1 and after that I will write background color red. So you see. The first thing from below will be red. And this thing. If you do 2 here. Then the second thing from below will be red. And this means top from below. I said. I have topped from below. So it was about top from below. Okay. People used to say. We used to be in school. We have topped. But we have done from below. Okay. So you can do this kind of work. Then as soon as you write Nth. Then you will get to see more like this. So you have to explore them. Okay. And here you see. As soon as you take the arrow keys. It is written about it. That don't use properties experimental. Then represents an element that has an plus b minus 1 siblings. Nth child. When you tell this. And then some properties are experimental here. Which I want you to stay away from experimental properties. Okay. So these are Nth child properties. Which you can use. See. I don't want to make the video more bloated. Useless properties. In fact useless is nothing. I will say. If you are a beginner. And you are developing a web. So relatively. I am not discussing the properties that are less used for you. Because I don't want the video to be bloated. I want to make a video of 10-20 minutes. In which I talk about the topic. Instead of talking about everything. I don't want to make a documentation video. So I want to tell you about before and after. If I write you boxes. And here I write before. So you see. After doing this. I can put content here. And I can say. Harry is good in content. So what is the point of putting content before these boxes. Now you see. When I inspect it here. I will do it myself. And you see. When I wrote boxes here. So here you see. Before element is inserted. That is. In the boxes. Before the main contents of the boxes. He put an element. And he has done the content of it. That is good. So this way. The element can be inserted dynamically through CSS. What can be done? Through CSS. The element can be inserted dynamically. And this is before and after. It is a very important point. Is it used? It is very much used. I say it is very much used. Okay. So what will you do before? You will insert it before the main content. Put the content you want. What will you do after? I will show you after. If I had done this after. Can you use both before and after? Can you do it once? Yes. Can you do both? And I will write after. Sigma course is also good. And if you show it to people. So here Harry is good. Sigma course is also good. I can style it by the way. I will red it. And its color. I will blue it. I can do all that. So I can do styling. I have blue it. The after. Sigma course is also good. I have red it. And here you see. Before insert. After insert. The main content will be inserted in between. Sometimes you have to put it dynamically. The content is used before and after. Cudo elements. They are called Cudo elements. They are not called selectors. Cudo elements. And you can write CSS in it. Now I have told you about the list of markers. Now I will tell you about selection. Okay. So if I say something like this. Dot boxes selection. If someone has selected the user. So I want the letter to be colored. So I have selected our aqua. And I will not write it in any element. I will write it like this. So it will work for all the pages of selection. It will work. I will show you this. So I will select. Look at the color aqua. The selected text. I can add background. I can say background. Black. Okay. What should I do with background? Black. And color aqua. And you will select. You will see. So this is our selector. He will select selected elements. He will apply style on it. You can also look at this. Now I will tell you about the first letter. So if I want my dot box. And the first letter. The first letter. The color of it. What will happen? Suppose it will be colored. I will scroll up. Scroll. Suppose it will be purple. Okay. Or it will be purple. Okay. I will apply semi colon. I will show you. The first letter. The color of it. It will be purple. Okay. You can also transform. You can also do all that. Okay. As I told you earlier. But you can select the first letter. And obviously you can increase the font font. If I make the font size 45 pixels. Which is ridiculously large font size. So this will be something like this. Okay. I will tell you about an input element. So if I write. Suppose I have a form. I write input type is equal to text. And I write in this. Placeholder is equal to type your name here. Okay. I have written this. Now I can say by targeting the input. Brother. I want to target the placeholder. And I want to blue the color of its placeholder. Okay. So I can blue the color of its placeholder. I can change the size of its placeholder. I can do a lot of things in its placeholder. Okay. So if I know its font size is very big. I say I want the font size. 56 pixels. Which is ridiculously large font size. So see. It will overflow. And this will look like this. Sometimes you can do this kind of effect. So I will correct the placeholder of the input. What is my behavior. I am blue color. So let's show it. Let's start web development. It seems like this is actually a website. Okay. It is not working. Okay. I know that. I know that you are waiting for beautiful websites. They will come very soon. Okay. So I hope this thing is clear to you. So this was some of the selectors. I want to tell you all the elements of the previous selectors. And in my opinion, it is enough. If anything else is needed, I will tell you. Okay. Whenever we will make a project, I will tell you. I just hope that everyone is enjoying it. Write a comment in the comment section below. I am enjoying it. And if you haven't accessed it yet. Click on the play list of the Sigma web development. Bookmark it here. Save it here. And I am also putting the GitHub code. You will get all the GitHub code. And I hope that everyone is enjoying it. I don't know. That's all for this video. Thank you so much for watching this video. And I will see you next time. Thank you."
+}

@@ -1,0 +1,817 @@
+{
+    "chunks": [
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 0.0,
+            "end": 6.0,
+            "text": " Guys in today's video I am going to give you an exercise in which you will generate dummy data"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 6.0,
+            "end": 8.6,
+            "text": " To the database you will have to save it"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 8.6,
+            "end": 12.0,
+            "text": " Meaning you generate data from the code and save it in the database"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 12.0,
+            "end": 16.0,
+            "text": " Please like this video and write in the comment section below"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 16.0,
+            "end": 19.0,
+            "text": " Let's go to the computer screen, let's roll the intro"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 19.0,
+            "end": 28.0,
+            "text": " Music"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 28.0,
+            "end": 31.0,
+            "text": " So guys today's exercise is going to be a very quick exercise"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 31.0,
+            "end": 36.0,
+            "text": " I want you to give me a dummy data generated"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 36.0,
+            "end": 39.0,
+            "text": " So here what is generate a dummy data"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 39.0,
+            "end": 41.0,
+            "text": " And I will increase the level a little"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 41.0,
+            "end": 44.0,
+            "text": " It is not like giving a simple question that generate a dummy data"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 44.0,
+            "end": 47.0,
+            "text": " No, your level should be up"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 47.0,
+            "end": 51.0,
+            "text": " Because you are now a Sigma developers"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 51.0,
+            "end": 53.0,
+            "text": " You have become Sigma developers"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 53.0,
+            "end": 56.0,
+            "text": " Generate a dummy data in this format"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 56.0,
+            "end": 63.0,
+            "text": " In a collection called employees in a DB called company"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 63.0,
+            "end": 66.0,
+            "text": " So the company name is a database"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 66.0,
+            "end": 69.0,
+            "text": " You have a collection called employees name"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 69.0,
+            "end": 74.0,
+            "text": " And what you have to do is generate a dummy data in this format"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 74.0,
+            "end": 79.0,
+            "text": " So first name, name and whatever name is there should be a random name"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 79.0,
+            "end": 81.0,
+            "text": " Then what will happen after that?"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 81.0,
+            "end": 86.0,
+            "text": " It should be a salary, like 345 dollars"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 86.0,
+            "end": 90.0,
+            "text": " Let's do a little more, let's do 45000 rupees"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 90.0,
+            "end": 92.0,
+            "text": " Now what I will do here"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 92.0,
+            "end": 95.0,
+            "text": " I will write the name Harry, I will do 45000"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 95.0,
+            "end": 98.0,
+            "text": " And after doing 45000 salary, what will I do?"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 98.0,
+            "end": 100.0,
+            "text": " I will increase a little, sorry"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 100.0,
+            "end": 104.0,
+            "text": " I will add some other field in this"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 104.0,
+            "end": 108.0,
+            "text": " And here I will do language, suppose python"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 108.0,
+            "end": 112.0,
+            "text": " And after python, I will write an address here"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 112.0,
+            "end": 114.0,
+            "text": " What is the address?"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 114.0,
+            "end": 116.0,
+            "text": " Here will be the address"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 116.0,
+            "end": 120.0,
+            "text": " And I feel better than the address, I feel city"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 120.0,
+            "end": 121.0,
+            "text": " So I will write city here"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 121.0,
+            "end": 123.0,
+            "text": " What you have to do is generate this data"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 123.0,
+            "end": 125.0,
+            "text": " Now there could have been more fields in this"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 125.0,
+            "end": 132.0,
+            "text": " Here I am manager, manager, true or false"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 132.0,
+            "end": 139.0,
+            "text": " So here we write name Harry and New York"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 139.0,
+            "end": 141.0,
+            "text": " In city, it looks cool"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 141.0,
+            "end": 144.0,
+            "text": " And here we will comment on this"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 144.0,
+            "end": 148.0,
+            "text": " And name Harry, I did this salary, I did language python"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 148.0,
+            "end": 149.0,
+            "text": " I did city New York"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 149.0,
+            "end": 152.0,
+            "text": " And this manager is true"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 152.0,
+            "end": 154.0,
+            "text": " So what I have to do is insert this kind of data"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 154.0,
+            "end": 156.0,
+            "text": " In the database of employees"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 156.0,
+            "end": 158.0,
+            "text": " And how many records I have to generate"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 158.0,
+            "end": 162.0,
+            "text": " Generate 10, my hands are freezing"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 162.0,
+            "end": 165.0,
+            "text": " I am taking some time to write"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 165.0,
+            "end": 166.0,
+            "text": " 10 such records"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 166.0,
+            "end": 173.0,
+            "text": " When a button called generate data is clicked"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 173.0,
+            "end": 175.0,
+            "text": " Now you will say, what did you say?"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 175.0,
+            "end": 177.0,
+            "text": " Now you have to do this"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 177.0,
+            "end": 179.0,
+            "text": " You have to make an expression"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 179.0,
+            "end": 184.0,
+            "text": " Create an express app to achieve it"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 184.0,
+            "end": 187.0,
+            "text": " So what I did is, I have to create an express app"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 187.0,
+            "end": 189.0,
+            "text": " To achieve this"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 189.0,
+            "end": 192.0,
+            "text": " So, you have to do dummy data"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 192.0,
+            "end": 194.0,
+            "text": " As soon as it will be clicked on the button"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 194.0,
+            "end": 196.0,
+            "text": " All this data will go in the database"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 196.0,
+            "end": 199.0,
+            "text": " And I will write with mongoose"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 199.0,
+            "end": 202.0,
+            "text": " Don't use mongoose, mongoose will not work"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 202.0,
+            "end": 204.0,
+            "text": " You have to use mongoose"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 204.0,
+            "end": 210.0,
+            "text": " Every time the button is clicked"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 210.0,
+            "end": 216.0,
+            "text": " You should clear the table"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 216.0,
+            "end": 219.0,
+            "text": " You should not say clear the table"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 219.0,
+            "end": 221.0,
+            "text": " You should say collection"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 221.0,
+            "end": 223.0,
+            "text": " You have to empty the collection"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 223.0,
+            "end": 225.0,
+            "text": " So the question of hope is clear"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 225.0,
+            "end": 227.0,
+            "text": " I will explain it once more in a bit"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 227.0,
+            "end": 229.0,
+            "text": " What you have to do is to make an express app"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 229.0,
+            "end": 231.0,
+            "text": " What you have to do after making an express app"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 231.0,
+            "end": 232.0,
+            "text": " You have to make a button"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 232.0,
+            "end": 234.0,
+            "text": " And you have to write generate data"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 234.0,
+            "end": 236.0,
+            "text": " And when you click on that button"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 236.0,
+            "end": 238.0,
+            "text": " What should happen is that"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 238.0,
+            "end": 240.0,
+            "text": " Your express app will be empty"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 240.0,
+            "end": 242.0,
+            "text": " through mongoose"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 242.0,
+            "end": 244.0,
+            "text": " If this collection is not there"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 244.0,
+            "end": 246.0,
+            "text": " Then it will be empty"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 246.0,
+            "end": 248.0,
+            "text": " And if it is there then it will be empty"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 248.0,
+            "end": 250.0,
+            "text": " And after that"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 250.0,
+            "end": 252.0,
+            "text": " This kind of dummy data will be generated"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 252.0,
+            "end": 254.0,
+            "text": " Now you will say, how will we generate dummy data"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 254.0,
+            "end": 256.0,
+            "text": " We will have to bring this name somewhere"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 256.0,
+            "end": 258.0,
+            "text": " So you do one thing"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 258.0,
+            "end": 260.0,
+            "text": " Take three names"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 260.0,
+            "end": 262.0,
+            "text": " And choose one of them"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 262.0,
+            "end": 264.0,
+            "text": " And generate random number"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 264.0,
+            "end": 266.0,
+            "text": " Which name to take"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 266.0,
+            "end": 268.0,
+            "text": " Which name to take"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 268.0,
+            "end": 270.0,
+            "text": " Take a random name"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 270.0,
+            "end": 272.0,
+            "text": " Take a random number of the salary"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 272.0,
+            "end": 274.0,
+            "text": " Take a random C programming language"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 274.0,
+            "end": 276.0,
+            "text": " Take a random C city"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " And generate random number"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 278.0,
+            "end": 280.0,
+            "text": " And false it with 50-50 probability"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 280.0,
+            "end": 282.0,
+            "text": " So you have to do this"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 282.0,
+            "end": 284.0,
+            "text": " Do write the challenge accepted in the comment section"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 284.0,
+            "end": 286.0,
+            "text": " Write the sigma batch"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 286.0,
+            "end": 288.0,
+            "text": " People have stopped writing"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 288.0,
+            "end": 290.0,
+            "text": " If you see energy in this course"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 290.0,
+            "end": 292.0,
+            "text": " I can see only myself"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 292.0,
+            "end": 294.0,
+            "text": " And there are two more people who can see energy"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 294.0,
+            "end": 296.0,
+            "text": " And there are many less people"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 296.0,
+            "end": 298.0,
+            "text": " But that is not stopping me from creating"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 298.0,
+            "end": 300.0,
+            "text": " The best web development course"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 300.0,
+            "end": 302.0,
+            "text": " Sigma web development"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 302.0,
+            "end": 304.0,
+            "text": " And whenever you are watching this"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 304.0,
+            "end": 306.0,
+            "text": " Go to the first video and give reviews"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 306.0,
+            "end": 308.0,
+            "text": " Open the first video and give a review"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 308.0,
+            "end": 310.0,
+            "text": " Saying that it is good"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 310.0,
+            "end": 312.0,
+            "text": " As you liked the course"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 312.0,
+            "end": 314.0,
+            "text": " Give me 5 stars"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 314.0,
+            "end": 316.0,
+            "text": " I will meet you in its solution video"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 316.0,
+            "end": 318.0,
+            "text": " Thank you so much guys for watching this video"
+        },
+        {
+            "number": "97",
+            "title": "Exercise 16 & Dummy Data Generator",
+            "start": 318.0,
+            "end": 320.0,
+            "text": " And I will see you next time"
+        }
+    ],
+    "text": " Guys in today's video I am going to give you an exercise in which you will generate dummy data To the database you will have to save it Meaning you generate data from the code and save it in the database Please like this video and write in the comment section below Let's go to the computer screen, let's roll the intro Music So guys today's exercise is going to be a very quick exercise I want you to give me a dummy data generated So here what is generate a dummy data And I will increase the level a little It is not like giving a simple question that generate a dummy data No, your level should be up Because you are now a Sigma developers You have become Sigma developers Generate a dummy data in this format In a collection called employees in a DB called company So the company name is a database You have a collection called employees name And what you have to do is generate a dummy data in this format So first name, name and whatever name is there should be a random name Then what will happen after that? It should be a salary, like 345 dollars Let's do a little more, let's do 45000 rupees Now what I will do here I will write the name Harry, I will do 45000 And after doing 45000 salary, what will I do? I will increase a little, sorry I will add some other field in this And here I will do language, suppose python And after python, I will write an address here What is the address? Here will be the address And I feel better than the address, I feel city So I will write city here What you have to do is generate this data Now there could have been more fields in this Here I am manager, manager, true or false So here we write name Harry and New York In city, it looks cool And here we will comment on this And name Harry, I did this salary, I did language python I did city New York And this manager is true So what I have to do is insert this kind of data In the database of employees And how many records I have to generate Generate 10, my hands are freezing I am taking some time to write 10 such records When a button called generate data is clicked Now you will say, what did you say? Now you have to do this You have to make an expression Create an express app to achieve it So what I did is, I have to create an express app To achieve this So, you have to do dummy data As soon as it will be clicked on the button All this data will go in the database And I will write with mongoose Don't use mongoose, mongoose will not work You have to use mongoose Every time the button is clicked You should clear the table You should not say clear the table You should say collection You have to empty the collection So the question of hope is clear I will explain it once more in a bit What you have to do is to make an express app What you have to do after making an express app You have to make a button And you have to write generate data And when you click on that button What should happen is that Your express app will be empty through mongoose If this collection is not there Then it will be empty And if it is there then it will be empty And after that This kind of dummy data will be generated Now you will say, how will we generate dummy data We will have to bring this name somewhere So you do one thing Take three names And choose one of them And generate random number Which name to take Which name to take Take a random name Take a random number of the salary Take a random C programming language Take a random C city And generate random number And false it with 50-50 probability So you have to do this Do write the challenge accepted in the comment section Write the sigma batch People have stopped writing If you see energy in this course I can see only myself And there are two more people who can see energy And there are many less people But that is not stopping me from creating The best web development course Sigma web development And whenever you are watching this Go to the first video and give reviews Open the first video and give a review Saying that it is good As you liked the course Give me 5 stars I will meet you in its solution video Thank you so much guys for watching this video And I will see you next time"
+}

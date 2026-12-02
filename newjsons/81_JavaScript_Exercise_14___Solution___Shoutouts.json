@@ -1,0 +1,656 @@
+{
+    "chunks": [
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 14.0,
+            "text": " Guys, I gave you guys an exercise related to Async Awaits.  In this video, I will give you guys the solution first.  After that, I will solve the problem of those people and give them shoutouts.  Let's go to the computer screen.  Let's roll the intro."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 22.2,
+            "end": 36.8,
+            "text": " Oh my guys, so hackers, this was our question.  And in this, create a hacking simulator which has green background in it.  And it shows these messages.  So, what I will do for this exercise is,  First, I will color the background green on the body."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 36.8,
+            "end": 49.400000000000006,
+            "text": " And I will color it white.  Color it white.  Okay, so I will start from here.  And we have to show these messages by doing this.  And initializing, hacking, then reading your files."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 49.400000000000006,
+            "end": 63.8,
+            "text": " And we have to put random delay of 1 to 7 seconds.  So what I will do is, I will copy this.  And here I will put my script like this.  And what I will do is, whatever these things are here.  I will make an array of this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 63.8,
+            "end": 77.8,
+            "text": " Okay, and I will put it in an array.  Okay, so I will write, let text is equal to.  And this will be my javascript array.  And what I will do while using this javascript array is,  I will make my hackers terminal."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 77.8,
+            "end": 89.8,
+            "text": " So how will I do this work?  How will I end this work?  You guys see, so what I will do here?  I will write for off loop, which is the array.  I will write for item of text."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 89.8,
+            "end": 99.8,
+            "text": " And what I will do after this?  I will write add item, which will be my function.  And I will write item here.  Now what is this add item?  Add item is an async function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 99.8,
+            "end": 114.8,
+            "text": " So I will write const add item is equal to async.  And here I will write an arrow function.  Which will be an async arrow function.  And what will we do here?  What will we do here?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 114.8,
+            "end": 124.8,
+            "text": " What will this async function do?  It will append in our body.  What will it append? It will append text.  So I will do one thing.  I will write div here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 124.8,
+            "end": 134.8,
+            "text": " I will write initializing.  I will write hacking.  And these dots should be blinked.  These dots should be blinked.  So to make these dots blink,"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 134.8,
+            "end": 144.8,
+            "text": " we will do one class.  By blinking.  I don't know how I will do it.  I have not made a plan.  But I will fix it with the fonts."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 144.8,
+            "end": 156.8,
+            "text": " So I will go to Google Fonts.  And I will go to Google Fonts and  I will bring a hacking font.  Let's see hack anonymous something.  At least give something."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 156.8,
+            "end": 166.8,
+            "text": " Hacking font.  I will write hacking font.  At least see something.  Hacker fonts.  Hacker font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 166.8,
+            "end": 176.8,
+            "text": " I am not giving $14 for font.  I am not giving $14 for font.  I am not giving $14 for font.  This font looks good.  Let's see if I can find this font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 176.8,
+            "end": 186.8,
+            "text": " Can I find this font?  Collect.  No, I can't find it here.  Hacked on Google Font.  There is no font."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 186.8,
+            "end": 196.8,
+            "text": " Nothing.  I will write developer.  Developer.  I got something.  You know what I am doing?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 196.8,
+            "end": 216.8,
+            "text": " I am taking this font, I will select all the variants and import it.  I will import it and apply it.  I will apply this font family here.  I will come here and import it in my style.  I have imported many fonts."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 216.8,
+            "end": 230.8,
+            "text": " I will not use all of them.  If you are not using all of them, then don't import them.  But again, I want to do it quickly.  You can see that this font looks like a very long hacking.  I will increase the font size."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 230.8,
+            "end": 240.8,
+            "text": " I will increase the font size.  I will not use 20 or 30 pixels.  It will look better if it is a little bigger.  It looks like a terminal.  So initializing hacking is coming here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 240.8,
+            "end": 262.8,
+            "text": " Initializing hacking is coming.  I want these three dots to blink.  You can feel challenging to blink these dots.  I will make this add item function first.  I will make a function to bring random delay."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 262.8,
+            "end": 300.8,
+            "text": " I will make a function.  I will say const random delay is equal to an arrow function.  This will return new promise and resolve reject.  I will write set timeout and resolve this.  Timeout is equal to mad dot random."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 300.8,
+            "end": 317.8,
+            "text": " We need 1 plus 6 into 7 seconds.  I have already told you that if you want to make random number between A and B,  then A plus B minus A into 0 and 1 is the random number.  This is mad dot random.  I will not tell you later."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 317.8,
+            "end": 333.8,
+            "text": " Timeout into 1000 will be required.  Because this is in millisecond.  Timeout into 1000 will be required.  We will wait for random delay.  After waiting for random delay, we will add item."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 333.8,
+            "end": 359.8,
+            "text": " This item is an item.  We will say document dot body dot append.  We will append div here.  We will say div is equal to document dot create element.  We will say div dot inner HTML is equal to item."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 359.8,
+            "end": 374.8,
+            "text": " Let's see what happens.  Initializing hacking is done.  If we add random delay to 1 to 7, then what is happening?  Nothing will happen.  You know what?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 374.8,
+            "end": 388.8,
+            "text": " Can not access add item before initialization.  I have written add item below and I am using it later.  Let's do it above.  Now we will write it above.  Let text is equal to this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 388.8,
+            "end": 400.86,
+            "text": " Now it will be done.  See, everything is happening in a little time.  Initializing hacking, password files detected, cleaning up.  Then sending all passwords and  reading all your files."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 400.86,
+            "end": 410.86,
+            "text": " Now how to do blinking?  You are saying everything is fine.  How to do blinking?  We have to do blinking.  To do blinking, I will tell you what you have to do."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 410.86,
+            "end": 425.92,
+            "text": " To do blinking, you have to think a little.  First, I will make a set interval to do blinking.  Set interval will be run at 1000 milliseconds.  Or 700 milliseconds.  It will run at 1700 milliseconds."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 425.92,
+            "end": 447.92,
+            "text": " naming it simple.  Now what I will do?  Document.body.lastElementChild.  I will say that my last element child is my last element child.  I will remove all the dots before that."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 447.92,
+            "end": 459.98,
+            "text": " Because these dots will not be deployed.  So I will remove these dots.  Now if you see, this will look like this.  This is the result.  Then it will be like this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 459.98,
+            "end": 470.98,
+            "text": " So what I want to do?  If this is a random delay, what is happening here?  I may not have waited.  I will see what is the problem here.  I did not wait for it?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 470.98,
+            "end": 481.54,
+            "text": " Yes, I did not wait for it.  When I am doing an add item, which is an async function.  I should wait for it.  So I am doing this in my main function.  I will have to wait for it to do its main function."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 481.54,
+            "end": 505.54,
+            "text": " I will make a main name and function.  I will make a main name and function.  I will make a main name and function.  The main function will be an async function.  I am going to do this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 505.54,
+            "end": 523.54,
+            "text": " Wait.  Now initializing will be done.  So let's do this.  I will remove the initializing hacking.  And if I show you, initializing hacking will be done with some delay."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 523.54,
+            "end": 535.54,
+            "text": " Or I can do one more thing.  I will remove initializing hacking from here.  I will write initialized hacking.  Now reading server.  Now reading your data."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 535.54,
+            "end": 545.54,
+            "text": " Reading your files.  Password files detected.  I am writing sending all these types.  So let's do format document.  Now let's see how it will be done."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 545.54,
+            "end": 559.54,
+            "text": " So I have taken the last element of the body.  Now I have taken the last element of the body.  What I want to do in the last element.  I want to say document.body.lastElementChild  Inner HTML."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 559.54,
+            "end": 572.54,
+            "text": " So I will say last.innerHTML.  Last.innerHTML.  Last.innerHTML.  And I will add a dot in it.  So a dot will be added."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 572.54,
+            "end": 582.54,
+            "text": " But what will happen if we do this?  A dot will be added.  Which we don't want.  So if I reload it.  Why is the dot not being added?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 582.54,
+            "end": 592.54,
+            "text": " It is not being added.  Now it is being added.  So this dot is being added.  Which obviously we don't want.  We don't want our dot to be added."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 592.54,
+            "end": 602.54,
+            "text": " I want it to be added again.  As soon as it is added.  So what will I do?  If last.innerHTML.  Ends with triple dot."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 602.54,
+            "end": 612.54,
+            "text": " If it ends with triple dot.  So what should I do?  Remove its three dots.  And if it doesn't end with triple dot.  Else what should I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 612.54,
+            "end": 622.54,
+            "text": " So if it ends with triple dot.  Then what will I do?  I will write here.  Last.innerHTML.  And I will write here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 622.54,
+            "end": 632.54,
+            "text": " Last.innerHTML.  Slice.  And I will say.  Go from zero.  Last.innerHTML."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 632.54,
+            "end": 642.54,
+            "text": " Length.  Minus one.  In fact, it goes to minus three.  So that it ends with three dots.  Let's see what will happen."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 642.54,
+            "end": 652.54,
+            "text": " So here initializing.  Hacking.  Now reading your data.  This is three dots blinking.  This is three dots blinking."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 652.54,
+            "end": 662.54,
+            "text": " This is three dots blinking.  It's good.  Three dots blinking.  It's going on three dots.  And after that."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 662.54,
+            "end": 672.54,
+            "text": " It's going on like this.  It seems like something is happening.  If you want to increase it.  So you can do it for 100 milliseconds.  It will be like this."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 672.54,
+            "end": 682.54,
+            "text": " I don't understand.  I don't understand.  Why are these three dots not blinking?  Let's see why these three dots are not blinking.  So the thing is."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 682.54,
+            "end": 692.54,
+            "text": " The set interval.  This is running.  So it should run every 100 milliseconds.  And if I run this.  Set interval."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 692.54,
+            "end": 702.54,
+            "text": " So this should be the dot.  But it's not happening.  So let me tell you what's going on.  When I will do document.body.last element.  Then the script will come."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 702.54,
+            "end": 712.54,
+            "text": " Because the script is also in the body.  So we will have to write.  document.body.querySelector.dev  Now you see.  Now we have done our job."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 712.54,
+            "end": 722.54,
+            "text": " Then after that this came.  But the problem is that the dev is our first dev.  So I want the last dev.  So what will I do?  I will write document.getElementsByTagName."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 722.54,
+            "end": 732.54,
+            "text": " Get  elementsBy  tagName  Okay.  And I will write the dev."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 732.54,
+            "end": 742.54,
+            "text": " And I want the last one.  So what I want the last one.  So what will I do?  I will write last is equal to  Last."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 742.54,
+            "end": 752.54,
+            "text": " And I will write  Last.  And last.  length minus 1.  So this is the last element."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 752.54,
+            "end": 762.54,
+            "text": " Now it's initializing.  Hacking is coming.  After this I get this.  Then I get this.  And if you want this to end in 3 dots."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 762.54,
+            "end": 772.54,
+            "text": " Or if this is not in 3 dots.  So what will you do?  Whenever this function is going on.  Then what will you do?  After the add item."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 772.54,
+            "end": 782.54,
+            "text": " All the devs are there.  You will check that it should not end with dots.  Or it should end with 3 dots.  You can do something like that.  But I think this is right."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 782.54,
+            "end": 792.54,
+            "text": " If it goes like this.  I will let it stay like this.  So let's see what is happening now.  So this is a good cleaning up.  But I have a problem here."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 792.54,
+            "end": 802.54,
+            "text": " Do you know what?  This set interval will never be clear.  So if I want it to be clear.  Then what will I do to clear this?  So what will I do?"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 802.54,
+            "end": 812.54,
+            "text": " Whenever our for loop ends.  What will I do?  After this for loop ends.  I want  that our clear interval is t."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 812.54,
+            "end": 822.54,
+            "text": " So what can I do?  I can say  that as soon as this function is over.  What will I do?  I will put another"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 822.54,
+            "end": 832.54,
+            "text": " await here.  And I will say  to await random delay.  We will await random delay here.  And after that we will clear the interval."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 832.54,
+            "end": 842.54,
+            "text": " Oops!  Clear interval t.  So you will see how this will go.  Hacking will come.  Then something else will come."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 842.54,
+            "end": 852.54,
+            "text": " And maybe I will reduce the number of it.  But I am not changing this.  I don't want to shake the question.  I want the question to be the same.  And you see that this password file is detected."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 852.54,
+            "end": 862.54,
+            "text": " After this our setting all  passwords and personal files to a server.  And after this cleaning up.  And after this it will stop.  After a while."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 862.54,
+            "end": 872.54,
+            "text": " Because I have cleared the interval t.  And this is done.  So we can do this.  I hope you enjoyed this.  I would like to see if someone did it right or not."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 872.54,
+            "end": 882.54,
+            "text": " So if someone did it right.  Then I will give it a shout out.  So let me  go to the question.  And I will scroll down."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 882.54,
+            "end": 892.54,
+            "text": " So shout out to Rohan Das Rd.  Shout out to Saffons Rd.  And I will see if they  can do this or not.  So here they"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 892.54,
+            "end": 902.54,
+            "text": " made a function of bling.  I have tried to do something.  Let me see.  So I will do this.  And here"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 902.54,
+            "end": 912.54,
+            "text": " I will paste it.  And here  they have written a lot of things.  But  I promise there is a pending."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 912.54,
+            "end": 922.54,
+            "text": " Hacking PC initializing.  Hacking reading your files.  Okay. Reading your files.  They are coming here.  As terminal. Password files detected."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 922.54,
+            "end": 932.54,
+            "text": " Yes. They have done it.  They have done it. They have taken a different approach.  Now a shout out to  Saffons Rd.  And they have solved it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 932.54,
+            "end": 942.54,
+            "text": " And they have shown that this blinking  thing is not that difficult.  But they are not getting repeated blink.  But that's fine.  I am pretty impressed."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 942.54,
+            "end": 952.54,
+            "text": " But you have done it.  So I will show you the solution.  So they have made a bling dot.  What will they do?  First they are taking a paragraph."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 952.54,
+            "end": 962.54,
+            "text": " And along with that  they are taking a resolve function.  And then they are generating a random number.  Okay.  And then you are doing a hacking PC"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 962.54,
+            "end": 972.54,
+            "text": " async function.  And you are doing all the work again.  And you are waiting for it to be repeated.  Nice. I like it. I like the solution.  And they have modified it."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 972.54,
+            "end": 982.54,
+            "text": " And they have made these dots blink again.  So big shout out to Saffons Rd.  And then  the Alkraj.  And the developer Pankaj."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 982.54,
+            "end": 992.54,
+            "text": " And the Sahu.  shouting out to Arithrik Roy.  the Karak and Felix's users. \u0443  then Mohammad Solomon."
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 992.54,
+            "end": 1000.54,
+            "text": " Up next..  to Harjw Sinha  in \ufffdThe Heart infants finding Tony Aath immediately develops,  they are these III  ShauxRey Keshry,"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1000.54,
+            "end": 1018.54,
+            "text": " Somnit e Gamer.  and also the Umar 69 150.  Umar6915 shout out  They have made a great spamming  And they have put the solution in 1050"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1018.54,
+            "end": 1024.54,
+            "text": " 50%  Soldier Gaming shout out  Then Musseeb  Azir shout out  Ali Hamza shout out"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1024.54,
+            "end": 1032.54,
+            "text": " CodeWofficials shout out  Azit the Kumar shout out  So your terminal  That is the green color on the black background  That is also fine"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1032.54,
+            "end": 1043.54,
+            "text": " You can take anything  But one thing you have to take care of  That I gave you a green background  If you have a green background in your question  Then whatever the background is"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1043.54,
+            "end": 1051.54,
+            "text": " That is not going to matter  Your wrong solution will be wrong  So take care of this  If you ever solve any questions  I hope you are enjoying these questions"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1051.54,
+            "end": 1060.54,
+            "text": " And in the coming videos  We will do a very good project  And build things very quickly  And from here  I will say that"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1060.54,
+            "end": 1070.54,
+            "text": " A little bit of an advanced game will start  I will say that it will not be advanced  Real world game will start  Real world game begins now  And if you are doing it in companies"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1070.54,
+            "end": 1079.54,
+            "text": " We will do that in the course very soon  So from now on  See the course very seriously  Because those people  Who used to say that this course is very simple"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1079.54,
+            "end": 1088.54,
+            "text": " Seeing the 5 videos  They will say that  Yes, the level has increased  And the bar has been raised  There will be comments like this"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1088.54,
+            "end": 1096.54,
+            "text": " And please comment if you like  And also go to the first video  And do review this course if you have not done so yet  Thank you so much guys  For watching this video"
+        },
+        {
+            "number": "81",
+            "title": "JavaScript Exercise 14 & Solution & Shoutouts",
+            "start": 1096.54,
+            "end": 1098.54,
+            "text": " And I will see you next time"
+        }
+    ],
+    "text": " Guys, I gave you guys an exercise related to Async Awaits. In this video, I will give you guys the solution first. After that, I will solve the problem of those people and give them shoutouts. Let's go to the computer screen. Let's roll the intro. Oh my guys, so hackers, this was our question. And in this, create a hacking simulator which has green background in it. And it shows these messages. So, what I will do for this exercise is, First, I will color the background green on the body. And I will color it white. Color it white. Okay, so I will start from here. And we have to show these messages by doing this. And initializing, hacking, then reading your files. And we have to put random delay of 1 to 7 seconds. So what I will do is, I will copy this. And here I will put my script like this. And what I will do is, whatever these things are here. I will make an array of this. Okay, and I will put it in an array. Okay, so I will write, let text is equal to. And this will be my javascript array. And what I will do while using this javascript array is, I will make my hackers terminal. So how will I do this work? How will I end this work? You guys see, so what I will do here? I will write for off loop, which is the array. I will write for item of text. And what I will do after this? I will write add item, which will be my function. And I will write item here. Now what is this add item? Add item is an async function. So I will write const add item is equal to async. And here I will write an arrow function. Which will be an async arrow function. And what will we do here? What will we do here? What will this async function do? It will append in our body. What will it append? It will append text. So I will do one thing. I will write div here. I will write initializing. I will write hacking. And these dots should be blinked. These dots should be blinked. So to make these dots blink, we will do one class. By blinking. I don't know how I will do it. I have not made a plan. But I will fix it with the fonts. So I will go to Google Fonts. And I will go to Google Fonts and I will bring a hacking font. Let's see hack anonymous something. At least give something. Hacking font. I will write hacking font. At least see something. Hacker fonts. Hacker font. I am not giving $14 for font. I am not giving $14 for font. I am not giving $14 for font. This font looks good. Let's see if I can find this font. Can I find this font? Collect. No, I can't find it here. Hacked on Google Font. There is no font. Nothing. I will write developer. Developer. I got something. You know what I am doing? I am taking this font, I will select all the variants and import it. I will import it and apply it. I will apply this font family here. I will come here and import it in my style. I have imported many fonts. I will not use all of them. If you are not using all of them, then don't import them. But again, I want to do it quickly. You can see that this font looks like a very long hacking. I will increase the font size. I will increase the font size. I will not use 20 or 30 pixels. It will look better if it is a little bigger. It looks like a terminal. So initializing hacking is coming here. Initializing hacking is coming. I want these three dots to blink. You can feel challenging to blink these dots. I will make this add item function first. I will make a function to bring random delay. I will make a function. I will say const random delay is equal to an arrow function. This will return new promise and resolve reject. I will write set timeout and resolve this. Timeout is equal to mad dot random. We need 1 plus 6 into 7 seconds. I have already told you that if you want to make random number between A and B, then A plus B minus A into 0 and 1 is the random number. This is mad dot random. I will not tell you later. Timeout into 1000 will be required. Because this is in millisecond. Timeout into 1000 will be required. We will wait for random delay. After waiting for random delay, we will add item. This item is an item. We will say document dot body dot append. We will append div here. We will say div is equal to document dot create element. We will say div dot inner HTML is equal to item. Let's see what happens. Initializing hacking is done. If we add random delay to 1 to 7, then what is happening? Nothing will happen. You know what? Can not access add item before initialization. I have written add item below and I am using it later. Let's do it above. Now we will write it above. Let text is equal to this. Now it will be done. See, everything is happening in a little time. Initializing hacking, password files detected, cleaning up. Then sending all passwords and reading all your files. Now how to do blinking? You are saying everything is fine. How to do blinking? We have to do blinking. To do blinking, I will tell you what you have to do. To do blinking, you have to think a little. First, I will make a set interval to do blinking. Set interval will be run at 1000 milliseconds. Or 700 milliseconds. It will run at 1700 milliseconds. naming it simple. Now what I will do? Document.body.lastElementChild. I will say that my last element child is my last element child. I will remove all the dots before that. Because these dots will not be deployed. So I will remove these dots. Now if you see, this will look like this. This is the result. Then it will be like this. So what I want to do? If this is a random delay, what is happening here? I may not have waited. I will see what is the problem here. I did not wait for it? Yes, I did not wait for it. When I am doing an add item, which is an async function. I should wait for it. So I am doing this in my main function. I will have to wait for it to do its main function. I will make a main name and function. I will make a main name and function. I will make a main name and function. The main function will be an async function. I am going to do this. Wait. Now initializing will be done. So let's do this. I will remove the initializing hacking. And if I show you, initializing hacking will be done with some delay. Or I can do one more thing. I will remove initializing hacking from here. I will write initialized hacking. Now reading server. Now reading your data. Reading your files. Password files detected. I am writing sending all these types. So let's do format document. Now let's see how it will be done. So I have taken the last element of the body. Now I have taken the last element of the body. What I want to do in the last element. I want to say document.body.lastElementChild Inner HTML. So I will say last.innerHTML. Last.innerHTML. Last.innerHTML. And I will add a dot in it. So a dot will be added. But what will happen if we do this? A dot will be added. Which we don't want. So if I reload it. Why is the dot not being added? It is not being added. Now it is being added. So this dot is being added. Which obviously we don't want. We don't want our dot to be added. I want it to be added again. As soon as it is added. So what will I do? If last.innerHTML. Ends with triple dot. If it ends with triple dot. So what should I do? Remove its three dots. And if it doesn't end with triple dot. Else what should I do? So if it ends with triple dot. Then what will I do? I will write here. Last.innerHTML. And I will write here. Last.innerHTML. Slice. And I will say. Go from zero. Last.innerHTML. Length. Minus one. In fact, it goes to minus three. So that it ends with three dots. Let's see what will happen. So here initializing. Hacking. Now reading your data. This is three dots blinking. This is three dots blinking. This is three dots blinking. It's good. Three dots blinking. It's going on three dots. And after that. It's going on like this. It seems like something is happening. If you want to increase it. So you can do it for 100 milliseconds. It will be like this. I don't understand. I don't understand. Why are these three dots not blinking? Let's see why these three dots are not blinking. So the thing is. The set interval. This is running. So it should run every 100 milliseconds. And if I run this. Set interval. So this should be the dot. But it's not happening. So let me tell you what's going on. When I will do document.body.last element. Then the script will come. Because the script is also in the body. So we will have to write. document.body.querySelector.dev Now you see. Now we have done our job. Then after that this came. But the problem is that the dev is our first dev. So I want the last dev. So what will I do? I will write document.getElementsByTagName. Get elementsBy tagName Okay. And I will write the dev. And I want the last one. So what I want the last one. So what will I do? I will write last is equal to Last. And I will write Last. And last. length minus 1. So this is the last element. Now it's initializing. Hacking is coming. After this I get this. Then I get this. And if you want this to end in 3 dots. Or if this is not in 3 dots. So what will you do? Whenever this function is going on. Then what will you do? After the add item. All the devs are there. You will check that it should not end with dots. Or it should end with 3 dots. You can do something like that. But I think this is right. If it goes like this. I will let it stay like this. So let's see what is happening now. So this is a good cleaning up. But I have a problem here. Do you know what? This set interval will never be clear. So if I want it to be clear. Then what will I do to clear this? So what will I do? Whenever our for loop ends. What will I do? After this for loop ends. I want that our clear interval is t. So what can I do? I can say that as soon as this function is over. What will I do? I will put another await here. And I will say to await random delay. We will await random delay here. And after that we will clear the interval. Oops! Clear interval t. So you will see how this will go. Hacking will come. Then something else will come. And maybe I will reduce the number of it. But I am not changing this. I don't want to shake the question. I want the question to be the same. And you see that this password file is detected. After this our setting all passwords and personal files to a server. And after this cleaning up. And after this it will stop. After a while. Because I have cleared the interval t. And this is done. So we can do this. I hope you enjoyed this. I would like to see if someone did it right or not. So if someone did it right. Then I will give it a shout out. So let me go to the question. And I will scroll down. So shout out to Rohan Das Rd. Shout out to Saffons Rd. And I will see if they can do this or not. So here they made a function of bling. I have tried to do something. Let me see. So I will do this. And here I will paste it. And here they have written a lot of things. But I promise there is a pending. Hacking PC initializing. Hacking reading your files. Okay. Reading your files. They are coming here. As terminal. Password files detected. Yes. They have done it. They have done it. They have taken a different approach. Now a shout out to Saffons Rd. And they have solved it. And they have shown that this blinking thing is not that difficult. But they are not getting repeated blink. But that's fine. I am pretty impressed. But you have done it. So I will show you the solution. So they have made a bling dot. What will they do? First they are taking a paragraph. And along with that they are taking a resolve function. And then they are generating a random number. Okay. And then you are doing a hacking PC async function. And you are doing all the work again. And you are waiting for it to be repeated. Nice. I like it. I like the solution. And they have modified it. And they have made these dots blink again. So big shout out to Saffons Rd. And then the Alkraj. And the developer Pankaj. And the Sahu. shouting out to Arithrik Roy. the Karak and Felix's users.\u0443 then Mohammad Solomon. Up next.. to Harjw Sinha in \ufffdThe Heart infants finding Tony Aath immediately develops, they are these III ShauxRey Keshry, Somnit e Gamer. and also the Umar 69 150. Umar6915 shout out They have made a great spamming And they have put the solution in 1050 50% Soldier Gaming shout out Then Musseeb Azir shout out Ali Hamza shout out CodeWofficials shout out Azit the Kumar shout out So your terminal That is the green color on the black background That is also fine You can take anything But one thing you have to take care of That I gave you a green background If you have a green background in your question Then whatever the background is That is not going to matter Your wrong solution will be wrong So take care of this If you ever solve any questions I hope you are enjoying these questions And in the coming videos We will do a very good project And build things very quickly And from here I will say that A little bit of an advanced game will start I will say that it will not be advanced Real world game will start Real world game begins now And if you are doing it in companies We will do that in the course very soon So from now on See the course very seriously Because those people Who used to say that this course is very simple Seeing the 5 videos They will say that Yes, the level has increased And the bar has been raised There will be comments like this And please comment if you like And also go to the first video And do review this course if you have not done so yet Thank you so much guys For watching this video And I will see you next time"
+}

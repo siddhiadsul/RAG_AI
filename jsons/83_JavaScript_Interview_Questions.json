@@ -1,0 +1,3183 @@
+{
+    "chunks": [
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 0.0,
+            "end": 4.4,
+            "text": " In today's video, we will look at some advanced JavaScript questions."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 4.4,
+            "end": 7.0600000000000005,
+            "text": " In this Sigma batch, I have told you many things."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 7.0600000000000005,
+            "end": 9.52,
+            "text": " The difference between front and back end is that you have understood it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 9.52,
+            "end": 13.26,
+            "text": " I have talked about many things, but there are some questions that are unanswered."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 13.26,
+            "end": 18.14,
+            "text": " I will answer those questions related to JavaScript, which will help you in your interview."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 18.14,
+            "end": 20.44,
+            "text": " And will increase your overall clarity."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 20.44,
+            "end": 25.2,
+            "text": " I will suggest that you all watch carefully and understand one question."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 25.2,
+            "end": 30.0,
+            "text": " Because in the answer of these questions, there are very important concepts of JavaScript."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 30.0,
+            "end": 33.96,
+            "text": " So, like this video and write JavaScript in the comments section."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 33.96,
+            "end": 35.56,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 35.56,
+            "end": 37.36,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 45.36,
+            "end": 49.519999999999996,
+            "text": " So guys, I have come to my computer screen with all the excitement."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 49.519999999999996,
+            "end": 53.28,
+            "text": " And here I have created some problems for you all."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 53.28,
+            "end": 57.760000000000005,
+            "text": " First is the magical sautéed hat, in which you have given an array to people."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 57.760000000000005,
+            "end": 62.28,
+            "text": " And what you have to do is that you have to assign people a house."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 62.28,
+            "end": 64.4,
+            "text": " Which was a house in our school."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 64.4,
+            "end": 67.0,
+            "text": " Mercury, Venus, Pluto."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 67.0,
+            "end": 69.76,
+            "text": " Sometimes houses were called Red, Green, Blue."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 69.76,
+            "end": 71.88,
+            "text": " There are different houses in different places."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 71.88,
+            "end": 72.68,
+            "text": " What about you?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 72.68,
+            "end": 75.32,
+            "text": " Let me know in the comment section what was your house in your school."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 75.32,
+            "end": 83.24000000000001,
+            "text": " But I will make a file named 0.1 solution in the same time."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 83.36,
+            "end": 84.96,
+            "text": " And yes, I will make an HTML."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 84.96,
+            "end": 87.03999999999999,
+            "text": " Because I am going to solve this problem."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 87.03999999999999,
+            "end": 90.91999999999999,
+            "text": " In HTML, or in JS, when there is a JavaScript problem,"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 90.91999999999999,
+            "end": 92.16,
+            "text": " So let's make a JS."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 92.16,
+            "end": 95.32,
+            "text": " I am going to copy the magical sautéed hat here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 95.32,
+            "end": 96.91999999999999,
+            "text": " I will copy the question first."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 96.91999999999999,
+            "end": 98.44,
+            "text": " And I will put it in a comment."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 98.44,
+            "end": 101.47999999999999,
+            "text": " And the question will be better if it is visible."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 101.47999999999999,
+            "end": 104.44,
+            "text": " So, what I will do is, I will take an array."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 104.44,
+            "end": 107.6,
+            "text": " I will write, let students is equal to."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 107.6,
+            "end": 111.39999999999999,
+            "text": " And I will start taking a name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 111.4,
+            "end": 118.28,
+            "text": " Shubh Anjali, Shivani, Shivangi."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 118.28,
+            "end": 121.68,
+            "text": " And Annapurna."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 121.68,
+            "end": 124.52000000000001,
+            "text": " After that, there will be one."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 124.52000000000001,
+            "end": 127.32000000000001,
+            "text": " What is your name?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 127.32000000000001,
+            "end": 128.32,
+            "text": " Shubh Am."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 128.32,
+            "end": 133.16,
+            "text": " And I will take a big name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 133.16,
+            "end": 134.72,
+            "text": " Krishna Nendu."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 134.72,
+            "end": 140.20000000000002,
+            "text": " And then there will be Ravendra Nathan."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 140.64,
+            "end": 147.32,
+            "text": " And then there will be Shivesh."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 147.32,
+            "end": 149.48,
+            "text": " And a small name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 149.48,
+            "end": 152.11999999999998,
+            "text": " Smaller name, smaller name, smaller name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 152.11999999999998,
+            "end": 153.56,
+            "text": " Smaller name is a calf."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 153.56,
+            "end": 157.92,
+            "text": " And let's take an Emanual."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 157.92,
+            "end": 158.76,
+            "text": " So this is the name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 158.76,
+            "end": 161.39999999999998,
+            "text": " What we have to do is, we have to assign their houses."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 161.39999999999998,
+            "end": 165.23999999999998,
+            "text": " So I will take houses blank."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 165.23999999999998,
+            "end": 167.23999999999998,
+            "text": " I will say, this is an empty house."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 167.24,
+            "end": 171.56,
+            "text": " And I will say, for, I will use a for off loop."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 171.56,
+            "end": 176.20000000000002,
+            "text": " I will say, for student of students."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 176.20000000000002,
+            "end": 179.88,
+            "text": " And here I will write student of students."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 179.88,
+            "end": 181.4,
+            "text": " All simply, what will I do here?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 181.4,
+            "end": 187.16000000000003,
+            "text": " Here I will write that our student, like our first student,"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 187.16000000000003,
+            "end": 193.20000000000002,
+            "text": " I will say, if student dot length is greater than,"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 193.32,
+            "end": 197.79999999999998,
+            "text": " here, or less than 6, if that length is 6,"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 197.79999999999998,
+            "end": 201.2,
+            "text": " means less than 6, then what will we do?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 201.2,
+            "end": 206.56,
+            "text": " If it is less than 6, then we, student dot length is less than 6."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 206.56,
+            "end": 208.28,
+            "text": " So what will we do?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 208.28,
+            "end": 213.32,
+            "text": " We will say, houses.append."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 213.32,
+            "end": 214.0,
+            "text": " What will we do?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 214.0,
+            "end": 217.76,
+            "text": " We will say, the first one, which is our Gryffindor house,"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 217.76,
+            "end": 220.16,
+            "text": " we will put it in it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 220.16,
+            "end": 226.88,
+            "text": " Else if student dot length, student dot length is less than 8,"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 226.88,
+            "end": 230.2,
+            "text": " okay, if it is between 6 and 8, then what is it?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 230.2,
+            "end": 233.12,
+            "text": " Then we have to append the house."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 233.12,
+            "end": 237.4,
+            "text": " We have to use the huffle puff."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 237.4,
+            "end": 240.96,
+            "text": " And after that else, what will we do?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 240.96,
+            "end": 242.07999999999998,
+            "text": " We will do the same thing."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 242.07999999999998,
+            "end": 249.48,
+            "text": " And we will say, if it is smaller than 12, then we will do the raven claw."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 249.48,
+            "end": 251.51999999999998,
+            "text": " And what will we put in it?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 251.51999999999998,
+            "end": 256.71999999999997,
+            "text": " Else we will put it, which is our final house, otherwise you do it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 256.71999999999997,
+            "end": 259.96,
+            "text": " Slytherin, okay, so this will be our house."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 259.96,
+            "end": 264.56,
+            "text": " And we will print the houses by console dot lock."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 264.56,
+            "end": 267.2,
+            "text": " So I will quickly run it from node.js."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 267.2,
+            "end": 270.68,
+            "text": " If you have not installed the node, what happened?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 270.68,
+            "end": 273.03999999999996,
+            "text": " Error came, there is no problem."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 273.03999999999996,
+            "end": 276.56,
+            "text": " These are our houses, these are our let houses."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 276.56,
+            "end": 278.4,
+            "text": " Why did we make it like this?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 278.44,
+            "end": 280.52,
+            "text": " It says houses dot append is not a function."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 280.52,
+            "end": 283.23999999999995,
+            "text": " So append is a function of python."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 283.23999999999995,
+            "end": 285.44,
+            "text": " We will have to write push, okay."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 285.44,
+            "end": 286.64,
+            "text": " So it will work now."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 286.64,
+            "end": 290.08,
+            "text": " So see, these are our houses, their list has come."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 290.08,
+            "end": 293.12,
+            "text": " The first student show, we got the graph indoor."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 293.12,
+            "end": 297.52,
+            "text": " Then we got Anjali, Huffle puff, then Shivani, Huffle puff, then raven claw."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 297.52,
+            "end": 300.56,
+            "text": " These are the houses, we have got them all."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 300.56,
+            "end": 305.88,
+            "text": " Okay, so I hope you understood how our program is working."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 305.88,
+            "end": 307.0,
+            "text": " Now what will I do?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 307.0,
+            "end": 311.15999999999997,
+            "text": " In the next question, I will not solve all the questions yet."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 311.15999999999997,
+            "end": 313.28,
+            "text": " You have to solve some questions too."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 313.28,
+            "end": 318.28,
+            "text": " And after that you tell me which question you find the most difficult."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 318.28,
+            "end": 319.96,
+            "text": " If you have any suggestions, then tell me."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 319.96,
+            "end": 323.32,
+            "text": " And until you are watching this video, by the time you are watching this video,"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 323.32,
+            "end": 326.68,
+            "text": " there is a good chance that I have uploaded the solution."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 326.68,
+            "end": 328.68,
+            "text": " Okay, I will tell you this too."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 328.68,
+            "end": 331.68,
+            "text": " So you will get a solution for every question in the solution folder."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 331.68,
+            "end": 333.24,
+            "text": " But I will skip something here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 333.24,
+            "end": 334.84,
+            "text": " It is a question like double trouble."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 334.84,
+            "end": 339.47999999999996,
+            "text": " You are tasked with writing a function that doubles each element in an array."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 339.47999999999996,
+            "end": 340.59999999999997,
+            "text": " However, there is a catch."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 340.59999999999997,
+            "end": 344.64,
+            "text": " So what you have to do is double the element array."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 344.64,
+            "end": 347.96,
+            "text": " If there are two consecutive duplicates in any array,"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 347.96,
+            "end": 350.59999999999997,
+            "text": " then you will only double the first one."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 350.59999999999997,
+            "end": 353.47999999999996,
+            "text": " Okay, if I have to increase the difficulty of this question,"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 353.47999999999996,
+            "end": 357.44,
+            "text": " then I can say that you will randomly double one of them."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 357.44,
+            "end": 359.64,
+            "text": " So this question you are doing it yourself."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 359.64,
+            "end": 363.03999999999996,
+            "text": " Then mirror, mirror, imagine you have a string and you need to create a new string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 363.04,
+            "end": 368.48,
+            "text": " That is a mirror image of the original writer function that appends the reversed version of the original string to itself."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 368.48,
+            "end": 370.48,
+            "text": " What you have to do is to append."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 370.48,
+            "end": 373.28000000000003,
+            "text": " You have to connect one string to the other string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 373.28000000000003,
+            "end": 377.76000000000005,
+            "text": " They have the same string, but the other string is the reverse string of the first string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 377.76000000000005,
+            "end": 378.76000000000005,
+            "text": " Okay, good."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 378.76000000000005,
+            "end": 380.28000000000003,
+            "text": " Now password validator."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 380.28000000000003,
+            "end": 380.88,
+            "text": " What is this?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 380.88,
+            "end": 388.44,
+            "text": " You have to create a password validation feature that will check that your password should be at least 8 characters."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 388.44,
+            "end": 392.04,
+            "text": " There should be uppercase, lowercase letters."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 392.04,
+            "end": 394.64000000000004,
+            "text": " And along with that, there should be at least one digit."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 394.64000000000004,
+            "end": 398.16,
+            "text": " So you can solve this problem by using dot length."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 398.16,
+            "end": 403.40000000000003,
+            "text": " Then you can check here that there are uppercase and lowercase letters or not."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 403.40000000000003,
+            "end": 405.72,
+            "text": " Now how will you check uppercase and lowercase?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 405.72,
+            "end": 413.92,
+            "text": " One very, I would say, a very simple way to do this is to make a list in which there are all uppercase and all lowercase in English."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 413.92,
+            "end": 420.40000000000003,
+            "text": " And according to that, you can do another smart way which you can do with sky value."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 420.4,
+            "end": 426.71999999999997,
+            "text": " So what you do is simply go to Google and write sky value in JS."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 426.71999999999997,
+            "end": 432.56,
+            "text": " And what you will get is a program which will give you any character of sky value."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 432.56,
+            "end": 436.88,
+            "text": " So what is here is that if you use the care code at, you will get sky value."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 436.88,
+            "end": 438.28,
+            "text": " Now what is care code?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 438.28,
+            "end": 443.0,
+            "text": " You guys do some research about sky value and tell me about this question by solving it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 443.0,
+            "end": 443.79999999999995,
+            "text": " Okay, right?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 443.79999999999995,
+            "end": 444.71999999999997,
+            "text": " You do it too."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 444.71999999999997,
+            "end": 445.71999999999997,
+            "text": " It's great."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 445.71999999999997,
+            "end": 447.79999999999995,
+            "text": " I hope you will enjoy doing this."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 447.8,
+            "end": 453.16,
+            "text": " If there is some selector, you are working on a function that should sum all numbers in an area until it encounters a negative number."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 453.16,
+            "end": 454.96000000000004,
+            "text": " But it is a simple question."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 454.96000000000004,
+            "end": 456.68,
+            "text": " I won't even answer that question here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 456.68,
+            "end": 462.56,
+            "text": " Wall encounter, you need to create a function that counts the number of vowels in a given string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 462.56,
+            "end": 465.44,
+            "text": " Consider both uppercase and lowercase vowels."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 465.44,
+            "end": 471.64,
+            "text": " So what you have to do is that the vowels that are A, E, I, O, U, you have to count them."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 471.64,
+            "end": 473.0,
+            "text": " And what will you do simply?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 473.0,
+            "end": 475.72,
+            "text": " You can create an array of vowels."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 475.72,
+            "end": 481.24,
+            "text": " And see that A, E, I, O, U are coming in your string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 481.24,
+            "end": 483.0,
+            "text": " And if they are coming, then how many times are they coming?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 483.0,
+            "end": 484.08,
+            "text": " Okay, it's simple."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 484.08,
+            "end": 485.84,
+            "text": " By the way, I have created this MD file."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 485.84,
+            "end": 491.36,
+            "text": " And if you want to preview the MD, then preview it here and you can make a tab like this."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 491.36,
+            "end": 494.92,
+            "text": " Okay, just in case you don't know and if you want to know, I told you."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 494.92,
+            "end": 496.88,
+            "text": " Okay, so this is wall encounter."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 496.88,
+            "end": 498.64,
+            "text": " Now I will solve this question and tell you."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 498.64,
+            "end": 501.36,
+            "text": " And I will tell you about local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 501.36,
+            "end": 508.84000000000003,
+            "text": " So I will use 07 underscore local storage.js."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 508.84000000000003,
+            "end": 511.40000000000003,
+            "text": " I will add a hint of the question here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 511.40000000000003,
+            "end": 512.8000000000001,
+            "text": " There is no point in writing the solution."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 512.8000000000001,
+            "end": 518.72,
+            "text": " But I will make houses.js or I have made local storage.js."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 518.72,
+            "end": 520.64,
+            "text": " I will make the edge of the house smaller."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 520.64,
+            "end": 522.12,
+            "text": " I will make local storage.js."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 522.12,
+            "end": 525.24,
+            "text": " So first of all, I want to explain the concept of local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 525.24,
+            "end": 527.5600000000001,
+            "text": " The concept of local storage is in the browser."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 527.5600000000001,
+            "end": 529.16,
+            "text": " So first of all, we are not going to use it in node.js."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 529.16,
+            "end": 531.2,
+            "text": " We are going to run it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 531.2,
+            "end": 536.4000000000001,
+            "text": " Okay, I will write a script tag here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 536.4000000000001,
+            "end": 543.8000000000001,
+            "text": " And I will write in the script tag, let A is equal to, and I will write Malo 57."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 543.8000000000001,
+            "end": 548.48,
+            "text": " Okay, and I will write a prompt here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 548.48,
+            "end": 551.8000000000001,
+            "text": " And I will say, you put your name here and enter your name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 551.8000000000001,
+            "end": 554.2,
+            "text": " Malo, I asked for a simple version, enter your name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 554.2,
+            "end": 559.96,
+            "text": " Now what I want is to store the name here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 559.96,
+            "end": 568.48,
+            "text": " Okay, I will write here document.write and I will say welcome."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 568.48,
+            "end": 572.2,
+            "text": " Okay, and I will say here my name will be welcome."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 572.2,
+            "end": 576.52,
+            "text": " So if I show it to you, then you see, I will write and welcome."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 576.52,
+            "end": 578.76,
+            "text": " It will come here because it is okay."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 578.76,
+            "end": 581.32,
+            "text": " But I will reload it and ask for my name again."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 581.32,
+            "end": 584.32,
+            "text": " So Malo, I want to store this value in my browser in some way."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 584.32,
+            "end": 585.44,
+            "text": " So can I do it?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 585.44,
+            "end": 586.76,
+            "text": " Yes, I can do it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 586.76,
+            "end": 588.2800000000001,
+            "text": " As a string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 588.28,
+            "end": 589.6,
+            "text": " And what will I do here?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 589.6,
+            "end": 598.88,
+            "text": " I will write local storage dot set item and I will write name here and I will write A here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 598.88,
+            "end": 602.88,
+            "text": " So what will happen is that my name will be set in local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 602.88,
+            "end": 611.0,
+            "text": " Then whenever I start my script, I will write here if local storage dot get item and I will write a name here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 611.0,
+            "end": 614.0,
+            "text": " That is, I will try to remove the item from the local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 614.0,
+            "end": 616.4,
+            "text": " So what will I do if I get it?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 616.4,
+            "end": 625.44,
+            "text": " I will write document.write and a is equal to a is equal to, and I will write here local storage dot get item name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 625.44,
+            "end": 626.64,
+            "text": " Okay, I will write here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 627.8,
+            "end": 632.12,
+            "text": " And if this name is not in my local storage, what will happen then?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 632.12,
+            "end": 634.12,
+            "text": " I will show you what will happen then?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 634.12,
+            "end": 636.24,
+            "text": " I wrote here local storage dot get item name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 636.24,
+            "end": 637.28,
+            "text": " This will be null."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 637.28,
+            "end": 644.28,
+            "text": " But if I name the set item in local storage, then it will be set and if I name it local storage, it won't give me null."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 644.28,
+            "end": 647.28,
+            "text": " It will give me the actual name by taking it out from local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 647.28,
+            "end": 650.28,
+            "text": " So by combining all these, you can store key value pairs in local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 650.28,
+            "end": 654.28,
+            "text": " So I will write document.write welcome, so I will get my name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 654.28,
+            "end": 659.28,
+            "text": " And I will put it in else, if there is no set in local storage, then what should I do?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 659.28,
+            "end": 663.28,
+            "text": " Set it. So I am doing this thing. Suppose I write Harry here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 663.28,
+            "end": 666.28,
+            "text": " And I wrote Harry here, so why didn't I write welcome?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 666.28,
+            "end": 669.28,
+            "text": " Welcome Harry came here. So what did I do?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 669.28,
+            "end": 673.28,
+            "text": " I set it. I will try local storage and set it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 673.28,
+            "end": 679.28,
+            "text": " So what will happen? Now when I open this website from this browser, then I will get this Harry stored."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 679.28,
+            "end": 683.28,
+            "text": " But if I open this website in guest window, I am opening it in guest window."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 683.28,
+            "end": 686.28,
+            "text": " Suppose I write Shubham this time, then welcome Shubham came."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 686.28,
+            "end": 690.28,
+            "text": " Now when I reload it from this browser, then welcome Shubham will come."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 690.28,
+            "end": 694.28,
+            "text": " Now can I store objects in it? Yes, I can store objects."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 694.28,
+            "end": 697.28,
+            "text": " And what happens to store objects? Let's do something like this."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 697.28,
+            "end": 712.28,
+            "text": " Suppose I have an object A is equal to and suppose here I say that Harry 1 and Rohan 67."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 712.28,
+            "end": 718.28,
+            "text": " And what will I do here? I want to store Harry 1 and Rohan 69."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 718.28,
+            "end": 721.28,
+            "text": " So what will I do? I will do JSON.stringify."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 721.28,
+            "end": 725.28,
+            "text": " So here is a JSON object from which we can stringify any object."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 725.28,
+            "end": 729.28,
+            "text": " So I have converted it into a string, JavaScript object."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 729.28,
+            "end": 733.28,
+            "text": " We can convert any JavaScript object into a string from this function."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 733.28,
+            "end": 736.28,
+            "text": " And now I can set it in local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 736.28,
+            "end": 740.28,
+            "text": " So I will do local storage.setItem."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 740.28,
+            "end": 745.28,
+            "text": " And here I will write guys. Suppose I write and I want to store A."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 745.28,
+            "end": 747.28,
+            "text": " So here I have set it in my local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 747.28,
+            "end": 750.28,
+            "text": " Now I will do local storage.getItem."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 750.28,
+            "end": 753.28,
+            "text": " And I will write guys here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 753.28,
+            "end": 755.28,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 755.28,
+            "end": 757.28,
+            "text": " That I will get to see this object."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 757.28,
+            "end": 760.28,
+            "text": " Actually I should have done JSON.stringifyA."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 760.28,
+            "end": 762.28,
+            "text": " I should have done this object object. So I made a mistake."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 762.28,
+            "end": 766.28,
+            "text": " So I will correct it. Actually I can only put string in local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 766.28,
+            "end": 768.28,
+            "text": " So I will do JSON.stringifyA."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 768.28,
+            "end": 770.28,
+            "text": " So this will return a string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 770.28,
+            "end": 772.28,
+            "text": " And I want to put the same string in setItem."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 772.28,
+            "end": 776.28,
+            "text": " So I will do this. And then I will do local storage.getItem."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 776.28,
+            "end": 778.28,
+            "text": " Guys, so I will get a string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 778.28,
+            "end": 780.28,
+            "text": " But I want to get it as an object."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 780.28,
+            "end": 782.28,
+            "text": " So I will pass it in an object."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 782.28,
+            "end": 785.28,
+            "text": " And for that I will use JSON.parse method."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 785.28,
+            "end": 788.28,
+            "text": " Which will do whatever string I give."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 788.28,
+            "end": 792.28,
+            "text": " So I will do local storage.getItems."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 792.28,
+            "end": 794.28,
+            "text": " And here look, it will convert me back into an object."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 794.28,
+            "end": 797.28,
+            "text": " So we can store only string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 797.28,
+            "end": 800.28,
+            "text": " But we can pass that string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 800.28,
+            "end": 804.28,
+            "text": " So I hope you understood how to pass string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 804.28,
+            "end": 806.28,
+            "text": " How to stringify."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 806.28,
+            "end": 809.28,
+            "text": " And why did we stringify an object?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 809.28,
+            "end": 811.28,
+            "text": " Because we wanted to put it in local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 811.28,
+            "end": 813.28,
+            "text": " Now if you want to see local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 813.28,
+            "end": 815.28,
+            "text": " Then you can go here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 815.28,
+            "end": 817.28,
+            "text": " And you go to application."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 817.28,
+            "end": 819.28,
+            "text": " Go to local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 819.28,
+            "end": 821.28,
+            "text": " Here is local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 821.28,
+            "end": 823.28,
+            "text": " And you will get local storage of this website."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 823.28,
+            "end": 825.28,
+            "text": " So which local storage is there in it?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 825.28,
+            "end": 827.28,
+            "text": " I will zoom out."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 827.28,
+            "end": 829.28,
+            "text": " I have zoomed in a little bit."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 829.28,
+            "end": 831.28,
+            "text": " Here is the name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 831.28,
+            "end": 833.28,
+            "text": " I have stored this as a string."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 833.28,
+            "end": 835.28,
+            "text": " So I can retrieve it and pass it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 835.28,
+            "end": 837.28,
+            "text": " So it is like a database."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 837.28,
+            "end": 839.28,
+            "text": " Which is on the browser."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 839.28,
+            "end": 841.28,
+            "text": " And it will be different from every browser."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 841.28,
+            "end": 843.28,
+            "text": " So I hope you understood this question."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 843.28,
+            "end": 845.28,
+            "text": " And you also understood this solution."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 845.28,
+            "end": 847.28,
+            "text": " Now come here to this question."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 847.28,
+            "end": 850.28,
+            "text": " You are working on a node takeM and you want to implement a function name."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 850.28,
+            "end": 852.28,
+            "text": " Save node to local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 852.28,
+            "end": 854.28,
+            "text": " That take a node object."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 854.28,
+            "end": 856.28,
+            "text": " And saves it to your browser's local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 856.28,
+            "end": 858.28,
+            "text": " So you write a function."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 858.28,
+            "end": 860.28,
+            "text": " Which tells you to take a node."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 860.28,
+            "end": 862.28,
+            "text": " So I write a function."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 862.28,
+            "end": 864.28,
+            "text": " Function."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 864.28,
+            "end": 866.28,
+            "text": " And the name of this function is save node to local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 866.28,
+            "end": 868.28,
+            "text": " And here you see what it will do."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 868.28,
+            "end": 870.28,
+            "text": " It will take a node and store it in local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 870.28,
+            "end": 872.28,
+            "text": " So what I will do is."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 872.28,
+            "end": 874.28,
+            "text": " I will say local storage.set item node."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 874.28,
+            "end": 876.28,
+            "text": " So I have written this function."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 876.28,
+            "end": 878.28,
+            "text": " I will say node and write a."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 878.28,
+            "end": 880.28,
+            "text": " Okay."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 880.28,
+            "end": 882.28,
+            "text": " So I will write a."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 882.28,
+            "end": 884.28,
+            "text": " And I will write a."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 884.28,
+            "end": 886.28,
+            "text": " And I will write a."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 886.28,
+            "end": 888.28,
+            "text": " Okay."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 888.28,
+            "end": 890.28,
+            "text": " Sorry I will write a."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 890.28,
+            "end": 892.28,
+            "text": " And I will store the node in the node."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 892.28,
+            "end": 894.28,
+            "text": " And here I will put a prompt."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 894.28,
+            "end": 896.28,
+            "text": " I will say enter your node."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 896.28,
+            "end": 898.28,
+            "text": " And here I will say local storage.set item."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 898.28,
+            "end": 900.28,
+            "text": " Or I will call this function."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 900.28,
+            "end": 902.28,
+            "text": " I will copy this."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 902.28,
+            "end": 904.28,
+            "text": " And I will paste it here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 904.28,
+            "end": 906.28,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 906.28,
+            "end": 908.28,
+            "text": " And I will remove it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 908.28,
+            "end": 910.28,
+            "text": " I will remove it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 910.28,
+            "end": 912.28,
+            "text": " And after that."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 912.28,
+            "end": 914.28,
+            "text": " What will I do?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 914.28,
+            "end": 916.28,
+            "text": " I will alert you."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 916.28,
+            "end": 918.28,
+            "text": " And I will say."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 918.28,
+            "end": 920.28,
+            "text": " Whatever your node is."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 920.28,
+            "end": 922.28,
+            "text": " You will see."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 922.28,
+            "end": 924.28,
+            "text": " So let's do one thing."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 924.28,
+            "end": 926.28,
+            "text": " Why don't we do this on one click."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 926.28,
+            "end": 928.28,
+            "text": " So I will make a button."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 928.28,
+            "end": 930.28,
+            "text": " And I will write add node."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 930.28,
+            "end": 932.28,
+            "text": " And."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 932.28,
+            "end": 934.28,
+            "text": " What will I do?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 934.28,
+            "end": 936.28,
+            "text": " I will remove it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 936.28,
+            "end": 938.28,
+            "text": " What I am doing here is."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 938.28,
+            "end": 940.28,
+            "text": " What I have written."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 940.28,
+            "end": 942.28,
+            "text": " Document.query selector."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 942.28,
+            "end": 944.28,
+            "text": " And here the button."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 944.28,
+            "end": 946.28,
+            "text": " And add event listener."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 946.28,
+            "end": 948.28,
+            "text": " Click."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 948.28,
+            "end": 950.28,
+            "text": " And I will write a function here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 950.28,
+            "end": 952.28,
+            "text": " And I will say."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 952.28,
+            "end": 954.28,
+            "text": " Look at the user."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 954.28,
+            "end": 956.28,
+            "text": " And I have asked him what is the node."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 956.28,
+            "end": 958.28,
+            "text": " And store the node on local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 958.28,
+            "end": 960.28,
+            "text": " And write document."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 960.28,
+            "end": 962.28,
+            "text": " Note."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 962.28,
+            "end": 964.28,
+            "text": " And write the node on the document."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 964.28,
+            "end": 966.28,
+            "text": " And if the click is not working."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 966.28,
+            "end": 968.28,
+            "text": " So what will you do?"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 968.28,
+            "end": 970.28,
+            "text": " You will retrieve the node."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 970.28,
+            "end": 972.28,
+            "text": " And you will say."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 972.28,
+            "end": 974.28,
+            "text": " Let node is equal to local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 974.28,
+            "end": 976.28,
+            "text": " Get item."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 976.28,
+            "end": 978.28,
+            "text": " And here you will note."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 978.28,
+            "end": 980.28,
+            "text": " And here you will write document."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 980.28,
+            "end": 982.28,
+            "text": " Now that node can be null."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 982.28,
+            "end": 984.28,
+            "text": " That node can be null."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 984.28,
+            "end": 986.28,
+            "text": " So let's see how it works."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 986.28,
+            "end": 988.28,
+            "text": " So I will cancel it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 988.28,
+            "end": 990.28,
+            "text": " And I will reset it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 990.28,
+            "end": 992.28,
+            "text": " So I will click on add node."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 992.28,
+            "end": 994.28,
+            "text": " As if there is a error."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 994.28,
+            "end": 996.28,
+            "text": " The node is not defined."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 996.28,
+            "end": 998.28,
+            "text": " So local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 998.28,
+            "end": 1000.28,
+            "text": " Note."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1000.28,
+            "end": 1002.28,
+            "text": " I will write a note here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1002.28,
+            "end": 1004.28,
+            "text": " Ok."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1004.28,
+            "end": 1006.28,
+            "text": " So as soon as I click on this."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1006.28,
+            "end": 1008.28,
+            "text": " And here it says."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1008.28,
+            "end": 1010.28,
+            "text": " Note."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1010.28,
+            "end": 1012.28,
+            "text": " Please buy some food."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1012.28,
+            "end": 1014.28,
+            "text": " Ok."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1014.28,
+            "end": 1016.28,
+            "text": " So I will write document."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1016.28,
+            "end": 1018.28,
+            "text": " And write the note."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1018.28,
+            "end": 1020.28,
+            "text": " When something will happen."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1020.28,
+            "end": 1022.28,
+            "text": " If the note is null."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1022.28,
+            "end": 1024.28,
+            "text": " Then I will not write document."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1024.28,
+            "end": 1026.28,
+            "text": " So here my note is already here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1026.28,
+            "end": 1028.28,
+            "text": " I will add note."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1028.28,
+            "end": 1030.28,
+            "text": " Please buy some"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1030.28,
+            "end": 1032.28,
+            "text": " fruits."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1032.28,
+            "end": 1034.28,
+            "text": " Ok. So here please buy some fruits."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1034.28,
+            "end": 1036.28,
+            "text": " But I have a problem."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1036.28,
+            "end": 1038.28,
+            "text": " That the button of add node is gone."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1038.28,
+            "end": 1040.28,
+            "text": " So I will write a div."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1040.28,
+            "end": 1042.28,
+            "text": " And I will add div.node."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1042.28,
+            "end": 1044.28,
+            "text": " And I will not write document."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1044.28,
+            "end": 1046.28,
+            "text": " I will write"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1046.28,
+            "end": 1048.28,
+            "text": " document.querySelector"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1050.28,
+            "end": 1052.28,
+            "text": " And I will say."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1052.28,
+            "end": 1054.28,
+            "text": " The dot"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1054.28,
+            "end": 1056.28,
+            "text": " note"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1056.28,
+            "end": 1058.28,
+            "text": " is equal to the inner HTML."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1058.28,
+            "end": 1060.28,
+            "text": " Ok."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1060.28,
+            "end": 1062.28,
+            "text": " So my button will not disappear."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1062.28,
+            "end": 1064.28,
+            "text": " So this is better."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1064.28,
+            "end": 1066.28,
+            "text": " So here I will click on add node."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1066.28,
+            "end": 1068.28,
+            "text": " I know I wrote something."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1068.28,
+            "end": 1070.28,
+            "text": " And it is still missing."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1070.28,
+            "end": 1072.28,
+            "text": " I clicked on add node."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1072.28,
+            "end": 1074.28,
+            "text": " I wrote something else."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1074.28,
+            "end": 1076.28,
+            "text": " Let me see what is the problem here."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1076.28,
+            "end": 1078.28,
+            "text": " Ok. So I am writing document."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1078.28,
+            "end": 1080.28,
+            "text": " I should have done this."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1080.28,
+            "end": 1082.28,
+            "text": " Ok. So here I will add"
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1082.28,
+            "end": 1084.28,
+            "text": " He Harry."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1084.28,
+            "end": 1086.28,
+            "text": " Now you can do this style."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1086.28,
+            "end": 1088.28,
+            "text": " We have done CSS."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1088.28,
+            "end": 1090.28,
+            "text": " I do not want to do this again."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1090.28,
+            "end": 1092.28,
+            "text": " But we solved this 7 questions."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1092.28,
+            "end": 1094.28,
+            "text": " So what you have to do."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1094.28,
+            "end": 1096.28,
+            "text": " You have to solve the 8, 9, 10 and further questions."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1096.28,
+            "end": 1098.28,
+            "text": " Here is the question of async area mapping."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1098.28,
+            "end": 1100.28,
+            "text": " Here is the question of async area mapping."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1100.28,
+            "end": 1102.28,
+            "text": " Which will do."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1102.28,
+            "end": 1104.28,
+            "text": " It will return the area of promises."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1104.28,
+            "end": 1106.28,
+            "text": " And you have to display them."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1106.28,
+            "end": 1108.28,
+            "text": " 500 milliseconds in its gap."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1108.28,
+            "end": 1110.28,
+            "text": " So how will you make this."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1110.28,
+            "end": 1112.28,
+            "text": " Then there is a use case of e-commerce."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1112.28,
+            "end": 1114.28,
+            "text": " Which I have implemented."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1114.28,
+            "end": 1116.28,
+            "text": " You can see that."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1116.28,
+            "end": 1118.28,
+            "text": " Then there is a problem of coffee machine."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1118.28,
+            "end": 1120.28,
+            "text": " In your coffee shop application."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1120.28,
+            "end": 1122.28,
+            "text": " You need to simulate the process of doing coffee async."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1122.28,
+            "end": 1124.28,
+            "text": " So you have to solve this."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1124.28,
+            "end": 1126.28,
+            "text": " And there is a filter method."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1126.28,
+            "end": 1128.28,
+            "text": " You can use it directly."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1128.28,
+            "end": 1130.28,
+            "text": " Filter method."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1130.28,
+            "end": 1132.28,
+            "text": " Then there is a token."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1132.28,
+            "end": 1134.28,
+            "text": " You have to set it in local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1134.28,
+            "end": 1136.28,
+            "text": " Again there is a problem of local storage."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1136.28,
+            "end": 1138.28,
+            "text": " You have to use the top of the card totalizer."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1138.28,
+            "end": 1140.28,
+            "text": " There are objects in it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1140.28,
+            "end": 1142.28,
+            "text": " There is a price."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1142.28,
+            "end": 1144.28,
+            "text": " You have to take the price from it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1144.28,
+            "end": 1146.28,
+            "text": " And sum it all up."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1146.28,
+            "end": 1148.28,
+            "text": " Then there is a window scroller."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1148.28,
+            "end": 1150.28,
+            "text": " You have seen that scroll to top."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1150.28,
+            "end": 1152.28,
+            "text": " How will you do it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1152.28,
+            "end": 1154.28,
+            "text": " If I have not told you. Then search JavaScript."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1154.28,
+            "end": 1156.28,
+            "text": " How to scroll to a location in JavaScript."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1156.28,
+            "end": 1158.28,
+            "text": " And you will get MDN."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1158.28,
+            "end": 1160.28,
+            "text": " Stack Overflow."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1160.28,
+            "end": 1162.28,
+            "text": " Chat GPT."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1162.28,
+            "end": 1164.28,
+            "text": " How do you do it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1164.28,
+            "end": 1166.28,
+            "text": " If you have a question on your side."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1166.28,
+            "end": 1168.28,
+            "text": " You can learn how to solve it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1168.28,
+            "end": 1170.28,
+            "text": " And your knowledge will go up."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1170.28,
+            "end": 1172.28,
+            "text": " It will not go down."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1172.28,
+            "end": 1174.28,
+            "text": " So I hope you have fun."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1174.28,
+            "end": 1176.28,
+            "text": " The next project that will come."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1176.28,
+            "end": 1178.28,
+            "text": " It will be very dangerous."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1178.28,
+            "end": 1180.28,
+            "text": " And you will enjoy doing it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1180.28,
+            "end": 1182.28,
+            "text": " Because that project is a project."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1182.28,
+            "end": 1184.28,
+            "text": " And you will know in the next video."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1184.28,
+            "end": 1186.28,
+            "text": " What is it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1186.28,
+            "end": 1188.28,
+            "text": " And if you are watching this video."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1188.28,
+            "end": 1190.28,
+            "text": " You must have seen the title of the video."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1190.28,
+            "end": 1192.28,
+            "text": " But if you are watching."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1192.28,
+            "end": 1194.28,
+            "text": " Wait a little."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1194.28,
+            "end": 1196.28,
+            "text": " But come back tomorrow."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1196.28,
+            "end": 1198.28,
+            "text": " And watch that video."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1198.28,
+            "end": 1200.28,
+            "text": " Because that video is very dangerous."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1200.28,
+            "end": 1202.28,
+            "text": " And it is a very good project."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1202.28,
+            "end": 1204.28,
+            "text": " And I tell you so much."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1204.28,
+            "end": 1206.28,
+            "text": " That you will show your employer."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1206.28,
+            "end": 1208.28,
+            "text": " You will tell your employer."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1208.28,
+            "end": 1210.28,
+            "text": " Ask me anything."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1210.28,
+            "end": 1212.28,
+            "text": " And when he will ask you."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1212.28,
+            "end": 1214.28,
+            "text": " When you have implemented such a big functionality."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1214.28,
+            "end": 1216.28,
+            "text": " Then you come."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1216.28,
+            "end": 1218.28,
+            "text": " Actually it will be very dangerous."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1218.28,
+            "end": 1220.28,
+            "text": " I am saying this. I am not saying this."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1220.28,
+            "end": 1222.28,
+            "text": " I am saying this on this project."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1222.28,
+            "end": 1224.28,
+            "text": " The level of front end."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1224.28,
+            "end": 1226.28,
+            "text": " The level of logic that we are using."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1226.28,
+            "end": 1228.28,
+            "text": " What I have made."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1228.28,
+            "end": 1230.28,
+            "text": " You will know in actual."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1230.28,
+            "end": 1232.28,
+            "text": " That this is something good."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1232.28,
+            "end": 1234.28,
+            "text": " And when you see."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1234.28,
+            "end": 1236.28,
+            "text": " You will want to make it yourself."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1236.28,
+            "end": 1238.28,
+            "text": " So wait for it."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1238.28,
+            "end": 1240.28,
+            "text": " So with that said."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1240.28,
+            "end": 1242.28,
+            "text": " Wait for the next video."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1242.28,
+            "end": 1244.28,
+            "text": " Wait for the next video."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1244.28,
+            "end": 1246.28,
+            "text": " Wait for the next video."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1246.28,
+            "end": 1248.28,
+            "text": " Wait for the next video."
+        },
+        {
+            "number": "83",
+            "title": "JavaScript Interview Questions",
+            "start": 1248.28,
+            "end": 1250.28,
+            "text": " Wait for the next video."
+        }
+    ],
+    "text": " In today's video, we will look at some advanced JavaScript questions. In this Sigma batch, I have told you many things. The difference between front and back end is that you have understood it. I have talked about many things, but there are some questions that are unanswered. I will answer those questions related to JavaScript, which will help you in your interview. And will increase your overall clarity. I will suggest that you all watch carefully and understand one question. Because in the answer of these questions, there are very important concepts of JavaScript. So, like this video and write JavaScript in the comments section. Let's go to the computer screen. Let's roll the intro. So guys, I have come to my computer screen with all the excitement. And here I have created some problems for you all. First is the magical sautéed hat, in which you have given an array to people. And what you have to do is that you have to assign people a house. Which was a house in our school. Mercury, Venus, Pluto. Sometimes houses were called Red, Green, Blue. There are different houses in different places. What about you? Let me know in the comment section what was your house in your school. But I will make a file named 0.1 solution in the same time. And yes, I will make an HTML. Because I am going to solve this problem. In HTML, or in JS, when there is a JavaScript problem, So let's make a JS. I am going to copy the magical sautéed hat here. I will copy the question first. And I will put it in a comment. And the question will be better if it is visible. So, what I will do is, I will take an array. I will write, let students is equal to. And I will start taking a name. Shubh Anjali, Shivani, Shivangi. And Annapurna. After that, there will be one. What is your name? Shubh Am. And I will take a big name. Krishna Nendu. And then there will be Ravendra Nathan. And then there will be Shivesh. And a small name. Smaller name, smaller name, smaller name. Smaller name is a calf. And let's take an Emanual. So this is the name. What we have to do is, we have to assign their houses. So I will take houses blank. I will say, this is an empty house. And I will say, for, I will use a for off loop. I will say, for student of students. And here I will write student of students. All simply, what will I do here? Here I will write that our student, like our first student, I will say, if student dot length is greater than, here, or less than 6, if that length is 6, means less than 6, then what will we do? If it is less than 6, then we, student dot length is less than 6. So what will we do? We will say, houses.append. What will we do? We will say, the first one, which is our Gryffindor house, we will put it in it. Else if student dot length, student dot length is less than 8, okay, if it is between 6 and 8, then what is it? Then we have to append the house. We have to use the huffle puff. And after that else, what will we do? We will do the same thing. And we will say, if it is smaller than 12, then we will do the raven claw. And what will we put in it? Else we will put it, which is our final house, otherwise you do it. Slytherin, okay, so this will be our house. And we will print the houses by console dot lock. So I will quickly run it from node.js. If you have not installed the node, what happened? Error came, there is no problem. These are our houses, these are our let houses. Why did we make it like this? It says houses dot append is not a function. So append is a function of python. We will have to write push, okay. So it will work now. So see, these are our houses, their list has come. The first student show, we got the graph indoor. Then we got Anjali, Huffle puff, then Shivani, Huffle puff, then raven claw. These are the houses, we have got them all. Okay, so I hope you understood how our program is working. Now what will I do? In the next question, I will not solve all the questions yet. You have to solve some questions too. And after that you tell me which question you find the most difficult. If you have any suggestions, then tell me. And until you are watching this video, by the time you are watching this video, there is a good chance that I have uploaded the solution. Okay, I will tell you this too. So you will get a solution for every question in the solution folder. But I will skip something here. It is a question like double trouble. You are tasked with writing a function that doubles each element in an array. However, there is a catch. So what you have to do is double the element array. If there are two consecutive duplicates in any array, then you will only double the first one. Okay, if I have to increase the difficulty of this question, then I can say that you will randomly double one of them. So this question you are doing it yourself. Then mirror, mirror, imagine you have a string and you need to create a new string. That is a mirror image of the original writer function that appends the reversed version of the original string to itself. What you have to do is to append. You have to connect one string to the other string. They have the same string, but the other string is the reverse string of the first string. Okay, good. Now password validator. What is this? You have to create a password validation feature that will check that your password should be at least 8 characters. There should be uppercase, lowercase letters. And along with that, there should be at least one digit. So you can solve this problem by using dot length. Then you can check here that there are uppercase and lowercase letters or not. Now how will you check uppercase and lowercase? One very, I would say, a very simple way to do this is to make a list in which there are all uppercase and all lowercase in English. And according to that, you can do another smart way which you can do with sky value. So what you do is simply go to Google and write sky value in JS. And what you will get is a program which will give you any character of sky value. So what is here is that if you use the care code at, you will get sky value. Now what is care code? You guys do some research about sky value and tell me about this question by solving it. Okay, right? You do it too. It's great. I hope you will enjoy doing this. If there is some selector, you are working on a function that should sum all numbers in an area until it encounters a negative number. But it is a simple question. I won't even answer that question here. Wall encounter, you need to create a function that counts the number of vowels in a given string. Consider both uppercase and lowercase vowels. So what you have to do is that the vowels that are A, E, I, O, U, you have to count them. And what will you do simply? You can create an array of vowels. And see that A, E, I, O, U are coming in your string. And if they are coming, then how many times are they coming? Okay, it's simple. By the way, I have created this MD file. And if you want to preview the MD, then preview it here and you can make a tab like this. Okay, just in case you don't know and if you want to know, I told you. Okay, so this is wall encounter. Now I will solve this question and tell you. And I will tell you about local storage. So I will use 07 underscore local storage.js. I will add a hint of the question here. There is no point in writing the solution. But I will make houses.js or I have made local storage.js. I will make the edge of the house smaller. I will make local storage.js. So first of all, I want to explain the concept of local storage. The concept of local storage is in the browser. So first of all, we are not going to use it in node.js. We are going to run it. Okay, I will write a script tag here. And I will write in the script tag, let A is equal to, and I will write Malo 57. Okay, and I will write a prompt here. And I will say, you put your name here and enter your name. Malo, I asked for a simple version, enter your name. Now what I want is to store the name here. Okay, I will write here document.write and I will say welcome. Okay, and I will say here my name will be welcome. So if I show it to you, then you see, I will write and welcome. It will come here because it is okay. But I will reload it and ask for my name again. So Malo, I want to store this value in my browser in some way. So can I do it? Yes, I can do it. As a string. And what will I do here? I will write local storage dot set item and I will write name here and I will write A here. So what will happen is that my name will be set in local storage. Then whenever I start my script, I will write here if local storage dot get item and I will write a name here. That is, I will try to remove the item from the local storage. So what will I do if I get it? I will write document.write and a is equal to a is equal to, and I will write here local storage dot get item name. Okay, I will write here. And if this name is not in my local storage, what will happen then? I will show you what will happen then? I wrote here local storage dot get item name. This will be null. But if I name the set item in local storage, then it will be set and if I name it local storage, it won't give me null. It will give me the actual name by taking it out from local storage. So by combining all these, you can store key value pairs in local storage. So I will write document.write welcome, so I will get my name. And I will put it in else, if there is no set in local storage, then what should I do? Set it. So I am doing this thing. Suppose I write Harry here. And I wrote Harry here, so why didn't I write welcome? Welcome Harry came here. So what did I do? I set it. I will try local storage and set it. So what will happen? Now when I open this website from this browser, then I will get this Harry stored. But if I open this website in guest window, I am opening it in guest window. Suppose I write Shubham this time, then welcome Shubham came. Now when I reload it from this browser, then welcome Shubham will come. Now can I store objects in it? Yes, I can store objects. And what happens to store objects? Let's do something like this. Suppose I have an object A is equal to and suppose here I say that Harry 1 and Rohan 67. And what will I do here? I want to store Harry 1 and Rohan 69. So what will I do? I will do JSON.stringify. So here is a JSON object from which we can stringify any object. So I have converted it into a string, JavaScript object. We can convert any JavaScript object into a string from this function. And now I can set it in local storage. So I will do local storage.setItem. And here I will write guys. Suppose I write and I want to store A. So here I have set it in my local storage. Now I will do local storage.getItem. And I will write guys here. So what will happen? That I will get to see this object. Actually I should have done JSON.stringifyA. I should have done this object object. So I made a mistake. So I will correct it. Actually I can only put string in local storage. So I will do JSON.stringifyA. So this will return a string. And I want to put the same string in setItem. So I will do this. And then I will do local storage.getItem. Guys, so I will get a string. But I want to get it as an object. So I will pass it in an object. And for that I will use JSON.parse method. Which will do whatever string I give. So I will do local storage.getItems. And here look, it will convert me back into an object. So we can store only string. But we can pass that string. So I hope you understood how to pass string. How to stringify. And why did we stringify an object? Because we wanted to put it in local storage. Now if you want to see local storage. Then you can go here. And you go to application. Go to local storage. Here is local storage. And you will get local storage of this website. So which local storage is there in it? I will zoom out. I have zoomed in a little bit. Here is the name. I have stored this as a string. So I can retrieve it and pass it. So it is like a database. Which is on the browser. And it will be different from every browser. So I hope you understood this question. And you also understood this solution. Now come here to this question. You are working on a node takeM and you want to implement a function name. Save node to local storage. That take a node object. And saves it to your browser's local storage. So you write a function. Which tells you to take a node. So I write a function. Function. And the name of this function is save node to local storage. And here you see what it will do. It will take a node and store it in local storage. So what I will do is. I will say local storage.set item node. So I have written this function. I will say node and write a. Okay. So I will write a. And I will write a. And I will write a. Okay. Sorry I will write a. And I will store the node in the node. And here I will put a prompt. I will say enter your node. And here I will say local storage.set item. Or I will call this function. I will copy this. And I will paste it here. So what will happen? And I will remove it. I will remove it. And after that. What will I do? I will alert you. And I will say. Whatever your node is. You will see. So let's do one thing. Why don't we do this on one click. So I will make a button. And I will write add node. And. What will I do? I will remove it. What I am doing here is. What I have written. Document.query selector. And here the button. And add event listener. Click. And I will write a function here. And I will say. Look at the user. And I have asked him what is the node. And store the node on local storage. And write document. Note. And write the node on the document. And if the click is not working. So what will you do? You will retrieve the node. And you will say. Let node is equal to local storage. Get item. And here you will note. And here you will write document. Now that node can be null. That node can be null. So let's see how it works. So I will cancel it. And I will reset it. So I will click on add node. As if there is a error. The node is not defined. So local storage. Note. I will write a note here. Ok. So as soon as I click on this. And here it says. Note. Please buy some food. Ok. So I will write document. And write the note. When something will happen. If the note is null. Then I will not write document. So here my note is already here. I will add note. Please buy some fruits. Ok. So here please buy some fruits. But I have a problem. That the button of add node is gone. So I will write a div. And I will add div.node. And I will not write document. I will write document.querySelector And I will say. The dot note is equal to the inner HTML. Ok. So my button will not disappear. So this is better. So here I will click on add node. I know I wrote something. And it is still missing. I clicked on add node. I wrote something else. Let me see what is the problem here. Ok. So I am writing document. I should have done this. Ok. So here I will add He Harry. Now you can do this style. We have done CSS. I do not want to do this again. But we solved this 7 questions. So what you have to do. You have to solve the 8, 9, 10 and further questions. Here is the question of async area mapping. Here is the question of async area mapping. Which will do. It will return the area of promises. And you have to display them. 500 milliseconds in its gap. So how will you make this. Then there is a use case of e-commerce. Which I have implemented. You can see that. Then there is a problem of coffee machine. In your coffee shop application. You need to simulate the process of doing coffee async. So you have to solve this. And there is a filter method. You can use it directly. Filter method. Then there is a token. You have to set it in local storage. Again there is a problem of local storage. You have to use the top of the card totalizer. There are objects in it. There is a price. You have to take the price from it. And sum it all up. Then there is a window scroller. You have seen that scroll to top. How will you do it. If I have not told you. Then search JavaScript. How to scroll to a location in JavaScript. And you will get MDN. Stack Overflow. Chat GPT. How do you do it. If you have a question on your side. You can learn how to solve it. And your knowledge will go up. It will not go down. So I hope you have fun. The next project that will come. It will be very dangerous. And you will enjoy doing it. Because that project is a project. And you will know in the next video. What is it. And if you are watching this video. You must have seen the title of the video. But if you are watching. Wait a little. But come back tomorrow. And watch that video. Because that video is very dangerous. And it is a very good project. And I tell you so much. That you will show your employer. You will tell your employer. Ask me anything. And when he will ask you. When you have implemented such a big functionality. Then you come. Actually it will be very dangerous. I am saying this. I am not saying this. I am saying this on this project. The level of front end. The level of logic that we are using. What I have made. You will know in actual. That this is something good. And when you see. You will want to make it yourself. So wait for it. So with that said. Wait for the next video. Wait for the next video. Wait for the next video. Wait for the next video. Wait for the next video."
+}

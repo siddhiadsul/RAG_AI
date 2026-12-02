@@ -1,0 +1,166 @@
+{
+    "chunks": [
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 0.0,
+            "end": 16.5,
+            "text": " Transition and Animation, we have learnt it very well.  Now it's time to check out the transition and animation skills.  I will give you a question which you all have to solve.  Do like the video and write a sigma badge in the comment section.  Let's go to the computer screen. Let's roll the intro."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 24.5,
+            "end": 45.0,
+            "text": " Guys, I want to give you guys the exercise on where transition and animations are.  So, in the name of Video48, I am going to make a folder here.  And after making this folder, I am going to open it in VS Code.  Here, I will make a file using index.html and put a comment.  And what I will do is, I will give you a question in the comment section."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 45.0,
+            "end": 59.0,
+            "text": " And because this transition is going to be done with animations,  we will use transition and animations.  That was very easy to predict.  So, now comes the problem which you all have to solve.  You all have to give a cube and a background here."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 59.5,
+            "end": 74.5,
+            "text": " What you have to do is, you have to bounce this cube like a ball.  And I will make it a ball by giving it border radius.  So, I will give it border radius to make a ball.  So, let's do it.  So, I will come here and inspect here."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 74.5,
+            "end": 89.5,
+            "text": " I have put some CSS on this box.  I will give it border radius.  Border radius and here I will give it.  In some way, it will become a ball.  It became a ball."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 89.5,
+            "end": 101.5,
+            "text": " It became a ball after 69 pixels.  So, I will give it a border radius of 70 pixels.  Let's go.  And after doing this, this box has become a ball.  Okay."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 101.5,
+            "end": 116.5,
+            "text": " And here I will put semicolon.  And you all have seen that it has become a ball.  What you have to do is, you have to make this ball like a real ball.  This is a physics simulation.  And some of you will find it difficult."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 116.5,
+            "end": 129.5,
+            "text": " But I will give you some hints.  Because I know that this is a little difficult for you.  Now, you do this question with transition or animation.  I have no problem with that.  Your choice will be, do you want to do it with transition or animation."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 129.5,
+            "end": 138.5,
+            "text": " But I want to give you a hint.  If this is difficult.  The first hint I want to give you is,  you have to make a different animation in X,  make a different animation in Y."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 138.5,
+            "end": 151.5,
+            "text": " At least I will solve it in this way.  Make two different animations.  If you want to bounce the ball in this way,  then the trajectory in Y axis will be reduced.  So think about such an animation."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 151.5,
+            "end": 160.5,
+            "text": " That the speed should be reduced.  First make an animation of Y,  then make an animation of X.  And how will the animation of X be?  It will be linear."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 160.5,
+            "end": 171.5,
+            "text": " Because your speed in X does not reduce.  And if you don't understand how to do it,  then try it.  Look, you have to do it in X axis.  Take it from here and make it to here."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 171.5,
+            "end": 182.5,
+            "text": " And in Y axis, you have to do it from here to here.  And make it to here.  When it is coming from here to here,  then its speed is getting zero.  And you have to repeat that animation backwards."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 182.5,
+            "end": 188.5,
+            "text": " How to do it?  I told you in the animation video.  And you have to stick both the animations together.  That's it.  One linear animation."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 188.5,
+            "end": 199.5,
+            "text": " And one cause animation.  You have to decide it.  And if you want to do it with transition,  then you can do it with transition.  So this will be your choice."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 199.5,
+            "end": 208.5,
+            "text": " I will not tell you anything.  In this, we will find a solution.  Yes, I know that it is an advanced exercise.  But I want all of you to attempt it.  At least attempt it."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 208.5,
+            "end": 214.5,
+            "text": " And it is not possible.  No problem.  Listen to me in the solution.  There is no problem.  There is no tension."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 214.5,
+            "end": 224.5,
+            "text": " Don't think yourself useless.  You don't think these exercises are like this.  If you are not, then you are useless.  Many people think the exercise like this.  Exercise means that you are not able to do it."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 224.5,
+            "end": 233.5,
+            "text": " So you don't understand it.  Actually, I will tell you from the exercise.  How to do complex animations?  Then simple animations will be useful.  Your confidence will go up."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 233.5,
+            "end": 245.5,
+            "text": " After doing this course, I want to make you a very successful web developer.  That you will not get stuck anywhere.  So you will not be able to do this in the course.  That I will have to do it.  And let's find a solution in the video."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 245.5,
+            "end": 252.5,
+            "text": " It will be very interesting.  I am sure you will see.  If you have not done the access,  then click on the access button.  Click on the bookmark."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 252.5,
+            "end": 258.5,
+            "text": " And save.  And if you have uploaded the course,  then you will also have access to it.  That's all for this video.  Thank you so much for watching this video."
+        },
+        {
+            "number": "48",
+            "title": "Exercise 8 & Bounce Animation",
+            "start": 258.5,
+            "end": 261.5,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " Transition and Animation, we have learnt it very well. Now it's time to check out the transition and animation skills. I will give you a question which you all have to solve. Do like the video and write a sigma badge in the comment section. Let's go to the computer screen. Let's roll the intro. Guys, I want to give you guys the exercise on where transition and animations are. So, in the name of Video48, I am going to make a folder here. And after making this folder, I am going to open it in VS Code. Here, I will make a file using index.html and put a comment. And what I will do is, I will give you a question in the comment section. And because this transition is going to be done with animations, we will use transition and animations. That was very easy to predict. So, now comes the problem which you all have to solve. You all have to give a cube and a background here. What you have to do is, you have to bounce this cube like a ball. And I will make it a ball by giving it border radius. So, I will give it border radius to make a ball. So, let's do it. So, I will come here and inspect here. I have put some CSS on this box. I will give it border radius. Border radius and here I will give it. In some way, it will become a ball. It became a ball. It became a ball after 69 pixels. So, I will give it a border radius of 70 pixels. Let's go. And after doing this, this box has become a ball. Okay. And here I will put semicolon. And you all have seen that it has become a ball. What you have to do is, you have to make this ball like a real ball. This is a physics simulation. And some of you will find it difficult. But I will give you some hints. Because I know that this is a little difficult for you. Now, you do this question with transition or animation. I have no problem with that. Your choice will be, do you want to do it with transition or animation. But I want to give you a hint. If this is difficult. The first hint I want to give you is, you have to make a different animation in X, make a different animation in Y. At least I will solve it in this way. Make two different animations. If you want to bounce the ball in this way, then the trajectory in Y axis will be reduced. So think about such an animation. That the speed should be reduced. First make an animation of Y, then make an animation of X. And how will the animation of X be? It will be linear. Because your speed in X does not reduce. And if you don't understand how to do it, then try it. Look, you have to do it in X axis. Take it from here and make it to here. And in Y axis, you have to do it from here to here. And make it to here. When it is coming from here to here, then its speed is getting zero. And you have to repeat that animation backwards. How to do it? I told you in the animation video. And you have to stick both the animations together. That's it. One linear animation. And one cause animation. You have to decide it. And if you want to do it with transition, then you can do it with transition. So this will be your choice. I will not tell you anything. In this, we will find a solution. Yes, I know that it is an advanced exercise. But I want all of you to attempt it. At least attempt it. And it is not possible. No problem. Listen to me in the solution. There is no problem. There is no tension. Don't think yourself useless. You don't think these exercises are like this. If you are not, then you are useless. Many people think the exercise like this. Exercise means that you are not able to do it. So you don't understand it. Actually, I will tell you from the exercise. How to do complex animations? Then simple animations will be useful. Your confidence will go up. After doing this course, I want to make you a very successful web developer. That you will not get stuck anywhere. So you will not be able to do this in the course. That I will have to do it. And let's find a solution in the video. It will be very interesting. I am sure you will see. If you have not done the access, then click on the access button. Click on the bookmark. And save. And if you have uploaded the course, then you will also have access to it. That's all for this video. Thank you so much for watching this video. And I will see you next time."
+}

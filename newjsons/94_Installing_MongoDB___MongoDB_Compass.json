@@ -1,0 +1,985 @@
+{
+    "chunks": [
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 0.0,
+            "end": 18.400000000000002,
+            "text": " Today we will install MongoDB and proceed towards the database.  MongoDB is a document-based database,  which is quite similar to JavaScript's syntax.  We will see from scratch how MongoDB will be used,  how it will be installed, how the whole procedure works, everything."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 18.400000000000002,
+            "end": 44.0,
+            "text": " Please like this video and write a sigma in the comment section.  Let's go to the computer screen. Let's roll the intro.  MongoDB is a source-available cross-platform document-oriented database program.  It is classified as a no-sequel database, but MongoDB utilizes JSON-like documents with optional schemas.  So, you can go ahead."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 44.0,
+            "end": 73.0,
+            "text": " I am going to explain why MongoDB is used.  The definition of MongoDB is always the same.  But the thing is, how much you have to use it, I will tell you.  First, download MongoDB.  This is a database."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 73.0,
+            "end": 90.0,
+            "text": " The feature of this database is that when you write a code, it is like a JavaScript syntax.  What does this do? It stores in documents.  What does this mean?  First, install MongoDB.  We will download the community edition of MongoDB."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 90.0,
+            "end": 102.0,
+            "text": " We will click on the download button.  We will come to this link. This link keeps changing.  Download the community server of MongoDB.  If you are doing a Mac, then download it for Mac.  I will tell you how to download it."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 102.0,
+            "end": 114.0,
+            "text": " This is the current version 7.  It has detected my platform.  If you detect the 64-bit from the wrong side, you can correct it.  Because I don't know if this is correct or not.  But my platform has detected it correctly."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 114.0,
+            "end": 124.0,
+            "text": " I will download it in the MSI package.  And this download will start.  It is a free download.  Why are we using MongoDB?  Why are we not using MySQL?"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 124.0,
+            "end": 134.0,
+            "text": " If I am telling the truth, we can use MySQL.  We can use Post-Case SQL.  We can use any kind of database.  If you want to know the database,  then what happens?"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 134.0,
+            "end": 144.0,
+            "text": " Look at your back end.  Your front end.  The database that you store will be stored in the database.  Because your database can't be stored.  You won't make files in the back end."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 144.0,
+            "end": 154.0,
+            "text": " Why won't you make files? That is not at all efficient.  And it is not good from the DevOps standpoint.  Look, it has been downloaded.  We will install it quickly.  I will click on the next one. I will accept it."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 154.0,
+            "end": 164.0,
+            "text": " I will read the terms.  I will say that my program is permitted to copy and install it.  My program is in for a fee.  I have read it completely.  I will click on the next one."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 164.0,
+            "end": 174.0,
+            "text": " I will complete it.  You can read it.  I have read it.  And here you see,  Specify Optional Settings to Configure MongoDB as a Service."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 174.0,
+            "end": 184.0,
+            "text": " This should be the way it should be.  Like I haven't come here.  This should be the way it should be.  Run Service as Network Service User.  Install MongoDB as a Service."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 184.0,
+            "end": 194.0,
+            "text": " This should be installed.  Because, as we install the game,  we have to install it.  Now, it is asking for permission.  I have given permission."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 194.0,
+            "end": 204.0,
+            "text": " I said, take it.  Sign all the documents of my trial.  But, install MongoDB as well.  I have given permission to all.  If it says so, I will send it to my laptop."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 204.0,
+            "end": 214.0,
+            "text": " Now, as it will be installed,  I will tell you how to use MongoDB.  So, here you see,  What is a database?  Database."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 214.0,
+            "end": 224.0,
+            "text": " Database is a collection of structured information.  That is,  the front end and back end,  as we have seen,  the front end is your user."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 224.0,
+            "end": 234.0,
+            "text": " And the back end is  where you write your logic.  How to connect with the database?  And what is a database?  Collection of Organized Information"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 234.0,
+            "end": 244.0,
+            "text": " on a particular subject.  If you want to write in the exam,  then write it.  If you want to learn, then I will teach you.  Now, here you see, it is taking some time."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 244.0,
+            "end": 254.0,
+            "text": " It is taking some time.  But, it is good.  So, what happens is that  we can use database.  Which is the own pros and cons of every database."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 254.0,
+            "end": 264.0,
+            "text": " Which is MySQL.  MySQL is a relational database.  MySQL  Relational  Database. And database is called DBB."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 264.0,
+            "end": 274.0,
+            "text": " Relational database means that  now, it is saying that  MongoDB Compus is also installing.  MongoDB Compus is also installing.  It has installed."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 274.0,
+            "end": 284.0,
+            "text": " And here, you see, MongoDB 7.0.5  has been installed.  We have finished.  MongoDB Compus has also installed.  Now, I will tell you how to use it."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 284.0,
+            "end": 294.0,
+            "text": " What is it? How is it?  Now, let me tell you about MySQL.  What happens in MySQL database  is that you have made a table.  Now, what happens is that we make a table in the database."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 294.0,
+            "end": 304.0,
+            "text": " When we talk about relational database.  We are not talking about that.  What we do is, we make a table in the database.  In the table, we have rows and columns.  In which, we store data."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 304.0,
+            "end": 314.0,
+            "text": " So, database is there.  Table is there.  And rows are there.  This is how it works.  And we can reference every data point"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 314.0,
+            "end": 324.0,
+            "text": " in any other table.  So, this is relational database.  This is why relational database is  considered complicated to learn.  But it is very efficient."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 324.0,
+            "end": 334.0,
+            "text": " It is a very good database for a specific task.  MongoDB  says that  the way we write documents in JavaScript  store the data"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 334.0,
+            "end": 344.0,
+            "text": " and keep the development simple.  The way we store the data  in JavaScript  and it will be easy for us  because we have already learned JavaScript."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 344.0,
+            "end": 354.0,
+            "text": " So, if you have come to this point  and installed MongoDB Compus  and MongoDB as I have installed  then you will get to see a new connection.  And you can save this new connection"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 354.0,
+            "end": 364.0,
+            "text": " as favorites  if you are dealing with multiple databases  then you can  connect in different ways.  Now, this MongoDB"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 364.0,
+            "end": 374.0,
+            "text": " that I am connecting  is in the local host.  If I show you my task manager  then MongoDB  is running as a service."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 374.0,
+            "end": 384.0,
+            "text": " If I show you here  then MongoD.exe  This is the process of MongoDB  which is running MongoDB  in my system."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 384.0,
+            "end": 394.0,
+            "text": " So, MongoDB is running in my computer  which I am connecting  using Compus.  I can connect it through my code  but I chose to connect through Compus"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 394.0,
+            "end": 404.0,
+            "text": " because it is very easy  for me to learn.  But we will definitely come to the code.  We will write the code which will re-dry it  and create it in our database."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 404.0,
+            "end": 414.0,
+            "text": " But what we will do now is  this is written as MongoDB  in the local host.  It is the default port of MongoDB.  We will say that we have installed"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 414.0,
+            "end": 424.0,
+            "text": " the database instance in this computer.  We will connect it  and it will connect me.  Now, I am connected  with the data"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 424.0,
+            "end": 434.0,
+            "text": " installed in the computer.  What does MongoDB  mean?  MongoDB means  that I will make this database"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 434.0,
+            "end": 444.0,
+            "text": " in MongoDB instance.  That is, MongoDB instance  can be in any host  or server.  I can work on multiple instances."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 444.0,
+            "end": 454.0,
+            "text": " I have made an e-commerce  company for that.  I have made another company  for that.  I have made a company for that."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 454.0,
+            "end": 464.0,
+            "text": " I have made a social marketing agency  for that. I will make another instance  for that. Maybe it will be on any other server.  So, this local host  is good for development."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 464.0,
+            "end": 474.0,
+            "text": " We will do something big in the future.  We will do something that  we have to connect from our website  www.sigmawebdevelopmentexpress.com  website."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 474.0,
+            "end": 484.0,
+            "text": " We will choose  MongoDB on the cloud.  We will do whatever we are doing.  If we want to connect  MongoDB on the cloud,"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 484.0,
+            "end": 494.0,
+            "text": " we will disconnect it from here.  We will disconnect it from here.  We will put the address here.  As soon as we put the address here,  we will connect it to the"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 494.0,
+            "end": 504.0,
+            "text": " remote MongoDB instance.  If you are feeling overwhelmed,  don't think too much.  As soon as I am doing this,  I will connect it. It will be automatically written."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 504.0,
+            "end": 514.0,
+            "text": " Here, we will see all your databases.  Some databases will be here before you.  Admin, config. I have made this.  Real, data and snakes.  We will make a database here called Sigma."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 514.0,
+            "end": 524.0,
+            "text": " In the collection,  we will see courses.  We have made a database called Sigma.  It is called collection.  In a database,"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 524.0,
+            "end": 534.0,
+            "text": " you can use multiple things.  You can understand that  there are different drives in a computer.  Each drive has its own folder  to organize things."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 534.0,
+            "end": 544.0,
+            "text": " Similarly, here, the name of the database is Sigma.  I have named the collection as courses.  I will click on create database.  In Sigma database,  the name of the course is collection."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 544.0,
+            "end": 554.0,
+            "text": " In the collection, there are documents.  I will click on add data  to insert a document.  Each document has its own ID.  It is default."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 554.0,
+            "end": 564.0,
+            "text": " I want to put the name here.  I want to put the name in Java.  I will have to double-course here.  I will have to double-course here.  After that, the name is Java."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 564.0,
+            "end": 574.0,
+            "text": " The price of the course is  Rs. 20,000.  The price of the course is Rs. 20,000.  The course is Rs. 20,000.  Along with that,"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 574.0,
+            "end": 584.0,
+            "text": " Instructor  and here,  as soon as I click on insert,  I will copy it.  I will insert it again."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 584.0,
+            "end": 594.0,
+            "text": " As soon as I click on insert, the data is inserted.  Now, I have  persisted this data.  I have stored it here  for the rest of the time."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 594.0,
+            "end": 604.0,
+            "text": " Like in your hard drive,  in your mobile,  any photo is persisted.  It is persisted here.  Now, which data is not persisted?"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 604.0,
+            "end": 614.0,
+            "text": " Suppose you have opened many tabs.  You have opened many tabs.  You have opened many tabs in guest mode.  You have closed many tabs.  So, that data is not persisted."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 614.0,
+            "end": 624.0,
+            "text": " You cannot open any tabs again.  In an ideal scenario.  Unless you have not set any special settings.  You cannot do it.  So, that data is not persisted."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 624.0,
+            "end": 634.0,
+            "text": " Similarly, if you have shut down  the program from which you have run the program,  then the data will not persist.  Similarly, in MongoDB,  if you have shut down the program,"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 634.0,
+            "end": 644.0,
+            "text": " then you can disconnect it.  You can shut it down.  You can shut down your computer.  Then, if you click on the start of MongoDB,  and launch it."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 644.0,
+            "end": 654.0,
+            "text": " So, here you see.  After connecting,  this is the database.  This is the folder of the code.  And this is the data."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 654.0,
+            "end": 664.0,
+            "text": " And you will keep adding the data.  So, what happens after doing this?  That you persisted the data in MongoDB.  So, what we will do is  interact with MongoDB."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 664.0,
+            "end": 674.0,
+            "text": " Now, MongoDB's code is  what is code?  That behind the scenes,  you will definitely write code in MongoDB.  And Mongo Shell is the one"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 674.0,
+            "end": 684.0,
+            "text": " which helps you interact with MongoDB.  Because at the end of the day,  we are coders and we have to  create, create, update and delete  the data in MongoDB."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 684.0,
+            "end": 694.0,
+            "text": " So, if I write  show databases.  Parvati will show me all the databases.  He has also shown me Sigma database.  If I say use Sigma."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 694.0,
+            "end": 704.0,
+            "text": " So, basically I am saying  switch on the database Sigma.  So, basically I am saying this.  Okay. I will press  Ctrl plus and increase it."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 704.0,
+            "end": 714.0,
+            "text": " So, you can see. Okay.  I hope you can see it very well.  And I  come here. I will keep it here.  So, you can see. So, I have said"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 714.0,
+            "end": 724.0,
+            "text": " show databases.  So, I have said use Sigma.  So, I have said  I have switched on Sigma.  If I write here db.courses.find"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 724.0,
+            "end": 734.0,
+            "text": " So, basically what I am saying  is that in courses  give me all the documents.  So, I got one document here.  So, if I say"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 734.0,
+            "end": 744.0,
+            "text": " db.courses.  And  I want to add here.  So, how will I add?  The command to add is"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 744.0,
+            "end": 754.0,
+            "text": " okay. So, what happens?  You forget the command many times.  Like I will tell you my own  words. So, I forget the commands.  But that is not a problem. As long as"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 754.0,
+            "end": 764.0,
+            "text": " you know how to use the behind the scenes  concept player. There is no problem.  Insert one. Okay. In insert one, what I will do?  I will add name and  JavaScript. Okay. I will add this much."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 764.0,
+            "end": 774.0,
+            "text": " I don't want to add price and instructor in this.  So, is this allowed? This is the  feature of MongoDB.  So, it is saying that I have done name, JavaScript  and I have put one document. If you want,"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 774.0,
+            "end": 784.0,
+            "text": " check it. I will say, check it.  Yes, check it. So, I will  refresh it to check it. Where is the  refresh button somewhere here? I don't see it.  Refresh button is somewhere here. This is the"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 784.0,
+            "end": 794.0,
+            "text": " refresh button. Okay. I will click on refresh.  So, it seems that it  didn't create. Why did it do that?  Let me check  why it didn't create."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 794.0,
+            "end": 804.0,
+            "text": " So, I said  db.courses.  Oh, I wrote the course instead of courses.  This is my mistake. I should have  written courses. Okay."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 804.0,
+            "end": 814.0,
+            "text": " So, I should have written courses.  This is my mistake. I wrote  courses. Let me write courses instead  of course. And now, it has  inserted here. Now, because I"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 814.0,
+            "end": 824.0,
+            "text": " wrote course from the mistake,  I will refresh here.  So, I made a course here.  So, this was my mistake. I  wrote course from the course. So, I"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 824.0,
+            "end": 834.0,
+            "text": " added course in it. So, you have to  keep this thing in mind. Now, I will  see here. This is the  object of the JavaScript. Okay. So,  I will tell you how to use"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 834.0,
+            "end": 844.0,
+            "text": " MongoDB. By the way, there is an extension  of the VS Code of MongoDB.  And you can install that.  From the official side, it is  an extension. Connect to MongoDB and"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 844.0,
+            "end": 854.0,
+            "text": " it is directly from your VS Code. So,  this MongoDB extension is installed.  And here, you will see a leaf.  So, this leaf is here.  What can you do in this leaf?"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 854.0,
+            "end": 864.0,
+            "text": " You can click on add connection.  So, what will happen?  That it will ask you,  you want to connect or do something.  If you want,"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 864.0,
+            "end": 874.0,
+            "text": " you can connect to MongoDB  over the cloud. You can make a free cluster.  But what will we do? We will connect  using a connection string. Here, we  will fill a form. In which we will"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 874.0,
+            "end": 884.0,
+            "text": " click on the local host and connect.  And this connection is successful.  Okay. So, here,  I am showing here. Connections, local host.  Whatever we were doing in the compass,"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 884.0,
+            "end": 894.0,
+            "text": " we are getting that work here.  So, if you close the compass,  you can do all this here.  Like I show you. This is  a database called Sigma."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 894.0,
+            "end": 904.0,
+            "text": " There is a course collection.  There is a course collection. I am  telling you that there are two documents.  Check the schema. And this is  telling me. Okay. So, what will I do?"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 904.0,
+            "end": 914.0,
+            "text": " I want to view the documents.  And as soon as I view,  I have clicked on the escape button.  To exit the pop-up.  This is the document. This is the document."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 914.0,
+            "end": 924.0,
+            "text": " I want to do JavaScript 2.  I will do it. So, the document is saved.  Okay. So, I can do this editing.  And these are basically JSON  documents. Which you can easily"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 924.0,
+            "end": 934.0,
+            "text": " edit using this extension.  Can you edit in MongoDB  compass? Will it be edited?  Will it be JavaScript 2? Definitely.  Let's connect through MongoDB compass as well."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 934.0,
+            "end": 944.0,
+            "text": " And this is the database.  From where you do it. Now, your database  you have made a mobile application  for your web app. You can do it  using web app. You can edit it using"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 944.0,
+            "end": 954.0,
+            "text": " mobile application. So, you  have uploaded Instagram photo. You have  uploaded it on Facebook photo phone.  You have uploaded it on computer.  You will go to Facebook page. You will go to"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 954.0,
+            "end": 964.0,
+            "text": " the same database. Okay. So, you can see  here. This course is done. And this is  JavaScript 2. Look. I will refresh  here. If I do it here, I will do  JavaScript 3. Okay. Suppose I do"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 964.0,
+            "end": 974.0,
+            "text": " JavaScript 23 here.  And click on the update.  Now, it is modified. Now, if I  open this document.  This is JavaScript 23. You can see"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 974.0,
+            "end": 984.0,
+            "text": " it works real time. It works very well.  And we get a lot of  help in editing.  Okay. So, this extension is  very helpful. By the way, if you are"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 984.0,
+            "end": 994.0,
+            "text": " confused that why this extension  is showing me my file system.  Why is it showing this? So, if you are here  then you will show your file system. If you  come to MongoDB, then you will show this."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 994.0,
+            "end": 1004.0,
+            "text": " So, this extension works very well. Now,  it is showing that you are connected to  localhost. Do you want to make a  playground? I will say yes. I want  to make a playground. So, what is"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1004.0,
+            "end": 1014.0,
+            "text": " this playground? This is basically  a script for you. You can use  this script to insert, update,  delete, all these things. So, what  will this script do? It will go."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1014.0,
+            "end": 1024.0,
+            "text": " As you can see here, this button  is showing you. Now, as you click on it,  this script will go. And this, the  code written here will start to  happen. For example, a MongoDB,"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1024.0,
+            "end": 1034.0,
+            "text": " which will use a database named  and what will happen after that?  In the sales name collection,  it will add all this. Then after this,  basically, what are all the commands"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1034.0,
+            "end": 1044.0,
+            "text": " of MongoDB that are running? We will  read about them later. But for now,  as I will do it here, you are  sure you want to run this playground  against localhost? The confirmation can"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1044.0,
+            "end": 1054.0,
+            "text": " be disabled. Higher I confirm. Okay,  now it is running all this code. And  the result of this is that it is  inserted. So, if I  show you here, and"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1054.0,
+            "end": 1064.0,
+            "text": " there is a way to refresh it,  it will be here. Right click  refresh, no, yes, right click refresh. Okay,  so I have refreshed it right click.  Did this code make a"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1064.0,
+            "end": 1074.0,
+            "text": " DB named Playground? Yes,  I have refreshed it right click. And  here you see, there are 8 documents  in the sales. See all these  documents. Okay, so I can"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1074.0,
+            "end": 1084.0,
+            "text": " close it. I can close  this playground too. If I  want to save this script, I can  do it too. So, if I want to do  anything and you want to give a script,"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1084.0,
+            "end": 1094.0,
+            "text": " what will I do? I will make a script.  And as soon as I make a script,  and after making a script, I am  running it. So, I can give it to  you. Okay, so I hope that you"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1094.0,
+            "end": 1104.0,
+            "text": " understood why you are using MongoDB,  how to use it, and  how to install it. There is  nothing MongoDB, it is a database. And  I hope that you understood how"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1104.0,
+            "end": 1114.0,
+            "text": " we can use it.  Using a GUI. We have not  done any of the previous videos. We will do  it in the upcoming videos. This is  just one thing that I wanted to show you."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1114.0,
+            "end": 1124.0,
+            "text": " Now, this video might be overwhelming  for some users.  It may be for some people that  they think that it is too much. I  don't understand what is going on. So,"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1124.0,
+            "end": 1134.0,
+            "text": " I will just say this much to them. MongoDB  is a database. You can install  MongoDB right now. And play with  GUI. Just play with GUI.  That means click here and add data."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1134.0,
+            "end": 1144.0,
+            "text": " You can import and export. By the  way, you can import as a CSV or  JSON as a collection. So that you can  import it again. So, you can save  your data. How awesome is that?"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1144.0,
+            "end": 1154.0,
+            "text": " Your data is saved and  if your data is saved, then you  can easily re-import it again.  So, that is all in this video.  Now, you will see how MongoDB"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1154.0,
+            "end": 1164.0,
+            "text": " is running in localhost, how it  will run in remote. In the  upcoming time, how we will connect  our application from the cloud. This  is MongoDB database in my computer."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1164.0,
+            "end": 1174.0,
+            "text": " How it will come in the cloud. What is  going on? We will do it slowly  one step at a time. Just  understand this. And understand this  extension of VS Code. How"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1174.0,
+            "end": 1184.0,
+            "text": " it works by installing it. And I  will close it. I will close it.  I will close it. I will save the  Don. And it will be closed. Okay. I  am closing all this. And here"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1184.0,
+            "end": 1194.0,
+            "text": " we can make a new  playground for MongoDB extension.  And after making the playground, we  can write code and run the code.  So, I will conclude this video here."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1194.0,
+            "end": 1204.0,
+            "text": " I have created a new playground here.  And you see, after  creating a new playground, I  will remove it completely. Okay.  And after removing it, I will"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1204.0,
+            "end": 1214.0,
+            "text": " make another playground. I will  create a new playground. I will  control it. And I will  name it. I will save it.  I will save it here."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1214.0,
+            "end": 1224.0,
+            "text": " Okay. I will  name it  playground1.  I will name it. I will name it.  Dot json. And"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1224.0,
+            "end": 1234.0,
+            "text": " I will name it.  What is its extension by the way.  Dot MongoDB.js  extension. So, let's name  it as."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1234.0,
+            "end": 1244.0,
+            "text": " MongoDB.js. Okay.  Yes. Now, it is a playground.  And it will run in the same way.  So, what will I do here? I will close  it. I will close it. I will close"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1244.0,
+            "end": 1254.0,
+            "text": " others. I will close all.  Okay. I will close everything. Okay.  Instead of saying, I will remove  all these comments. Use  MongoDB VS Code Playground. Use"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1254.0,
+            "end": 1264.0,
+            "text": " Sigma Database. Okay.  Now, what I will say is that  db.getCollection and I will write  courses here. So, I will go to chat  gpt. And I will say chat gpt."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1264.0,
+            "end": 1274.0,
+            "text": " See, do one thing. This is  document. Okay. I will  cancel it here for now.  I  don't have this edit document here."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1274.0,
+            "end": 1284.0,
+            "text": " I want to copy it. Basically, I  want to copy this document. And  I will say after copying it  that I will make  more documents like this"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1284.0,
+            "end": 1294.0,
+            "text": " chat gpt.  Create such  dummy documents  for me. My spelling is wrong. I  don't care. Okay. Why I don't care?"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1294.0,
+            "end": 1304.0,
+            "text": " Because chat gpt is understood.  Chat gpt is very intelligent.  So, this is what I have given so many.  Give  me"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1304.0,
+            "end": 1316.0,
+            "text": " in one JSON.  Okay. And here, I will  give it in one JSON. As you can see.  This gave me in one JSON.  So, I got this comma separated"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1316.0,
+            "end": 1326.0,
+            "text": " in the form of arrays.  And here, if you look at my code,  this is the same. So, I will  remove this array from here. Okay.  And I will put this array. Okay."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1326.0,
+            "end": 1336.0,
+            "text": " So, basically, from chat gpt,  I will type the data that I just  typed. I have got it from chat gpt.  And all this is going to be inserted in  the collection called courses."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1336.0,
+            "end": 1346.0,
+            "text": " Insert a few documents into the  courses collection. And this is the comment.  It will not execute. Okay. After doing this,  what I will do is that I will remove  all this. Nothing. And I will remove all this."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1346.0,
+            "end": 1356.0,
+            "text": " And after this,  basically, what I will do is  console.log  and here I will write  done inserting"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1356.0,
+            "end": 1366.0,
+            "text": " data. So, I  put things very simple. Very simple.  So, I will run it as soon as I will do it.  He said, I want to do it.  Localhost, 27017"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1366.0,
+            "end": 1376.0,
+            "text": " data. This query will go on it.  Then, don't say it is deleted. It is done.  Yes, I want to do it. And it is running.  It is running. Okay. It has no result.  Okay. Playground result"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1376.0,
+            "end": 1386.0,
+            "text": " did not come. Let me see  why it did not come. Done inserting  data. The output came here. Playground result  did not come. Okay. Let's see  whether our data is inserted or not."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1386.0,
+            "end": 1396.0,
+            "text": " I can also see the data from here.  So, let's see if it is made by  SigmaDB or not. Sigma database  made. Courses made. 10 documents  also made. Okay. So, whatever"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1396.0,
+            "end": 1406.0,
+            "text": " you like, you can see it.  You will refresh it.  Look, Sigma database came here.  And all these documents were here.  I have come here."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1406.0,
+            "end": 1416.0,
+            "text": " Okay. So, I can store  data like this. I can query.  I can update. I can do  50 types of work. Okay.  So, MongoDB is a very modern database."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1416.0,
+            "end": 1426.0,
+            "text": " I hope you have installed it.  And you must have enjoyed it.  In the upcoming videos, we will  see the CRUD operations of MongoDB.  There are some concept of advanced"
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1426.0,
+            "end": 1436.0,
+            "text": " MongoDB. We will talk about that too.  That's all for now.  You guys, do access this playlist.  If you have not done it. And go to the first video.  Please give me a review."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1436.0,
+            "end": 1446.0,
+            "text": " If you really liked my course.  Go to the first video. I will give  a start from 5. This course is like this.  As you feel like this.  I will be very happy."
+        },
+        {
+            "number": "94",
+            "title": "Installing MongoDB & MongoDB Compass",
+            "start": 1446.0,
+            "end": 1452.0,
+            "text": " That's all for now. Thank you so much guys for watching this video.  And I will see you  next time."
+        }
+    ],
+    "text": " Today we will install MongoDB and proceed towards the database. MongoDB is a document-based database, which is quite similar to JavaScript's syntax. We will see from scratch how MongoDB will be used, how it will be installed, how the whole procedure works, everything. Please like this video and write a sigma in the comment section. Let's go to the computer screen. Let's roll the intro. MongoDB is a source-available cross-platform document-oriented database program. It is classified as a no-sequel database, but MongoDB utilizes JSON-like documents with optional schemas. So, you can go ahead. I am going to explain why MongoDB is used. The definition of MongoDB is always the same. But the thing is, how much you have to use it, I will tell you. First, download MongoDB. This is a database. The feature of this database is that when you write a code, it is like a JavaScript syntax. What does this do? It stores in documents. What does this mean? First, install MongoDB. We will download the community edition of MongoDB. We will click on the download button. We will come to this link. This link keeps changing. Download the community server of MongoDB. If you are doing a Mac, then download it for Mac. I will tell you how to download it. This is the current version 7. It has detected my platform. If you detect the 64-bit from the wrong side, you can correct it. Because I don't know if this is correct or not. But my platform has detected it correctly. I will download it in the MSI package. And this download will start. It is a free download. Why are we using MongoDB? Why are we not using MySQL? If I am telling the truth, we can use MySQL. We can use Post-Case SQL. We can use any kind of database. If you want to know the database, then what happens? Look at your back end. Your front end. The database that you store will be stored in the database. Because your database can't be stored. You won't make files in the back end. Why won't you make files? That is not at all efficient. And it is not good from the DevOps standpoint. Look, it has been downloaded. We will install it quickly. I will click on the next one. I will accept it. I will read the terms. I will say that my program is permitted to copy and install it. My program is in for a fee. I have read it completely. I will click on the next one. I will complete it. You can read it. I have read it. And here you see, Specify Optional Settings to Configure MongoDB as a Service. This should be the way it should be. Like I haven't come here. This should be the way it should be. Run Service as Network Service User. Install MongoDB as a Service. This should be installed. Because, as we install the game, we have to install it. Now, it is asking for permission. I have given permission. I said, take it. Sign all the documents of my trial. But, install MongoDB as well. I have given permission to all. If it says so, I will send it to my laptop. Now, as it will be installed, I will tell you how to use MongoDB. So, here you see, What is a database? Database. Database is a collection of structured information. That is, the front end and back end, as we have seen, the front end is your user. And the back end is where you write your logic. How to connect with the database? And what is a database? Collection of Organized Information on a particular subject. If you want to write in the exam, then write it. If you want to learn, then I will teach you. Now, here you see, it is taking some time. It is taking some time. But, it is good. So, what happens is that we can use database. Which is the own pros and cons of every database. Which is MySQL. MySQL is a relational database. MySQL Relational Database. And database is called DBB. Relational database means that now, it is saying that MongoDB Compus is also installing. MongoDB Compus is also installing. It has installed. And here, you see, MongoDB 7.0.5 has been installed. We have finished. MongoDB Compus has also installed. Now, I will tell you how to use it. What is it? How is it? Now, let me tell you about MySQL. What happens in MySQL database is that you have made a table. Now, what happens is that we make a table in the database. When we talk about relational database. We are not talking about that. What we do is, we make a table in the database. In the table, we have rows and columns. In which, we store data. So, database is there. Table is there. And rows are there. This is how it works. And we can reference every data point in any other table. So, this is relational database. This is why relational database is considered complicated to learn. But it is very efficient. It is a very good database for a specific task. MongoDB says that the way we write documents in JavaScript store the data and keep the development simple. The way we store the data in JavaScript and it will be easy for us because we have already learned JavaScript. So, if you have come to this point and installed MongoDB Compus and MongoDB as I have installed then you will get to see a new connection. And you can save this new connection as favorites if you are dealing with multiple databases then you can connect in different ways. Now, this MongoDB that I am connecting is in the local host. If I show you my task manager then MongoDB is running as a service. If I show you here then MongoD.exe This is the process of MongoDB which is running MongoDB in my system. So, MongoDB is running in my computer which I am connecting using Compus. I can connect it through my code but I chose to connect through Compus because it is very easy for me to learn. But we will definitely come to the code. We will write the code which will re-dry it and create it in our database. But what we will do now is this is written as MongoDB in the local host. It is the default port of MongoDB. We will say that we have installed the database instance in this computer. We will connect it and it will connect me. Now, I am connected with the data installed in the computer. What does MongoDB mean? MongoDB means that I will make this database in MongoDB instance. That is, MongoDB instance can be in any host or server. I can work on multiple instances. I have made an e-commerce company for that. I have made another company for that. I have made a company for that. I have made a social marketing agency for that. I will make another instance for that. Maybe it will be on any other server. So, this local host is good for development. We will do something big in the future. We will do something that we have to connect from our website www.sigmawebdevelopmentexpress.com website. We will choose MongoDB on the cloud. We will do whatever we are doing. If we want to connect MongoDB on the cloud, we will disconnect it from here. We will disconnect it from here. We will put the address here. As soon as we put the address here, we will connect it to the remote MongoDB instance. If you are feeling overwhelmed, don't think too much. As soon as I am doing this, I will connect it. It will be automatically written. Here, we will see all your databases. Some databases will be here before you. Admin, config. I have made this. Real, data and snakes. We will make a database here called Sigma. In the collection, we will see courses. We have made a database called Sigma. It is called collection. In a database, you can use multiple things. You can understand that there are different drives in a computer. Each drive has its own folder to organize things. Similarly, here, the name of the database is Sigma. I have named the collection as courses. I will click on create database. In Sigma database, the name of the course is collection. In the collection, there are documents. I will click on add data to insert a document. Each document has its own ID. It is default. I want to put the name here. I want to put the name in Java. I will have to double-course here. I will have to double-course here. After that, the name is Java. The price of the course is Rs. 20,000. The price of the course is Rs. 20,000. The course is Rs. 20,000. Along with that, Instructor and here, as soon as I click on insert, I will copy it. I will insert it again. As soon as I click on insert, the data is inserted. Now, I have persisted this data. I have stored it here for the rest of the time. Like in your hard drive, in your mobile, any photo is persisted. It is persisted here. Now, which data is not persisted? Suppose you have opened many tabs. You have opened many tabs. You have opened many tabs in guest mode. You have closed many tabs. So, that data is not persisted. You cannot open any tabs again. In an ideal scenario. Unless you have not set any special settings. You cannot do it. So, that data is not persisted. Similarly, if you have shut down the program from which you have run the program, then the data will not persist. Similarly, in MongoDB, if you have shut down the program, then you can disconnect it. You can shut it down. You can shut down your computer. Then, if you click on the start of MongoDB, and launch it. So, here you see. After connecting, this is the database. This is the folder of the code. And this is the data. And you will keep adding the data. So, what happens after doing this? That you persisted the data in MongoDB. So, what we will do is interact with MongoDB. Now, MongoDB's code is what is code? That behind the scenes, you will definitely write code in MongoDB. And Mongo Shell is the one which helps you interact with MongoDB. Because at the end of the day, we are coders and we have to create, create, update and delete the data in MongoDB. So, if I write show databases. Parvati will show me all the databases. He has also shown me Sigma database. If I say use Sigma. So, basically I am saying switch on the database Sigma. So, basically I am saying this. Okay. I will press Ctrl plus and increase it. So, you can see. Okay. I hope you can see it very well. And I come here. I will keep it here. So, you can see. So, I have said show databases. So, I have said use Sigma. So, I have said I have switched on Sigma. If I write here db.courses.find So, basically what I am saying is that in courses give me all the documents. So, I got one document here. So, if I say db.courses. And I want to add here. So, how will I add? The command to add is okay. So, what happens? You forget the command many times. Like I will tell you my own words. So, I forget the commands. But that is not a problem. As long as you know how to use the behind the scenes concept player. There is no problem. Insert one. Okay. In insert one, what I will do? I will add name and JavaScript. Okay. I will add this much. I don't want to add price and instructor in this. So, is this allowed? This is the feature of MongoDB. So, it is saying that I have done name, JavaScript and I have put one document. If you want, check it. I will say, check it. Yes, check it. So, I will refresh it to check it. Where is the refresh button somewhere here? I don't see it. Refresh button is somewhere here. This is the refresh button. Okay. I will click on refresh. So, it seems that it didn't create. Why did it do that? Let me check why it didn't create. So, I said db.courses. Oh, I wrote the course instead of courses. This is my mistake. I should have written courses. Okay. So, I should have written courses. This is my mistake. I wrote courses. Let me write courses instead of course. And now, it has inserted here. Now, because I wrote course from the mistake, I will refresh here. So, I made a course here. So, this was my mistake. I wrote course from the course. So, I added course in it. So, you have to keep this thing in mind. Now, I will see here. This is the object of the JavaScript. Okay. So, I will tell you how to use MongoDB. By the way, there is an extension of the VS Code of MongoDB. And you can install that. From the official side, it is an extension. Connect to MongoDB and it is directly from your VS Code. So, this MongoDB extension is installed. And here, you will see a leaf. So, this leaf is here. What can you do in this leaf? You can click on add connection. So, what will happen? That it will ask you, you want to connect or do something. If you want, you can connect to MongoDB over the cloud. You can make a free cluster. But what will we do? We will connect using a connection string. Here, we will fill a form. In which we will click on the local host and connect. And this connection is successful. Okay. So, here, I am showing here. Connections, local host. Whatever we were doing in the compass, we are getting that work here. So, if you close the compass, you can do all this here. Like I show you. This is a database called Sigma. There is a course collection. There is a course collection. I am telling you that there are two documents. Check the schema. And this is telling me. Okay. So, what will I do? I want to view the documents. And as soon as I view, I have clicked on the escape button. To exit the pop-up. This is the document. This is the document. I want to do JavaScript 2. I will do it. So, the document is saved. Okay. So, I can do this editing. And these are basically JSON documents. Which you can easily edit using this extension. Can you edit in MongoDB compass? Will it be edited? Will it be JavaScript 2? Definitely. Let's connect through MongoDB compass as well. And this is the database. From where you do it. Now, your database you have made a mobile application for your web app. You can do it using web app. You can edit it using mobile application. So, you have uploaded Instagram photo. You have uploaded it on Facebook photo phone. You have uploaded it on computer. You will go to Facebook page. You will go to the same database. Okay. So, you can see here. This course is done. And this is JavaScript 2. Look. I will refresh here. If I do it here, I will do JavaScript 3. Okay. Suppose I do JavaScript 23 here. And click on the update. Now, it is modified. Now, if I open this document. This is JavaScript 23. You can see it works real time. It works very well. And we get a lot of help in editing. Okay. So, this extension is very helpful. By the way, if you are confused that why this extension is showing me my file system. Why is it showing this? So, if you are here then you will show your file system. If you come to MongoDB, then you will show this. So, this extension works very well. Now, it is showing that you are connected to localhost. Do you want to make a playground? I will say yes. I want to make a playground. So, what is this playground? This is basically a script for you. You can use this script to insert, update, delete, all these things. So, what will this script do? It will go. As you can see here, this button is showing you. Now, as you click on it, this script will go. And this, the code written here will start to happen. For example, a MongoDB, which will use a database named and what will happen after that? In the sales name collection, it will add all this. Then after this, basically, what are all the commands of MongoDB that are running? We will read about them later. But for now, as I will do it here, you are sure you want to run this playground against localhost? The confirmation can be disabled. Higher I confirm. Okay, now it is running all this code. And the result of this is that it is inserted. So, if I show you here, and there is a way to refresh it, it will be here. Right click refresh, no, yes, right click refresh. Okay, so I have refreshed it right click. Did this code make a DB named Playground? Yes, I have refreshed it right click. And here you see, there are 8 documents in the sales. See all these documents. Okay, so I can close it. I can close this playground too. If I want to save this script, I can do it too. So, if I want to do anything and you want to give a script, what will I do? I will make a script. And as soon as I make a script, and after making a script, I am running it. So, I can give it to you. Okay, so I hope that you understood why you are using MongoDB, how to use it, and how to install it. There is nothing MongoDB, it is a database. And I hope that you understood how we can use it. Using a GUI. We have not done any of the previous videos. We will do it in the upcoming videos. This is just one thing that I wanted to show you. Now, this video might be overwhelming for some users. It may be for some people that they think that it is too much. I don't understand what is going on. So, I will just say this much to them. MongoDB is a database. You can install MongoDB right now. And play with GUI. Just play with GUI. That means click here and add data. You can import and export. By the way, you can import as a CSV or JSON as a collection. So that you can import it again. So, you can save your data. How awesome is that? Your data is saved and if your data is saved, then you can easily re-import it again. So, that is all in this video. Now, you will see how MongoDB is running in localhost, how it will run in remote. In the upcoming time, how we will connect our application from the cloud. This is MongoDB database in my computer. How it will come in the cloud. What is going on? We will do it slowly one step at a time. Just understand this. And understand this extension of VS Code. How it works by installing it. And I will close it. I will close it. I will close it. I will save the Don. And it will be closed. Okay. I am closing all this. And here we can make a new playground for MongoDB extension. And after making the playground, we can write code and run the code. So, I will conclude this video here. I have created a new playground here. And you see, after creating a new playground, I will remove it completely. Okay. And after removing it, I will make another playground. I will create a new playground. I will control it. And I will name it. I will save it. I will save it here. Okay. I will name it playground1. I will name it. I will name it. Dot json. And I will name it. What is its extension by the way. Dot MongoDB.js extension. So, let's name it as. MongoDB.js. Okay. Yes. Now, it is a playground. And it will run in the same way. So, what will I do here? I will close it. I will close it. I will close others. I will close all. Okay. I will close everything. Okay. Instead of saying, I will remove all these comments. Use MongoDB VS Code Playground. Use Sigma Database. Okay. Now, what I will say is that db.getCollection and I will write courses here. So, I will go to chat gpt. And I will say chat gpt. See, do one thing. This is document. Okay. I will cancel it here for now. I don't have this edit document here. I want to copy it. Basically, I want to copy this document. And I will say after copying it that I will make more documents like this chat gpt. Create such dummy documents for me. My spelling is wrong. I don't care. Okay. Why I don't care? Because chat gpt is understood. Chat gpt is very intelligent. So, this is what I have given so many. Give me in one JSON. Okay. And here, I will give it in one JSON. As you can see. This gave me in one JSON. So, I got this comma separated in the form of arrays. And here, if you look at my code, this is the same. So, I will remove this array from here. Okay. And I will put this array. Okay. So, basically, from chat gpt, I will type the data that I just typed. I have got it from chat gpt. And all this is going to be inserted in the collection called courses. Insert a few documents into the courses collection. And this is the comment. It will not execute. Okay. After doing this, what I will do is that I will remove all this. Nothing. And I will remove all this. And after this, basically, what I will do is console.log and here I will write done inserting data. So, I put things very simple. Very simple. So, I will run it as soon as I will do it. He said, I want to do it. Localhost, 27017 data. This query will go on it. Then, don't say it is deleted. It is done. Yes, I want to do it. And it is running. It is running. Okay. It has no result. Okay. Playground result did not come. Let me see why it did not come. Done inserting data. The output came here. Playground result did not come. Okay. Let's see whether our data is inserted or not. I can also see the data from here. So, let's see if it is made by SigmaDB or not. Sigma database made. Courses made. 10 documents also made. Okay. So, whatever you like, you can see it. You will refresh it. Look, Sigma database came here. And all these documents were here. I have come here. Okay. So, I can store data like this. I can query. I can update. I can do 50 types of work. Okay. So, MongoDB is a very modern database. I hope you have installed it. And you must have enjoyed it. In the upcoming videos, we will see the CRUD operations of MongoDB. There are some concept of advanced MongoDB. We will talk about that too. That's all for now. You guys, do access this playlist. If you have not done it. And go to the first video. Please give me a review. If you really liked my course. Go to the first video. I will give a start from 5. This course is like this. As you feel like this. I will be very happy. That's all for now. Thank you so much guys for watching this video. And I will see you next time."
+}

@@ -1,0 +1,698 @@
+{
+    "chunks": [
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 0.0,
+            "end": 2.58,
+            "text": " We have seen a lot of the concepts of Node.js."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 2.58,
+            "end": 7.0,
+            "text": " In today's video, we will use those concepts and clear the clutter in a folder."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 7.0,
+            "end": 8.8,
+            "text": " I have explained the question to you guys."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 8.8,
+            "end": 10.4,
+            "text": " And then you guys have to solve it."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 10.4,
+            "end": 12.4,
+            "text": " And I will give a shoutout to whoever will solve it."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 12.4,
+            "end": 14.6,
+            "text": " You guys can like this video and comment below."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 14.6,
+            "end": 16.2,
+            "text": " I will definitely write the challenge accepted."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 16.2,
+            "end": 18.8,
+            "text": " Let's go to the computer screen and see what the question is."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 18.8,
+            "end": 20.3,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 20.3,
+            "end": 30.3,
+            "text": " So guys, we have done 90 videos so far."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 30.3,
+            "end": 37.3,
+            "text": " Today's exercise will explain to you guys how you can clear a folder clutter."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 37.3,
+            "end": 43.3,
+            "text": " So what you have to do is, first of all, I will open it in VS code and tell you the problem statement."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 44.3,
+            "end": 48.3,
+            "text": " And I will make an index.js here."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 48.3,
+            "end": 51.3,
+            "text": " And I will write here as index.js."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 74.3,
+            "end": 76.3,
+            "text": " Into different folders."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 76.3,
+            "end": 79.3,
+            "text": " So what will happen if you have folders?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 87.3,
+            "end": 89.3,
+            "text": " We have a file here."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 89.3,
+            "end": 91.3,
+            "text": " Name.jpg"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 91.3,
+            "end": 93.3,
+            "text": " Name.png"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 93.3,
+            "end": 95.3,
+            "text": " We have a list.pdf"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 95.3,
+            "end": 97.3,
+            "text": " We have a harry.zip"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 97.3,
+            "end": 99.3,
+            "text": " We have a list.pdf"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 99.3,
+            "end": 101.3,
+            "text": " We have a list.pdf"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 101.3,
+            "end": 103.3,
+            "text": " We have a list.pdf"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 103.3,
+            "end": 105.3,
+            "text": " We have a list.pdf"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 105.3,
+            "end": 107.3,
+            "text": " We have a list.pdf"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 107.3,
+            "end": 109.3,
+            "text": " We have a list.pdf"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 109.3,
+            "end": 111.3,
+            "text": " We have a list.pdf"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 111.3,
+            "end": 115.3,
+            "text": " So what will happen if we have a folder of all these files?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 115.3,
+            "end": 117.3,
+            "text": " What will become of these files?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 117.3,
+            "end": 119.3,
+            "text": " This."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 119.3,
+            "end": 124.3,
+            "text": " And I will put this in multi-line comments so that we can have a proper presentation."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 124.3,
+            "end": 126.3,
+            "text": " So what will happen if we have all these files?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 126.3,
+            "end": 129.3,
+            "text": " In this, we will have a folder named jpg"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 129.3,
+            "end": 131.3,
+            "text": " And name.jpg will come in it."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 131.3,
+            "end": 133.3,
+            "text": " And along with that,"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 133.3,
+            "end": 135.3,
+            "text": " It will come in jpg."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 135.3,
+            "end": 137.3,
+            "text": " CAD.jpg"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 137.3,
+            "end": 141.3,
+            "text": " So basically, what is the folder of every extension?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 141.3,
+            "end": 143.3,
+            "text": " After meeting the full, this is the problem."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 143.3,
+            "end": 144.3,
+            "text": " Now you can do two ways."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 144.3,
+            "end": 147.3,
+            "text": " One is that you see which extensions are in that folder."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 147.3,
+            "end": 150.3,
+            "text": " So first of all, you have to see which extensions are present in this folder."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 150.3,
+            "end": 153.3,
+            "text": " Then you will make a folder of those extensions."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 153.3,
+            "end": 157.3,
+            "text": " Then you will collect the files and put them in corresponding folders."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 157.3,
+            "end": 160.3,
+            "text": " Many people can say that this is a difficult question."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 160.3,
+            "end": 161.3,
+            "text": " What did you give?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 161.3,
+            "end": 162.3,
+            "text": " Brother, the level is increasing."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 162.3,
+            "end": 163.3,
+            "text": " Level is increasing."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 163.3,
+            "end": 164.3,
+            "text": " Okay."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 164.3,
+            "end": 169.3,
+            "text": " Name.png will become our png slash name.png."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 169.3,
+            "end": 173.3,
+            "text": " Here it will become png slash png slash name.png"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 173.3,
+            "end": 175.3,
+            "text": " There is no other png."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 175.3,
+            "end": 178.3,
+            "text": " Then a zip folder will become zip slash harry dot zip."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 178.3,
+            "end": 182.3,
+            "text": " And one will become zip slash rohan dot zip."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 182.3,
+            "end": 184.3,
+            "text": " What is this?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 184.3,
+            "end": 185.3,
+            "text": " Okay."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 185.3,
+            "end": 186.3,
+            "text": " Rohan dot zip."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 186.3,
+            "end": 187.3,
+            "text": " So all these files will be collected."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 187.3,
+            "end": 189.3,
+            "text": " A folder of pdf will also be created."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 189.3,
+            "end": 190.3,
+            "text": " So pdf."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 190.3,
+            "end": 192.3,
+            "text": " I mean you understood."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 192.3,
+            "end": 198.3,
+            "text": " If there was another pdf here, 7 Malwek would have been harry dot pdf."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 198.3,
+            "end": 200.3,
+            "text": " So that too would have come here in this pdf folder."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 200.3,
+            "end": 201.3,
+            "text": " So basically, what are we doing?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 201.3,
+            "end": 203.3,
+            "text": " We are making a folder of every extension."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 203.3,
+            "end": 207.3,
+            "text": " And after making that folder, what are we doing?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 207.3,
+            "end": 210.3,
+            "text": " We are putting this file in it."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 210.3,
+            "end": 212.3,
+            "text": " harry dot pdf this dot pdf."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 212.3,
+            "end": 215.3,
+            "text": " So by combining the goals, our clutter is getting organized."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 215.3,
+            "end": 217.3,
+            "text": " You can see your downloads folder."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 217.3,
+            "end": 219.3,
+            "text": " You yourself know how it is."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 219.3,
+            "end": 221.3,
+            "text": " So files are being failed in it."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 221.3,
+            "end": 222.3,
+            "text": " Now what will happen?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 222.3,
+            "end": 223.3,
+            "text": " It will be organized like this."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 223.3,
+            "end": 226.3,
+            "text": " There can be a different criteria to organize."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 226.3,
+            "end": 228.3,
+            "text": " Suppose there is something in the name of a file."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 228.3,
+            "end": 231.3,
+            "text": " If you have a lot of log files, you can detect them."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 231.3,
+            "end": 233.3,
+            "text": " Logically, according to that."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 233.3,
+            "end": 236.3,
+            "text": " But for the sake of this exercise, you write this program."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 236.3,
+            "end": 237.3,
+            "text": " Write it down in the family."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 237.3,
+            "end": 238.3,
+            "text": " index.js"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 238.3,
+            "end": 240.3,
+            "text": " I hope you will enjoy this challenge."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 240.3,
+            "end": 242.3,
+            "text": " If you haven't accessed the playlist, then click on it."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 242.3,
+            "end": 244.3,
+            "text": " Click on it and save it."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 244.3,
+            "end": 247.3,
+            "text": " Now no one writes in the comment section of the sigma batch opp."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 247.3,
+            "end": 248.3,
+            "text": " Very few people are watching."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 248.3,
+            "end": 250.3,
+            "text": " We have come quite far."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 250.3,
+            "end": 252.3,
+            "text": " We are on the way to the end."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 252.3,
+            "end": 254.3,
+            "text": " After that, I will say that a lot has been left."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 254.3,
+            "end": 255.3,
+            "text": " A lot is yet to come."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 255.3,
+            "end": 256.3,
+            "text": " So keep watching the videos."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 256.3,
+            "end": 258.3,
+            "text": " But very few people are watching."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 258.3,
+            "end": 260.3,
+            "text": " But there are people who are still watching."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 260.3,
+            "end": 263.3,
+            "text": " But still I am happy that we have come so far."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 263.3,
+            "end": 264.3,
+            "text": " And we will go further from here."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 264.3,
+            "end": 266.3,
+            "text": " That's all for now."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 266.3,
+            "end": 268.3,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 268.3,
+            "end": 270.3,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " We have seen a lot of the concepts of Node.js. In today's video, we will use those concepts and clear the clutter in a folder. I have explained the question to you guys. And then you guys have to solve it. And I will give a shoutout to whoever will solve it. You guys can like this video and comment below. I will definitely write the challenge accepted. Let's go to the computer screen and see what the question is. Let's roll the intro. So guys, we have done 90 videos so far. Today's exercise will explain to you guys how you can clear a folder clutter. So what you have to do is, first of all, I will open it in VS code and tell you the problem statement. And I will make an index.js here. And I will write here as index.js. Into different folders. So what will happen if you have folders? We have a file here. Name.jpg Name.png We have a list.pdf We have a harry.zip We have a list.pdf We have a list.pdf We have a list.pdf We have a list.pdf We have a list.pdf We have a list.pdf We have a list.pdf So what will happen if we have a folder of all these files? What will become of these files? This. And I will put this in multi-line comments so that we can have a proper presentation. So what will happen if we have all these files? In this, we will have a folder named jpg And name.jpg will come in it. And along with that, It will come in jpg. CAD.jpg So basically, what is the folder of every extension? After meeting the full, this is the problem. Now you can do two ways. One is that you see which extensions are in that folder. So first of all, you have to see which extensions are present in this folder. Then you will make a folder of those extensions. Then you will collect the files and put them in corresponding folders. Many people can say that this is a difficult question. What did you give? Brother, the level is increasing. Level is increasing. Okay. Name.png will become our png slash name.png. Here it will become png slash png slash name.png There is no other png. Then a zip folder will become zip slash harry dot zip. And one will become zip slash rohan dot zip. What is this? Okay. Rohan dot zip. So all these files will be collected. A folder of pdf will also be created. So pdf. I mean you understood. If there was another pdf here, 7 Malwek would have been harry dot pdf. So that too would have come here in this pdf folder. So basically, what are we doing? We are making a folder of every extension. And after making that folder, what are we doing? We are putting this file in it. harry dot pdf this dot pdf. So by combining the goals, our clutter is getting organized. You can see your downloads folder. You yourself know how it is. So files are being failed in it. Now what will happen? It will be organized like this. There can be a different criteria to organize. Suppose there is something in the name of a file. If you have a lot of log files, you can detect them. Logically, according to that. But for the sake of this exercise, you write this program. Write it down in the family. index.js I hope you will enjoy this challenge. If you haven't accessed the playlist, then click on it. Click on it and save it. Now no one writes in the comment section of the sigma batch opp. Very few people are watching. We have come quite far. We are on the way to the end. After that, I will say that a lot has been left. A lot is yet to come. So keep watching the videos. But very few people are watching. But there are people who are still watching. But still I am happy that we have come so far. And we will go further from here. That's all for now. Thank you so much for watching this video. And I will see you next time."
+}

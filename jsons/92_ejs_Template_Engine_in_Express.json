@@ -1,0 +1,4289 @@
+{
+    "chunks": [
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 0.0,
+            "end": 4.2,
+            "text": " In today's video, we will see how to use template engines in Express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 4.2,
+            "end": 8.2,
+            "text": " I will tell you everything step by step and how to use EJS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 8.2,
+            "end": 12.700000000000001,
+            "text": " Like this video and write your Javascript code in the comment section below."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 12.700000000000001,
+            "end": 14.200000000000001,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 14.200000000000001,
+            "end": 16.2,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 24.2,
+            "end": 28.2,
+            "text": " So in today's video, we will understand with a cool mind what is a template engine."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 28.2,
+            "end": 30.2,
+            "text": " So I will make a video 92 here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 30.2,
+            "end": 32.2,
+            "text": " And I will make an Express app."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 32.2,
+            "end": 36.2,
+            "text": " I will write the commands here if you don't understand."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 36.2,
+            "end": 39.2,
+            "text": " So you guys access the playlists of Sigma."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 39.2,
+            "end": 42.2,
+            "text": " Because I will write NPM minute minus Y."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 42.2,
+            "end": 44.2,
+            "text": " And after that I will write NPM I express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 44.2,
+            "end": 48.2,
+            "text": " And if you ask me why I don't know Express at the rate 4."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 48.2,
+            "end": 49.2,
+            "text": " I don't know."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 49.2,
+            "end": 54.2,
+            "text": " So you are better off going to this playlist and accessing it and watch it from the starting."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 54.2,
+            "end": 56.2,
+            "text": " Because it won't be like this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 56.2,
+            "end": 59.2,
+            "text": " Now I will make an app here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 59.2,
+            "end": 63.2,
+            "text": " I will make index.js or main.js."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 63.2,
+            "end": 65.2,
+            "text": " And I will bring the boilerplate of Express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 65.2,
+            "end": 69.2,
+            "text": " So I will go to the site of express.js and copy the hello word of express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 69.2,
+            "end": 76.2,
+            "text": " I could have copied all this but again, some basic things are good if they are again and again."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 76.2,
+            "end": 78.2,
+            "text": " Because repetition is the mother of learning."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 78.2,
+            "end": 80.2,
+            "text": " So we should repeat something."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 80.2,
+            "end": 82.2,
+            "text": " Many people ask why are you repeating all this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 82.2,
+            "end": 84.2,
+            "text": " Repetition is the mother of learning."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 84.2,
+            "end": 86.2,
+            "text": " So you won't have time to do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 86.2,
+            "end": 90.2,
+            "text": " Because the new NPM will be remembered by seeing NPM minute minus Y."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 90.2,
+            "end": 92.2,
+            "text": " So look at the local OZ 3000 but the hello word is here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 92.2,
+            "end": 96.2,
+            "text": " But the reason for today's hello word is that"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 96.2,
+            "end": 98.2,
+            "text": " How do I make it?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 98.2,
+            "end": 100.2,
+            "text": " Yes, there is a lot of hello word."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 100.2,
+            "end": 102.2,
+            "text": " Now I have to make a good website."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 102.2,
+            "end": 104.2,
+            "text": " So if you go to getbootstrap.com"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 104.2,
+            "end": 106.2,
+            "text": " Getbootstrap.com"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 106.2,
+            "end": 108.2,
+            "text": " So if you find it cheap"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 108.2,
+            "end": 110.2,
+            "text": " It shouldn't be cheap."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 110.2,
+            "end": 111.2,
+            "text": " It will be too much."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 111.2,
+            "end": 113.2,
+            "text": " I will say according to the time."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 113.2,
+            "end": 115.2,
+            "text": " According to your time investment"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 115.2,
+            "end": 117.2,
+            "text": " Make a cheap website."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 117.2,
+            "end": 119.2,
+            "text": " That you don't know what is going on."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 119.2,
+            "end": 121.2,
+            "text": " You have installed bootstrap."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 121.2,
+            "end": 123.2,
+            "text": " And you have to use it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 123.2,
+            "end": 125.2,
+            "text": " So what to do?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 125.2,
+            "end": 129.2,
+            "text": " We should do NPM 5.3."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 129.2,
+            "end": 133.2,
+            "text": " You can understand in its docs how to install it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 133.2,
+            "end": 135.2,
+            "text": " But I recommend"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 135.2,
+            "end": 138.2,
+            "text": " Because if you don't use it for a long time."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 138.2,
+            "end": 139.2,
+            "text": " You can do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 139.2,
+            "end": 141.2,
+            "text": " This is a good thing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 141.2,
+            "end": 143.2,
+            "text": " I am using bootstrap today."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 143.2,
+            "end": 145.2,
+            "text": " Now go to the website of bootstrap."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 145.2,
+            "end": 147.2,
+            "text": " Click on docs."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 147.2,
+            "end": 149.2,
+            "text": " What you have to do is"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 149.2,
+            "end": 151.2,
+            "text": " Copy this code."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 151.2,
+            "end": 153.2,
+            "text": " In which there is CSS of bootstrap"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 153.2,
+            "end": 155.2,
+            "text": " And Java of bootstrap."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 155.2,
+            "end": 157.2,
+            "text": " These are the two things."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 157.2,
+            "end": 159.2,
+            "text": " I will make a folder called template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 159.2,
+            "end": 161.2,
+            "text": " And what I will do in it"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 161.2,
+            "end": 163.2,
+            "text": " I will make a file."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 163.2,
+            "end": 165.2,
+            "text": " And I will name it index.html."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 165.2,
+            "end": 167.2,
+            "text": " So here I will paste this HTML."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 167.2,
+            "end": 169.2,
+            "text": " And if I want to preview this HTML."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 169.2,
+            "end": 171.2,
+            "text": " So see my preview is showing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 171.2,
+            "end": 173.2,
+            "text": " And it is showing this way."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 173.2,
+            "end": 175.2,
+            "text": " Slash template slash HTML."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 175.2,
+            "end": 177.2,
+            "text": " Means this font you are seeing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 177.2,
+            "end": 179.2,
+            "text": " Means my bootstrap is going on."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 179.2,
+            "end": 181.2,
+            "text": " Now I will tell you the details of bootstrap."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 181.2,
+            "end": 183.2,
+            "text": " By the way this is the second server."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 183.2,
+            "end": 185.2,
+            "text": " I don't know if it is an express server."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 185.2,
+            "end": 187.2,
+            "text": " I have done the extension preview."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 187.2,
+            "end": 189.2,
+            "text": " Live preview."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 189.2,
+            "end": 191.2,
+            "text": " I will stop it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 191.2,
+            "end": 193.2,
+            "text": " It is automatically starting to use it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 193.2,
+            "end": 195.2,
+            "text": " But I want to tell you that"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 195.2,
+            "end": 197.2,
+            "text": " You can go to its components."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 197.2,
+            "end": 199.2,
+            "text": " You can go to buttons."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 199.2,
+            "end": 201.2,
+            "text": " There are different components."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 201.2,
+            "end": 203.2,
+            "text": " Accordian, alerts, batch."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 203.2,
+            "end": 205.2,
+            "text": " Means navbar is also there."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 205.2,
+            "end": 207.2,
+            "text": " Navbar, navbar, here is navbar."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 207.2,
+            "end": 209.2,
+            "text": " So I want to use navbar."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 209.2,
+            "end": 211.2,
+            "text": " So I can copy this code."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 211.2,
+            "end": 213.2,
+            "text": " And I will get navbar."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 213.2,
+            "end": 215.2,
+            "text": " So by copying it you can make a good website."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 215.2,
+            "end": 217.2,
+            "text": " With the help of bootstrap."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 217.2,
+            "end": 219.2,
+            "text": " I don't recommend in long term."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 219.2,
+            "end": 221.2,
+            "text": " If you are a web developer and we have learned so much."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 221.2,
+            "end": 223.2,
+            "text": " If you want that"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 223.2,
+            "end": 225.2,
+            "text": " You can do it this way."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 225.2,
+            "end": 227.2,
+            "text": " We will learn more technology."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 227.2,
+            "end": 229.2,
+            "text": " But as per copy paste."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 229.2,
+            "end": 231.2,
+            "text": " If you copied navbar code."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 231.2,
+            "end": 233.2,
+            "text": " I will reset it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 233.2,
+            "end": 235.2,
+            "text": " You got navbar."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 235.2,
+            "end": 237.2,
+            "text": " We didn't write CSS, code."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 237.2,
+            "end": 239.2,
+            "text": " We got all functionalities."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 239.2,
+            "end": 241.2,
+            "text": " So a basic website for making bootstrap."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 241.2,
+            "end": 243.2,
+            "text": " I will tell you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 243.2,
+            "end": 245.2,
+            "text": " I will use it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 245.2,
+            "end": 247.2,
+            "text": " I have taken its HTML."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 247.2,
+            "end": 249.2,
+            "text": " And it is taking it from its JavaScript."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 249.2,
+            "end": 251.2,
+            "text": " It is doing it itself."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 251.2,
+            "end": 253.2,
+            "text": " I have put it in the folder."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 253.2,
+            "end": 255.2,
+            "text": " Now I want to go to index.js"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 255.2,
+            "end": 257.2,
+            "text": " When I go to slash."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 257.2,
+            "end": 259.2,
+            "text": " Hello word no."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 259.2,
+            "end": 261.2,
+            "text": " And hello word no."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 261.2,
+            "end": 263.2,
+            "text": " And along with that."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 263.2,
+            "end": 265.2,
+            "text": " This is hello word."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 265.2,
+            "end": 267.2,
+            "text": " That too from my index."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 267.2,
+            "end": 269.2,
+            "text": " I don't understand."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 269.2,
+            "end": 271.2,
+            "text": " Now we can see our folder structure."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 271.2,
+            "end": 273.2,
+            "text": " It is a node module."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 273.2,
+            "end": 275.2,
+            "text": " Package.json."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 275.2,
+            "end": 277.2,
+            "text": " You know what is that."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 277.2,
+            "end": 279.2,
+            "text": " Index.js."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 279.2,
+            "end": 281.2,
+            "text": " I have put index.html."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 281.2,
+            "end": 283.2,
+            "text": " Now what we are doing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 283.2,
+            "end": 285.2,
+            "text": " When you go to index.js."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 285.2,
+            "end": 287.2,
+            "text": " Then what will you serve."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 287.2,
+            "end": 289.2,
+            "text": " If I tell you send file."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 289.2,
+            "end": 291.2,
+            "text": " And I tell you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 291.2,
+            "end": 293.2,
+            "text": " Templates."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 293.2,
+            "end": 295.2,
+            "text": " Templates."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 295.2,
+            "end": 297.2,
+            "text": " I have written the spelling of templates."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 297.2,
+            "end": 299.2,
+            "text": " Slash index.html."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 299.2,
+            "end": 301.2,
+            "text": " Okay."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 301.2,
+            "end": 303.2,
+            "text": " What will happen if I do this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 303.2,
+            "end": 305.2,
+            "text": " I will reload it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 305.2,
+            "end": 307.2,
+            "text": " And why I am not using nodemon."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 307.2,
+            "end": 309.2,
+            "text": " I have to use nodemon."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 309.2,
+            "end": 311.2,
+            "text": " What will happen to nodemon."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 311.2,
+            "end": 313.2,
+            "text": " That server will automatically reload."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 313.2,
+            "end": 315.2,
+            "text": " What will happen if I reload it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 315.2,
+            "end": 317.2,
+            "text": " Because it is saying."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 317.2,
+            "end": 319.2,
+            "text": " Specify the root."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 319.2,
+            "end": 321.2,
+            "text": " Where will you specify the root."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 321.2,
+            "end": 323.2,
+            "text": " I will tell you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 323.2,
+            "end": 325.2,
+            "text": " What is root."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 325.2,
+            "end": 327.2,
+            "text": " I will do this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 327.2,
+            "end": 329.2,
+            "text": " I will reload it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 329.2,
+            "end": 331.2,
+            "text": " This is a bootstrap demo file."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 331.2,
+            "end": 333.2,
+            "text": " This is a res.send file."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 333.2,
+            "end": 335.2,
+            "text": " Now I want a variable."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 335.2,
+            "end": 337.2,
+            "text": " I have done some query."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 337.2,
+            "end": 339.2,
+            "text": " I have taken something from the database."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 339.2,
+            "end": 341.2,
+            "text": " I will tell you in the coming time."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 341.2,
+            "end": 343.2,
+            "text": " But for now I have taken something from the database."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 343.2,
+            "end": 345.2,
+            "text": " And here I have it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 345.2,
+            "end": 347.2,
+            "text": " What I have."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 347.2,
+            "end": 349.2,
+            "text": " I have a site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 349.2,
+            "end": 351.2,
+            "text": " I have the database."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 351.2,
+            "end": 353.2,
+            "text": " I write site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 353.2,
+            "end": 355.2,
+            "text": " S-I-T-E-N-A-M-E is equal to."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 355.2,
+            "end": 357.2,
+            "text": " I write its name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 357.2,
+            "end": 359.2,
+            "text": " Added us."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 359.2,
+            "end": 361.2,
+            "text": " I have my site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 361.2,
+            "end": 363.2,
+            "text": " Then I have."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 363.2,
+            "end": 365.2,
+            "text": " Search text."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 365.2,
+            "end": 367.2,
+            "text": " Search text is equal to."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 367.2,
+            "end": 369.2,
+            "text": " And I have search text."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 369.2,
+            "end": 371.2,
+            "text": " Search now."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 371.2,
+            "end": 373.2,
+            "text": " Search now."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 373.2,
+            "end": 375.2,
+            "text": " I have taken these two values from the database."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 375.2,
+            "end": 377.2,
+            "text": " I have taken these two values from the database."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 377.2,
+            "end": 379.2,
+            "text": " How should I put it in this template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 379.2,
+            "end": 381.2,
+            "text": " Because I can fetch"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 381.2,
+            "end": 383.2,
+            "text": " different things for every route."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 383.2,
+            "end": 385.2,
+            "text": " You can leave this example."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 385.2,
+            "end": 387.2,
+            "text": " You can take the example of block."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 387.2,
+            "end": 389.2,
+            "text": " I am making the same endpoint."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 389.2,
+            "end": 391.2,
+            "text": " I told you"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 391.2,
+            "end": 393.2,
+            "text": " how to write a slug."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 393.2,
+            "end": 395.2,
+            "text": " I will say it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 395.2,
+            "end": 397.2,
+            "text": " Slug."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 397.2,
+            "end": 399.2,
+            "text": " And then you write the slug corresponding to the block title."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 399.2,
+            "end": 401.2,
+            "text": " And block content."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 401.2,
+            "end": 403.2,
+            "text": " I will take the block content from the database."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 403.2,
+            "end": 405.2,
+            "text": " I will take the block content from the database."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 405.2,
+            "end": 407.2,
+            "text": " The block title."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 407.2,
+            "end": 409.2,
+            "text": " Added us."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 409.2,
+            "end": 411.2,
+            "text": " Y and when."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 411.2,
+            "end": 413.2,
+            "text": " And this is the text."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 413.2,
+            "end": 415.2,
+            "text": " It is a very good brand."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 415.2,
+            "end": 417.2,
+            "text": " I am writing the brand name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 417.2,
+            "end": 419.2,
+            "text": " How to"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 419.2,
+            "end": 421.2,
+            "text": " write the block title."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 421.2,
+            "end": 423.2,
+            "text": " In this file."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 423.2,
+            "end": 425.2,
+            "text": " We have a file named blogpost.html."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 425.2,
+            "end": 427.2,
+            "text": " How to write the variables."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 427.2,
+            "end": 429.2,
+            "text": " And I want the block title and content."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 429.2,
+            "end": 431.2,
+            "text": " To have different slugs."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 431.2,
+            "end": 433.2,
+            "text": " If I want to read a block."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 433.2,
+            "end": 435.2,
+            "text": " The title and content of this block."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 435.2,
+            "end": 437.2,
+            "text": " And it goes into the template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 437.2,
+            "end": 439.2,
+            "text": " Try to understand the problem."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 439.2,
+            "end": 441.2,
+            "text": " Try to solve it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 441.2,
+            "end": 443.2,
+            "text": " We want to enter these variables in this template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 443.2,
+            "end": 445.2,
+            "text": " How to enter them."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 445.2,
+            "end": 447.2,
+            "text": " I will not make a different index.html."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 447.2,
+            "end": 449.2,
+            "text": " I will make a different block post.html."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 449.2,
+            "end": 451.2,
+            "text": " For each block."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 451.2,
+            "end": 453.2,
+            "text": " I will not make a single block file."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 453.2,
+            "end": 455.2,
+            "text": " How to do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 455.2,
+            "end": 457.2,
+            "text": " The solution is"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 457.2,
+            "end": 459.2,
+            "text": " Template engine."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 459.2,
+            "end": 461.2,
+            "text": " And with this comes the name of EJS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 461.2,
+            "end": 463.2,
+            "text": " EJS is a template engine."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 463.2,
+            "end": 465.2,
+            "text": " To use EJS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 465.2,
+            "end": 467.2,
+            "text": " To use EJS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 467.2,
+            "end": 469.2,
+            "text": " You have to install NPM."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 469.2,
+            "end": 471.2,
+            "text": " It is easy to see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 471.2,
+            "end": 473.2,
+            "text": " Come on."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 473.2,
+            "end": 475.2,
+            "text": " I will do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 475.2,
+            "end": 477.2,
+            "text": " I will install EJS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 477.2,
+            "end": 479.2,
+            "text": " It will come in the package."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 479.2,
+            "end": 481.2,
+            "text": " Wow."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 481.2,
+            "end": 483.2,
+            "text": " It is ready."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 483.2,
+            "end": 485.2,
+            "text": " Now you will get confused."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 485.2,
+            "end": 487.2,
+            "text": " We are using it with Express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 487.2,
+            "end": 489.2,
+            "text": " Search Express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 489.2,
+            "end": 491.2,
+            "text": " And here you can see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 491.2,
+            "end": 493.2,
+            "text": " Using EJS with Express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 493.2,
+            "end": 495.2,
+            "text": " This wiki page."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 495.2,
+            "end": 497.2,
+            "text": " Various ways of passing EJS options to express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 497.2,
+            "end": 499.2,
+            "text": " We will open it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 499.2,
+            "end": 501.2,
+            "text": " And here it is told."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 501.2,
+            "end": 503.2,
+            "text": " How to use with Express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 503.2,
+            "end": 505.2,
+            "text": " We will not have to work hard."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 505.2,
+            "end": 507.2,
+            "text": " I will put it here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 507.2,
+            "end": 509.2,
+            "text": " Just for your reference."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 509.2,
+            "end": 511.2,
+            "text": " Now we will do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 511.2,
+            "end": 513.2,
+            "text": " This is our"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 513.2,
+            "end": 515.2,
+            "text": " template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 515.2,
+            "end": 517.2,
+            "text": " We will pass a variable."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 517.2,
+            "end": 519.2,
+            "text": " First we will set the view engine."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 519.2,
+            "end": 521.2,
+            "text": " We can set the view engine."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 521.2,
+            "end": 523.2,
+            "text": " I am saying"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 523.2,
+            "end": 525.2,
+            "text": " I want to use EJS template engine."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 525.2,
+            "end": 527.2,
+            "text": " EJS is a template engine."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 527.2,
+            "end": 529.2,
+            "text": " We will see its syntax."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 529.2,
+            "end": 531.2,
+            "text": " Why we use template engines."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 531.2,
+            "end": 533.2,
+            "text": " How to do this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 533.2,
+            "end": 535.2,
+            "text": " How to do this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 535.2,
+            "end": 537.2,
+            "text": " This is to put the variables in the template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 537.2,
+            "end": 539.2,
+            "text": " This is pretty much the way it works."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 539.2,
+            "end": 541.2,
+            "text": " Now you see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 541.2,
+            "end": 543.2,
+            "text": " I will start my server."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 543.2,
+            "end": 545.2,
+            "text": " Nodemon."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 545.2,
+            "end": 547.2,
+            "text": " Where are you?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 547.2,
+            "end": 549.2,
+            "text": " It is good."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 549.2,
+            "end": 551.2,
+            "text": " I want these variables to go."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 551.2,
+            "end": 553.2,
+            "text": " In index.html."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 553.2,
+            "end": 555.2,
+            "text": " How will they go?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 555.2,
+            "end": 557.2,
+            "text": " This is what we are saying."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 557.2,
+            "end": 559.2,
+            "text": " First set the view engine as EJS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 559.2,
+            "end": 561.2,
+            "text": " We have the view engines."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 561.2,
+            "end": 563.2,
+            "text": " Which ones?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 563.2,
+            "end": 565.2,
+            "text": " One is the bug."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 565.2,
+            "end": 567.2,
+            "text": " Pug."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 567.2,
+            "end": 569.2,
+            "text": " One is our template engine."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 569.2,
+            "end": 571.2,
+            "text": " Handle bars."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 571.2,
+            "end": 573.2,
+            "text": " But EJS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 573.2,
+            "end": 575.2,
+            "text": " I have selected it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 575.2,
+            "end": 577.2,
+            "text": " Because I think your concepts will be clear."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 577.2,
+            "end": 579.2,
+            "text": " Because we will read the reactor."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 579.2,
+            "end": 581.2,
+            "text": " You can trust me."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 581.2,
+            "end": 583.2,
+            "text": " And learn EJS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 583.2,
+            "end": 585.2,
+            "text": " Now what we are doing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 585.2,
+            "end": 587.2,
+            "text": " After res.render."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 587.2,
+            "end": 589.2,
+            "text": " Second argument."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 589.2,
+            "end": 591.2,
+            "text": " If we send this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 591.2,
+            "end": 593.2,
+            "text": " I just sent a send file."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 593.2,
+            "end": 595.2,
+            "text": " But we will render it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 595.2,
+            "end": 597.2,
+            "text": " If you remember."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 597.2,
+            "end": 599.2,
+            "text": " I gave you a screenshot."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 599.2,
+            "end": 601.2,
+            "text": " Which screenshot."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 601.2,
+            "end": 603.2,
+            "text": " Which one."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 603.2,
+            "end": 605.2,
+            "text": " Let me tell you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 605.2,
+            "end": 607.2,
+            "text": " Where is my screenshot."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 607.2,
+            "end": 609.2,
+            "text": " ResponseMethods.png."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 609.2,
+            "end": 611.2,
+            "text": " You render a view template from res.render."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 611.2,
+            "end": 613.2,
+            "text": " Send file 6."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 613.2,
+            "end": 615.2,
+            "text": " But we will use res.render."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 615.2,
+            "end": 617.2,
+            "text": " We will use res.render."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 617.2,
+            "end": 619.2,
+            "text": " We will not use send file."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 619.2,
+            "end": 621.2,
+            "text": " So first change."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 621.2,
+            "end": 623.2,
+            "text": " Second change."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 623.2,
+            "end": 625.2,
+            "text": " We will pass the variable."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 625.2,
+            "end": 627.2,
+            "text": " We will say pass the block title as block title."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 627.2,
+            "end": 629.2,
+            "text": " And pass the block content as block content."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 629.2,
+            "end": 631.2,
+            "text": " Ok."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 631.2,
+            "end": 633.2,
+            "text": " What does it mean?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 633.2,
+            "end": 635.2,
+            "text": " It means."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 635.2,
+            "end": 637.2,
+            "text": " I passed an object."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 637.2,
+            "end": 639.2,
+            "text": " And I said that block title."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 639.2,
+            "end": 641.2,
+            "text": " Will be uploaded as block title."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 641.2,
+            "end": 643.2,
+            "text": " Send it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 643.2,
+            "end": 645.2,
+            "text": " So I have sent the same name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 645.2,
+            "end": 647.2,
+            "text": " I can change."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 647.2,
+            "end": 649.2,
+            "text": " And it will be uploaded with another name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 649.2,
+            "end": 651.2,
+            "text": " But I don't want to confuse you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 651.2,
+            "end": 653.2,
+            "text": " I have used the same name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 653.2,
+            "end": 655.2,
+            "text": " Now I want to use it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 655.2,
+            "end": 657.2,
+            "text": " Ok. It passed."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 657.2,
+            "end": 659.2,
+            "text": " Now how to use it in this template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 659.2,
+            "end": 661.2,
+            "text": " I want to use the block title."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 661.2,
+            "end": 663.2,
+            "text": " Ok."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 663.2,
+            "end": 665.2,
+            "text": " In fact let's do one thing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 665.2,
+            "end": 667.2,
+            "text": " Why not we."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 667.2,
+            "end": 669.2,
+            "text": " Use res.render."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 669.2,
+            "end": 671.2,
+            "text": " First let's do it on index page."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 671.2,
+            "end": 673.2,
+            "text": " And what we will do here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 673.2,
+            "end": 675.2,
+            "text": " Pass the site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 675.2,
+            "end": 677.2,
+            "text": " First site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 677.2,
+            "end": 679.2,
+            "text": " And search text."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 679.2,
+            "end": 681.2,
+            "text": " What will be search text?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 681.2,
+            "end": 683.2,
+            "text": " Search text."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 683.2,
+            "end": 685.2,
+            "text": " And I know that I can write"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 685.2,
+            "end": 687.2,
+            "text": " site name, search text as well."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 687.2,
+            "end": 689.2,
+            "text": " To write this object."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 689.2,
+            "end": 691.2,
+            "text": " But I want to keep some clarity."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 691.2,
+            "end": 693.2,
+            "text": " Because you are reading it for the first time."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 693.2,
+            "end": 695.2,
+            "text": " I am assuming that you are reading it for the first time."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 695.2,
+            "end": 697.2,
+            "text": " So I want to do"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 697.2,
+            "end": 699.2,
+            "text": " the things that are clear."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 699.2,
+            "end": 701.2,
+            "text": " I want to do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 701.2,
+            "end": 703.2,
+            "text": " I can write it as a comma."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 703.2,
+            "end": 705.2,
+            "text": " I can write it as a site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 705.2,
+            "end": 707.2,
+            "text": " But no."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 707.2,
+            "end": 709.2,
+            "text": " Now I want to upload my site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 709.2,
+            "end": 711.2,
+            "text": " Ok."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 711.2,
+            "end": 713.2,
+            "text": " How to upload it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 713.2,
+            "end": 715.2,
+            "text": " I want to upload the site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 715.2,
+            "end": 717.2,
+            "text": " So I will write the site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 717.2,
+            "end": 719.2,
+            "text": " It passed."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 719.2,
+            "end": 721.2,
+            "text": " It came here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 721.2,
+            "end": 723.2,
+            "text": " I wrote the site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 723.2,
+            "end": 725.2,
+            "text": " I got it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 725.2,
+            "end": 727.2,
+            "text": " So if I write the site name here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 727.2,
+            "end": 729.2,
+            "text": " And I am writing here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 729.2,
+            "end": 731.2,
+            "text": " And this error is basically saying"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 731.2,
+            "end": 733.2,
+            "text": " that you put EJS here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 733.2,
+            "end": 735.2,
+            "text": " Save it from EJS extension."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 735.2,
+            "end": 737.2,
+            "text": " This is not HTML."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 737.2,
+            "end": 739.2,
+            "text": " This is EJS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 739.2,
+            "end": 741.2,
+            "text": " And basically this folder name is not template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 741.2,
+            "end": 743.2,
+            "text": " It is called views."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 743.2,
+            "end": 745.2,
+            "text": " So I will correct it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 745.2,
+            "end": 747.2,
+            "text": " And I will use this name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 747.2,
+            "end": 749.2,
+            "text": " And it is very normal that you will not remember"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 749.2,
+            "end": 751.2,
+            "text": " everything."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 751.2,
+            "end": 753.2,
+            "text": " That is totally normal."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 753.2,
+            "end": 755.2,
+            "text": " And I reloaded it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 755.2,
+            "end": 757.2,
+            "text": " I restart it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 757.2,
+            "end": 759.2,
+            "text": " And after that I will have to remove these templates."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 759.2,
+            "end": 761.2,
+            "text": " I can write it directly."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 761.2,
+            "end": 763.2,
+            "text": " Like this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 763.2,
+            "end": 765.2,
+            "text": " Index and block post."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 765.2,
+            "end": 767.2,
+            "text": " I don't need to use .ejs."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 767.2,
+            "end": 769.2,
+            "text": " So these views are index.ejs."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 769.2,
+            "end": 771.2,
+            "text": " As you can see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 771.2,
+            "end": 773.2,
+            "text": " And after index.ejs."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 773.2,
+            "end": 775.2,
+            "text": " I have written the name of the case."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 775.2,
+            "end": 777.2,
+            "text": " And I will reload it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 777.2,
+            "end": 779.2,
+            "text": " As you can see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 779.2,
+            "end": 781.2,
+            "text": " You have noticed one thing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 781.2,
+            "end": 783.2,
+            "text": " The site name came here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 783.2,
+            "end": 785.2,
+            "text": " I want to search it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 785.2,
+            "end": 787.2,
+            "text": " I want to value the variable."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 787.2,
+            "end": 789.2,
+            "text": " I want to pass it in the variable."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 789.2,
+            "end": 791.2,
+            "text": " How will I pass the variable?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 791.2,
+            "end": 793.2,
+            "text": " I will simply use the search text."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 793.2,
+            "end": 795.2,
+            "text": " So instead of saying"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 795.2,
+            "end": 797.2,
+            "text": " site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 797.2,
+            "end": 799.2,
+            "text": " This site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 799.2,
+            "end": 801.2,
+            "text": " This site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 801.2,
+            "end": 803.2,
+            "text": " I should have added it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 803.2,
+            "end": 805.2,
+            "text": " See this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 805.2,
+            "end": 807.2,
+            "text": " I can write the site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 807.2,
+            "end": 809.2,
+            "text": " I have written the site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 809.2,
+            "end": 811.2,
+            "text": " This site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 811.2,
+            "end": 813.2,
+            "text": " I didn't get the value."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 813.2,
+            "end": 815.2,
+            "text": " I am tired."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 815.2,
+            "end": 817.2,
+            "text": " How will I get the value?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 817.2,
+            "end": 819.2,
+            "text": " If you ask ejs.ejs."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 819.2,
+            "end": 821.2,
+            "text": " Why didn't you get the value?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 821.2,
+            "end": 823.2,
+            "text": " I don't know."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 823.2,
+            "end": 825.2,
+            "text": " You want the value of the site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 825.2,
+            "end": 827.2,
+            "text": " So tell me."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 827.2,
+            "end": 829.2,
+            "text": " What do we do to tell ejs.ejs."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 829.2,
+            "end": 831.2,
+            "text": " We use this index."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 831.2,
+            "end": 833.2,
+            "text": " We use this index."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 833.2,
+            "end": 835.2,
+            "text": " We write the name of the variable."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 835.2,
+            "end": 837.2,
+            "text": " I will write the site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 837.2,
+            "end": 839.2,
+            "text": " And what will happen now."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 839.2,
+            "end": 841.2,
+            "text": " The value of the site name will be added."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 841.2,
+            "end": 843.2,
+            "text": " So here I am writing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 843.2,
+            "end": 845.2,
+            "text": " Less than percent equals to."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 845.2,
+            "end": 847.2,
+            "text": " The name of the variable."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 847.2,
+            "end": 849.2,
+            "text": " Then percent greater than."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 849.2,
+            "end": 851.2,
+            "text": " I am writing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 851.2,
+            "end": 853.2,
+            "text": " The name of the variable."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 853.2,
+            "end": 855.2,
+            "text": " The value of the site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 855.2,
+            "end": 857.2,
+            "text": " I will put it here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 857.2,
+            "end": 859.2,
+            "text": " The value of the site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 859.2,
+            "end": 861.2,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 861.2,
+            "end": 863.2,
+            "text": " I want to write."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 863.2,
+            "end": 865.2,
+            "text": " The search text."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 865.2,
+            "end": 867.2,
+            "text": " What should I write?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 867.2,
+            "end": 869.2,
+            "text": " Write."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 869.2,
+            "end": 871.2,
+            "text": " Here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 871.2,
+            "end": 873.2,
+            "text": " The value of this variable."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 873.2,
+            "end": 875.2,
+            "text": " I will copy the name of this variable."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 875.2,
+            "end": 877.2,
+            "text": " And I will bring it here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 877.2,
+            "end": 879.2,
+            "text": " I don't want the search text."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 879.2,
+            "end": 881.2,
+            "text": " I want the value of the search text."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 881.2,
+            "end": 883.2,
+            "text": " Because search is now."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 883.2,
+            "end": 885.2,
+            "text": " I will reload."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 885.2,
+            "end": 887.2,
+            "text": " It doesn't look good."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 887.2,
+            "end": 889.2,
+            "text": " I want it to be search."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 889.2,
+            "end": 891.2,
+            "text": " I will leave it to be search."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 891.2,
+            "end": 893.2,
+            "text": " And the placeholder."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 893.2,
+            "end": 895.2,
+            "text": " I will put the search text."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 895.2,
+            "end": 897.2,
+            "text": " And you can see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 897.2,
+            "end": 899.2,
+            "text": " So I can put variables."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 899.2,
+            "end": 901.2,
+            "text": " Basically I can put them in templates."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 901.2,
+            "end": 903.2,
+            "text": " This is the work of our."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 903.2,
+            "end": 905.2,
+            "text": " In EGS templates."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 905.2,
+            "end": 907.2,
+            "text": " In fact I will say."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 907.2,
+            "end": 909.2,
+            "text": " This is the work of VU engine."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 909.2,
+            "end": 911.2,
+            "text": " That you can bring variables."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 911.2,
+            "end": 913.2,
+            "text": " You can render the variables."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 913.2,
+            "end": 915.2,
+            "text": " In the template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 915.2,
+            "end": 917.2,
+            "text": " If you have ever learnt flasks."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 917.2,
+            "end": 919.2,
+            "text": " Flask."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 919.2,
+            "end": 921.2,
+            "text": " This is the work."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 921.2,
+            "end": 923.2,
+            "text": " The frame of python."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 923.2,
+            "end": 925.2,
+            "text": " But if you have learnt python flasks."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 925.2,
+            "end": 927.2,
+            "text": " You can use some concepts."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 927.2,
+            "end": 929.2,
+            "text": " But."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 929.2,
+            "end": 931.2,
+            "text": " In express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 931.2,
+            "end": 933.2,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 933.2,
+            "end": 935.2,
+            "text": " I hope it is clear."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 935.2,
+            "end": 937.2,
+            "text": " I can pass the array."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 937.2,
+            "end": 939.2,
+            "text": " I can pass the object."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 939.2,
+            "end": 941.2,
+            "text": " And for that."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 941.2,
+            "end": 943.2,
+            "text": " In EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 943.2,
+            "end": 945.2,
+            "text": " I will show you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 945.2,
+            "end": 947.2,
+            "text": " In EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 947.2,
+            "end": 949.2,
+            "text": " How you will use for loop."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 949.2,
+            "end": 951.2,
+            "text": " How you will use custom."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 951.2,
+            "end": 953.2,
+            "text": " How you can do caching."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 953.2,
+            "end": 955.2,
+            "text": " I mean."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 955.2,
+            "end": 957.2,
+            "text": " I have a loop."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 957.2,
+            "end": 959.2,
+            "text": " And I have an array."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 959.2,
+            "end": 961.2,
+            "text": " I make an array with the name of ARR."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 961.2,
+            "end": 963.2,
+            "text": " And there are some numbers."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 963.2,
+            "end": 965.2,
+            "text": " 15465."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 965.2,
+            "end": 967.2,
+            "text": " And I want to pass the ARR."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 967.2,
+            "end": 969.2,
+            "text": " I can also pass the ARR."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 969.2,
+            "end": 971.2,
+            "text": " This is not a specific syntax of EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 971.2,
+            "end": 973.2,
+            "text": " This is the syntax of the object."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 973.2,
+            "end": 975.2,
+            "text": " I have used."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 975.2,
+            "end": 977.2,
+            "text": " If I write the key of the object."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 977.2,
+            "end": 979.2,
+            "text": " And the key value is same."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 979.2,
+            "end": 981.2,
+            "text": " The ARR is made."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 981.2,
+            "end": 983.2,
+            "text": " I have already told you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 983.2,
+            "end": 985.2,
+            "text": " So what I will do is."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 985.2,
+            "end": 987.2,
+            "text": " I will pass the ARR."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 987.2,
+            "end": 989.2,
+            "text": " And I want to pass the drop down."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 989.2,
+            "end": 991.2,
+            "text": " The values of the array."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 991.2,
+            "end": 993.2,
+            "text": " Now you will say."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 993.2,
+            "end": 995.2,
+            "text": " What is the meaning of this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 995.2,
+            "end": 997.2,
+            "text": " I will."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 997.2,
+            "end": 999.2,
+            "text": " I will see the extension of EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 999.2,
+            "end": 1001.2,
+            "text": " I will install some extension."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1001.2,
+            "end": 1003.2,
+            "text": " With which."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1003.2,
+            "end": 1005.2,
+            "text": " Here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1005.2,
+            "end": 1007.2,
+            "text": " I will install this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1007.2,
+            "end": 1009.2,
+            "text": " EGS language support."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1009.2,
+            "end": 1011.2,
+            "text": " What can we do here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1011.2,
+            "end": 1013.2,
+            "text": " We can use snippets."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1013.2,
+            "end": 1015.2,
+            "text": " And here we have to install EGS HTML in the emit."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1015.2,
+            "end": 1017.2,
+            "text": " But again."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1017.2,
+            "end": 1019.2,
+            "text": " If I write EGS here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1019.2,
+            "end": 1021.2,
+            "text": " Is it giving me."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1021.2,
+            "end": 1023.2,
+            "text": " If I write EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1023.2,
+            "end": 1025.2,
+            "text": " Then I will get an opening closing tag."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1025.2,
+            "end": 1027.2,
+            "text": " So it will be easier for me."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1027.2,
+            "end": 1029.2,
+            "text": " If I write ARR 0."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1029.2,
+            "end": 1031.2,
+            "text": " If I write ARR 0."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1031.2,
+            "end": 1033.2,
+            "text": " Will I get the value of ARR 0."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1033.2,
+            "end": 1035.2,
+            "text": " If I want to render."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1035.2,
+            "end": 1037.2,
+            "text": " Because if you read the documentation of EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1037.2,
+            "end": 1039.2,
+            "text": " Then here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1039.2,
+            "end": 1041.2,
+            "text": " It is written clearly."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1041.2,
+            "end": 1043.2,
+            "text": " If you write equals."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1043.2,
+            "end": 1045.2,
+            "text": " Then it will output value into the template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1045.2,
+            "end": 1047.2,
+            "text": " So here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1047.2,
+            "end": 1049.2,
+            "text": " You have to remember things."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1049.2,
+            "end": 1051.2,
+            "text": " With syntax of EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1051.2,
+            "end": 1053.2,
+            "text": " And now I will reload it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1053.2,
+            "end": 1055.2,
+            "text": " So I will reload it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1055.2,
+            "end": 1057.2,
+            "text": " So I have named the value as."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1057.2,
+            "end": 1059.2,
+            "text": " And if I do this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1059.2,
+            "end": 1061.2,
+            "text": " Then I will get the value of ARR 0."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1061.2,
+            "end": 1063.2,
+            "text": " So value is A."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1063.2,
+            "end": 1065.2,
+            "text": " I have made it 64."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1065.2,
+            "end": 1067.2,
+            "text": " I have made it 65."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1067.2,
+            "end": 1069.2,
+            "text": " So basically."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1069.2,
+            "end": 1071.2,
+            "text": " In EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1071.2,
+            "end": 1073.2,
+            "text": " There is a JavaScript variable."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1073.2,
+            "end": 1075.2,
+            "text": " Now it is here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1075.2,
+            "end": 1077.2,
+            "text": " That's it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1077.2,
+            "end": 1079.2,
+            "text": " And there is a little advanced syntax."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1079.2,
+            "end": 1081.2,
+            "text": " Because you can see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1081.2,
+            "end": 1083.2,
+            "text": " So you can see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1083.2,
+            "end": 1085.2,
+            "text": " And that's it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1085.2,
+            "end": 1087.2,
+            "text": " I will not tell more about EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1087.2,
+            "end": 1089.2,
+            "text": " Read this page."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1089.2,
+            "end": 1091.2,
+            "text": " There are all examples."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1091.2,
+            "end": 1093.2,
+            "text": " It is very easy."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1093.2,
+            "end": 1095.2,
+            "text": " And there is a concept of Partials."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1095.2,
+            "end": 1097.2,
+            "text": " I will tell you the concept of Partials."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1097.2,
+            "end": 1099.2,
+            "text": " If I want to include."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1099.2,
+            "end": 1101.2,
+            "text": " Any template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1101.2,
+            "end": 1103.2,
+            "text": " Suppose I have made a header."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1103.2,
+            "end": 1105.2,
+            "text": " Now as I have made this header."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1105.2,
+            "end": 1107.2,
+            "text": " I want to make a component of this navbar."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1107.2,
+            "end": 1109.2,
+            "text": " And I want to do this navbar."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1109.2,
+            "end": 1111.2,
+            "text": " I want to do navbar.egs."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1111.2,
+            "end": 1113.2,
+            "text": " I want to separate it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1113.2,
+            "end": 1115.2,
+            "text": " So I can separate this navbar."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1115.2,
+            "end": 1117.2,
+            "text": " And then I can use it on every page."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1117.2,
+            "end": 1119.2,
+            "text": " So how I will use it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1119.2,
+            "end": 1121.2,
+            "text": " I will say."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1121.2,
+            "end": 1123.2,
+            "text": " See."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1123.2,
+            "end": 1125.2,
+            "text": " Include the navbar."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1125.2,
+            "end": 1127.2,
+            "text": " So I said."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1127.2,
+            "end": 1129.2,
+            "text": " Include navbar."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1129.2,
+            "end": 1131.2,
+            "text": " And if I reload it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1131.2,
+            "end": 1133.2,
+            "text": " Then navbar is here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1133.2,
+            "end": 1135.2,
+            "text": " If I remove it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1135.2,
+            "end": 1137.2,
+            "text": " If it is not here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1137.2,
+            "end": 1139.2,
+            "text": " So if this navbar show."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1139.2,
+            "end": 1141.2,
+            "text": " This navbar show is not here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1141.2,
+            "end": 1143.2,
+            "text": " So you can see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1143.2,
+            "end": 1145.2,
+            "text": " This navbar show is happening."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1145.2,
+            "end": 1147.2,
+            "text": " Because I have included it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1147.2,
+            "end": 1149.2,
+            "text": " Suppose I want to customize this site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1149.2,
+            "end": 1151.2,
+            "text": " I want to customize this site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1151.2,
+            "end": 1153.2,
+            "text": " I want to send something else on this site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1153.2,
+            "end": 1155.2,
+            "text": " So I can override this site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1155.2,
+            "end": 1157.2,
+            "text": " Suppose I."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1157.2,
+            "end": 1159.2,
+            "text": " I will do this site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1159.2,
+            "end": 1161.2,
+            "text": " I will brand it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1161.2,
+            "end": 1163.2,
+            "text": " So I can send brand variable from here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1163.2,
+            "end": 1165.2,
+            "text": " So I can say."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1165.2,
+            "end": 1167.2,
+            "text": " Include navbar."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1167.2,
+            "end": 1169.2,
+            "text": " And brand will be here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1169.2,
+            "end": 1171.2,
+            "text": " If I reload it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1171.2,
+            "end": 1173.2,
+            "text": " Then here will be here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1173.2,
+            "end": 1175.2,
+            "text": " So I can send my variables."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1175.2,
+            "end": 1177.2,
+            "text": " So if I write site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1177.2,
+            "end": 1179.2,
+            "text": " And I try to override it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1179.2,
+            "end": 1181.2,
+            "text": " I will show you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1181.2,
+            "end": 1183.2,
+            "text": " Site name was adidas."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1183.2,
+            "end": 1185.2,
+            "text": " But I had it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1185.2,
+            "end": 1187.2,
+            "text": " But if I don't override it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1187.2,
+            "end": 1189.2,
+            "text": " Then what will happen?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1189.2,
+            "end": 1191.2,
+            "text": " Then adidas will come here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1191.2,
+            "end": 1193.2,
+            "text": " So you have to do this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1193.2,
+            "end": 1195.2,
+            "text": " You will not understand."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1195.2,
+            "end": 1197.2,
+            "text": " If you are watching on the late."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1197.2,
+            "end": 1199.2,
+            "text": " Or if you are watching at home."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1199.2,
+            "end": 1201.2,
+            "text": " Then you will not see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1201.2,
+            "end": 1203.2,
+            "text": " You will have to do this code."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1203.2,
+            "end": 1205.2,
+            "text": " This is not the case."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1205.2,
+            "end": 1207.2,
+            "text": " So until you are not taking it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1207.2,
+            "end": 1209.2,
+            "text": " You will not do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1209.2,
+            "end": 1211.2,
+            "text": " I guarantee you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1211.2,
+            "end": 1213.2,
+            "text": " You will not understand."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1213.2,
+            "end": 1215.2,
+            "text": " You will have to do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1215.2,
+            "end": 1217.2,
+            "text": " You will have to react."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1217.2,
+            "end": 1219.2,
+            "text": " If you will do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1219.2,
+            "end": 1221.2,
+            "text": " So you can put a lot of such partials."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1221.2,
+            "end": 1223.2,
+            "text": " Now I will include this navbar and footer."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1223.2,
+            "end": 1225.2,
+            "text": " That is why I can make footer."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1225.2,
+            "end": 1227.2,
+            "text": " I can make this navbar and footer on every page."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1227.2,
+            "end": 1229.2,
+            "text": " Like my home page."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1229.2,
+            "end": 1231.2,
+            "text": " About page."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1231.2,
+            "end": 1233.2,
+            "text": " I can include all of it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1233.2,
+            "end": 1235.2,
+            "text": " This is the idea of EJS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1235.2,
+            "end": 1237.2,
+            "text": " You can do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1237.2,
+            "end": 1239.2,
+            "text": " Learn to do Stack Overflow."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1239.2,
+            "end": 1241.2,
+            "text": " Ask 4GPD."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1241.2,
+            "end": 1243.2,
+            "text": " Why don't you use chat?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1243.2,
+            "end": 1245.2,
+            "text": " Ask 4GPD."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1245.2,
+            "end": 1247.2,
+            "text": " If you ask 4GPD."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1247.2,
+            "end": 1249.2,
+            "text": " You will get to know a lot."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1249.2,
+            "end": 1251.2,
+            "text": " And you will enjoy it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1251.2,
+            "end": 1253.2,
+            "text": " Read it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1253.2,
+            "end": 1255.2,
+            "text": " Google it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1255.2,
+            "end": 1257.2,
+            "text": " Everything is written here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1257.2,
+            "end": 1259.2,
+            "text": " EJS is very basic."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1259.2,
+            "end": 1261.2,
+            "text": " That is all for now."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1261.2,
+            "end": 1263.2,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1263.2,
+            "end": 1265.2,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " In today's video, we will see how to use template engines in Express. I will tell you everything step by step and how to use EJS. Like this video and write your Javascript code in the comment section below. Let's go to the computer screen. Let's roll the intro. So in today's video, we will understand with a cool mind what is a template engine. So I will make a video 92 here. And I will make an Express app. I will write the commands here if you don't understand. So you guys access the playlists of Sigma. Because I will write NPM minute minus Y. And after that I will write NPM I express. And if you ask me why I don't know Express at the rate 4. I don't know. So you are better off going to this playlist and accessing it and watch it from the starting. Because it won't be like this. Now I will make an app here. I will make index.js or main.js. And I will bring the boilerplate of Express. So I will go to the site of express.js and copy the hello word of express. I could have copied all this but again, some basic things are good if they are again and again. Because repetition is the mother of learning. So we should repeat something. Many people ask why are you repeating all this. Repetition is the mother of learning. So you won't have time to do it. Because the new NPM will be remembered by seeing NPM minute minus Y. So look at the local OZ 3000 but the hello word is here. But the reason for today's hello word is that How do I make it? Yes, there is a lot of hello word. Now I have to make a good website. So if you go to getbootstrap.com Getbootstrap.com So if you find it cheap It shouldn't be cheap. It will be too much. I will say according to the time. According to your time investment Make a cheap website. That you don't know what is going on. You have installed bootstrap. And you have to use it. So what to do? We should do NPM 5.3. You can understand in its docs how to install it. But I recommend Because if you don't use it for a long time. You can do it. This is a good thing. I am using bootstrap today. Now go to the website of bootstrap. Click on docs. What you have to do is Copy this code. In which there is CSS of bootstrap And Java of bootstrap. These are the two things. I will make a folder called template. And what I will do in it I will make a file. And I will name it index.html. So here I will paste this HTML. And if I want to preview this HTML. So see my preview is showing. And it is showing this way. Slash template slash HTML. Means this font you are seeing. Means my bootstrap is going on. Now I will tell you the details of bootstrap. By the way this is the second server. I don't know if it is an express server. I have done the extension preview. Live preview. I will stop it. It is automatically starting to use it. But I want to tell you that You can go to its components. You can go to buttons. There are different components. Accordian, alerts, batch. Means navbar is also there. Navbar, navbar, here is navbar. So I want to use navbar. So I can copy this code. And I will get navbar. So by copying it you can make a good website. With the help of bootstrap. I don't recommend in long term. If you are a web developer and we have learned so much. If you want that You can do it this way. We will learn more technology. But as per copy paste. If you copied navbar code. I will reset it. You got navbar. We didn't write CSS, code. We got all functionalities. So a basic website for making bootstrap. I will tell you. I will use it. I have taken its HTML. And it is taking it from its JavaScript. It is doing it itself. I have put it in the folder. Now I want to go to index.js When I go to slash. Hello word no. And hello word no. And along with that. This is hello word. That too from my index. I don't understand. Now we can see our folder structure. It is a node module. Package.json. You know what is that. Index.js. I have put index.html. Now what we are doing. When you go to index.js. Then what will you serve. If I tell you send file. And I tell you. Templates. Templates. I have written the spelling of templates. Slash index.html. Okay. What will happen if I do this. I will reload it. And why I am not using nodemon. I have to use nodemon. What will happen to nodemon. That server will automatically reload. What will happen if I reload it. Because it is saying. Specify the root. Where will you specify the root. I will tell you. What is root. I will do this. I will reload it. This is a bootstrap demo file. This is a res.send file. Now I want a variable. I have done some query. I have taken something from the database. I will tell you in the coming time. But for now I have taken something from the database. And here I have it. What I have. I have a site name. I have the database. I write site name. S-I-T-E-N-A-M-E is equal to. I write its name. Added us. I have my site name. Then I have. Search text. Search text is equal to. And I have search text. Search now. Search now. I have taken these two values from the database. I have taken these two values from the database. How should I put it in this template. Because I can fetch different things for every route. You can leave this example. You can take the example of block. I am making the same endpoint. I told you how to write a slug. I will say it. Slug. And then you write the slug corresponding to the block title. And block content. I will take the block content from the database. I will take the block content from the database. The block title. Added us. Y and when. And this is the text. It is a very good brand. I am writing the brand name. How to write the block title. In this file. We have a file named blogpost.html. How to write the variables. And I want the block title and content. To have different slugs. If I want to read a block. The title and content of this block. And it goes into the template. Try to understand the problem. Try to solve it. We want to enter these variables in this template. How to enter them. I will not make a different index.html. I will make a different block post.html. For each block. I will not make a single block file. How to do it. The solution is Template engine. And with this comes the name of EJS. EJS is a template engine. To use EJS. To use EJS. You have to install NPM. It is easy to see. Come on. I will do it. I will install EJS. It will come in the package. Wow. It is ready. Now you will get confused. We are using it with Express. Search Express. And here you can see. Using EJS with Express. This wiki page. Various ways of passing EJS options to express. We will open it. And here it is told. How to use with Express. We will not have to work hard. I will put it here. Just for your reference. Now we will do it. This is our template. We will pass a variable. First we will set the view engine. We can set the view engine. I am saying I want to use EJS template engine. EJS is a template engine. We will see its syntax. Why we use template engines. How to do this. How to do this. This is to put the variables in the template. This is pretty much the way it works. Now you see. I will start my server. Nodemon. Where are you? It is good. I want these variables to go. In index.html. How will they go? This is what we are saying. First set the view engine as EJS. We have the view engines. Which ones? One is the bug. Pug. One is our template engine. Handle bars. But EJS. I have selected it. Because I think your concepts will be clear. Because we will read the reactor. You can trust me. And learn EJS. Now what we are doing. After res.render. Second argument. If we send this. I just sent a send file. But we will render it. If you remember. I gave you a screenshot. Which screenshot. Which one. Let me tell you. Where is my screenshot. ResponseMethods.png. You render a view template from res.render. Send file 6. But we will use res.render. We will use res.render. We will not use send file. So first change. Second change. We will pass the variable. We will say pass the block title as block title. And pass the block content as block content. Ok. What does it mean? It means. I passed an object. And I said that block title. Will be uploaded as block title. Send it. So I have sent the same name. I can change. And it will be uploaded with another name. But I don't want to confuse you. I have used the same name. Now I want to use it. Ok. It passed. Now how to use it in this template. I want to use the block title. Ok. In fact let's do one thing. Why not we. Use res.render. First let's do it on index page. And what we will do here. Pass the site name. First site name. And search text. What will be search text? Search text. And I know that I can write site name, search text as well. To write this object. But I want to keep some clarity. Because you are reading it for the first time. I am assuming that you are reading it for the first time. So I want to do the things that are clear. I want to do it. I can write it as a comma. I can write it as a site name. But no. Now I want to upload my site name. Ok. How to upload it. I want to upload the site name. So I will write the site name. It passed. It came here. I wrote the site name. I got it. So if I write the site name here. And I am writing here. And this error is basically saying that you put EJS here. Save it from EJS extension. This is not HTML. This is EJS. And basically this folder name is not template. It is called views. So I will correct it. And I will use this name. And it is very normal that you will not remember everything. That is totally normal. And I reloaded it. I restart it. And after that I will have to remove these templates. I can write it directly. Like this. Index and block post. I don't need to use .ejs. So these views are index.ejs. As you can see. And after index.ejs. I have written the name of the case. And I will reload it. As you can see. You have noticed one thing. The site name came here. I want to search it. I want to value the variable. I want to pass it in the variable. How will I pass the variable? I will simply use the search text. So instead of saying site name. This site name. This site name. I should have added it. See this. I can write the site name. I have written the site name. This site name. I didn't get the value. I am tired. How will I get the value? If you ask ejs.ejs. Why didn't you get the value? I don't know. You want the value of the site name. So tell me. What do we do to tell ejs.ejs. We use this index. We use this index. We write the name of the variable. I will write the site name. And what will happen now. The value of the site name will be added. So here I am writing. Less than percent equals to. The name of the variable. Then percent greater than. I am writing. The name of the variable. The value of the site name. I will put it here. The value of the site name. I hope you understood. I want to write. The search text. What should I write? Write. Here. The value of this variable. I will copy the name of this variable. And I will bring it here. I don't want the search text. I want the value of the search text. Because search is now. I will reload. It doesn't look good. I want it to be search. I will leave it to be search. And the placeholder. I will put the search text. And you can see. So I can put variables. Basically I can put them in templates. This is the work of our. In EGS templates. In fact I will say. This is the work of VU engine. That you can bring variables. You can render the variables. In the template. If you have ever learnt flasks. Flask. This is the work. The frame of python. But if you have learnt python flasks. You can use some concepts. But. In express. I hope you understood. I hope it is clear. I can pass the array. I can pass the object. And for that. In EGS. I will show you. In EGS. How you will use for loop. How you will use custom. How you can do caching. I mean. I have a loop. And I have an array. I make an array with the name of ARR. And there are some numbers. 15465. And I want to pass the ARR. I can also pass the ARR. This is not a specific syntax of EGS. This is the syntax of the object. I have used. If I write the key of the object. And the key value is same. The ARR is made. I have already told you. So what I will do is. I will pass the ARR. And I want to pass the drop down. The values of the array. Now you will say. What is the meaning of this. I will. I will see the extension of EGS. I will install some extension. With which. Here. I will install this. EGS language support. What can we do here. We can use snippets. And here we have to install EGS HTML in the emit. But again. If I write EGS here. Is it giving me. If I write EGS. Then I will get an opening closing tag. So it will be easier for me. If I write ARR 0. If I write ARR 0. Will I get the value of ARR 0. If I want to render. Because if you read the documentation of EGS. Then here. It is written clearly. If you write equals. Then it will output value into the template. So here. You have to remember things. With syntax of EGS. And now I will reload it. So I will reload it. So I have named the value as. And if I do this. Then I will get the value of ARR 0. So value is A. I have made it 64. I have made it 65. So basically. In EGS. There is a JavaScript variable. Now it is here. That's it. And there is a little advanced syntax. Because you can see. So you can see. And that's it. I will not tell more about EGS. Read this page. There are all examples. It is very easy. And there is a concept of Partials. I will tell you the concept of Partials. If I want to include. Any template. Suppose I have made a header. Now as I have made this header. I want to make a component of this navbar. And I want to do this navbar. I want to do navbar.egs. I want to separate it. So I can separate this navbar. And then I can use it on every page. So how I will use it. I will say. See. Include the navbar. So I said. Include navbar. And if I reload it. Then navbar is here. If I remove it. If it is not here. So if this navbar show. This navbar show is not here. So you can see. This navbar show is happening. Because I have included it. Suppose I want to customize this site name. I want to customize this site name. I want to send something else on this site name. So I can override this site name. Suppose I. I will do this site name. I will brand it. So I can send brand variable from here. So I can say. Include navbar. And brand will be here. If I reload it. Then here will be here. So I can send my variables. So if I write site name. And I try to override it. I will show you. Site name was adidas. But I had it. But if I don't override it. Then what will happen? Then adidas will come here. So you have to do this. You will not understand. If you are watching on the late. Or if you are watching at home. Then you will not see. You will have to do this code. This is not the case. So until you are not taking it. You will not do it. I guarantee you. You will not understand. You will have to do it. You will have to react. If you will do it. So you can put a lot of such partials. Now I will include this navbar and footer. That is why I can make footer. I can make this navbar and footer on every page. Like my home page. About page. I can include all of it. This is the idea of EJS. You can do it. Learn to do Stack Overflow. Ask 4GPD. Why don't you use chat? Ask 4GPD. If you ask 4GPD. You will get to know a lot. And you will enjoy it. Read it. Google it. Everything is written here. EJS is very basic. That is all for now. Thank you so much for watching this video. And I will see you next time."
+}

@@ -1,0 +1,1286 @@
+{
+    "chunks": [
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 0.0,
+            "end": 10.8,
+            "text": " In the last video, you guys gave me a lot of love.  It's my pleasure to keep this course free.  A like is a must for this free course.  You know, when I was starting web development,  this quality was not comprehensive course."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 10.8,
+            "end": 20.1,
+            "text": " Leave free or paid course.  There was no such course.  So I can understand that being free of this course  doesn't matter to many people.  And trust me, I live up to the expectations."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 20.1,
+            "end": 35.4,
+            "text": " With that said, like this video  because we are going to make our first website in this video.  In this video, I am going to order iPhone 15 Pro Max.  So how and why will you watch it in the next video?  For many of you, this will be your first website in your life."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 35.4,
+            "end": 43.6,
+            "text": " So it's going to be very fun.  You guys are excited, right?  Write in the comments.  I am excited.  And I will hurt and love all the comments that I am excited about."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 43.6,
+            "end": 60.9,
+            "text": " In this video, we will learn to link an HTML website with CSS and JavaScript.  Along with that, in this video, I am going to give you guys  notes, cheat sheet and many other resources.  I will tell you guys some of the techniques that I have learned in years  and will literally teach you the speed of your web development."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 60.9,
+            "end": 75.3,
+            "text": " In this video, we will also see how to make our VS Code awesome.  Your VS Code screen will look like a killer.  In this video, I will also tell you how to earn money from web development.  So let's start with the full energy.  Let's roll the intro."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 75.3,
+            "end": 96.7,
+            "text": " Music  Alright guys, so we have come to our computer screen.  Before we move on to the video, I would like to tell you all that you should access this playlist.  Secondly, we are very close to 5 million subscribers.  So if you haven't subscribed yet, then do it."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 96.7,
+            "end": 116.0,
+            "text": " In today's video, we are going to make our first website, as I already told you.  The first thing we will do is to customize our VS Code.  So this is the folder in which we started our web development series.  Now I want to give you guys the source code of this web development series.  So I will configure the Git."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 116.0,
+            "end": 134.4,
+            "text": " Now it is not necessary to know about the Git for you guys.  But I will fire the GitHub desktop.  And here I will add a new repository.  I will click on Add, create new repository.  I will name it Sigma Web Dev Course."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 134.4,
+            "end": 144.8,
+            "text": " And this is our folder.  So I will select this folder.  Initialize this repository with Readme.  And here I will write the source code for Sigma Web Development Course.  I will click on Create Repository."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 144.8,
+            "end": 159.2,
+            "text": " By doing this, we will create a repository called Sigma Web Dev Course.  I will add all the relevant things from the first video.  So these were the files.  From the first video, I will name it Video1.  Right click New Folder."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 159.2,
+            "end": 171.2,
+            "text": " And here I will name it Video1.  And I will move these files in Video1 folder.  I am not pushing this video on the Git.  You can use your sample videos.  So now I will update the source code here."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 171.2,
+            "end": 181.2,
+            "text": " And I will push the Git here.  How to push the Git here?  You guys don't need to learn this.  But this procedure is very simple.  I will tell you why we use Git."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 181.2,
+            "end": 196.2,
+            "text": " We use the Git for web developers.  We use general coders.  When they want to collaborate with other people.  So what will happen is that you will work with many programmers.  And those programmers will collaborate with your source code."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 196.2,
+            "end": 208.2,
+            "text": " And to collaborate in this way, they will push some code.  You will also push some code.  Maybe a person is editing a file.  If a person is editing a file, then the GitHub is used here.  And what is the GitHub Desktop?"
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 208.2,
+            "end": 225.2,
+            "text": " GitHub Desktop is a utility to use Git.  In GitHub and Git, the difference is that Git is an open source.  But GitHub is a Microsoft owned company.  Which is used to host repositories on your web interface.  I will tell you more about Git in the upcoming videos."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 225.2,
+            "end": 238.2,
+            "text": " But I am pushing this repository on my code with GitHub account.  The link in the description will be given to the repository.  So as soon as I give you the links.  If you follow that, you will get the whole code.  And I will talk about it later."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 238.2,
+            "end": 251.2,
+            "text": " I am making this video course impact.  So that you can follow it from the absolute beginners.  So I will click on the Publish repository.  This code will sync with my GitHub account.  So the code that I am going to upload here."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 251.2,
+            "end": 262.2,
+            "text": " It will go to my GitHub account.  And it will sync.  The changes that will be here, they will be there.  If someone has changed there, then I can pull it here.  Click here and I can pull it here."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 262.2,
+            "end": 270.2,
+            "text": " I will teach you all this.  I will get a whole video ready.  Don't take the tension.  I did this so that I can give you the code.  I will make a folder called video2 here."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 270.2,
+            "end": 278.2,
+            "text": " And I will go into this video2 folder.  I will shift right click the bottom.  And open with VS Code.  So here it is open with code.  You will get this option."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 278.2,
+            "end": 286.2,
+            "text": " If you have installed it as I said.  If you have changed something.  And you have not checked it.  The checkbox that I have shown you.  Then you can have a problem."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 286.2,
+            "end": 295.2,
+            "text": " So we will dismiss it.  The notification.  I will make any file here.  I will make an index.html here.  And that file will be made here too."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 295.2,
+            "end": 305.2,
+            "text": " So now everyone knows about it.  I know a lot of intermediate people here.  Who are saying that we already know all these things.  But I am making this course according to this.  So that all the beginners can follow along."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 305.2,
+            "end": 313.2,
+            "text": " So I will make three files here.  One I made here index.html.  The second file that I am going to make.  Style.css.  And the third file that I am going to make."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 313.2,
+            "end": 322.2,
+            "text": " Script.js.  And the name of these files can be anything.  But I just want to keep these files self-explanatory.  That they will know by looking at the name.  What they are doing."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 322.2,
+            "end": 330.2,
+            "text": " Index.html.  HTML file is script.js.  Java script file is style.css.  It is a style sheet.  So I made these three files here."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 330.2,
+            "end": 340.2,
+            "text": " I will go to index.html and put the exclamation mark.  And as soon as I put the exclamation mark.  You see this code has come here.  I will click on view word wrap.  So that you can see the code."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 340.2,
+            "end": 350.2,
+            "text": " Horizontal scroll bar is removed from word wrap.  I checked the word wrap here.  So here you see that.  We will understand this code.  But for now you can understand that this code."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 350.2,
+            "end": 360.2,
+            "text": " This is the code of HTML.  Let's use this to make a website.  Now let's go to the extension tab of VS Code.  Extensions are used to enhance the functionality of VS Code.  We use extensions to make VS Code better."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 360.2,
+            "end": 370.2,
+            "text": " VS Code extensions.  It helps us to write code.  So which extension we will use.  I will put it here.  Some extensions."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 370.2,
+            "end": 377.2,
+            "text": " With which our VS Code will become killer.  If your friends have seen it.  They will say.  This is correct.  This is correct."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 377.2,
+            "end": 384.2,
+            "text": " Okay.  So I will put the extension.  I will put the extension.  This is correct.  This is correct."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 384.2,
+            "end": 390.2,
+            "text": " Okay.  So I will do it quickly.  VS Code icons.  Okay.  This is called VS Code icons."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 390.2,
+            "end": 397.2,
+            "text": " It is an extension.  I will install it.  You will know.  Whatever files you are seeing.  The icon is here."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 397.2,
+            "end": 404.2,
+            "text": " Earlier this icon was not coming.  You will see it in the video.  Here you are getting to see all these icons.  Okay.  Thanks for installing VS Code icons."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 404.2,
+            "end": 411.2,
+            "text": " I will activate it here.  And here you can see.  This is our icon.  It looks good.  In the coming time."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 411.2,
+            "end": 417.2,
+            "text": " If you think about folding.  If you think about folding.  Then this icon will look good.  So these icons look good.  We will come back to the extension tab."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 417.2,
+            "end": 427.2,
+            "text": " And here you can use a lot of good themes.  Some themes are jellyfish themes.  One is GitHub themes.  There are a lot of themes.  You can use these themes."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 427.2,
+            "end": 439.2,
+            "text": " But I can only put one theme at a time.  This is the theme of default VS Code.  Which shows you VS Code something like this.  Now if I change my theme.  Then my VS Code will look in a different way."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 439.2,
+            "end": 449.2,
+            "text": " I will show you which one I will prefer.  When it comes to themes.  I will show you the GitHub theme first.  Here I will show you how it looks.  So the official GitHub theme."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 449.2,
+            "end": 456.2,
+            "text": " It is a theme that is presented by GitHub.  Here you see GitHub dark.  Look at GitHub light.  GitHub dimmed.  GitHub color blind."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 456.2,
+            "end": 466.2,
+            "text": " I think this one looks better.  Because the colors in it.  Sorry.  I will choose GitHub dark.  Because the colors here are different."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 466.2,
+            "end": 474.2,
+            "text": " There are two highlights.  One more theme to be liked.  The theme is jellyfish.  Jellyfish theme is very popular here.  If I install it."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 474.2,
+            "end": 484.2,
+            "text": " You can see VS Code something like this.  Jellyfish.  This is how you see it.  After this, a material theme is also very popular.  If I use material theme."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 484.2,
+            "end": 492.2,
+            "text": " Material theme.  Material theme icons.  We had to install this material theme.  If you have installed material theme icons.  You can change your icons."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 492.2,
+            "end": 504.2,
+            "text": " Which extension control.  And here we have installed many extensions.  You can also tell how to delete extensions.  Here I am showing VS Code material theme icons.  And if you want you can use VS Code icons."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 504.2,
+            "end": 519.2,
+            "text": " If I want the material themes icon to be removed.  So I will simply remove it.  And here all my extensions.  You can see that the material theme icon.  And I want to use this one."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 519.2,
+            "end": 527.2,
+            "text": " I will select it.  And if I want I can also uninstall it.  And sometimes if we uninstall anything.  Reload required.  So I will have to click on Reload required."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 527.2,
+            "end": 537.2,
+            "text": " And when I click on Reload required.  Then my VS Code will be reloaded.  So you can customize your VS Code.  I will select my VS Code icons here.  I will select VS Code icons."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 537.2,
+            "end": 543.2,
+            "text": " So that I can see my icons.  I like this a little.  I like Jellyfish theme a lot.  After this, there is another extension.  Its name is PrettierHash."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 543.2,
+            "end": 551.2,
+            "text": " I will not install it.  But I just want to tell you.  Another extension is ES7.  When we react.  You will know."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 551.2,
+            "end": 558.2,
+            "text": " And yes, we will react in this course.  For all those asking.  Sorry for the spoilers.  But we are going to react in this course.  So this is ES7 plus react redux."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 558.2,
+            "end": 570.2,
+            "text": " React native extension.  Which gives you a react snippet.  We will use it only when we will react.  For now we will not install it.  But now the most important extension is."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 570.2,
+            "end": 578.2,
+            "text": " Live Preview.  We will install this live preview extension.  Because it is a very useful extension.  The extension I just told you.  Mostly it helps you."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 578.2,
+            "end": 588.2,
+            "text": " To change the look and feel of the VS Code.  But today I am telling you.  Live Preview.  You will actually use it.  Let's come to our HTML CSS JavaScript files."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 588.2,
+            "end": 598.2,
+            "text": " So here are our HTML CSS and JavaScript files.  This is HTML file.  This is some code.  Which tells you.  How to see the website."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 598.2,
+            "end": 607.2,
+            "text": " So here I am saying.  Document should be in the title.  I will write here.  The first website of Harry.  The first website of Harry."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 607.2,
+            "end": 613.2,
+            "text": " The first website of K-Course.  The first website of Harry.  The first website of Harry.  It will be a lie.  You write your name in it."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 613.2,
+            "end": 622.2,
+            "text": " Your first website.  And here in the body.  If I write.  This is my first website.  And everyone write congratulations in the comments."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 622.2,
+            "end": 631.2,
+            "text": " The first website of Jinn Jinn.  Everyone write congratulations.  Congratulations for my first website.  And congratulate each other.  Make me a mood in the comment section."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 631.2,
+            "end": 640.2,
+            "text": " I also come in the comment section.  And I give you all my heart.  This is my first website.  So let me see how it is.  The biggest question of people."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 640.2,
+            "end": 645.2,
+            "text": " So there are two ways to see.  The one which is installed in extension.  Live server.  Live preview.  Sorry."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 645.2,
+            "end": 652.2,
+            "text": " First the live server was running too much.  But Microsoft released live preview.  So the latest extension.  I will recommend it.  Live server is running too."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 652.2,
+            "end": 659.2,
+            "text": " But I am not going to run live server.  I am going to use live preview.  After installing live preview.  You see this icon here.  You will click it."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 659.2,
+            "end": 667.2,
+            "text": " Your website will look something like this.  Now you say.  I want to see this website.  In the browser.  Because my website will be in the browser."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 667.2,
+            "end": 674.2,
+            "text": " So if you want to see this in the browser.  Click here.  Open in browser.  This will open in the browser.  And tell me one more fun thing."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 674.2,
+            "end": 682.2,
+            "text": " Listen to the fun thing.  You can close it from here.  And you can write here.  Harry's course is good.  You write it."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 682.2,
+            "end": 690.2,
+            "text": " I am praising my course.  But yes.  Harry's course is good.  I wrote it here.  And you noticed one thing."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 690.2,
+            "end": 700.2,
+            "text": " I did not reload this website.  But after that.  He updated this content.  Which I wrote in this Vs code.  That means."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 700.2,
+            "end": 707.2,
+            "text": " I will write whatever here.  Without reloading.  And update here.  Will it happen or not?  Play the music."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 707.2,
+            "end": 712.2,
+            "text": " What should happen now?  For us.  Okay.  It will happen.  And here."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 712.2,
+            "end": 719.2,
+            "text": " Hey.  This is my first website.  Harry's course is good.  Now I will write here.  SIGMA Harry's course is good."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 719.2,
+            "end": 728.2,
+            "text": " SIGMA Harry's course is good.  Okay.  So here you have seen.  How this extension helps us.  If you reload it."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 728.2,
+            "end": 734.2,
+            "text": " It will not make any difference.  Because it is being reloaded live.  There are two things.  Sometimes we want.  Our page."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 734.2,
+            "end": 741.2,
+            "text": " It is our preview here.  I will close it.  So that you can see the wide code.  Sometimes we want.  Our code is here."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 741.2,
+            "end": 746.2,
+            "text": " Because we want to see.  Its live preview.  So I am writing anything.  Harry's course is good.  And this SIGMA."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 746.2,
+            "end": 753.2,
+            "text": " It is a live preview.  I am writing.  Harry's course is good.  And this SIGMA course is good.  I will write something else."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 753.2,
+            "end": 759.2,
+            "text": " I can write all those things.  So I will write here.  I will keep watching.  And I can make it small.  Something like this."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 759.2,
+            "end": 768.2,
+            "text": " So I will see the live update here.  If you have ever seen my old videos.  I have used this extension.  Of the live server.  Either this extension was not destroyed."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 768.2,
+            "end": 773.2,
+            "text": " Or I did not know.  Whatever it is.  Okay.  Now if something new comes.  It takes time to find out."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 773.2,
+            "end": 780.2,
+            "text": " But this is something that you should use.  Because I use AC in my daily life.  I use web development.  So I do it.  Many people ask me."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 780.2,
+            "end": 785.2,
+            "text": " Do you also do web development?  Or do you teach?  I do it.  I make websites.  I don't make videos."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 785.2,
+            "end": 792.2,
+            "text": " I also do work.  By making websites.  And yes.  I earn a lot of money by making websites.  Now all these codes I am writing."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 792.2,
+            "end": 801.2,
+            "text": " You will get all these on GitHub.  So you will go to any video description.  Any video course.  Any video description.  So you will get the corresponding video code."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 801.2,
+            "end": 809.2,
+            "text": " You don't have to worry.  Now I will close this.  Because my preview is visible here.  Now understand HTML, CSS, JavaScript.  Which we talked about."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 809.2,
+            "end": 817.2,
+            "text": " We talked about it in the previous video.  Now I will tell you how to link these three.  Now you will be fine.  You made index.html.  It is very good."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 817.2,
+            "end": 826.2,
+            "text": " You can see the title here.  Look at the course of Harry by K.  First website.  I know that I will do the Sigma Web Development course.  So this will be changed."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 826.2,
+            "end": 836.2,
+            "text": " Sigma.  Sigma Web Development.  Course.  Here I have written Sigma Web Development course.  And you can see that it has been updated."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 836.2,
+            "end": 845.2,
+            "text": " So it will keep on updating.  It will be a live update.  Now I want the background to be red.  This is how the CSS works.  So I can write Body."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 845.2,
+            "end": 858.2,
+            "text": " And background color red.  This is the syntax of CSS.  I will teach CSS and I will teach it so that you won't forget it.  Don't worry.  This is written CSS which reds the color of the body."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 858.2,
+            "end": 867.2,
+            "text": " And here you see that the color of the body will be red or not.  Tell me in the comment section.  Now I will teach beginners that it will not be red.  Why not?  It will be red."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 867.2,
+            "end": 874.2,
+            "text": " But it will not be red.  There is not a good world.  This HTML file is also running.  I don't know about this CSS file.  What is going on in my house?"
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 874.2,
+            "end": 884.2,
+            "text": " What do I know about my neighbor?  Now I know that I made lentils here.  And I expect that my neighbor made rice.  And I expect that I can eat it with him.  It is not possible."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 884.2,
+            "end": 891.2,
+            "text": " You can eat it sometimes.  But I am not understanding.  So I will have to link it.  You will have to link it.  You have to go and speak to your neighbor."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 891.2,
+            "end": 901.2,
+            "text": " Because I am making lentils.  You will have to shake the rice.  So how will you shake it?  You will tell me in HTML where is your CSS file.  So there is a link tag."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 901.2,
+            "end": 910.2,
+            "text": " And the reason for not using not pad is also here.  As soon as I write the link here.  Here is the link colon CSS.  I will select it as soon as I will.  Look here."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 910.2,
+            "end": 917.2,
+            "text": " It has done half of the work.  It has also written RL is equal to the style sheet.  I have to type manually in the not pad.  This is the syntax of HTML.  I have to write this."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 917.2,
+            "end": 925.2,
+            "text": " But automatically here.  Now style.css is my destiny.  It is called style.css.  It is the file.  And here it is called style.css."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 925.2,
+            "end": 933.2,
+            "text": " If it is called Harry.css.  Then I would have written Harry.css.  And guess what?  Here my background is red.  Now if I want the color of my text to be white."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 933.2,
+            "end": 941.2,
+            "text": " So I can write the color text here.  I can write color white.  Now nothing will work here.  I have written color white.  Look here it is white."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 941.2,
+            "end": 950.2,
+            "text": " The valid CSS syntax will work.  And we will talk about it later in this course.  So this is our work.  This was our CSS.  Now how will this JavaScript work?"
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 950.2,
+            "end": 963.2,
+            "text": " If I write here alert.  And I write here welcome to sigma web development course.  Suppose I write here welcome to sigma web development course.  So what will happen?  What will be the alert here?"
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 963.2,
+            "end": 971.2,
+            "text": " Why did not the alert come?  I will tell you that this syntax is absolutely correct.  There is no problem in the syntax.  And I will read the JavaScript very seriously.  So don't worry."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 971.2,
+            "end": 978.2,
+            "text": " What did I write?  This is the code of JavaScript.  So welcome to the screen.  Welcome to sigma web development course.  It will be very simple."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 978.2,
+            "end": 989.2,
+            "text": " Why did not the flash come?  Did my computer get damaged?  No, my computer is absolutely correct.  I want to tell you that I will have to include this script.  And I will include the script from the body."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 989.2,
+            "end": 997.2,
+            "text": " Now as soon as I will include the script here.  I will write it in SRC.  I will write it in script.js.  How did I write it?  First I wrote script."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 997.2,
+            "end": 1006.2,
+            "text": " What did I write here?  Script.  Amit abbreviation.  What is amit?  Amit is a plugin that is built in VS code."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1006.2,
+            "end": 1022.2,
+            "text": " You will automatically complete your selection.  Now I am writing script and I am selecting the one from the column SRC.  This means that I want to give a source file.  You can type it manually.  But the suggestions you are getting here are the power to write your code."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1022.2,
+            "end": 1038.2,
+            "text": " You make a wonderful developer and increase your powers.  So that you can not get into trouble.  And as soon as possible your Azure developer can be automatically created.  SRC is equal to script.js.  You can see here that I have included it."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1038.2,
+            "end": 1045.2,
+            "text": " Now I will come here.  So you see here it is here.  Welcome to Sigma Web Development course.  Everyone write in the comment that I have been automatically created.  Write."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1045.2,
+            "end": 1052.2,
+            "text": " Because I know that your soul was created by looking at this box.  This JavaScript was also created.  CSS was also created.  JavaScript was also created.  Now your soul is created."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1052.2,
+            "end": 1058.2,
+            "text": " I will reload it.  It will come again.  It will be closed.  So as soon as I will visit this website.  I will get an alert."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1058.2,
+            "end": 1066.2,
+            "text": " It is called alert.  I will tell you what is JavaScript.  Don't say that you did not tell me.  I want to start weirdly.  I will finish the HTML."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1066.2,
+            "end": 1075.2,
+            "text": " Then JavaScript on CSS.  So don't worry at all.  And with this.  The best practices that I am telling you.  You have to keep in mind that what I am telling you."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1075.2,
+            "end": 1082.2,
+            "text": " That is coming from my experience.  It is coming from your time experience.  And definitely it will help you.  Like I said live server.  You can use it."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1082.2,
+            "end": 1091.2,
+            "text": " Nothing wrong in that.  Use live preview from Microsoft.  Awesome.  Now I want you to write sigma batch op in the comment.  If everyone is enjoying the course."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1091.2,
+            "end": 1097.2,
+            "text": " So put sigma batch op in the comment.  It will be fun to see.  Yes this is batch.  It is free course.  So what happened?"
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1097.2,
+            "end": 1106.2,
+            "text": " It is batch.  So sigma course op will be fun to write.  Now a lot of people have commented in the last video.  How to do this mouse wheel.  So you have to go to the settings."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1106.2,
+            "end": 1114.2,
+            "text": " You have to write mouse wheel.  And here you have to check editor mouse wheel zoom.  Then you have to press control.  From mouse wheel.  I have pressed control."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1114.2,
+            "end": 1122.2,
+            "text": " I have pressed mouse wheel.  As soon as I do this.  I will be able to zoom in.  And if I write right click command palette.  Then I can toggle screencast mode."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1122.2,
+            "end": 1132.2,
+            "text": " Then what I will write here.  You will get to see that.  I did not toggle screencast mode in this video.  Because you already know what type I am typing.  So I can toggle screencast mode like this."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1132.2,
+            "end": 1143.2,
+            "text": " I can turn on.  So that you can see all the things that I am doing.  In the last video we talked about how the websites work.  And what we did.  You understood very well."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1143.2,
+            "end": 1156.2,
+            "text": " Now I will take the example of iPhone 15 Pro Max.  And I will show you by ordering.  How the client-server interaction will be.  Whenever an user orders an iPhone.  So you will find it interesting."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1156.2,
+            "end": 1167.2,
+            "text": " I will show you here.  So guys here the website works.  I have come to explain it on apple.com.  Now see apple.com is a website.  Data from their servers will be here."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1167.2,
+            "end": 1176.2,
+            "text": " Okay.  The HTML files.  I will click on pre-order.  And after that I will simply.  When I am recording it is not even there."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1176.2,
+            "end": 1183.2,
+            "text": " By the way it is saying that it will be there by September.  I will select 15 Pro Max.  Let's take any color.  Let's take black Titanium.  What is going on."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1183.2,
+            "end": 1192.2,
+            "text": " Let's take 250GB.  Let's take no trading.  No Apple coverage.  After this you see what they did here.  Their communication is going on and on."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1192.2,
+            "end": 1200.2,
+            "text": " So after the meeting.  The HTML CSS JavaScript.  You can see here.  I have sourced the view page.  So this is how it is showing me."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1200.2,
+            "end": 1208.2,
+            "text": " And this is our original website.  That is what we were working on.  Now I will quickly check out here.  I will continue as a guest.  I will show you something interesting."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1208.2,
+            "end": 1220.2,
+            "text": " As soon as I click on inspect and network.  You see the two and four communication is going on.  With Apple's servers.  Which means that here as soon as I am doing the action here.  The JavaScript is communicating the server."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1220.2,
+            "end": 1229.2,
+            "text": " And there is an appropriate action server.  And it is sending me data.  I would like to be delivered here.  Continue shipping address.  I will put the name."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1229.2,
+            "end": 1236.2,
+            "text": " I will deliver it on 19th October.  I will tell you the update when it comes.  I will keep it for you.  Yes everything is fine.  Terms and conditions."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1236.2,
+            "end": 1241.2,
+            "text": " I have read it.  I agree.  Place your order.  I have agreed.  I have placed your order."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1241.2,
+            "end": 1251.2,
+            "text": " Like the video.  Because I also order iPhones to explain the web development.  We have got this.  I will confirm OTP.  OTP and my purchase is done here."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1251.2,
+            "end": 1265.2,
+            "text": " The goal is that I have requested something from Apple.com server.  I said give me an iPhone 15 Pro Max.  Apple.com said take it.  So the communication is like this.  Between the server and client."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1265.2,
+            "end": 1276.2,
+            "text": " This is through JavaScript.  Load the page without loading.  Like you saw I selected the iPhone here.  After that I clicked on different things.  So all those things are like this."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1276.2,
+            "end": 1285.2,
+            "text": " That is the side of JavaScript.  The styling is like this.  With the help of CSS.  And what is written is HTML.  I hope you remember this example."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1285.2,
+            "end": 1294.2,
+            "text": " If you get a call I will show you.  Many people will say this is a pharzy.  I will show you this phone.  I will show you this.  So this is how your websites work."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1294.2,
+            "end": 1304.2,
+            "text": " How does a client communicate with the server.  I hope you understood this example.  Tell me in the comment section.  If I want to give away this iPhone.  What will be the best thing?"
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1304.2,
+            "end": 1312.2,
+            "text": " You also know that I have given away the genuine.  And I will give away it.  You tell me in the comment section.  I don't know about all this.  So tell me about this."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1312.2,
+            "end": 1326.2,
+            "text": " Now I want to tell you where you will get the notes and cheat sheets.  If you go to codevdary.com.  You will get the notes.  And you can download the notes here.  With that you will get the cheat sheets."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1326.2,
+            "end": 1340.2,
+            "text": " For example, if I want to access the HTML cheat sheet.  I can access the cheat sheet here.  All the elements are here.  But in this course I will tell you about all the elements.  With that if you want to download the handwritten notes of HTML."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1340.2,
+            "end": 1349.2,
+            "text": " You can download PDF notes from here.  I have written the handwritten notes.  You will enjoy reading it.  In this course I will tell you everything.  But if you download the notes."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1349.2,
+            "end": 1361.2,
+            "text": " You will enjoy more.  Your learning experience will make you say.  It was fun.  Now I want you all to do one thing.  Put the initial review of this course in this first video."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1361.2,
+            "end": 1375.2,
+            "text": " I want you all to go to this video.  And post the initial review in the comment section.  I want you to write in the comment section.  How did you like the course?  And give me 5 stars."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1375.2,
+            "end": 1383.2,
+            "text": " Do start reading this course.  I am talking about the initial review.  I know that the course is not that good.  But what is the quality?  And all these things are commenting below."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1383.2,
+            "end": 1396.2,
+            "text": " In the first video.  If you do this then I will like it.  Go to the first video and rate this course.  Now we will talk about how you can earn money after doing this course.  The first way to earn money from web development is very simple."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1396.2,
+            "end": 1407.2,
+            "text": " You can do freelance as a web developer.  You can make websites.  There are many websites that you can make.  And you will get good money by making them.  Many people integrate APIs."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1407.2,
+            "end": 1417.2,
+            "text": " And many people earn a lot of money by integrating APIs.  Many people say that chat gbt is here.  So nothing can happen.  Everything is done by chat gbt.  But this is not true."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1417.2,
+            "end": 1432.2,
+            "text": " Chat gbt is an easy way for you to make websites.  And when you use chat gbt.  You become a giga chat developer.  So use chat gbt more.  And you can save your time."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1432.2,
+            "end": 1445.2,
+            "text": " In fact, I am able to deliver more of my freelance clients.  I had to make websites from the beginning.  I do more than half of the work with chat gbt.  And the work that can't be done with chat gbt.  I do that."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1445.2,
+            "end": 1454.2,
+            "text": " I pack it and give it to you.  And I don't have to answer anyone.  What I used with chat gbt.  What I did without chat gbt.  You can deliver everything very easily."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1454.2,
+            "end": 1463.2,
+            "text": " Use chat gbt.  You can't do everything with chat gbt.  You have to use chat gbt.  And after that you have to make websites.  And deliver freelance clients."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1463.2,
+            "end": 1473.2,
+            "text": " From where you will meet freelancing clients.  You can go to a website like Fiverr.  Yes, I know that it is difficult to get work on Fiverr.  But you can go to the buyer request.  There is a buyer request option in Fiverr."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1473.2,
+            "end": 1480.2,
+            "text": " Search it.  Now if you go here.  You can match it with buyer.  If I show you images.  So here you can get buyer requests."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1480.2,
+            "end": 1487.2,
+            "text": " You can give your pitch to them.  You can give your pitch to them.  I have done this.  And to do this work.  You will get work from it."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1487.2,
+            "end": 1498.2,
+            "text": " You will get good reviews on your gig.  You will earn more money.  Suppose you have a gig of Fiverr.  And someone has never ordered it.  Then you will never get easy work."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1498.2,
+            "end": 1507.2,
+            "text": " But if you have a gig of Fiverr.  5-6 people have ordered it.  And everyone has given you 5 stars.  Then things will be easier for you.  Because buyers want."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1507.2,
+            "end": 1514.2,
+            "text": " The ones who are getting work done.  Their credibility should be good.  So that they also need work.  And they are also giving money.  So they also want that they are giving money."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1514.2,
+            "end": 1521.2,
+            "text": " So their money should not be wasted.  So here Fiverr Upwork.  And also a lot of freelancing websites.  You can try them.  But before trying."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1521.2,
+            "end": 1529.2,
+            "text": " You should make good websites.  And today's date.  Responsive.  The one who uses cutting edge technologies.  You want to integrate 4GPT API."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1529.2,
+            "end": 1538.2,
+            "text": " You will get this kind of work.  No one will tell you to make a design.  Make it simple.  Make it new.  I am saying most of the clients don't do this work."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1538.2,
+            "end": 1546.2,
+            "text": " They do all the charge-gpts for themselves.  You can make complex websites.  And earn more money.  Then another thing.  Get a job as a web developer."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1546.2,
+            "end": 1553.2,
+            "text": " If you get a job as a web developer.  Which if you become a good web developer.  Then you will get a job.  And this is not the case.  Jobs are decreasing."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1553.2,
+            "end": 1559.2,
+            "text": " In fact.  The demand for senior developers is increasing.  And their back edge is also increasing.  According to people.  They are earning more money."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1559.2,
+            "end": 1566.2,
+            "text": " The earlier they were earning.  If you are a very basic developer.  Then you will be able to replace charge-gpts.  After this.  You can sell your services."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1566.2,
+            "end": 1578.2,
+            "text": " You can make an Instagram account.  If you upload any kind of images.  And if you take a little traction.  Where you talk about websites.  You start approaching clients."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1578.2,
+            "end": 1587.2,
+            "text": " I approach many clients.  Who tell me to make a website.  I am not saying that you should have a lot of followers.  You can start with very less followers.  After this."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1587.2,
+            "end": 1593.2,
+            "text": " You can give people 1 to 1 help.  You will get this too.  You will get this on your clients' Instagram.  Or on social media.  You can say in your real life."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1593.2,
+            "end": 1600.2,
+            "text": " If you want to learn anything.  Then you come to my DM.  I will tell you.  Or I will tell you.  And you easily get a client."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1600.2,
+            "end": 1605.2,
+            "text": " Trust me.  If you have any help.  After this.  You can sell your course.  Which I think."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1605.2,
+            "end": 1614.2,
+            "text": " This course was not going to sell.  I have just uploaded it.  But this course was going to get paid.  The truth is this.  And you get this course paid."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1614.2,
+            "end": 1623.2,
+            "text": " So definitely.  Everyone gave money for this course.  Now it is not necessary that you have to make a web development course.  There are many things in web development.  Like how to use a 4GB API."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1623.2,
+            "end": 1631.2,
+            "text": " Make a course for that.  Make a 4GB course.  If you want to make a website.  It will be easy to sell your course.  The economy of the course is huge."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1631.2,
+            "end": 1639.2,
+            "text": " I have contacted many people.  To buy this course.  To launch this course on their platform.  But I didn't do it.  Because I wanted to give this course free."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1639.2,
+            "end": 1647.2,
+            "text": " I had decided.  I had posted it.  People have contacted me till the last moment.  Please don't put it in free.  But I have put it."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1647.2,
+            "end": 1655.2,
+            "text": " So you will have to write down the sigma badge.  In the comment section.  And you will have to like it.  Now by meeting this course.  Many course sellers have been damaged."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1655.2,
+            "end": 1664.2,
+            "text": " Because when iPhone 15, 16, 19 Pro Max is being free.  Then who will ask Blackberry?  That too paid Blackberry.  And I am saying this.  Because I have put in so much effort."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1664.2,
+            "end": 1670.2,
+            "text": " And put in so much experience.  I know that.  In the coming videos.  You will also know.  So stay tuned."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1670.2,
+            "end": 1679.2,
+            "text": " You will get a lot of things in this course.  In the coming videos.  I am aware of the fact that we are taking a very slow start.  But remember me.  We will raise the bar like anything."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1679.2,
+            "end": 1687.2,
+            "text": " So access the playlist.  Like the video.  Do name the land of your village.  Thank you so much guys for watching this video.  And I will see you next time."
+        },
+        {
+            "number": "2",
+            "title": "Your First HTML Website",
+            "start": 1709.2,
+            "end": 1711.2,
+            "text": " Thank you."
+        }
+    ],
+    "text": " In the last video, you guys gave me a lot of love. It's my pleasure to keep this course free. A like is a must for this free course. You know, when I was starting web development, this quality was not comprehensive course. Leave free or paid course. There was no such course. So I can understand that being free of this course doesn't matter to many people. And trust me, I live up to the expectations. With that said, like this video because we are going to make our first website in this video. In this video, I am going to order iPhone 15 Pro Max. So how and why will you watch it in the next video? For many of you, this will be your first website in your life. So it's going to be very fun. You guys are excited, right? Write in the comments. I am excited. And I will hurt and love all the comments that I am excited about. In this video, we will learn to link an HTML website with CSS and JavaScript. Along with that, in this video, I am going to give you guys notes, cheat sheet and many other resources. I will tell you guys some of the techniques that I have learned in years and will literally teach you the speed of your web development. In this video, we will also see how to make our VS Code awesome. Your VS Code screen will look like a killer. In this video, I will also tell you how to earn money from web development. So let's start with the full energy. Let's roll the intro. Music Alright guys, so we have come to our computer screen. Before we move on to the video, I would like to tell you all that you should access this playlist. Secondly, we are very close to 5 million subscribers. So if you haven't subscribed yet, then do it. In today's video, we are going to make our first website, as I already told you. The first thing we will do is to customize our VS Code. So this is the folder in which we started our web development series. Now I want to give you guys the source code of this web development series. So I will configure the Git. Now it is not necessary to know about the Git for you guys. But I will fire the GitHub desktop. And here I will add a new repository. I will click on Add, create new repository. I will name it Sigma Web Dev Course. And this is our folder. So I will select this folder. Initialize this repository with Readme. And here I will write the source code for Sigma Web Development Course. I will click on Create Repository. By doing this, we will create a repository called Sigma Web Dev Course. I will add all the relevant things from the first video. So these were the files. From the first video, I will name it Video1. Right click New Folder. And here I will name it Video1. And I will move these files in Video1 folder. I am not pushing this video on the Git. You can use your sample videos. So now I will update the source code here. And I will push the Git here. How to push the Git here? You guys don't need to learn this. But this procedure is very simple. I will tell you why we use Git. We use the Git for web developers. We use general coders. When they want to collaborate with other people. So what will happen is that you will work with many programmers. And those programmers will collaborate with your source code. And to collaborate in this way, they will push some code. You will also push some code. Maybe a person is editing a file. If a person is editing a file, then the GitHub is used here. And what is the GitHub Desktop? GitHub Desktop is a utility to use Git. In GitHub and Git, the difference is that Git is an open source. But GitHub is a Microsoft owned company. Which is used to host repositories on your web interface. I will tell you more about Git in the upcoming videos. But I am pushing this repository on my code with GitHub account. The link in the description will be given to the repository. So as soon as I give you the links. If you follow that, you will get the whole code. And I will talk about it later. I am making this video course impact. So that you can follow it from the absolute beginners. So I will click on the Publish repository. This code will sync with my GitHub account. So the code that I am going to upload here. It will go to my GitHub account. And it will sync. The changes that will be here, they will be there. If someone has changed there, then I can pull it here. Click here and I can pull it here. I will teach you all this. I will get a whole video ready. Don't take the tension. I did this so that I can give you the code. I will make a folder called video2 here. And I will go into this video2 folder. I will shift right click the bottom. And open with VS Code. So here it is open with code. You will get this option. If you have installed it as I said. If you have changed something. And you have not checked it. The checkbox that I have shown you. Then you can have a problem. So we will dismiss it. The notification. I will make any file here. I will make an index.html here. And that file will be made here too. So now everyone knows about it. I know a lot of intermediate people here. Who are saying that we already know all these things. But I am making this course according to this. So that all the beginners can follow along. So I will make three files here. One I made here index.html. The second file that I am going to make. Style.css. And the third file that I am going to make. Script.js. And the name of these files can be anything. But I just want to keep these files self-explanatory. That they will know by looking at the name. What they are doing. Index.html. HTML file is script.js. Java script file is style.css. It is a style sheet. So I made these three files here. I will go to index.html and put the exclamation mark. And as soon as I put the exclamation mark. You see this code has come here. I will click on view word wrap. So that you can see the code. Horizontal scroll bar is removed from word wrap. I checked the word wrap here. So here you see that. We will understand this code. But for now you can understand that this code. This is the code of HTML. Let's use this to make a website. Now let's go to the extension tab of VS Code. Extensions are used to enhance the functionality of VS Code. We use extensions to make VS Code better. VS Code extensions. It helps us to write code. So which extension we will use. I will put it here. Some extensions. With which our VS Code will become killer. If your friends have seen it. They will say. This is correct. This is correct. Okay. So I will put the extension. I will put the extension. This is correct. This is correct. Okay. So I will do it quickly. VS Code icons. Okay. This is called VS Code icons. It is an extension. I will install it. You will know. Whatever files you are seeing. The icon is here. Earlier this icon was not coming. You will see it in the video. Here you are getting to see all these icons. Okay. Thanks for installing VS Code icons. I will activate it here. And here you can see. This is our icon. It looks good. In the coming time. If you think about folding. If you think about folding. Then this icon will look good. So these icons look good. We will come back to the extension tab. And here you can use a lot of good themes. Some themes are jellyfish themes. One is GitHub themes. There are a lot of themes. You can use these themes. But I can only put one theme at a time. This is the theme of default VS Code. Which shows you VS Code something like this. Now if I change my theme. Then my VS Code will look in a different way. I will show you which one I will prefer. When it comes to themes. I will show you the GitHub theme first. Here I will show you how it looks. So the official GitHub theme. It is a theme that is presented by GitHub. Here you see GitHub dark. Look at GitHub light. GitHub dimmed. GitHub color blind. I think this one looks better. Because the colors in it. Sorry. I will choose GitHub dark. Because the colors here are different. There are two highlights. One more theme to be liked. The theme is jellyfish. Jellyfish theme is very popular here. If I install it. You can see VS Code something like this. Jellyfish. This is how you see it. After this, a material theme is also very popular. If I use material theme. Material theme. Material theme icons. We had to install this material theme. If you have installed material theme icons. You can change your icons. Which extension control. And here we have installed many extensions. You can also tell how to delete extensions. Here I am showing VS Code material theme icons. And if you want you can use VS Code icons. If I want the material themes icon to be removed. So I will simply remove it. And here all my extensions. You can see that the material theme icon. And I want to use this one. I will select it. And if I want I can also uninstall it. And sometimes if we uninstall anything. Reload required. So I will have to click on Reload required. And when I click on Reload required. Then my VS Code will be reloaded. So you can customize your VS Code. I will select my VS Code icons here. I will select VS Code icons. So that I can see my icons. I like this a little. I like Jellyfish theme a lot. After this, there is another extension. Its name is PrettierHash. I will not install it. But I just want to tell you. Another extension is ES7. When we react. You will know. And yes, we will react in this course. For all those asking. Sorry for the spoilers. But we are going to react in this course. So this is ES7 plus react redux. React native extension. Which gives you a react snippet. We will use it only when we will react. For now we will not install it. But now the most important extension is. Live Preview. We will install this live preview extension. Because it is a very useful extension. The extension I just told you. Mostly it helps you. To change the look and feel of the VS Code. But today I am telling you. Live Preview. You will actually use it. Let's come to our HTML CSS JavaScript files. So here are our HTML CSS and JavaScript files. This is HTML file. This is some code. Which tells you. How to see the website. So here I am saying. Document should be in the title. I will write here. The first website of Harry. The first website of Harry. The first website of K-Course. The first website of Harry. The first website of Harry. It will be a lie. You write your name in it. Your first website. And here in the body. If I write. This is my first website. And everyone write congratulations in the comments. The first website of Jinn Jinn. Everyone write congratulations. Congratulations for my first website. And congratulate each other. Make me a mood in the comment section. I also come in the comment section. And I give you all my heart. This is my first website. So let me see how it is. The biggest question of people. So there are two ways to see. The one which is installed in extension. Live server. Live preview. Sorry. First the live server was running too much. But Microsoft released live preview. So the latest extension. I will recommend it. Live server is running too. But I am not going to run live server. I am going to use live preview. After installing live preview. You see this icon here. You will click it. Your website will look something like this. Now you say. I want to see this website. In the browser. Because my website will be in the browser. So if you want to see this in the browser. Click here. Open in browser. This will open in the browser. And tell me one more fun thing. Listen to the fun thing. You can close it from here. And you can write here. Harry's course is good. You write it. I am praising my course. But yes. Harry's course is good. I wrote it here. And you noticed one thing. I did not reload this website. But after that. He updated this content. Which I wrote in this Vs code. That means. I will write whatever here. Without reloading. And update here. Will it happen or not? Play the music. What should happen now? For us. Okay. It will happen. And here. Hey. This is my first website. Harry's course is good. Now I will write here. SIGMA Harry's course is good. SIGMA Harry's course is good. Okay. So here you have seen. How this extension helps us. If you reload it. It will not make any difference. Because it is being reloaded live. There are two things. Sometimes we want. Our page. It is our preview here. I will close it. So that you can see the wide code. Sometimes we want. Our code is here. Because we want to see. Its live preview. So I am writing anything. Harry's course is good. And this SIGMA. It is a live preview. I am writing. Harry's course is good. And this SIGMA course is good. I will write something else. I can write all those things. So I will write here. I will keep watching. And I can make it small. Something like this. So I will see the live update here. If you have ever seen my old videos. I have used this extension. Of the live server. Either this extension was not destroyed. Or I did not know. Whatever it is. Okay. Now if something new comes. It takes time to find out. But this is something that you should use. Because I use AC in my daily life. I use web development. So I do it. Many people ask me. Do you also do web development? Or do you teach? I do it. I make websites. I don't make videos. I also do work. By making websites. And yes. I earn a lot of money by making websites. Now all these codes I am writing. You will get all these on GitHub. So you will go to any video description. Any video course. Any video description. So you will get the corresponding video code. You don't have to worry. Now I will close this. Because my preview is visible here. Now understand HTML, CSS, JavaScript. Which we talked about. We talked about it in the previous video. Now I will tell you how to link these three. Now you will be fine. You made index.html. It is very good. You can see the title here. Look at the course of Harry by K. First website. I know that I will do the Sigma Web Development course. So this will be changed. Sigma. Sigma Web Development. Course. Here I have written Sigma Web Development course. And you can see that it has been updated. So it will keep on updating. It will be a live update. Now I want the background to be red. This is how the CSS works. So I can write Body. And background color red. This is the syntax of CSS. I will teach CSS and I will teach it so that you won't forget it. Don't worry. This is written CSS which reds the color of the body. And here you see that the color of the body will be red or not. Tell me in the comment section. Now I will teach beginners that it will not be red. Why not? It will be red. But it will not be red. There is not a good world. This HTML file is also running. I don't know about this CSS file. What is going on in my house? What do I know about my neighbor? Now I know that I made lentils here. And I expect that my neighbor made rice. And I expect that I can eat it with him. It is not possible. You can eat it sometimes. But I am not understanding. So I will have to link it. You will have to link it. You have to go and speak to your neighbor. Because I am making lentils. You will have to shake the rice. So how will you shake it? You will tell me in HTML where is your CSS file. So there is a link tag. And the reason for not using not pad is also here. As soon as I write the link here. Here is the link colon CSS. I will select it as soon as I will. Look here. It has done half of the work. It has also written RL is equal to the style sheet. I have to type manually in the not pad. This is the syntax of HTML. I have to write this. But automatically here. Now style.css is my destiny. It is called style.css. It is the file. And here it is called style.css. If it is called Harry.css. Then I would have written Harry.css. And guess what? Here my background is red. Now if I want the color of my text to be white. So I can write the color text here. I can write color white. Now nothing will work here. I have written color white. Look here it is white. The valid CSS syntax will work. And we will talk about it later in this course. So this is our work. This was our CSS. Now how will this JavaScript work? If I write here alert. And I write here welcome to sigma web development course. Suppose I write here welcome to sigma web development course. So what will happen? What will be the alert here? Why did not the alert come? I will tell you that this syntax is absolutely correct. There is no problem in the syntax. And I will read the JavaScript very seriously. So don't worry. What did I write? This is the code of JavaScript. So welcome to the screen. Welcome to sigma web development course. It will be very simple. Why did not the flash come? Did my computer get damaged? No, my computer is absolutely correct. I want to tell you that I will have to include this script. And I will include the script from the body. Now as soon as I will include the script here. I will write it in SRC. I will write it in script.js. How did I write it? First I wrote script. What did I write here? Script. Amit abbreviation. What is amit? Amit is a plugin that is built in VS code. You will automatically complete your selection. Now I am writing script and I am selecting the one from the column SRC. This means that I want to give a source file. You can type it manually. But the suggestions you are getting here are the power to write your code. You make a wonderful developer and increase your powers. So that you can not get into trouble. And as soon as possible your Azure developer can be automatically created. SRC is equal to script.js. You can see here that I have included it. Now I will come here. So you see here it is here. Welcome to Sigma Web Development course. Everyone write in the comment that I have been automatically created. Write. Because I know that your soul was created by looking at this box. This JavaScript was also created. CSS was also created. JavaScript was also created. Now your soul is created. I will reload it. It will come again. It will be closed. So as soon as I will visit this website. I will get an alert. It is called alert. I will tell you what is JavaScript. Don't say that you did not tell me. I want to start weirdly. I will finish the HTML. Then JavaScript on CSS. So don't worry at all. And with this. The best practices that I am telling you. You have to keep in mind that what I am telling you. That is coming from my experience. It is coming from your time experience. And definitely it will help you. Like I said live server. You can use it. Nothing wrong in that. Use live preview from Microsoft. Awesome. Now I want you to write sigma batch op in the comment. If everyone is enjoying the course. So put sigma batch op in the comment. It will be fun to see. Yes this is batch. It is free course. So what happened? It is batch. So sigma course op will be fun to write. Now a lot of people have commented in the last video. How to do this mouse wheel. So you have to go to the settings. You have to write mouse wheel. And here you have to check editor mouse wheel zoom. Then you have to press control. From mouse wheel. I have pressed control. I have pressed mouse wheel. As soon as I do this. I will be able to zoom in. And if I write right click command palette. Then I can toggle screencast mode. Then what I will write here. You will get to see that. I did not toggle screencast mode in this video. Because you already know what type I am typing. So I can toggle screencast mode like this. I can turn on. So that you can see all the things that I am doing. In the last video we talked about how the websites work. And what we did. You understood very well. Now I will take the example of iPhone 15 Pro Max. And I will show you by ordering. How the client-server interaction will be. Whenever an user orders an iPhone. So you will find it interesting. I will show you here. So guys here the website works. I have come to explain it on apple.com. Now see apple.com is a website. Data from their servers will be here. Okay. The HTML files. I will click on pre-order. And after that I will simply. When I am recording it is not even there. By the way it is saying that it will be there by September. I will select 15 Pro Max. Let's take any color. Let's take black Titanium. What is going on. Let's take 250GB. Let's take no trading. No Apple coverage. After this you see what they did here. Their communication is going on and on. So after the meeting. The HTML CSS JavaScript. You can see here. I have sourced the view page. So this is how it is showing me. And this is our original website. That is what we were working on. Now I will quickly check out here. I will continue as a guest. I will show you something interesting. As soon as I click on inspect and network. You see the two and four communication is going on. With Apple's servers. Which means that here as soon as I am doing the action here. The JavaScript is communicating the server. And there is an appropriate action server. And it is sending me data. I would like to be delivered here. Continue shipping address. I will put the name. I will deliver it on 19th October. I will tell you the update when it comes. I will keep it for you. Yes everything is fine. Terms and conditions. I have read it. I agree. Place your order. I have agreed. I have placed your order. Like the video. Because I also order iPhones to explain the web development. We have got this. I will confirm OTP. OTP and my purchase is done here. The goal is that I have requested something from Apple.com server. I said give me an iPhone 15 Pro Max. Apple.com said take it. So the communication is like this. Between the server and client. This is through JavaScript. Load the page without loading. Like you saw I selected the iPhone here. After that I clicked on different things. So all those things are like this. That is the side of JavaScript. The styling is like this. With the help of CSS. And what is written is HTML. I hope you remember this example. If you get a call I will show you. Many people will say this is a pharzy. I will show you this phone. I will show you this. So this is how your websites work. How does a client communicate with the server. I hope you understood this example. Tell me in the comment section. If I want to give away this iPhone. What will be the best thing? You also know that I have given away the genuine. And I will give away it. You tell me in the comment section. I don't know about all this. So tell me about this. Now I want to tell you where you will get the notes and cheat sheets. If you go to codevdary.com. You will get the notes. And you can download the notes here. With that you will get the cheat sheets. For example, if I want to access the HTML cheat sheet. I can access the cheat sheet here. All the elements are here. But in this course I will tell you about all the elements. With that if you want to download the handwritten notes of HTML. You can download PDF notes from here. I have written the handwritten notes. You will enjoy reading it. In this course I will tell you everything. But if you download the notes. You will enjoy more. Your learning experience will make you say. It was fun. Now I want you all to do one thing. Put the initial review of this course in this first video. I want you all to go to this video. And post the initial review in the comment section. I want you to write in the comment section. How did you like the course? And give me 5 stars. Do start reading this course. I am talking about the initial review. I know that the course is not that good. But what is the quality? And all these things are commenting below. In the first video. If you do this then I will like it. Go to the first video and rate this course. Now we will talk about how you can earn money after doing this course. The first way to earn money from web development is very simple. You can do freelance as a web developer. You can make websites. There are many websites that you can make. And you will get good money by making them. Many people integrate APIs. And many people earn a lot of money by integrating APIs. Many people say that chat gbt is here. So nothing can happen. Everything is done by chat gbt. But this is not true. Chat gbt is an easy way for you to make websites. And when you use chat gbt. You become a giga chat developer. So use chat gbt more. And you can save your time. In fact, I am able to deliver more of my freelance clients. I had to make websites from the beginning. I do more than half of the work with chat gbt. And the work that can't be done with chat gbt. I do that. I pack it and give it to you. And I don't have to answer anyone. What I used with chat gbt. What I did without chat gbt. You can deliver everything very easily. Use chat gbt. You can't do everything with chat gbt. You have to use chat gbt. And after that you have to make websites. And deliver freelance clients. From where you will meet freelancing clients. You can go to a website like Fiverr. Yes, I know that it is difficult to get work on Fiverr. But you can go to the buyer request. There is a buyer request option in Fiverr. Search it. Now if you go here. You can match it with buyer. If I show you images. So here you can get buyer requests. You can give your pitch to them. You can give your pitch to them. I have done this. And to do this work. You will get work from it. You will get good reviews on your gig. You will earn more money. Suppose you have a gig of Fiverr. And someone has never ordered it. Then you will never get easy work. But if you have a gig of Fiverr. 5-6 people have ordered it. And everyone has given you 5 stars. Then things will be easier for you. Because buyers want. The ones who are getting work done. Their credibility should be good. So that they also need work. And they are also giving money. So they also want that they are giving money. So their money should not be wasted. So here Fiverr Upwork. And also a lot of freelancing websites. You can try them. But before trying. You should make good websites. And today's date. Responsive. The one who uses cutting edge technologies. You want to integrate 4GPT API. You will get this kind of work. No one will tell you to make a design. Make it simple. Make it new. I am saying most of the clients don't do this work. They do all the charge-gpts for themselves. You can make complex websites. And earn more money. Then another thing. Get a job as a web developer. If you get a job as a web developer. Which if you become a good web developer. Then you will get a job. And this is not the case. Jobs are decreasing. In fact. The demand for senior developers is increasing. And their back edge is also increasing. According to people. They are earning more money. The earlier they were earning. If you are a very basic developer. Then you will be able to replace charge-gpts. After this. You can sell your services. You can make an Instagram account. If you upload any kind of images. And if you take a little traction. Where you talk about websites. You start approaching clients. I approach many clients. Who tell me to make a website. I am not saying that you should have a lot of followers. You can start with very less followers. After this. You can give people 1 to 1 help. You will get this too. You will get this on your clients' Instagram. Or on social media. You can say in your real life. If you want to learn anything. Then you come to my DM. I will tell you. Or I will tell you. And you easily get a client. Trust me. If you have any help. After this. You can sell your course. Which I think. This course was not going to sell. I have just uploaded it. But this course was going to get paid. The truth is this. And you get this course paid. So definitely. Everyone gave money for this course. Now it is not necessary that you have to make a web development course. There are many things in web development. Like how to use a 4GB API. Make a course for that. Make a 4GB course. If you want to make a website. It will be easy to sell your course. The economy of the course is huge. I have contacted many people. To buy this course. To launch this course on their platform. But I didn't do it. Because I wanted to give this course free. I had decided. I had posted it. People have contacted me till the last moment. Please don't put it in free. But I have put it. So you will have to write down the sigma badge. In the comment section. And you will have to like it. Now by meeting this course. Many course sellers have been damaged. Because when iPhone 15, 16, 19 Pro Max is being free. Then who will ask Blackberry? That too paid Blackberry. And I am saying this. Because I have put in so much effort. And put in so much experience. I know that. In the coming videos. You will also know. So stay tuned. You will get a lot of things in this course. In the coming videos. I am aware of the fact that we are taking a very slow start. But remember me. We will raise the bar like anything. So access the playlist. Like the video. Do name the land of your village. Thank you so much guys for watching this video. And I will see you next time. Thank you."
+}

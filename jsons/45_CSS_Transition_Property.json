@@ -1,0 +1,3085 @@
+{
+    "chunks": [
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 0.0,
+            "end": 2.4,
+            "text": " Suppose I have a website with a sidebar,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 2.4,
+            "end": 4.3,
+            "text": " Suppose I click on a button,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 4.3,
+            "end": 6.4,
+            "text": " Then the sidebar comes out from the left side."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 6.4,
+            "end": 7.4,
+            "text": " You tell me yourself,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 7.4,
+            "end": 9.700000000000001,
+            "text": " Will the sidebar look good in this way,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 9.700000000000001,
+            "end": 11.700000000000001,
+            "text": " Or will it look good in this way?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 11.700000000000001,
+            "end": 14.4,
+            "text": " You have seen this smooth transition on your screen,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 14.4,
+            "end": 17.400000000000002,
+            "text": " This transition is made with the help of property in CSS."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 17.400000000000002,
+            "end": 18.7,
+            "text": " That is, we say that,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 18.7,
+            "end": 21.400000000000002,
+            "text": " In order to go from one property to another,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 21.400000000000002,
+            "end": 23.400000000000002,
+            "text": " There is a very smooth transition,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 23.400000000000002,
+            "end": 25.3,
+            "text": " So that it looks appealing to the eyes."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 25.3,
+            "end": 26.3,
+            "text": " In today's video,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 26.3,
+            "end": 28.6,
+            "text": " We will learn how to make transitions like this."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 28.6,
+            "end": 30.0,
+            "text": " Like this video,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 30.0,
+            "end": 32.9,
+            "text": " And do write a sigma batch in the comment section below."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 32.9,
+            "end": 34.4,
+            "text": " Let's go to the computer screen,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 34.4,
+            "end": 35.9,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 44.400000000000006,
+            "end": 46.7,
+            "text": " So guys, I have come back to the computer screen,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 46.7,
+            "end": 49.2,
+            "text": " And I will make a new folder called Video45."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 49.2,
+            "end": 51.7,
+            "text": " Now, what is this transition?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 51.7,
+            "end": 52.8,
+            "text": " First of all, I will tell you this,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 52.8,
+            "end": 54.900000000000006,
+            "text": " Because if you don't know what transition is,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 54.900000000000006,
+            "end": 57.0,
+            "text": " Then you can't understand this property."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 57.0,
+            "end": 58.5,
+            "text": " Transition means,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 58.5,
+            "end": 62.3,
+            "text": " Going from one state to another is very smooth."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 62.3,
+            "end": 64.8,
+            "text": " So what happens in CSS transition?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 64.8,
+            "end": 65.8,
+            "text": " It is the same thing."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 65.8,
+            "end": 69.1,
+            "text": " Going from one state to another is very smooth."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 69.1,
+            "end": 71.1,
+            "text": " Now, suppose I have a container."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 71.1,
+            "end": 75.3,
+            "text": " And after this, I have a box in it."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 75.3,
+            "end": 77.6,
+            "text": " Suppose I write some styles here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 77.6,
+            "end": 79.1,
+            "text": " So I will put a style here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 79.1,
+            "end": 80.9,
+            "text": " Now suppose I put some styles here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 80.9,
+            "end": 82.4,
+            "text": " I will write .container here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 82.4,
+            "end": 84.2,
+            "text": " And after that, I will write .box here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 84.2,
+            "end": 85.9,
+            "text": " What will I write in .container?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 85.9,
+            "end": 87.9,
+            "text": " I will write in .container."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 88.30000000000001,
+            "end": 89.7,
+            "text": " Let's write a background color."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 89.7,
+            "end": 91.7,
+            "text": " Now, don't say that I am choosing red."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 91.7,
+            "end": 92.7,
+            "text": " I want to."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 92.7,
+            "end": 94.7,
+            "text": " Now, I will write background color here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 94.7,
+            "end": 95.7,
+            "text": " Let's say aqua marine."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 95.7,
+            "end": 97.7,
+            "text": " So, if this is the case, I will aqua."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 97.7,
+            "end": 99.2,
+            "text": " It's not going to be so bad."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 99.2,
+            "end": 100.2,
+            "text": " I have done this."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 100.2,
+            "end": 101.2,
+            "text": " I have done antique white."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 101.2,
+            "end": 102.7,
+            "text": " Now, I will show you its preview."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 102.7,
+            "end": 104.2,
+            "text": " You have seen the preview."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 104.2,
+            "end": 106.2,
+            "text": " I know, but I have not put its width height."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 106.2,
+            "end": 107.7,
+            "text": " So, we don't have to do it so soon."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 107.7,
+            "end": 109.2,
+            "text": " So, I will width it."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 109.2,
+            "end": 112.2,
+            "text": " Let's say 50vw."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 112.2,
+            "end": 114.2,
+            "text": " And I will height it."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 114.2,
+            "end": 117.2,
+            "text": " From 40vh."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 117.5,
+            "end": 120.5,
+            "text": " And here, I will reduce its height by 10 times."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 120.5,
+            "end": 122.5,
+            "text": " Basically, this is a very simple box."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 122.5,
+            "end": 124.5,
+            "text": " So, this is our structure."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 124.5,
+            "end": 127.5,
+            "text": " Now, I want it to be translated to the front."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 127.5,
+            "end": 129.5,
+            "text": " So, if I put a class here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 129.5,
+            "end": 131.5,
+            "text": " I will write class here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 131.5,
+            "end": 133.5,
+            "text": " .tr which will translate."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 133.5,
+            "end": 135.5,
+            "text": " I will name it translate."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 135.5,
+            "end": 137.5,
+            "text": " And what I am doing in this?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 137.5,
+            "end": 139.5,
+            "text": " I am saying that the transform."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 139.5,
+            "end": 141.5,
+            "text": " You do it."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 141.5,
+            "end": 143.5,
+            "text": " Translate x."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 143.5,
+            "end": 144.5,
+            "text": " You have talked about it."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 144.5,
+            "end": 145.5,
+            "text": " Translate x."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 145.5,
+            "end": 147.5,
+            "text": " Let's do it with the letter x."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 147.5,
+            "end": 149.5,
+            "text": " It is 10%."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 149.5,
+            "end": 151.5,
+            "text": " And I want to translate y."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 151.5,
+            "end": 153.5,
+            "text": " So, if I translate x."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 153.5,
+            "end": 155.5,
+            "text": " I will translate y."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 155.5,
+            "end": 157.5,
+            "text": " And I will put the name of the class."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 157.5,
+            "end": 159.5,
+            "text": " I will put the name of the class."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 159.5,
+            "end": 161.5,
+            "text": " So, as soon as I put the name of the class."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 161.5,
+            "end": 163.5,
+            "text": " It will be translated to 10%."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 163.5,
+            "end": 165.5,
+            "text": " It will be translated to 10%."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 165.5,
+            "end": 167.5,
+            "text": " It will be translated to 10%."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 167.5,
+            "end": 169.5,
+            "text": " And the percentage will be the percentage of the width."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 169.5,
+            "end": 171.5,
+            "text": " So, if I do it a little more."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 171.5,
+            "end": 173.5,
+            "text": " Or I will do one thing."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 173.5,
+            "end": 175.5,
+            "text": " I will do one thing."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 175.5,
+            "end": 177.5,
+            "text": " I will not do it with the VWE."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 177.5,
+            "end": 179.5,
+            "text": " I will not do it with VHE."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 179.5,
+            "end": 181.5,
+            "text": " So, if I remove one of the class."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 181.5,
+            "end": 183.5,
+            "text": " I will show you by inspecting."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 183.5,
+            "end": 185.5,
+            "text": " We do this with JavaScript."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 185.5,
+            "end": 187.5,
+            "text": " But, I will show you now."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 187.5,
+            "end": 189.5,
+            "text": " And I will put it."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 189.5,
+            "end": 191.5,
+            "text": " It is coming from a straight line."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 191.5,
+            "end": 193.5,
+            "text": " So, what does it mean?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 193.5,
+            "end": 195.5,
+            "text": " It means that it is not smooth."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 195.5,
+            "end": 197.5,
+            "text": " Transition."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 197.5,
+            "end": 199.5,
+            "text": " It is coming from a very easy way."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 199.5,
+            "end": 201.5,
+            "text": " No, it is not."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 201.5,
+            "end": 203.5,
+            "text": " It is smooth."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 203.5,
+            "end": 205.5,
+            "text": " And it is the same thing."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 205.5,
+            "end": 207.5,
+            "text": " So, what will I do?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 207.5,
+            "end": 209.5,
+            "text": " I will say that, wherever the dot is translated."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 209.5,
+            "end": 211.5,
+            "text": " Or in this element."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 211.5,
+            "end": 213.5,
+            "text": " I will say that,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 213.5,
+            "end": 215.5,
+            "text": " Put the transition property."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 215.5,
+            "end": 217.5,
+            "text": " The transition property is made of 4 properties."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 217.5,
+            "end": 219.5,
+            "text": " It is made of 4 properties."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 219.5,
+            "end": 221.5,
+            "text": " Never learn the transition property directly."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 221.5,
+            "end": 223.5,
+            "text": " Learn 4 properties."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 223.5,
+            "end": 225.5,
+            "text": " First, transition property."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 225.5,
+            "end": 227.5,
+            "text": " What is transition property?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 227.5,
+            "end": 229.5,
+            "text": " Then, your transition."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 229.5,
+            "end": 231.5,
+            "text": " One is the timing function."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 231.5,
+            "end": 233.5,
+            "text": " Then, the transition duration."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 233.5,
+            "end": 235.5,
+            "text": " The second is the number path transition duration."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 235.5,
+            "end": 237.5,
+            "text": " Then, the transition timing function."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 237.5,
+            "end": 239.5,
+            "text": " Transition timing function."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 239.5,
+            "end": 241.5,
+            "text": " And after that, the transition delay."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 241.5,
+            "end": 243.5,
+            "text": " So, you can remember these 4 functions."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 243.5,
+            "end": 245.5,
+            "text": " Which property I want to"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 245.5,
+            "end": 247.5,
+            "text": " transition to."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 247.5,
+            "end": 249.5,
+            "text": " Transform property."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 249.5,
+            "end": 251.5,
+            "text": " How much duration?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 251.5,
+            "end": 253.5,
+            "text": " I will do it for 3 seconds."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 253.5,
+            "end": 255.5,
+            "text": " What will be the function?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 255.5,
+            "end": 257.5,
+            "text": " We have an ease in and out."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 257.5,
+            "end": 259.5,
+            "text": " If you do it like this, you will get many functions."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 259.5,
+            "end": 261.5,
+            "text": " What does it mean?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 261.5,
+            "end": 263.5,
+            "text": " I will tell you."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 263.5,
+            "end": 265.5,
+            "text": " But for now, let's do ease in and out."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 265.5,
+            "end": 267.5,
+            "text": " Ease in and out."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 267.5,
+            "end": 269.5,
+            "text": " What is the difference between ease out?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 269.5,
+            "end": 271.5,
+            "text": " I will tell you."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 271.5,
+            "end": 273.5,
+            "text": " And transition delay."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 273.5,
+            "end": 275.5,
+            "text": " I want it after 4 seconds."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 275.5,
+            "end": 277.5,
+            "text": " I want it after 1 second."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 277.5,
+            "end": 279.5,
+            "text": " Let me explain 4 properties."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 279.5,
+            "end": 281.5,
+            "text": " What is the transition property?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 281.5,
+            "end": 283.5,
+            "text": " Let me show you the output."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 283.5,
+            "end": 285.5,
+            "text": " I will reload it."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 285.5,
+            "end": 287.5,
+            "text": " Look at this."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 287.5,
+            "end": 289.5,
+            "text": " And how many seconds will it take to go from here to there?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 289.5,
+            "end": 291.5,
+            "text": " It will take 4 seconds."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 291.5,
+            "end": 293.5,
+            "text": " The number of seconds I have put there."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 293.5,
+            "end": 295.5,
+            "text": " How many seconds I have put?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 295.5,
+            "end": 297.5,
+            "text": " Transition duration."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 297.5,
+            "end": 299.5,
+            "text": " How much duration do you want to transition?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 299.5,
+            "end": 301.5,
+            "text": " That is your transition duration."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 301.5,
+            "end": 303.5,
+            "text": " So, what I had kept?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 303.5,
+            "end": 305.5,
+            "text": " I had kept 3 seconds."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 305.5,
+            "end": 307.5,
+            "text": " What will happen with transition delay?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 307.5,
+            "end": 309.5,
+            "text": " As soon as this class is applied, it will affect."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 309.5,
+            "end": 311.5,
+            "text": " So, that is transition delay."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 311.5,
+            "end": 313.5,
+            "text": " As soon as I tick, it will start working after 1 second."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 313.5,
+            "end": 315.5,
+            "text": " And it will go down for 3 seconds."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 315.5,
+            "end": 317.5,
+            "text": " So, this transition duration and transition delay"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 317.5,
+            "end": 319.5,
+            "text": " have the difference."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 319.5,
+            "end": 321.5,
+            "text": " Transition duration means, how long will this animation take?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 321.5,
+            "end": 323.5,
+            "text": " Transition delay means,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 323.5,
+            "end": 325.5,
+            "text": " how long will this animation take?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 325.5,
+            "end": 327.5,
+            "text": " Now, I am using the word animation."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 327.5,
+            "end": 329.5,
+            "text": " It means, you should not confuse animation with property."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 329.5,
+            "end": 331.5,
+            "text": " I will tell you that in the upcoming videos."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 331.5,
+            "end": 333.5,
+            "text": " But, it happens that it is an animation."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 333.5,
+            "end": 335.5,
+            "text": " But property is not an animation."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 335.5,
+            "end": 337.5,
+            "text": " It is a transition."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 337.5,
+            "end": 339.5,
+            "text": " So, the transition we are doing is,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 339.5,
+            "end": 341.5,
+            "text": " which is the transform property."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 341.5,
+            "end": 343.5,
+            "text": " It will be a transition."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 343.5,
+            "end": 345.5,
+            "text": " So, instead of going from 1 to 100,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 345.5,
+            "end": 347.5,
+            "text": " you will go to 1, 2, 3, 4, 5, 6, 7, 8, 7, 10."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 347.5,
+            "end": 349.5,
+            "text": " Like you have put a petrol,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 349.5,
+            "end": 351.5,
+            "text": " you must have seen that it is not 100%"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 351.5,
+            "end": 353.5,
+            "text": " from 1 to 500."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 353.5,
+            "end": 355.5,
+            "text": " Transition is 100%."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 355.5,
+            "end": 357.5,
+            "text": " 1 is 100%, 2 is 100%,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 357.5,
+            "end": 359.5,
+            "text": " it goes on, it is 2.33%,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 359.5,
+            "end": 361.5,
+            "text": " 3.88%,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 361.5,
+            "end": 363.5,
+            "text": " and your petrol will be 100%."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 363.5,
+            "end": 365.5,
+            "text": " Some people put 20% of petrol."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 365.5,
+            "end": 367.5,
+            "text": " But, it is not 100%."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 367.5,
+            "end": 369.5,
+            "text": " How much will you put?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 369.5,
+            "end": 371.5,
+            "text": " You will have to go ahead."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 371.5,
+            "end": 373.5,
+            "text": " And, you will have to combine these 4 properties"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 373.5,
+            "end": 375.5,
+            "text": " in one property."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 375.5,
+            "end": 377.5,
+            "text": " Now, what happens?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 377.5,
+            "end": 379.5,
+            "text": " You can combine these 4 properties in one property."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 379.5,
+            "end": 381.5,
+            "text": " Who will write this long?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 381.5,
+            "end": 383.5,
+            "text": " We do not write here,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 383.5,
+            "end": 385.5,
+            "text": " Lawram 59."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 385.5,
+            "end": 387.5,
+            "text": " Lawram 23, Lawram 34, Lawram 45."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 387.5,
+            "end": 389.5,
+            "text": " How much time do we have?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 389.5,
+            "end": 391.5,
+            "text": " So, it has a short end."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 391.5,
+            "end": 393.5,
+            "text": " Before telling the short end,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 393.5,
+            "end": 395.5,
+            "text": " I will tell you that you can also do the transition all."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 395.5,
+            "end": 397.5,
+            "text": " If you do the transition all,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 397.5,
+            "end": 399.5,
+            "text": " in the background,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 399.5,
+            "end": 401.5,
+            "text": " change the background color"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 401.5,
+            "end": 403.5,
+            "text": " and make the letter blue."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 403.5,
+            "end": 405.5,
+            "text": " Now,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 405.5,
+            "end": 407.5,
+            "text": " I will remove this properties."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 407.5,
+            "end": 409.5,
+            "text": " I will remove the Translate class from this property."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 409.5,
+            "end": 411.5,
+            "text": " I have removed the Translate class."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 411.5,
+            "end": 413.5,
+            "text": " I will put the Translate class from here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 413.5,
+            "end": 415.5,
+            "text": " I will get my face."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 415.5,
+            "end": 417.5,
+            "text": " So, I removed the Translate class from here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 417.5,
+            "end": 419.5,
+            "text": " I remove it."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 419.5,
+            "end": 421.5,
+            "text": " When I remove the Translate class,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 421.5,
+            "end": 423.5,
+            "text": " it goes on."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 423.5,
+            "end": 425.5,
+            "text": " And, the color has changed."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 455.5,
+            "end": 457.5,
+            "text": " and then transform it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 457.5,
+            "end": 459.5,
+            "text": " so here if you come and after this you will do this again"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 459.5,
+            "end": 461.5,
+            "text": " so you will remove this translated classes"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 461.5,
+            "end": 463.5,
+            "text": " so as soon as you remove it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 463.5,
+            "end": 465.5,
+            "text": " so see after 1 second"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 465.5,
+            "end": 466.5,
+            "text": " it is gone"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 466.5,
+            "end": 468.5,
+            "text": " so you can also transition only 2 properties"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 468.5,
+            "end": 470.5,
+            "text": " but you can use all of them"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 470.5,
+            "end": 472.5,
+            "text": " if you want to transition all properties"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 472.5,
+            "end": 474.5,
+            "text": " you can also put transform multiple"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 474.5,
+            "end": 476.5,
+            "text": " as I already told you"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 476.5,
+            "end": 478.5,
+            "text": " if you want to scale it too"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 478.5,
+            "end": 480.5,
+            "text": " so if I say scale"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 480.5,
+            "end": 482.5,
+            "text": " and I say 2"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 482.5,
+            "end": 484.5,
+            "text": " it will get bigger"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 484.5,
+            "end": 486.5,
+            "text": " and if I remove it from this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 486.5,
+            "end": 488.5,
+            "text": " the class translated"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 488.5,
+            "end": 490.5,
+            "text": " so if I translate it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 490.5,
+            "end": 491.5,
+            "text": " so this class is not there"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 491.5,
+            "end": 492.5,
+            "text": " so it will go up"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 492.5,
+            "end": 493.5,
+            "text": " see it got smaller"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 493.5,
+            "end": 494.5,
+            "text": " then it will get bigger"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 494.5,
+            "end": 495.5,
+            "text": " if it will go down"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 495.5,
+            "end": 496.5,
+            "text": " so if I translate it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 496.5,
+            "end": 498.5,
+            "text": " so this class is done"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 498.5,
+            "end": 499.5,
+            "text": " after 1 second"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 499.5,
+            "end": 500.5,
+            "text": " it will go down like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 500.5,
+            "end": 502.5,
+            "text": " now let me tell you about the timing function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 502.5,
+            "end": 504.5,
+            "text": " see the timing function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 504.5,
+            "end": 507.5,
+            "text": " here your dev tool is very good friend"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 507.5,
+            "end": 509.5,
+            "text": " so transition timing function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 509.5,
+            "end": 510.5,
+            "text": " first look at linear"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 510.5,
+            "end": 511.5,
+            "text": " so linear means"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 511.5,
+            "end": 513.5,
+            "text": " it goes from here to here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 513.5,
+            "end": 515.5,
+            "text": " it is growing"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 515.5,
+            "end": 517.5,
+            "text": " its speed is increasing"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 517.5,
+            "end": 519.5,
+            "text": " then after this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 519.5,
+            "end": 521.5,
+            "text": " you have ease in out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 521.5,
+            "end": 523.5,
+            "text": " what is ease in out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 523.5,
+            "end": 524.5,
+            "text": " this is ease in out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 524.5,
+            "end": 525.5,
+            "text": " and now look down here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 525.5,
+            "end": 526.5,
+            "text": " it is written"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 526.5,
+            "end": 527.5,
+            "text": " this is ease in out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 527.5,
+            "end": 528.5,
+            "text": " it goes like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 528.5,
+            "end": 530.5,
+            "text": " you can also make your own function by the way"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 530.5,
+            "end": 531.5,
+            "text": " by dragging it like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 531.5,
+            "end": 532.5,
+            "text": " and see how the animation will go"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 532.5,
+            "end": 533.5,
+            "text": " see it is like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 533.5,
+            "end": 535.5,
+            "text": " so this animation will go like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 535.5,
+            "end": 537.5,
+            "text": " that this speed will increase"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 537.5,
+            "end": 539.5,
+            "text": " then it will be constant"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 539.5,
+            "end": 541.5,
+            "text": " so see this animation will go like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 541.5,
+            "end": 543.5,
+            "text": " if you want it to go like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 543.5,
+            "end": 544.5,
+            "text": " then it will go like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 544.5,
+            "end": 545.5,
+            "text": " if you want it to go like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 545.5,
+            "end": 546.5,
+            "text": " then it will grow"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 546.5,
+            "end": 547.5,
+            "text": " it will get slow"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 547.5,
+            "end": 548.5,
+            "text": " first it will increase speed"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 548.5,
+            "end": 550.5,
+            "text": " then it will become saturated"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 550.5,
+            "end": 551.5,
+            "text": " it will stop"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 551.5,
+            "end": 552.5,
+            "text": " so if you do this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 552.5,
+            "end": 553.5,
+            "text": " then it will become like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 553.5,
+            "end": 554.5,
+            "text": " look it will become like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 554.5,
+            "end": 555.5,
+            "text": " it will become very fast"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 555.5,
+            "end": 556.5,
+            "text": " then it will slowly stop"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 556.5,
+            "end": 558.5,
+            "text": " see its traces are also visible"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 558.5,
+            "end": 559.5,
+            "text": " and you can also make your own"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 559.5,
+            "end": 561.5,
+            "text": " if you want to use this function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 561.5,
+            "end": 562.5,
+            "text": " after making it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 562.5,
+            "end": 563.5,
+            "text": " copy it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 563.5,
+            "end": 565.5,
+            "text": " copy it and bring it here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 565.5,
+            "end": 567.5,
+            "text": " where I wrote ease in out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 567.5,
+            "end": 569.5,
+            "text": " it should be taken there"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 569.5,
+            "end": 571.5,
+            "text": " so this is the cubic bezier function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 571.5,
+            "end": 573.5,
+            "text": " you don't have to remember this function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 573.5,
+            "end": 575.5,
+            "text": " don't forget all the way"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 575.5,
+            "end": 576.5,
+            "text": " make it yourself"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 576.5,
+            "end": 577.5,
+            "text": " there are other tools to make it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 577.5,
+            "end": 579.5,
+            "text": " but I think"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 579.5,
+            "end": 581.5,
+            "text": " if you are developing web"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 581.5,
+            "end": 582.5,
+            "text": " then the best tool is this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 582.5,
+            "end": 583.5,
+            "text": " if you do editing"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 583.5,
+            "end": 585.5,
+            "text": " then you know that this is also in Premiere Pro"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 585.5,
+            "end": 587.5,
+            "text": " when you use scale"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 587.5,
+            "end": 589.5,
+            "text": " or when you try to make"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 589.5,
+            "end": 590.5,
+            "text": " smooth animations"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 590.5,
+            "end": 592.5,
+            "text": " then you can do it by right clicking"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 592.5,
+            "end": 594.5,
+            "text": " in your keyframes"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 594.5,
+            "end": 595.5,
+            "text": " you can select it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 595.5,
+            "end": 596.5,
+            "text": " Temporal interpolation"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 596.5,
+            "end": 597.5,
+            "text": " ease in out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 597.5,
+            "end": 598.5,
+            "text": " that is all the options"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 598.5,
+            "end": 600.5,
+            "text": " but we will see in Premiere Pro"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 600.5,
+            "end": 601.5,
+            "text": " now we are seeing"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 601.5,
+            "end": 602.5,
+            "text": " Css"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 602.5,
+            "end": 603.5,
+            "text": " so remember"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 603.5,
+            "end": 604.5,
+            "text": " this is the function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 604.5,
+            "end": 605.5,
+            "text": " this is how it will work"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 605.5,
+            "end": 607.5,
+            "text": " this is how it will work"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 607.5,
+            "end": 608.5,
+            "text": " I have spoiled it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 608.5,
+            "end": 609.5,
+            "text": " but this is how it will work"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 609.5,
+            "end": 611.5,
+            "text": " this is our fast out linear in"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 611.5,
+            "end": 612.5,
+            "text": " and here it is ease in"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 612.5,
+            "end": 613.5,
+            "text": " see there are many other functions"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 613.5,
+            "end": 614.5,
+            "text": " this is ease in"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 614.5,
+            "end": 616.5,
+            "text": " this is sign"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 616.5,
+            "end": 617.5,
+            "text": " this is enquired"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 617.5,
+            "end": 618.5,
+            "text": " see there are many functions"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 618.5,
+            "end": 620.5,
+            "text": " see there are so many functions"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 620.5,
+            "end": 622.5,
+            "text": " you can take any function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 622.5,
+            "end": 623.5,
+            "text": " copy and paste it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 623.5,
+            "end": 624.5,
+            "text": " use it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 624.5,
+            "end": 625.5,
+            "text": " as simple as that"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 625.5,
+            "end": 627.5,
+            "text": " so this is the function in"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 627.5,
+            "end": 628.5,
+            "text": " Gullmila transition"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 628.5,
+            "end": 629.5,
+            "text": " there is nothing more"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 629.5,
+            "end": 630.5,
+            "text": " but one more thing"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 630.5,
+            "end": 631.5,
+            "text": " let me tell you"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 631.5,
+            "end": 632.5,
+            "text": " short end property"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 632.5,
+            "end": 633.5,
+            "text": " which is"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 633.5,
+            "end": 634.5,
+            "text": " one of these four"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 634.5,
+            "end": 635.5,
+            "text": " as I told you"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 635.5,
+            "end": 636.5,
+            "text": " we are ALCI people"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 636.5,
+            "end": 637.5,
+            "text": " we don't have time"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 637.5,
+            "end": 638.5,
+            "text": " so you write here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 638.5,
+            "end": 639.5,
+            "text": " transition"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 639.5,
+            "end": 640.5,
+            "text": " and then write"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 640.5,
+            "end": 642.5,
+            "text": " these four properties"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 642.5,
+            "end": 644.5,
+            "text": " that if I want to do all the properties"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 644.5,
+            "end": 645.5,
+            "text": " for 3 seconds"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 645.5,
+            "end": 646.5,
+            "text": " I want to do ease in out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 646.5,
+            "end": 648.5,
+            "text": " or we want to do ease in"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 648.5,
+            "end": 649.5,
+            "text": " let's do ease in out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 649.5,
+            "end": 650.5,
+            "text": " and 1 second delay"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 650.5,
+            "end": 652.5,
+            "text": " these four properties are set"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 652.5,
+            "end": 653.5,
+            "text": " after that"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 653.5,
+            "end": 654.5,
+            "text": " if you need help"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 654.5,
+            "end": 655.5,
+            "text": " click on MDN reference"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 655.5,
+            "end": 656.5,
+            "text": " and you will go on"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 656.5,
+            "end": 657.5,
+            "text": " MDN reference"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 657.5,
+            "end": 658.5,
+            "text": " and here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 658.5,
+            "end": 659.5,
+            "text": " in MDN reference"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 659.5,
+            "end": 660.5,
+            "text": " you will get"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 660.5,
+            "end": 661.5,
+            "text": " all these"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 661.5,
+            "end": 662.5,
+            "text": " see with comment"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 662.5,
+            "end": 663.5,
+            "text": " you will get to see syntax"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 663.5,
+            "end": 666.5,
+            "text": " so syntax is never my priority"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 666.5,
+            "end": 667.5,
+            "text": " I understand the concept"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 667.5,
+            "end": 669.5,
+            "text": " and coming from VS code"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 669.5,
+            "end": 670.5,
+            "text": " feels good"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 670.5,
+            "end": 671.5,
+            "text": " because"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 671.5,
+            "end": 673.5,
+            "text": " you come on official documentation"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 673.5,
+            "end": 674.5,
+            "text": " and you can see things"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 674.5,
+            "end": 675.5,
+            "text": " ok"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 675.5,
+            "end": 676.5,
+            "text": " so here you see"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 676.5,
+            "end": 678.5,
+            "text": " that this is working"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 678.5,
+            "end": 680.5,
+            "text": " if I show you my page"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 680.5,
+            "end": 682.5,
+            "text": " so if I translate it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 682.5,
+            "end": 684.5,
+            "text": " after 1 second"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 684.5,
+            "end": 686.5,
+            "text": " it will go up"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 686.5,
+            "end": 688.5,
+            "text": " and I will translate it again"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 688.5,
+            "end": 689.5,
+            "text": " so this is 1 second delay"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 689.5,
+            "end": 691.5,
+            "text": " it will go up to 3 seconds"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 691.5,
+            "end": 692.5,
+            "text": " everything is working"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 692.5,
+            "end": 693.5,
+            "text": " even ease in out is working"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 693.5,
+            "end": 695.5,
+            "text": " let's change this function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 695.5,
+            "end": 697.5,
+            "text": " let's make it a little aggressive"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 697.5,
+            "end": 698.5,
+            "text": " let's make this function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 698.5,
+            "end": 699.5,
+            "text": " make it like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 699.5,
+            "end": 700.5,
+            "text": " it will go very fast"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 700.5,
+            "end": 701.5,
+            "text": " and then slow"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 701.5,
+            "end": 703.5,
+            "text": " I will make it like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 703.5,
+            "end": 704.5,
+            "text": " it will go very fast"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 704.5,
+            "end": 705.5,
+            "text": " and then slow"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 705.5,
+            "end": 706.5,
+            "text": " it will go very fast"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 706.5,
+            "end": 707.5,
+            "text": " and then it will be like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 707.5,
+            "end": 709.5,
+            "text": " so I will take this function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 709.5,
+            "end": 710.5,
+            "text": " copy it there"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 710.5,
+            "end": 712.5,
+            "text": " so I have made this cubic bezier function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 712.5,
+            "end": 714.5,
+            "text": " I will keep it in ease in out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 714.5,
+            "end": 716.5,
+            "text": " and I will reload the page"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 716.5,
+            "end": 718.5,
+            "text": " and translate it again"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 718.5,
+            "end": 720.5,
+            "text": " and you see how aggressive it is"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 720.5,
+            "end": 722.5,
+            "text": " it has started and it has slowed down"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 722.5,
+            "end": 724.5,
+            "text": " and if I translate it again"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 724.5,
+            "end": 726.5,
+            "text": " it will start very aggressive"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 726.5,
+            "end": 728.5,
+            "text": " so you can make it like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 728.5,
+            "end": 729.5,
+            "text": " whatever function you like"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 729.5,
+            "end": 730.5,
+            "text": " make it from here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 730.5,
+            "end": 732.5,
+            "text": " and take the cubic bezier equivalent"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 732.5,
+            "end": 733.5,
+            "text": " and bring it here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 733.5,
+            "end": 734.5,
+            "text": " it will work"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 734.5,
+            "end": 736.5,
+            "text": " that was all about transition property"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 736.5,
+            "end": 738.5,
+            "text": " I don't want to drag this course too much"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 738.5,
+            "end": 740.5,
+            "text": " let me tell you that we have to keep the short end to the point"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 740.5,
+            "end": 742.5,
+            "text": " if you haven't done exercise solve"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 742.5,
+            "end": 744.5,
+            "text": " then do the previous video"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 744.5,
+            "end": 746.5,
+            "text": " because it will be a solution soon"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 746.5,
+            "end": 748.5,
+            "text": " and people will get shout out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 748.5,
+            "end": 749.5,
+            "text": " so I won't record it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 749.5,
+            "end": 750.5,
+            "text": " you have time"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 750.5,
+            "end": 751.5,
+            "text": " you design this grid"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 751.5,
+            "end": 752.5,
+            "text": " and you will get shout out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 752.5,
+            "end": 754.5,
+            "text": " and many people were saying"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 754.5,
+            "end": 755.5,
+            "text": " if views are less"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 755.5,
+            "end": 756.5,
+            "text": " then don't be a devotee"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 756.5,
+            "end": 758.5,
+            "text": " then I will make videos"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 758.5,
+            "end": 759.5,
+            "text": " to be very honest"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 759.5,
+            "end": 761.5,
+            "text": " I am making"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 761.5,
+            "end": 763.5,
+            "text": " web development"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 763.5,
+            "end": 764.5,
+            "text": " the best course"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 764.5,
+            "end": 766.5,
+            "text": " by putting 100% on your side"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 766.5,
+            "end": 768.5,
+            "text": " I should be able to do it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 768.5,
+            "end": 769.5,
+            "text": " I can do it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 769.5,
+            "end": 770.5,
+            "text": " I can't do anything more"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 770.5,
+            "end": 771.5,
+            "text": " this is all in my hands"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 771.5,
+            "end": 772.5,
+            "text": " and I am doing that"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 772.5,
+            "end": 773.5,
+            "text": " okay"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 773.5,
+            "end": 774.5,
+            "text": " I am doing it very well"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 774.5,
+            "end": 776.5,
+            "text": " and I will continue to do it in the upcoming videos"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 776.5,
+            "end": 778.5,
+            "text": " you guys access the github code"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 778.5,
+            "end": 780.5,
+            "text": " you guys access this playlist"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 780.5,
+            "end": 781.5,
+            "text": " by clicking here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 781.5,
+            "end": 782.5,
+            "text": " by clicking here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 782.5,
+            "end": 783.5,
+            "text": " by clicking here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 783.5,
+            "end": 784.5,
+            "text": " and do like the video"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 784.5,
+            "end": 786.5,
+            "text": " it will give you motivation"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 786.5,
+            "end": 787.5,
+            "text": " thank you so much guys"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 787.5,
+            "end": 788.5,
+            "text": " for watching this video"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 788.5,
+            "end": 789.5,
+            "text": " and I will see you"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 789.5,
+            "end": 790.5,
+            "text": " next time"
+        }
+    ],
+    "text": " Suppose I have a website with a sidebar, Suppose I click on a button, Then the sidebar comes out from the left side. You tell me yourself, Will the sidebar look good in this way, Or will it look good in this way? You have seen this smooth transition on your screen, This transition is made with the help of property in CSS. That is, we say that, In order to go from one property to another, There is a very smooth transition, So that it looks appealing to the eyes. In today's video, We will learn how to make transitions like this. Like this video, And do write a sigma batch in the comment section below. Let's go to the computer screen, Let's roll the intro. So guys, I have come back to the computer screen, And I will make a new folder called Video45. Now, what is this transition? First of all, I will tell you this, Because if you don't know what transition is, Then you can't understand this property. Transition means, Going from one state to another is very smooth. So what happens in CSS transition? It is the same thing. Going from one state to another is very smooth. Now, suppose I have a container. And after this, I have a box in it. Suppose I write some styles here. So I will put a style here. Now suppose I put some styles here. I will write .container here. And after that, I will write .box here. What will I write in .container? I will write in .container. Let's write a background color. Now, don't say that I am choosing red. I want to. Now, I will write background color here. Let's say aqua marine. So, if this is the case, I will aqua. It's not going to be so bad. I have done this. I have done antique white. Now, I will show you its preview. You have seen the preview. I know, but I have not put its width height. So, we don't have to do it so soon. So, I will width it. Let's say 50vw. And I will height it. From 40vh. And here, I will reduce its height by 10 times. Basically, this is a very simple box. So, this is our structure. Now, I want it to be translated to the front. So, if I put a class here. I will write class here. .tr which will translate. I will name it translate. And what I am doing in this? I am saying that the transform. You do it. Translate x. You have talked about it. Translate x. Let's do it with the letter x. It is 10%. And I want to translate y. So, if I translate x. I will translate y. And I will put the name of the class. I will put the name of the class. So, as soon as I put the name of the class. It will be translated to 10%. It will be translated to 10%. It will be translated to 10%. And the percentage will be the percentage of the width. So, if I do it a little more. Or I will do one thing. I will do one thing. I will not do it with the VWE. I will not do it with VHE. So, if I remove one of the class. I will show you by inspecting. We do this with JavaScript. But, I will show you now. And I will put it. It is coming from a straight line. So, what does it mean? It means that it is not smooth. Transition. It is coming from a very easy way. No, it is not. It is smooth. And it is the same thing. So, what will I do? I will say that, wherever the dot is translated. Or in this element. I will say that, Put the transition property. The transition property is made of 4 properties. It is made of 4 properties. Never learn the transition property directly. Learn 4 properties. First, transition property. What is transition property? Then, your transition. One is the timing function. Then, the transition duration. The second is the number path transition duration. Then, the transition timing function. Transition timing function. And after that, the transition delay. So, you can remember these 4 functions. Which property I want to transition to. Transform property. How much duration? I will do it for 3 seconds. What will be the function? We have an ease in and out. If you do it like this, you will get many functions. What does it mean? I will tell you. But for now, let's do ease in and out. Ease in and out. What is the difference between ease out? I will tell you. And transition delay. I want it after 4 seconds. I want it after 1 second. Let me explain 4 properties. What is the transition property? Let me show you the output. I will reload it. Look at this. And how many seconds will it take to go from here to there? It will take 4 seconds. The number of seconds I have put there. How many seconds I have put? Transition duration. How much duration do you want to transition? That is your transition duration. So, what I had kept? I had kept 3 seconds. What will happen with transition delay? As soon as this class is applied, it will affect. So, that is transition delay. As soon as I tick, it will start working after 1 second. And it will go down for 3 seconds. So, this transition duration and transition delay have the difference. Transition duration means, how long will this animation take? Transition delay means, how long will this animation take? Now, I am using the word animation. It means, you should not confuse animation with property. I will tell you that in the upcoming videos. But, it happens that it is an animation. But property is not an animation. It is a transition. So, the transition we are doing is, which is the transform property. It will be a transition. So, instead of going from 1 to 100, you will go to 1, 2, 3, 4, 5, 6, 7, 8, 7, 10. Like you have put a petrol, you must have seen that it is not 100% from 1 to 500. Transition is 100%. 1 is 100%, 2 is 100%, it goes on, it is 2.33%, 3.88%, and your petrol will be 100%. Some people put 20% of petrol. But, it is not 100%. How much will you put? You will have to go ahead. And, you will have to combine these 4 properties in one property. Now, what happens? You can combine these 4 properties in one property. Who will write this long? We do not write here, Lawram 59. Lawram 23, Lawram 34, Lawram 45. How much time do we have? So, it has a short end. Before telling the short end, I will tell you that you can also do the transition all. If you do the transition all, in the background, change the background color and make the letter blue. Now, I will remove this properties. I will remove the Translate class from this property. I have removed the Translate class. I will put the Translate class from here. I will get my face. So, I removed the Translate class from here. I remove it. When I remove the Translate class, it goes on. And, the color has changed. and then transform it so here if you come and after this you will do this again so you will remove this translated classes so as soon as you remove it so see after 1 second it is gone so you can also transition only 2 properties but you can use all of them if you want to transition all properties you can also put transform multiple as I already told you if you want to scale it too so if I say scale and I say 2 it will get bigger and if I remove it from this the class translated so if I translate it so this class is not there so it will go up see it got smaller then it will get bigger if it will go down so if I translate it so this class is done after 1 second it will go down like this now let me tell you about the timing function see the timing function here your dev tool is very good friend so transition timing function first look at linear so linear means it goes from here to here it is growing its speed is increasing then after this you have ease in out what is ease in out this is ease in out and now look down here it is written this is ease in out it goes like this you can also make your own function by the way by dragging it like this and see how the animation will go see it is like this so this animation will go like this that this speed will increase then it will be constant so see this animation will go like this if you want it to go like this then it will go like this if you want it to go like this then it will grow it will get slow first it will increase speed then it will become saturated it will stop so if you do this then it will become like this look it will become like this it will become very fast then it will slowly stop see its traces are also visible and you can also make your own if you want to use this function after making it copy it copy it and bring it here where I wrote ease in out it should be taken there so this is the cubic bezier function you don't have to remember this function don't forget all the way make it yourself there are other tools to make it but I think if you are developing web then the best tool is this if you do editing then you know that this is also in Premiere Pro when you use scale or when you try to make smooth animations then you can do it by right clicking in your keyframes you can select it Temporal interpolation ease in out that is all the options but we will see in Premiere Pro now we are seeing Css so remember this is the function this is how it will work this is how it will work I have spoiled it but this is how it will work this is our fast out linear in and here it is ease in see there are many other functions this is ease in this is sign this is enquired see there are many functions see there are so many functions you can take any function copy and paste it use it as simple as that so this is the function in Gullmila transition there is nothing more but one more thing let me tell you short end property which is one of these four as I told you we are ALCI people we don't have time so you write here transition and then write these four properties that if I want to do all the properties for 3 seconds I want to do ease in out or we want to do ease in let's do ease in out and 1 second delay these four properties are set after that if you need help click on MDN reference and you will go on MDN reference and here in MDN reference you will get all these see with comment you will get to see syntax so syntax is never my priority I understand the concept and coming from VS code feels good because you come on official documentation and you can see things ok so here you see that this is working if I show you my page so if I translate it after 1 second it will go up and I will translate it again so this is 1 second delay it will go up to 3 seconds everything is working even ease in out is working let's change this function let's make it a little aggressive let's make this function make it like this it will go very fast and then slow I will make it like this it will go very fast and then slow it will go very fast and then it will be like this so I will take this function copy it there so I have made this cubic bezier function I will keep it in ease in out and I will reload the page and translate it again and you see how aggressive it is it has started and it has slowed down and if I translate it again it will start very aggressive so you can make it like this whatever function you like make it from here and take the cubic bezier equivalent and bring it here it will work that was all about transition property I don't want to drag this course too much let me tell you that we have to keep the short end to the point if you haven't done exercise solve then do the previous video because it will be a solution soon and people will get shout out so I won't record it you have time you design this grid and you will get shout out and many people were saying if views are less then don't be a devotee then I will make videos to be very honest I am making web development the best course by putting 100% on your side I should be able to do it I can do it I can't do anything more this is all in my hands and I am doing that okay I am doing it very well and I will continue to do it in the upcoming videos you guys access the github code you guys access this playlist by clicking here by clicking here by clicking here and do like the video it will give you motivation thank you so much guys for watching this video and I will see you next time"
+}

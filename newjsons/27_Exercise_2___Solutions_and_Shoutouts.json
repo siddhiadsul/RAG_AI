@@ -1,0 +1,397 @@
+{
+    "chunks": [
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 0.0,
+            "end": 13.0,
+            "text": " I gave you guys exercise 2 and I am so proud to say that  many of you have solved it.  In today's video, I am going to give you guys exercise 2 solution.  Do like this video with high energy  because everyone is going to get a shoutout in this video."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 13.0,
+            "end": 29.0,
+            "text": " I am really very excited.  Let's go to the computer screen.  Let's roll the intro.  Exercise 2  In the next episode of Shoutout Padi,"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 29.0,
+            "end": 43.0,
+            "text": " we are going to see the solution of exercise 2.  Let's see who has solved exercise 2.  Let me tell you guys.  Many of you have solved exercise 2.  I will scroll down to see the solution of all of you."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 43.0,
+            "end": 58.0,
+            "text": " After that, I will scroll down to the bottom.  First of all, this was video number 20.  By the way, someone suggested me to rename this video 20  without doing the tutorial 20.  And the one written here, do 0 1."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 58.0,
+            "end": 67.0,
+            "text": " So I might do that.  If you get video 0 1 instead of video 1,  then you are a shock.  I will rename it.  In fact, I have done it."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 67.0,
+            "end": 77.0,
+            "text": " As you can see.  Now I will go to video 20 and see what was this.  I have forgotten it.  I have written in the comments  what is the question."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 77.0,
+            "end": 94.0,
+            "text": " If we look at the question here,  why not I open the video 20 in VS Code.  I will open with code and copy it here.  After that, this is our video number 27.  I will make a folder here in the name of video 27."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 94.0,
+            "end": 111.0,
+            "text": " New folder, video 27.  And I will open a new VS Code instance in video 27.  And here, I will make an index.html.  So let's talk about the question.  Question is the right in HTML in CSS code to style a paragraph inside a div"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 111.0,
+            "end": 124.0,
+            "text": " which contains five other paragraphs.  There is a div here.  And you have five other paragraphs in the div.  And here you can see that the first paragraph must have background color yellow  and text color red."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 124.0,
+            "end": 137.0,
+            "text": " This is the first paragraph.  It is given for that.  And the other paragraphs have background color blue and text color white.  To solve this problem,  I will first do that the paragraph that is my paragraph,"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 137.0,
+            "end": 149.0,
+            "text": " I will put all the paragraphs in the background color blue.  As I said, by the way, I have entered the control enter.  If you don't know,  as you can see, your cursor is here.  You want to get a new line."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 149.0,
+            "end": 160.0,
+            "text": " I will tell you this thing.  If you enter the control enter, it will come down here.  If you enter the control enter, it will come down here.  And here you can see that the background color blue and text color  is white."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 160.0,
+            "end": 171.0,
+            "text": " So all the paragraphs will have background color blue and text color white.  There are no surprises here.  I will open it live.  Click here and open in browser.  Or let it stay here."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 171.0,
+            "end": 181.0,
+            "text": " Let it stay here for now.  We have to see the color.  Then what I will do is, I will say that the paragraph  that is not paragraph,  the paragraph inside the div,"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 181.0,
+            "end": 191.0,
+            "text": " I will say that if  it is the first child,  then what should I do?  Then color the background.  I said, I will say yellow and text color red."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 191.0,
+            "end": 201.0,
+            "text": " Yellow and text color red.  Yellow and text color red.  So the first paragraph  will be like this.  And the rest of the paragraphs will be like this."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 201.0,
+            "end": 211.0,
+            "text": " So this was very simple.  People have used the nth child pseudo selector.  In nth child,  if the first child is the first child,  then the property will be applied on the paragraph."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 211.0,
+            "end": 221.0,
+            "text": " In nth child,  suppose you do nth child  and do 2.  So if the p is the second child,  then it will be applied."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 221.0,
+            "end": 231.0,
+            "text": " Suppose I do it and show you.  Because I have come here to learn CSSC.  If I have done nth child 2  and I apply it here,  then the second child will be applied on the property."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 231.0,
+            "end": 241.0,
+            "text": " This means that  apply p on the property  when this second child is of your parent.  This means this.  I hope you understood this."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 241.0,
+            "end": 251.0,
+            "text": " I want to give you a solution.  So here,  inside a div which contains 5 other paragraphs.  Now there are 5 other paragraphs  or 10 other paragraphs"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 251.0,
+            "end": 261.0,
+            "text": " or 20 other paragraphs.  The first paragraph is the background color yellow  and text red.  The background color yellow and text color red.  And the rest of the paragraphs"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 261.0,
+            "end": 271.0,
+            "text": " are background color blue and text color white.  As you can see.  The HTML is written below for your reference.  Do not change this HTML up.  I have put in the inline slices."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 271.0,
+            "end": 281.0,
+            "text": " So let's go.  Let's give a shout out.  In the next episode,  let's see who will be the shout out husband.  And here he has written without a hashtag."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 281.0,
+            "end": 291.0,
+            "text": " Muhammad Hassan  and he has a big shout out.  I will want to see his CSS.  He has done the same thing that I did.  By doing devP,"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 291.0,
+            "end": 301.0,
+            "text": " he has made the background color blue and white.  Like I did.  He has printed the background color blue and white.  I have not cheated in this.  I have not cheated in this."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 301.0,
+            "end": 311.0,
+            "text": " I have not cheated in this.  Exactly our solution is the same.  Big shout out to Muhammad Hassan.  Then Dave Dat Paul.  Let's see his solution."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 311.0,
+            "end": 321.0,
+            "text": " Here you can see that he has  dev first child.  There was no need to do the first child.  Because here  what is it that"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 321.0,
+            "end": 331.0,
+            "text": " if you are the first child of your parent,  I do not make sense of this.  In fact, if I put his CSS here,  then this will not work.  I will show you."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 331.0,
+            "end": 341.0,
+            "text": " I will show you.  I will comment out my CSS.  I will put his CSS here.  And you see his CSS is not working.  So here we said that"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 341.0,
+            "end": 351.0,
+            "text": " inside a div which contains 5 other paragraphs,  the first paragraph must have  background color yellow.  So look at the color below.  The solution is wrong."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 351.0,
+            "end": 361.0,
+            "text": " But I liked the intent to learn.  And he got big shout out.  You see what was wrong in your question.  Then Rohit Jagtab.  547."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 361.0,
+            "end": 371.0,
+            "text": " What did he do?  He put class.  And you did not like the class.  Because you changed HTML.  I had written in the question that"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 371.0,
+            "end": 381.0,
+            "text": " you cannot change HTML.  Big shout out to Rohit Jagtab.  And you see your mistake.  And in the coming questions,  in the exercise, a new player"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 381.0,
+            "end": 391.0,
+            "text": " is coming.  He used P1 child here.  And he did the same thing here.  Big shout out to Suraj Biswas.  Then Devendra Chauhan"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 391.0,
+            "end": 401.0,
+            "text": " accepted the challenge.  And you can see here,  he put ID.  MD Huzaf.  Why did you put ID?"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 401.0,
+            "end": 411.0,
+            "text": " You put in inline style.  But it is okay.  MD Huzaf will understand what I said.  And implement it.  And we will do the best"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 411.0,
+            "end": 421.0,
+            "text": " in the upcoming exercise.  We will come back.  I know it very soon.  And let's see what is happening here.  He has also targeted"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 421.0,
+            "end": 431.0,
+            "text": " P1 child.  Yes, it will work.  You can target P1 child.  In fact, his CSS will work.  And we can actually check it."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 431.0,
+            "end": 441.0,
+            "text": " If he did not do any mistake in the syntax,  it will work.  But I told you to change everything in the paragraphs.  I will do the rest in this way.  Big shout out to him."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 441.0,
+            "end": 451.0,
+            "text": " And then I will give shout out to others.  Who have given the solution.  Onkar, Javkar, Shubham  and Sukesh.  Without me."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 451.0,
+            "end": 461.0,
+            "text": " MD, Aare Hussain.  Arshad,  Hashir,  Suresh,  Tauseef,"
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 461.0,
+            "end": 471.0,
+            "text": " Pritam,  Nitesh,  Shoutout to everyone below.  I will give some random shout outs.  And I want to give random shout outs to the user."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 471.0,
+            "end": 481.0,
+            "text": " I want to give the user again.  How many users are coming?  I want to give study.  I want to give the right.  I want to give the right."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 481.0,
+            "end": 491.0,
+            "text": " I am not giving the user a shout out.  I am giving the prince a shout out.  The user too.  Shout out to Dhan Patil.  Shout out to Umar."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 491.0,
+            "end": 501.0,
+            "text": " Shout out to Ranjeet.  I hope you liked it.  This was our exercise.  I will give a shout out.  Shout out to everyone below."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 501.0,
+            "end": 511.0,
+            "text": " Shout out to the people below.  I know that many people will come to see this.  But you see this.  You see this.  By the way, if you don't know."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 511.0,
+            "end": 521.0,
+            "text": " If you press the mouse wheel on the middle.  And you scroll the mouse.  And it works a lot during recording.  When I record and use it during editing.  But I went out of context."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 521.0,
+            "end": 531.0,
+            "text": " If you haven't access the playlist yet.  Then do access it.  Along with that. I am updating the source code on GitHub.  Sometimes I get late for half an hour.  Sometimes I forget."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 531.0,
+            "end": 541.0,
+            "text": " If it is rare that I got late one day.  To put the source code.  So you don't worry about this.  You will get it.  By the way, I have merged the pull request."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 541.0,
+            "end": 551.0,
+            "text": " I have put a lot of description.  If you want to make it better.  You can put pull request.  But don't focus on this.  We have the first focus in web development course."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 551.0,
+            "end": 561.0,
+            "text": " Learn web development.  So you focus on that.  I hope you are enjoying this course.  How is it?  I want you to go to this course."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 561.0,
+            "end": 571.0,
+            "text": " And comment in the first video.  Tell me how this course is.  I have 5 stars here.  For those who will start this course.  So I will put the source code."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 571.0,
+            "end": 581.0,
+            "text": " Push it.  And you will get all these names.  I have actually created a new course.  So you will get all these names.  I have changed the name."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 581.0,
+            "end": 591.0,
+            "text": " So that there is no video from below.  It was actually a good idea.  Who gave me a big shout out.  I hope you are enjoying this course.  Thank you so much for watching this video."
+        },
+        {
+            "number": "27",
+            "title": "Exercise 2 & Solutions and Shoutouts",
+            "start": 591.0,
+            "end": 609.0,
+            "text": " And I will see you next time.  Thank you."
+        }
+    ],
+    "text": " I gave you guys exercise 2 and I am so proud to say that many of you have solved it. In today's video, I am going to give you guys exercise 2 solution. Do like this video with high energy because everyone is going to get a shoutout in this video. I am really very excited. Let's go to the computer screen. Let's roll the intro. Exercise 2 In the next episode of Shoutout Padi, we are going to see the solution of exercise 2. Let's see who has solved exercise 2. Let me tell you guys. Many of you have solved exercise 2. I will scroll down to see the solution of all of you. After that, I will scroll down to the bottom. First of all, this was video number 20. By the way, someone suggested me to rename this video 20 without doing the tutorial 20. And the one written here, do 0 1. So I might do that. If you get video 0 1 instead of video 1, then you are a shock. I will rename it. In fact, I have done it. As you can see. Now I will go to video 20 and see what was this. I have forgotten it. I have written in the comments what is the question. If we look at the question here, why not I open the video 20 in VS Code. I will open with code and copy it here. After that, this is our video number 27. I will make a folder here in the name of video 27. New folder, video 27. And I will open a new VS Code instance in video 27. And here, I will make an index.html. So let's talk about the question. Question is the right in HTML in CSS code to style a paragraph inside a div which contains five other paragraphs. There is a div here. And you have five other paragraphs in the div. And here you can see that the first paragraph must have background color yellow and text color red. This is the first paragraph. It is given for that. And the other paragraphs have background color blue and text color white. To solve this problem, I will first do that the paragraph that is my paragraph, I will put all the paragraphs in the background color blue. As I said, by the way, I have entered the control enter. If you don't know, as you can see, your cursor is here. You want to get a new line. I will tell you this thing. If you enter the control enter, it will come down here. If you enter the control enter, it will come down here. And here you can see that the background color blue and text color is white. So all the paragraphs will have background color blue and text color white. There are no surprises here. I will open it live. Click here and open in browser. Or let it stay here. Let it stay here for now. We have to see the color. Then what I will do is, I will say that the paragraph that is not paragraph, the paragraph inside the div, I will say that if it is the first child, then what should I do? Then color the background. I said, I will say yellow and text color red. Yellow and text color red. Yellow and text color red. So the first paragraph will be like this. And the rest of the paragraphs will be like this. So this was very simple. People have used the nth child pseudo selector. In nth child, if the first child is the first child, then the property will be applied on the paragraph. In nth child, suppose you do nth child and do 2. So if the p is the second child, then it will be applied. Suppose I do it and show you. Because I have come here to learn CSSC. If I have done nth child 2 and I apply it here, then the second child will be applied on the property. This means that apply p on the property when this second child is of your parent. This means this. I hope you understood this. I want to give you a solution. So here, inside a div which contains 5 other paragraphs. Now there are 5 other paragraphs or 10 other paragraphs or 20 other paragraphs. The first paragraph is the background color yellow and text red. The background color yellow and text color red. And the rest of the paragraphs are background color blue and text color white. As you can see. The HTML is written below for your reference. Do not change this HTML up. I have put in the inline slices. So let's go. Let's give a shout out. In the next episode, let's see who will be the shout out husband. And here he has written without a hashtag. Muhammad Hassan and he has a big shout out. I will want to see his CSS. He has done the same thing that I did. By doing devP, he has made the background color blue and white. Like I did. He has printed the background color blue and white. I have not cheated in this. I have not cheated in this. I have not cheated in this. Exactly our solution is the same. Big shout out to Muhammad Hassan. Then Dave Dat Paul. Let's see his solution. Here you can see that he has dev first child. There was no need to do the first child. Because here what is it that if you are the first child of your parent, I do not make sense of this. In fact, if I put his CSS here, then this will not work. I will show you. I will show you. I will comment out my CSS. I will put his CSS here. And you see his CSS is not working. So here we said that inside a div which contains 5 other paragraphs, the first paragraph must have background color yellow. So look at the color below. The solution is wrong. But I liked the intent to learn. And he got big shout out. You see what was wrong in your question. Then Rohit Jagtab. 547. What did he do? He put class. And you did not like the class. Because you changed HTML. I had written in the question that you cannot change HTML. Big shout out to Rohit Jagtab. And you see your mistake. And in the coming questions, in the exercise, a new player is coming. He used P1 child here. And he did the same thing here. Big shout out to Suraj Biswas. Then Devendra Chauhan accepted the challenge. And you can see here, he put ID. MD Huzaf. Why did you put ID? You put in inline style. But it is okay. MD Huzaf will understand what I said. And implement it. And we will do the best in the upcoming exercise. We will come back. I know it very soon. And let's see what is happening here. He has also targeted P1 child. Yes, it will work. You can target P1 child. In fact, his CSS will work. And we can actually check it. If he did not do any mistake in the syntax, it will work. But I told you to change everything in the paragraphs. I will do the rest in this way. Big shout out to him. And then I will give shout out to others. Who have given the solution. Onkar, Javkar, Shubham and Sukesh. Without me. MD, Aare Hussain. Arshad, Hashir, Suresh, Tauseef, Pritam, Nitesh, Shoutout to everyone below. I will give some random shout outs. And I want to give random shout outs to the user. I want to give the user again. How many users are coming? I want to give study. I want to give the right. I want to give the right. I am not giving the user a shout out. I am giving the prince a shout out. The user too. Shout out to Dhan Patil. Shout out to Umar. Shout out to Ranjeet. I hope you liked it. This was our exercise. I will give a shout out. Shout out to everyone below. Shout out to the people below. I know that many people will come to see this. But you see this. You see this. By the way, if you don't know. If you press the mouse wheel on the middle. And you scroll the mouse. And it works a lot during recording. When I record and use it during editing. But I went out of context. If you haven't access the playlist yet. Then do access it. Along with that. I am updating the source code on GitHub. Sometimes I get late for half an hour. Sometimes I forget. If it is rare that I got late one day. To put the source code. So you don't worry about this. You will get it. By the way, I have merged the pull request. I have put a lot of description. If you want to make it better. You can put pull request. But don't focus on this. We have the first focus in web development course. Learn web development. So you focus on that. I hope you are enjoying this course. How is it? I want you to go to this course. And comment in the first video. Tell me how this course is. I have 5 stars here. For those who will start this course. So I will put the source code. Push it. And you will get all these names. I have actually created a new course. So you will get all these names. I have changed the name. So that there is no video from below. It was actually a good idea. Who gave me a big shout out. I hope you are enjoying this course. Thank you so much for watching this video. And I will see you next time. Thank you."
+}

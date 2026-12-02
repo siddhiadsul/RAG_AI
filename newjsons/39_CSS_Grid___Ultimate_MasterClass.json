@@ -1,0 +1,1251 @@
+{
+    "chunks": [
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 0.0,
+            "end": 19.0,
+            "text": " After watching this video, I will tell you about CSS Grid.  This is not my guarantee, because in this video, I have made you guys easily understand CSS Grid.  And the examples I will use, you will not be able to forget CSS Grid.  CSS Grid is used to create layouts.  This is one of the ways to create layouts in CSS for you."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 19.0,
+            "end": 36.0,
+            "text": " Because Floats and positioning are very confusing.  And some scenarios are like this, in which CSS Grid is directly applied.  How to use, what is the property, what is the easy, what is the difficult.  But I will make it easy for you.  Like this video and write a sigma batch in the comment section."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 36.0,
+            "end": 62.0,
+            "text": " Let's go to the computer screen.  Let's roll the intro.  So the CSS Grid is used to create some layouts, which resemble the actual Grid.  Let me explain, I will quickly code a VS and make an index.html.  And here I have taken a boilerplate code."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 62.0,
+            "end": 80.0,
+            "text": " Now I will make a container and make 5 items in it.  And I will number it in it, 1, 2, 3, 4, 5 and I will preview it.  And you see, 1, 2, 3, 4, 5 is seen here.  I will add some styles here, I will add some containers, I will add some items.  I will singularize it, item."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 80.0,
+            "end": 101.0,
+            "text": " I have added 2px solid yellow in the container and I will add 2px solid red in the item.  And I will add 55px of it.  So you will get to see something like this.  Look, the yellow box of our parent container, we have 1, 2, 3, 4, 5 items in it.  Let me black it for visibility."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 101.0,
+            "end": 114.0,
+            "text": " Yes, it looks good.  So if I get a display grid in this container,  Like a flex box, if I flex display in it, it will take all the items horizontally.  It doesn't happen in the grid at all.  You see, things are exactly the same when you do grid."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 114.0,
+            "end": 127.0,
+            "text": " But if I inspect here, then my browser will show it as a grid.  Look, here it is showing the grid.  And I clicked on the grid, it is showing me.  Look, this is your grid.  And this is rows, columns are not in it."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 127.0,
+            "end": 146.0,
+            "text": " So the first property that I want to tell you about grid is that you can define in grid how many columns are there,  And there are some other properties that you can put in items.  So I can write grid template columns.  And I can write that look, I want a 120px column,  I want a 100px column, that's about it."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 146.0,
+            "end": 161.0,
+            "text": " I just want these two columns.  And look here, the grid will be divided into two columns.  I have one column here, I will zoom it out.  I have one column here, and this column here.  You can see here, as I toggled the grid, it divided into two columns."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 161.0,
+            "end": 180.0,
+            "text": " Look, this is one, this is the second line of grid, and this is the third line of grid.  And this is one, this is two, this is three, and this is the third line of grid.  Now look, what is special about this grid?  In this grid, I can place any item anywhere.  I can overlap it, put it on two, put it on four, I can do that too."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 180.0,
+            "end": 197.0,
+            "text": " How? I will tell you that.  So first of all, we said that look, there will be two columns in my grid.  One will be 120px, one will be 100px.  So it has made the columns of 120px and 100px here.  Before I visualize you, I will show you here, look here,"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 197.0,
+            "end": 214.0,
+            "text": " that our grid has become something like this.  I have said that I have two columns in my grid.  One is of my 100px, one is of my 120px, and the other column is of my 100px.  Something like this.  That is, one is of 120px and one is of 100px."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 214.0,
+            "end": 229.0,
+            "text": " And here I have made the 100px bigger, but you got the point here.  That it has become 120px and 100px.  Okay, assume.  Okay, if I assume it, I will make it 120px.  Okay, so I have made two columns, 120px and 190px."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 229.0,
+            "end": 238.0,
+            "text": " And now if I put any item, the first item will come here.  Okay, the second item will come here.  The third item will come here.  The fourth item will come here.  All these things will be automatically."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 238.0,
+            "end": 261.0,
+            "text": " This is auto, I don't need to configure rows.  But I can say something like this.  Look, my item, I can put the property in it in such a way that place this item.  In some way, it will start here, end here, its row starts here, row ends here, column starts here, column ends here.  So it will come like this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 261.0,
+            "end": 273.0,
+            "text": " Okay, so it is placed in the grid like this.  I want to tell you this by combining the tools.  Before we move on.  And I want to tell you some things that I have understood better.  The first concept is the grid line and grid cell."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 273.0,
+            "end": 282.0,
+            "text": " Once we have divided the grid,  the line that we see, this line is our line.  This line is our line.  This line is our line.  This line is our line."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 282.0,
+            "end": 295.0,
+            "text": " This line is our line.  These are called grid lines.  What is grid cell?  If you have used MSXL, you will know that one box is called a cell in our grid.  So one box in our grid is called a cell."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 295.0,
+            "end": 307.0,
+            "text": " So this is cell, this area is a cell.  Okay?  I hope you understood what grid cell is.  The concept of grid track and grid area is  that grid track is the space between two grid lines."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 307.0,
+            "end": 322.0,
+            "text": " If I take two grid lines, the space between them  will be grid track. This is grid track  and if I take these two lines, the space between them  will be grid track. After that we have grid area  which is the area in grid."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 322.0,
+            "end": 337.0,
+            "text": " If I take two lines, horizontal  and vertical, the grid area is called grid area.  This is the basic terminology of grid.  I hope you understood.  Now when I have set grid template columns"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 337.0,
+            "end": 352.0,
+            "text": " or grid template rows,  I can say that this spacing is 10px  and this spacing is 20px.  This distance is auto and this distance is  20px. This distance is 10px."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 352.0,
+            "end": 367.0,
+            "text": " Similarly, I can say this distance  by doing grid template rows.  I can say that there are two grid templates  and three templates. One is this row  and the other is 25% and the other is this row."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 367.0,
+            "end": 382.0,
+            "text": " You can take the height that is left.  Then what can I do? I can get any new item.  I can say that this item is  kept here in this cell.  I can also say that this item is kept here"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 382.0,
+            "end": 397.0,
+            "text": " and it will be overlapped.  I can say that this item is kept here  in this cell.  I can say that another item is here.  I can say that another item is here."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 397.0,
+            "end": 412.0,
+            "text": " I have spanned so many cells.  I will tell you how to do all these things.  But before that I will tell you one more thing.  You can see the grid on your screen.  The grid is numbering."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 412.0,
+            "end": 427.0,
+            "text": " One is my first line, one is my second line, one is my third, one is my fourth, one is my fourth, one is my fifth, one is my sixth line.  I am talking about the vertical lines.  These are the lines' number.  Then horizontal lines are also numbering. This is my line number 1, this is my horizontal line number 2,  this is 3 and this is 4."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 427.0,
+            "end": 442.0,
+            "text": " I can also give the wrong numbering.  Like the 4 automatically becomes minus 1.  I can also say that I am going to give the wrong numbering.  I can also say that I am going to give the wrong numbering.  So I am talking\u017celi lines."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 442.0,
+            "end": 457.0,
+            "text": " Why is this important?  We can also give the right numbering in the grid.  You can also give the right numbering in the grid.  I will tell you this in this video.  The grid will be understood."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 457.0,
+            "end": 472.0,
+            "text": " In fact, I will tell you the whole grid.  This is my line and we can also give it a name.  The first line is our second line.  This is our third line.  This is our fourth line."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 472.0,
+            "end": 488.0,
+            "text": " Now I can give it a name.  R01 start.  R01 end.  I can give it a name like this.  R01 first, R01 line 2."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 488.0,
+            "end": 526.0,
+            "text": " I can give this 5 and this end. I gave this name from my side. Sometimes it is convenient to give a name.  I see an unknown person. I was going to make a foundation. I named him Vikrant. I named him Vikrant.  I am convenient for me. I can say Vikrant is sitting. I don't know his name.  You can see that you can name these lines. This is our grid template.  You can see that you can see the grid template columns."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 526.0,
+            "end": 564.0,
+            "text": " I can say that I need 3 rows. I want to decide the height of my 3 rows.  I can say grid template rows. I can say 100 pixels, 100 pixels, 100 pixels.  You can see that if I activate grid, you can see that this is 120, this is 100, this is 100.  I can increase this height. You can see that these lines are written in screen.  You can see that these lines are written in screen."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 564.0,
+            "end": 595.0,
+            "text": " I have done this. I want to add 4 items in this class.  I will add 4 items in this class. I can add some items in this class.  I can add a grid row property and a grid column property.  I can say that grid row should start from 1 to 2.  You can see that this is where I started."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 595.0,
+            "end": 622.0,
+            "text": " The 4 items are here. This is where I started.  Now, I have a strange thing. I can say that I need items in item 1.  I can say that I need items in item 1.  I will add items in item 1. You can see that this is where I started.  You can see that this is where I started."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 622.0,
+            "end": 641.0,
+            "text": " This is my item 1 and this is my item 4. You can overlap items and place them in grid.  This is my grid. I will click on grid.  You can see that these numbers are written in grid.  I hope everyone has cleared up.  First, we need to add grid."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 641.0,
+            "end": 663.0,
+            "text": " Then, we need to add grid template columns and grid template rows.  This will help us to know how many columns and rows we will need.  We will automatically place items by default.  If you have said that I need items in item 1 to 2 and column 1 to 2,  then it will set itself in the row and column line."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 663.0,
+            "end": 683.0,
+            "text": " You can see that I have written grid row 1 slash 2.  It means that it starts from row 1 to row 2.  If I show you my grid, then it will come on line number 1 and 2.  It means that it will be placed from column to column.  I can also say that it will be placed from row 1 to column 3."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 683.0,
+            "end": 697.0,
+            "text": " This space will be taken as a whole.  If I show you this item, it will be overlapped.  I have set the width and height of the item.  This is why it is not stretching.  If I don't set the width,"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 697.0,
+            "end": 711.0,
+            "text": " I will show you.  If I don't set the width,  I will say that item 1 will be placed from column to column 3.  It has stretched.  I am showing you item 1."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 711.0,
+            "end": 725.0,
+            "text": " It is taking the whole column from column to column 3.  It is taking the whole row from column to column 3.  I will say that it will be placed from column to column 3.  If I say that it will be placed from column to column 3,  it will be placed from column to column 3."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 725.0,
+            "end": 742.0,
+            "text": " We can also set the different properties of item 1 and 2.  I have written grid row 1 slash 2.  I can also write grid row start.  I can also write grid row start 1 and grid row end 2.  If I don't write this, then I can also write this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 742.0,
+            "end": 754.0,
+            "text": " You can also do this.  Same thing.  You can do this or that.  It is the same thing.  If I show you something like this,"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 754.0,
+            "end": 763.0,
+            "text": " the grid is the same.  These are the same items.  These are the two lines.  This is the same.  This is the short hand."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 763.0,
+            "end": 775.0,
+            "text": " You can do this with column.  Grid column start, grid column end.  You can place items in the grid.  If I want to place items in the grid,  then I can do this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 775.0,
+            "end": 786.0,
+            "text": " If I want to place items in the grid,  then I can place them in the grid.  I can also place numbers.  Now, if I can write the name of this number.  I have shown you this before."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 786.0,
+            "end": 794.0,
+            "text": " You can write the name of this number.  How do you write the name?  You can write the name of this number.  You can say that first.  I have given this name."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 794.0,
+            "end": 801.0,
+            "text": " First.  Then I have said that I need a 120 pixel space.  Then I will say second.  Second.  I have given the name of the vertical line."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 801.0,
+            "end": 809.0,
+            "text": " Second.  Because I am talking about columns.  If I show you,  I have named this line as 1.  First."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 809.0,
+            "end": 820.0,
+            "text": " I have named the second vertical line as 2.  I can place the name of this number as 3.  I can place this number as 3.  Or I can place only t.  I can say that my grid column"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 820.0,
+            "end": 829.0,
+            "text": " should go from 1 to t.  Where should it go?  Or I can say that  from 2 to t.  I can do something like this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 829.0,
+            "end": 839.0,
+            "text": " If I show you now.  It will go from 2 to t.  I will show you.  In fact, I have given the name of item 4.  From 2 to t."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 839.0,
+            "end": 848.0,
+            "text": " If I will do item 4.  It will go from 2 to t.  It means it is starting from 2 to t.  What was the second?  This was the second line."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 848.0,
+            "end": 861.0,
+            "text": " I was taking the space of 100 pixels.  It goes from 2 to t.  If I place the second line first.  It will take the whole width.  If I show you item 4."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 861.0,
+            "end": 871.0,
+            "text": " It goes from 1 to t.  What happened is that.  If I take the space from 1 to t.  If I remove the width of it.  It goes from 1 to t."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 871.0,
+            "end": 882.0,
+            "text": " So the second item was pushed down.  I hope you understood this grid.  This is the way to place items in the grid.  If you know only this much.  As I have told you so far."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 882.0,
+            "end": 891.0,
+            "text": " You can use CSS Grid.  All these are secondary things.  You just need to do 120 pixels.  100 pixels.  If you want to declare a column."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 891.0,
+            "end": 898.0,
+            "text": " You can do it.  Otherwise, it becomes a column automatically.  Sorry, it becomes a row automatically.  If you declare columns.  It is not a problem."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 898.0,
+            "end": 903.0,
+            "text": " If you declare rows.  It is not a problem.  If I just let it be.  So what will happen?  Three columns will be made."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 903.0,
+            "end": 909.0,
+            "text": " Three rows will be made.  Because I have declared rows.  After these three rows.  Columns will automatically be made.  So automatically."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 909.0,
+            "end": 915.0,
+            "text": " If I have done it.  If these three rows.  Columns will be made.  According to these items.  So if you set one thing."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 915.0,
+            "end": 923.0,
+            "text": " Then the other thing becomes automatic.  After this.  You can set it by doing the column.  Wherever you want.  You can do overlap."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 923.0,
+            "end": 931.0,
+            "text": " You can do it as you wish.  So this is the grid.  But I will tell you something else.  This is one way to use the grid.  So I can say this way."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 931.0,
+            "end": 941.0,
+            "text": " This is a way.  Now I will tell you another way.  To use it.  And I will make it a new file.  I will name it as grid 2."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 941.0,
+            "end": 948.0,
+            "text": " So that you know.  I want to divide it into two parts.  Actually.  I want to divide it.  Now I will take the same thing."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 948.0,
+            "end": 958.0,
+            "text": " I will name it as grid 1.  And why am I doing this?  There is no concept of grid 1 and 2.  But why am I doing this?  Because I want you to understand."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 958.0,
+            "end": 964.0,
+            "text": " What are these two ways to place it in the grid.  Okay.  So till now.  Whatever we have read.  We have given the name of the line."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 964.0,
+            "end": 969.0,
+            "text": " We said this is the first line.  This is the second line.  This is the third line.  This is the call for start.  I can give the name of whatever I want."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 969.0,
+            "end": 980.0,
+            "text": " I had given it in Hindi.  I had shown you the third line.  Or we can call it as 1, 2, 3.  We can call it as 1 slash 3.  So we have given it so much space."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 980.0,
+            "end": 987.0,
+            "text": " Then we have said.  Suppose.  I will put the number here.  1, 2, 3, 4.  Then we have said 3 slash 4."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 987.0,
+            "end": 997.0,
+            "text": " We have written 1 slash 3 on the rows.  And 3 slash 4 on the columns.  So this means automatically we have found this area.  Okay.  Any item."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 997.0,
+            "end": 1007.0,
+            "text": " Okay.  So what I am going to tell you is how you can name and keep items.  So this is what we have seen.  Row the grid column.  Place the item like this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1007.0,
+            "end": 1013.0,
+            "text": " Now one more way.  What I have said that grid 2.  What is the second way?  What do you do?  Give the name of the area."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1013.0,
+            "end": 1019.0,
+            "text": " What do you mean?  What do you do?  Give a container a display grid first.  Okay.  What will you do first?"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1019.0,
+            "end": 1028.0,
+            "text": " Give a display grid.  Then you will say that this grid is called navigation bar in this area.  What is the name of this area?  Navigation bar.  This is my navigation bar."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1028.0,
+            "end": 1034.0,
+            "text": " This is my main content.  What is this?  This is my empty.  This is my sidebar.  This is my footer."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1034.0,
+            "end": 1040.0,
+            "text": " Okay.  I have divided it.  How will I divide it?  It has a syntax.  You can say something like this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1040.0,
+            "end": 1046.0,
+            "text": " The first column is navigation bar.  I have written nav.  Then I will say nav.  Then I will say nav.  Then I will say nav."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1046.0,
+            "end": 1054.0,
+            "text": " Then I will say nav.  So in one way I have said that this, this, this, this is nav.  This and this is main content.  This is empty.  This is sidebar."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1054.0,
+            "end": 1062.0,
+            "text": " This, this, this is footer.  Okay.  Now I can use these names and place the items.  So see how they do.  What will I do to do that?"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1062.0,
+            "end": 1073.0,
+            "text": " Here was my grid 2.  I will keep a display grid in it.  But I will remove all the syntax that I have written.  The one written in item 4 and item 1.  And now the one I am going to use is grid area syntax."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1073.0,
+            "end": 1091.0,
+            "text": " So first what I wrote here is grid template rows.  Now I will write grid template areas.  And I will say that my grid template area is nav.  I will write nav nav because I want only 2 columns.  Or I will make 3 columns this time."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1091.0,
+            "end": 1098.0,
+            "text": " I will make 3 columns.  I will say nav nav nav.  Okay.  And after nav nav nav, what is my second one?  What is it made?"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1098.0,
+            "end": 1106.0,
+            "text": " It is made of site and then another one is made of Maluk.  It is called COL.  Or I will do one thing.  Article.  I have kept this name."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1106.0,
+            "end": 1111.0,
+            "text": " Okay.  I have kept this name of sales.  Now see here.  The one that will be my grid.  I will preview it once."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1111.0,
+            "end": 1118.0,
+            "text": " I have renamed the file.  That is why I am coming here.  So I have written a grid display.  I have written grid.  I have said that in grid template areas,"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1118.0,
+            "end": 1126.0,
+            "text": " you place items like this.  This is nav, this is nav, this is nav.  This side is article.  And I will also write article here.  Then I will say that my item 1."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1126.0,
+            "end": 1133.0,
+            "text": " In that, grid area is nav.  Okay.  That is nav.  Grid area is nav.  So now see what happened here."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1133.0,
+            "end": 1145.0,
+            "text": " I have said and I will remove the width of it.  So that you will know how much width it is taking.  Now see, my 1 was here in nav.  That is, my 1 item, this item is in nav.  So these 3 were nav."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1145.0,
+            "end": 1155.0,
+            "text": " So it took the whole space.  Then after that, the next one I wrote here,  it was this side.  So I will say that my item 2.  I will arrange it."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1155.0,
+            "end": 1165.0,
+            "text": " I will write it properly.  Because you have to give code properly.  So I will bring it up a little.  Item 1.  Then I will do item 2."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1165.0,
+            "end": 1171.0,
+            "text": " Then 3, then 4.  Okay.  And now see here, I have done grid area.  So I have done nav.  I will do grid area in this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1171.0,
+            "end": 1179.0,
+            "text": " What should I do in grid area?  Second, I will say that it was side.  I will say that it will come to this side.  Then after that it will come to this article.  It will come to my article."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1179.0,
+            "end": 1188.0,
+            "text": " I will do it in grid area.  Article.  After this, the next item,  I will say that it is grid area.  I want to do footer."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1188.0,
+            "end": 1194.0,
+            "text": " Okay.  Footer.  Footer.  That is, this is the whole bottom footer.  So I will say that the item 4 is footer."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1194.0,
+            "end": 1200.0,
+            "text": " Okay.  Grid area.  Footer.  I have written grid area footer.  So here, if I show you."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1200.0,
+            "end": 1211.0,
+            "text": " So see, the one that came here.  Now I will give them different colors.  Item 1, item 2, item 3.  Suppose I do background color.  This, then background color."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1211.0,
+            "end": 1220.0,
+            "text": " Something else.  Suppose this.  No, I have done it.  Suppose I do the background color.  I do the background color."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1220.0,
+            "end": 1230.0,
+            "text": " Let us say azure.  So you see that it came here.  Okay.  Then after this, I did not write item 2.  I did not write item 2 properly."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1230.0,
+            "end": 1238.0,
+            "text": " I did not write item 2 properly.  I did not put item 2.  I will have to put item 2 class.  I will have to put item 3 class.  Item 4 came here."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1238.0,
+            "end": 1245.0,
+            "text": " And I will put item 5.  So all these items came.  Now see, this is my item 1.  Then my item 2 came.  Then my item 3 came."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1245.0,
+            "end": 1253.0,
+            "text": " Which I had written here that the two columns.  If I activate grid, you can see the grid.  Nav, nav, nav.  The first item took nav.  After this, what was it?"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1253.0,
+            "end": 1261.0,
+            "text": " It was article.  Whatever name I gave, second one took it.  Then I wrote both here.  I wrote side to side.  I do not know what article I wrote."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1261.0,
+            "end": 1269.0,
+            "text": " I wrote both the same.  But article-article.  So these two took article-article.  The item 3 came in these two cells.  Okay."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1269.0,
+            "end": 1276.0,
+            "text": " I hope it is clear.  No problem.  Then the fourth one, I wrote footer-footer.  So this fourth one took the whole space.  The bottom one."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1276.0,
+            "end": 1285.0,
+            "text": " The fifth item is left.  So it does not have any square.  It caught the next one, which was our row.  It caught the next row.  It said, my place is left."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1285.0,
+            "end": 1292.0,
+            "text": " It cannot do anything.  If I say it on the insistence.  The fifth one will also come where?  In header.  Suppose I do something like this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1292.0,
+            "end": 1302.0,
+            "text": " Okay.  I say it will come up.  I want to get the fifth one to overlap here.  So I can use it in conjunction with.  I will show you here."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1302.0,
+            "end": 1311.0,
+            "text": " I will show you this complex use case.  I can say item 5.  If I activate its grid area nav.  So you see here, this navigation bar came.  This one also came there."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1311.0,
+            "end": 1317.0,
+            "text": " This one also came in nav.  This one also came in nav.  So you can overlap items.  Whatever you want.  So you can do this too."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1317.0,
+            "end": 1327.0,
+            "text": " So this is the total in CSS grid.  According to me, you will need to learn more CSS in the grid.  If it is read, then it will not be read much.  I will just talk about one unit.  Which is very important."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1327.0,
+            "end": 1332.0,
+            "text": " And that is FR unit.  I will close it.  FR unit.  What is FR unit?  So if I show you here."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1332.0,
+            "end": 1343.0,
+            "text": " So these are my grid items.  I was using pixels here.  But if I want to assume that my container is its width.  Assume that it is its width.  So 80% of the width is taken."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1343.0,
+            "end": 1353.0,
+            "text": " Of viewport.  Now I can say that if this is done in 3 pieces of width.  So 1FR, 1FR, 1FR.  So what does this mean?  I want to make columns from this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1353.0,
+            "end": 1362.0,
+            "text": " Assume that I want to do something like this.  I want to say that.  Look, the columns that are my grid template.  Make columns.  Do that 1FR, 1FR, 1FR."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1362.0,
+            "end": 1376.0,
+            "text": " FR is a unit which is specifically used in the grid.  And FR means that the width available.  It is 1 fraction, 1 fraction, 1 fraction.  If I write it 3 times.  Then it is 1 third, 1 third, 1 third."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1376.0,
+            "end": 1384.0,
+            "text": " If I write it 4 times.  Then it is 1 fourth, 1 fourth, 1 fourth.  So divide it in 3 pieces.  If I write it 3 times.  If I say 1FR, 2FR."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1384.0,
+            "end": 1392.0,
+            "text": " Let me show you this first.  Let me show you this first.  Activate the grid like this.  Look.  I remove the width of 1FR."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1392.0,
+            "end": 1400.0,
+            "text": " So that you know how much width it is taking.  So look.  1FR, 1FR, 1FR.  I have done it.  Now let me see why this 5 and 4 is coming here."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1400.0,
+            "end": 1409.0,
+            "text": " Why is 5 and 4 coming here?  Because I have put some classes here.  I will comment on them for now.  I will comment on this too.  I will comment on this too."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1409.0,
+            "end": 1415.0,
+            "text": " I will comment on this too.  You have understood the concept.  So look.  Here it is 1FR, 1FR, 1FR.  It has become 3 columns."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1415.0,
+            "end": 1424.0,
+            "text": " If I do it 1FR, 2FR, 1FR.  And I do it like this.  1FR, 2FR, 1FR.  So this will take from this.  This will be the second column."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1424.0,
+            "end": 1432.0,
+            "text": " It will be the width of the width.  1FR, 2FR, 1FR.  Can you see?  That is 2FR, 1FR is double.  Yes."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1432.0,
+            "end": 1441.0,
+            "text": " This will be set from this.  So you can do it like this.  So this is the use of FR units.  You can use it instead of column.  Or you can use it as you wish."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1441.0,
+            "end": 1451.0,
+            "text": " Then another property I want to tell you is the gap.  You can do the gap.  If I do the gap with 34 pixels,  then there will be a gap of 34 pixels.  You can set the gap of each column and each gap separately."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1451.0,
+            "end": 1461.0,
+            "text": " You can set the gap of each column separately.  You can do the gap of each column separately.  I want 10 pixels in the row gap.  But I want the column gap.  I want 44 pixels."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1461.0,
+            "end": 1470.0,
+            "text": " So the column gap will be more or the row gap will be less.  So I can do it like this.  See, the column gap and the row gap are different.  See, I have taken more column gaps here.  So the gap between the items will be more."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1470.0,
+            "end": 1478.0,
+            "text": " Don't use padding in the flex box.  Or in the grid.  Use the gap.  Another benefit of using the gap is that  you don't get padding here."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1478.0,
+            "end": 1487.0,
+            "text": " You don't get any spacing here.  So this is the benefit.  Now I will tell you one more thing about the grid.  The important thing is that  if you want to justify or align the items."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1487.0,
+            "end": 1496.0,
+            "text": " For which I will put the width again.  I removed the width from here.  I will do the width again with 55 pixels.  Okay.  So see, all these items have come in this way."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1496.0,
+            "end": 1505.0,
+            "text": " Now I want the grid to be centered.  So what can I do here?  Justify items center.  So see, as soon as I write the justify item center,  the items inside will be centered in their cells."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1505.0,
+            "end": 1514.0,
+            "text": " Then I can write  align items center.  Now see, the items are not centered  because I haven't given any height here.  Okay."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1514.0,
+            "end": 1525.0,
+            "text": " If I give height to the container,  then consider this container as height 50 VH.  Okay.  So now see,  I gave this 50 VH to it."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1525.0,
+            "end": 1534.0,
+            "text": " And if I write  align items center.  Now I am seeing  why this height hasn't come right.  I will do it like this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1534.0,
+            "end": 1542.0,
+            "text": " I will increase the height.  I will make the height 100 VH.  And if I center the align items here,  then this align item,  which is aligned in the center,"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1542.0,
+            "end": 1548.0,
+            "text": " all the items are in their cells.  Okay.  So I will do 100 VH so that you know  what this height is.  So I have 100 VH."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1548.0,
+            "end": 1559.0,
+            "text": " And the justify items  center.  An align items center.  So these align items will be centered.  If I do it like this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1559.0,
+            "end": 1568.0,
+            "text": " Now if you want the center to be aligned  here and there,  then you can see its properties here.  One is we have  flex end."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1568.0,
+            "end": 1574.0,
+            "text": " Then we have one.  Flex start.  So you can do it according to it.  Okay.  And try all these properties."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1574.0,
+            "end": 1579.0,
+            "text": " If you end,  it will come to the end.  If you left.  Sorry.  If you start,"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1579.0,
+            "end": 1587.0,
+            "text": " it will come to the start.  And if you stretch,  it will stretch.  If the settings are default,  if it doesn't have height width,"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1587.0,
+            "end": 1595.0,
+            "text": " then you can use all these.  Use end center and start.  In fact, it also looks like flex end.  But don't use flex end.  Use end."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1595.0,
+            "end": 1602.0,
+            "text": " Okay.  So you can understand what it works like.  Now you can apply this property on  individual items.  See what I have done here."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1602.0,
+            "end": 1609.0,
+            "text": " I mean I just want to center it.  Item 2.  Or if I want to do align self.  This item.  Start."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1609.0,
+            "end": 1615.0,
+            "text": " So look at this.  Only this item came to the start.  Okay.  Only this item came to the start.  If I want only one item to take it to the start."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1615.0,
+            "end": 1624.0,
+            "text": " Then only this item came to the start.  Similarly,  I can justify it along with align self.  So what I will do in justify self.  I know I have ended."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1624.0,
+            "end": 1631.0,
+            "text": " So it will be justify.  Endway.  This property is looking  in individual cell.  Okay."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1631.0,
+            "end": 1637.0,
+            "text": " Keep this in mind.  It is looking in individual cell.  Property.  I mean if I am saying start and end.  This box is looking at you."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1637.0,
+            "end": 1644.0,
+            "text": " Look at the box above.  The box in which there is 2.  It looks within that box.  Vertical center, horizontal center,  start and end."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1644.0,
+            "end": 1651.0,
+            "text": " It will do all this within this box.  It does it within the flex box.  It does it within the cell.  Okay.  So you can do it like this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1651.0,
+            "end": 1662.0,
+            "text": " Then one more thing I want to tell you.  That sometimes you have to make many columns.  Like I have to repeat 1FR 5 times.  So I can use the repeat function.  I can say repeat 4 times 1FR."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1662.0,
+            "end": 1670.0,
+            "text": " So 1FR will repeat this 4 times.  So here 4 columns will be made.  1, 2, 3, 4.  As you saw.  Okay."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1670.0,
+            "end": 1682.0,
+            "text": " I hope you have cleared this.  After this there is a min max property.  If I want that  Minimum is 100 pixels.  That will be the width of my column."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1682.0,
+            "end": 1697.0,
+            "text": " And maximum is 1FR.  Okay.  So you see that the minimum will be 100.  And the maximum will be 1FR.  Which will calculate this width"
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1697.0,
+            "end": 1711.0,
+            "text": " by dividing it into 4 pieces.  The width of 1FR depends on how many times it is written.  So it will keep the width as per the size.  So the minimum will be this much.  And then the maximum will be this much."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1711.0,
+            "end": 1722.0,
+            "text": " The maximum will be this much.  You can use this min max function anywhere.  It is very useful.  Now the confusion that is in many people is that  why did we use justify items and why did we not use content."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1722.0,
+            "end": 1732.0,
+            "text": " Now I will tell you when we will use content.  I have given you the border of black color in the grid.  You see the grid container.  I have given the border of black color.  And after that I have used 1FR."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1732.0,
+            "end": 1743.0,
+            "text": " But what if I use only 40 pixels in this.  Okay.  I will do one thing.  I will use 1FR to comment.  So that you get the code of this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1743.0,
+            "end": 1756.0,
+            "text": " Now I will do 40 pixels.  So when I am doing 40 pixels here.  I have said that the column of the width of 40 pixels.  And I will remove this min max.  I will say 40 pixels 4 times."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1756.0,
+            "end": 1763.0,
+            "text": " Okay.  Do 40 pixels 4 times.  And now see the grid that came out.  Why it came out?  I will show you."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1763.0,
+            "end": 1772.0,
+            "text": " See here the container that is starting from here.  This is my item starting from here.  So items are starting from here.  Container is here.  And this container is a little big."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1772.0,
+            "end": 1780.0,
+            "text": " See I have given it 44 pixels.  I will do 60 pixels or 80 pixels.  See here.  See it came in here.  Now see one thing."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1780.0,
+            "end": 1788.0,
+            "text": " My container is big.  And items are taking less space.  I mean I want to align the contents within the container.  Not the entire grid.  Not the entire grid."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1788.0,
+            "end": 1798.0,
+            "text": " If I want to align the contents within the container.  Then I will use justify content.  I will center.  So the entire grid center.  If I will end the entire grid end."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1798.0,
+            "end": 1805.0,
+            "text": " And if I will start.  Because it is default.  So the entire grid starts.  Okay.  It will be justified content and line content only."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1805.0,
+            "end": 1814.0,
+            "text": " When our container is a grid container.  It is bigger.  And the grid is very small in our container.  Okay.  And the same thing can be given vertically."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1814.0,
+            "end": 1823.0,
+            "text": " Now see here.  I have given this item in some way.  That their width is like this.  If I increase their height.  I will say something like this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1823.0,
+            "end": 1831.0,
+            "text": " I will say that the grid template columns.  Template columns.  Sorry rows.  You do the same thing in rows.  I mean give me 40 pixels each."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1831.0,
+            "end": 1839.0,
+            "text": " And here my rows are getting so much.  I will see how many rows are getting so much.  I want two rows.  So I will repeat it twice.  I will say give me two rows."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1839.0,
+            "end": 1847.0,
+            "text": " And now see here.  Your grid.  The height of the container is more.  The height of the grid is less.  So you can put here."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1847.0,
+            "end": 1853.0,
+            "text": " Align content.  And align content will come in the center.  It will come in the center.  It will come in the end.  So you can do this."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1853.0,
+            "end": 1861.0,
+            "text": " If you want to do it in cell.  You use items.  Justify items.  Align items.  They will be used in the cell."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1861.0,
+            "end": 1868.0,
+            "text": " And if your container is bigger.  The grid is smaller.  Then what will you do?  Align content.  Justify content."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1868.0,
+            "end": 1877.0,
+            "text": " You will use it.  I hope you understood.  And I hope you understood CSS grid.  Then there is place content and place items.  I will show you."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1877.0,
+            "end": 1884.0,
+            "text": " If I tell you in the container.  Place content.  Place content.  Center.  So justify content will be in the center."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1884.0,
+            "end": 1893.0,
+            "text": " Align content will be in the center.  So place content.  This is what works.  I hope you have cleared it.  And you have understood."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1893.0,
+            "end": 1903.0,
+            "text": " If you have not accessed the Sigma Web Development course.  Then do access it.  Or click on the bookmark.  Or click on the save.  Or I will update the code and all."
+        },
+        {
+            "number": "39",
+            "title": "CSS Grid & Ultimate MasterClass",
+            "start": 1903.0,
+            "end": 1912.0,
+            "text": " That's all for now.  Thank you so much for watching this video.  And I will see you next time.  Bye."
+        }
+    ],
+    "text": " After watching this video, I will tell you about CSS Grid. This is not my guarantee, because in this video, I have made you guys easily understand CSS Grid. And the examples I will use, you will not be able to forget CSS Grid. CSS Grid is used to create layouts. This is one of the ways to create layouts in CSS for you. Because Floats and positioning are very confusing. And some scenarios are like this, in which CSS Grid is directly applied. How to use, what is the property, what is the easy, what is the difficult. But I will make it easy for you. Like this video and write a sigma batch in the comment section. Let's go to the computer screen. Let's roll the intro. So the CSS Grid is used to create some layouts, which resemble the actual Grid. Let me explain, I will quickly code a VS and make an index.html. And here I have taken a boilerplate code. Now I will make a container and make 5 items in it. And I will number it in it, 1, 2, 3, 4, 5 and I will preview it. And you see, 1, 2, 3, 4, 5 is seen here. I will add some styles here, I will add some containers, I will add some items. I will singularize it, item. I have added 2px solid yellow in the container and I will add 2px solid red in the item. And I will add 55px of it. So you will get to see something like this. Look, the yellow box of our parent container, we have 1, 2, 3, 4, 5 items in it. Let me black it for visibility. Yes, it looks good. So if I get a display grid in this container, Like a flex box, if I flex display in it, it will take all the items horizontally. It doesn't happen in the grid at all. You see, things are exactly the same when you do grid. But if I inspect here, then my browser will show it as a grid. Look, here it is showing the grid. And I clicked on the grid, it is showing me. Look, this is your grid. And this is rows, columns are not in it. So the first property that I want to tell you about grid is that you can define in grid how many columns are there, And there are some other properties that you can put in items. So I can write grid template columns. And I can write that look, I want a 120px column, I want a 100px column, that's about it. I just want these two columns. And look here, the grid will be divided into two columns. I have one column here, I will zoom it out. I have one column here, and this column here. You can see here, as I toggled the grid, it divided into two columns. Look, this is one, this is the second line of grid, and this is the third line of grid. And this is one, this is two, this is three, and this is the third line of grid. Now look, what is special about this grid? In this grid, I can place any item anywhere. I can overlap it, put it on two, put it on four, I can do that too. How? I will tell you that. So first of all, we said that look, there will be two columns in my grid. One will be 120px, one will be 100px. So it has made the columns of 120px and 100px here. Before I visualize you, I will show you here, look here, that our grid has become something like this. I have said that I have two columns in my grid. One is of my 100px, one is of my 120px, and the other column is of my 100px. Something like this. That is, one is of 120px and one is of 100px. And here I have made the 100px bigger, but you got the point here. That it has become 120px and 100px. Okay, assume. Okay, if I assume it, I will make it 120px. Okay, so I have made two columns, 120px and 190px. And now if I put any item, the first item will come here. Okay, the second item will come here. The third item will come here. The fourth item will come here. All these things will be automatically. This is auto, I don't need to configure rows. But I can say something like this. Look, my item, I can put the property in it in such a way that place this item. In some way, it will start here, end here, its row starts here, row ends here, column starts here, column ends here. So it will come like this. Okay, so it is placed in the grid like this. I want to tell you this by combining the tools. Before we move on. And I want to tell you some things that I have understood better. The first concept is the grid line and grid cell. Once we have divided the grid, the line that we see, this line is our line. This line is our line. This line is our line. This line is our line. This line is our line. These are called grid lines. What is grid cell? If you have used MSXL, you will know that one box is called a cell in our grid. So one box in our grid is called a cell. So this is cell, this area is a cell. Okay? I hope you understood what grid cell is. The concept of grid track and grid area is that grid track is the space between two grid lines. If I take two grid lines, the space between them will be grid track. This is grid track and if I take these two lines, the space between them will be grid track. After that we have grid area which is the area in grid. If I take two lines, horizontal and vertical, the grid area is called grid area. This is the basic terminology of grid. I hope you understood. Now when I have set grid template columns or grid template rows, I can say that this spacing is 10px and this spacing is 20px. This distance is auto and this distance is 20px. This distance is 10px. Similarly, I can say this distance by doing grid template rows. I can say that there are two grid templates and three templates. One is this row and the other is 25% and the other is this row. You can take the height that is left. Then what can I do? I can get any new item. I can say that this item is kept here in this cell. I can also say that this item is kept here and it will be overlapped. I can say that this item is kept here in this cell. I can say that another item is here. I can say that another item is here. I have spanned so many cells. I will tell you how to do all these things. But before that I will tell you one more thing. You can see the grid on your screen. The grid is numbering. One is my first line, one is my second line, one is my third, one is my fourth, one is my fourth, one is my fifth, one is my sixth line. I am talking about the vertical lines. These are the lines' number. Then horizontal lines are also numbering. This is my line number 1, this is my horizontal line number 2, this is 3 and this is 4. I can also give the wrong numbering. Like the 4 automatically becomes minus 1. I can also say that I am going to give the wrong numbering. I can also say that I am going to give the wrong numbering. So I am talking\u017celi lines. Why is this important? We can also give the right numbering in the grid. You can also give the right numbering in the grid. I will tell you this in this video. The grid will be understood. In fact, I will tell you the whole grid. This is my line and we can also give it a name. The first line is our second line. This is our third line. This is our fourth line. Now I can give it a name. R01 start. R01 end. I can give it a name like this. R01 first, R01 line 2. I can give this 5 and this end. I gave this name from my side. Sometimes it is convenient to give a name. I see an unknown person. I was going to make a foundation. I named him Vikrant. I named him Vikrant. I am convenient for me. I can say Vikrant is sitting. I don't know his name. You can see that you can name these lines. This is our grid template. You can see that you can see the grid template columns. I can say that I need 3 rows. I want to decide the height of my 3 rows. I can say grid template rows. I can say 100 pixels, 100 pixels, 100 pixels. You can see that if I activate grid, you can see that this is 120, this is 100, this is 100. I can increase this height. You can see that these lines are written in screen. You can see that these lines are written in screen. I have done this. I want to add 4 items in this class. I will add 4 items in this class. I can add some items in this class. I can add a grid row property and a grid column property. I can say that grid row should start from 1 to 2. You can see that this is where I started. The 4 items are here. This is where I started. Now, I have a strange thing. I can say that I need items in item 1. I can say that I need items in item 1. I will add items in item 1. You can see that this is where I started. You can see that this is where I started. This is my item 1 and this is my item 4. You can overlap items and place them in grid. This is my grid. I will click on grid. You can see that these numbers are written in grid. I hope everyone has cleared up. First, we need to add grid. Then, we need to add grid template columns and grid template rows. This will help us to know how many columns and rows we will need. We will automatically place items by default. If you have said that I need items in item 1 to 2 and column 1 to 2, then it will set itself in the row and column line. You can see that I have written grid row 1 slash 2. It means that it starts from row 1 to row 2. If I show you my grid, then it will come on line number 1 and 2. It means that it will be placed from column to column. I can also say that it will be placed from row 1 to column 3. This space will be taken as a whole. If I show you this item, it will be overlapped. I have set the width and height of the item. This is why it is not stretching. If I don't set the width, I will show you. If I don't set the width, I will say that item 1 will be placed from column to column 3. It has stretched. I am showing you item 1. It is taking the whole column from column to column 3. It is taking the whole row from column to column 3. I will say that it will be placed from column to column 3. If I say that it will be placed from column to column 3, it will be placed from column to column 3. We can also set the different properties of item 1 and 2. I have written grid row 1 slash 2. I can also write grid row start. I can also write grid row start 1 and grid row end 2. If I don't write this, then I can also write this. You can also do this. Same thing. You can do this or that. It is the same thing. If I show you something like this, the grid is the same. These are the same items. These are the two lines. This is the same. This is the short hand. You can do this with column. Grid column start, grid column end. You can place items in the grid. If I want to place items in the grid, then I can do this. If I want to place items in the grid, then I can place them in the grid. I can also place numbers. Now, if I can write the name of this number. I have shown you this before. You can write the name of this number. How do you write the name? You can write the name of this number. You can say that first. I have given this name. First. Then I have said that I need a 120 pixel space. Then I will say second. Second. I have given the name of the vertical line. Second. Because I am talking about columns. If I show you, I have named this line as 1. First. I have named the second vertical line as 2. I can place the name of this number as 3. I can place this number as 3. Or I can place only t. I can say that my grid column should go from 1 to t. Where should it go? Or I can say that from 2 to t. I can do something like this. If I show you now. It will go from 2 to t. I will show you. In fact, I have given the name of item 4. From 2 to t. If I will do item 4. It will go from 2 to t. It means it is starting from 2 to t. What was the second? This was the second line. I was taking the space of 100 pixels. It goes from 2 to t. If I place the second line first. It will take the whole width. If I show you item 4. It goes from 1 to t. What happened is that. If I take the space from 1 to t. If I remove the width of it. It goes from 1 to t. So the second item was pushed down. I hope you understood this grid. This is the way to place items in the grid. If you know only this much. As I have told you so far. You can use CSS Grid. All these are secondary things. You just need to do 120 pixels. 100 pixels. If you want to declare a column. You can do it. Otherwise, it becomes a column automatically. Sorry, it becomes a row automatically. If you declare columns. It is not a problem. If you declare rows. It is not a problem. If I just let it be. So what will happen? Three columns will be made. Three rows will be made. Because I have declared rows. After these three rows. Columns will automatically be made. So automatically. If I have done it. If these three rows. Columns will be made. According to these items. So if you set one thing. Then the other thing becomes automatic. After this. You can set it by doing the column. Wherever you want. You can do overlap. You can do it as you wish. So this is the grid. But I will tell you something else. This is one way to use the grid. So I can say this way. This is a way. Now I will tell you another way. To use it. And I will make it a new file. I will name it as grid 2. So that you know. I want to divide it into two parts. Actually. I want to divide it. Now I will take the same thing. I will name it as grid 1. And why am I doing this? There is no concept of grid 1 and 2. But why am I doing this? Because I want you to understand. What are these two ways to place it in the grid. Okay. So till now. Whatever we have read. We have given the name of the line. We said this is the first line. This is the second line. This is the third line. This is the call for start. I can give the name of whatever I want. I had given it in Hindi. I had shown you the third line. Or we can call it as 1, 2, 3. We can call it as 1 slash 3. So we have given it so much space. Then we have said. Suppose. I will put the number here. 1, 2, 3, 4. Then we have said 3 slash 4. We have written 1 slash 3 on the rows. And 3 slash 4 on the columns. So this means automatically we have found this area. Okay. Any item. Okay. So what I am going to tell you is how you can name and keep items. So this is what we have seen. Row the grid column. Place the item like this. Now one more way. What I have said that grid 2. What is the second way? What do you do? Give the name of the area. What do you mean? What do you do? Give a container a display grid first. Okay. What will you do first? Give a display grid. Then you will say that this grid is called navigation bar in this area. What is the name of this area? Navigation bar. This is my navigation bar. This is my main content. What is this? This is my empty. This is my sidebar. This is my footer. Okay. I have divided it. How will I divide it? It has a syntax. You can say something like this. The first column is navigation bar. I have written nav. Then I will say nav. Then I will say nav. Then I will say nav. Then I will say nav. So in one way I have said that this, this, this, this is nav. This and this is main content. This is empty. This is sidebar. This, this, this is footer. Okay. Now I can use these names and place the items. So see how they do. What will I do to do that? Here was my grid 2. I will keep a display grid in it. But I will remove all the syntax that I have written. The one written in item 4 and item 1. And now the one I am going to use is grid area syntax. So first what I wrote here is grid template rows. Now I will write grid template areas. And I will say that my grid template area is nav. I will write nav nav because I want only 2 columns. Or I will make 3 columns this time. I will make 3 columns. I will say nav nav nav. Okay. And after nav nav nav, what is my second one? What is it made? It is made of site and then another one is made of Maluk. It is called COL. Or I will do one thing. Article. I have kept this name. Okay. I have kept this name of sales. Now see here. The one that will be my grid. I will preview it once. I have renamed the file. That is why I am coming here. So I have written a grid display. I have written grid. I have said that in grid template areas, you place items like this. This is nav, this is nav, this is nav. This side is article. And I will also write article here. Then I will say that my item 1. In that, grid area is nav. Okay. That is nav. Grid area is nav. So now see what happened here. I have said and I will remove the width of it. So that you will know how much width it is taking. Now see, my 1 was here in nav. That is, my 1 item, this item is in nav. So these 3 were nav. So it took the whole space. Then after that, the next one I wrote here, it was this side. So I will say that my item 2. I will arrange it. I will write it properly. Because you have to give code properly. So I will bring it up a little. Item 1. Then I will do item 2. Then 3, then 4. Okay. And now see here, I have done grid area. So I have done nav. I will do grid area in this. What should I do in grid area? Second, I will say that it was side. I will say that it will come to this side. Then after that it will come to this article. It will come to my article. I will do it in grid area. Article. After this, the next item, I will say that it is grid area. I want to do footer. Okay. Footer. Footer. That is, this is the whole bottom footer. So I will say that the item 4 is footer. Okay. Grid area. Footer. I have written grid area footer. So here, if I show you. So see, the one that came here. Now I will give them different colors. Item 1, item 2, item 3. Suppose I do background color. This, then background color. Something else. Suppose this. No, I have done it. Suppose I do the background color. I do the background color. Let us say azure. So you see that it came here. Okay. Then after this, I did not write item 2. I did not write item 2 properly. I did not write item 2 properly. I did not put item 2. I will have to put item 2 class. I will have to put item 3 class. Item 4 came here. And I will put item 5. So all these items came. Now see, this is my item 1. Then my item 2 came. Then my item 3 came. Which I had written here that the two columns. If I activate grid, you can see the grid. Nav, nav, nav. The first item took nav. After this, what was it? It was article. Whatever name I gave, second one took it. Then I wrote both here. I wrote side to side. I do not know what article I wrote. I wrote both the same. But article-article. So these two took article-article. The item 3 came in these two cells. Okay. I hope it is clear. No problem. Then the fourth one, I wrote footer-footer. So this fourth one took the whole space. The bottom one. The fifth item is left. So it does not have any square. It caught the next one, which was our row. It caught the next row. It said, my place is left. It cannot do anything. If I say it on the insistence. The fifth one will also come where? In header. Suppose I do something like this. Okay. I say it will come up. I want to get the fifth one to overlap here. So I can use it in conjunction with. I will show you here. I will show you this complex use case. I can say item 5. If I activate its grid area nav. So you see here, this navigation bar came. This one also came there. This one also came in nav. This one also came in nav. So you can overlap items. Whatever you want. So you can do this too. So this is the total in CSS grid. According to me, you will need to learn more CSS in the grid. If it is read, then it will not be read much. I will just talk about one unit. Which is very important. And that is FR unit. I will close it. FR unit. What is FR unit? So if I show you here. So these are my grid items. I was using pixels here. But if I want to assume that my container is its width. Assume that it is its width. So 80% of the width is taken. Of viewport. Now I can say that if this is done in 3 pieces of width. So 1FR, 1FR, 1FR. So what does this mean? I want to make columns from this. Assume that I want to do something like this. I want to say that. Look, the columns that are my grid template. Make columns. Do that 1FR, 1FR, 1FR. FR is a unit which is specifically used in the grid. And FR means that the width available. It is 1 fraction, 1 fraction, 1 fraction. If I write it 3 times. Then it is 1 third, 1 third, 1 third. If I write it 4 times. Then it is 1 fourth, 1 fourth, 1 fourth. So divide it in 3 pieces. If I write it 3 times. If I say 1FR, 2FR. Let me show you this first. Let me show you this first. Activate the grid like this. Look. I remove the width of 1FR. So that you know how much width it is taking. So look. 1FR, 1FR, 1FR. I have done it. Now let me see why this 5 and 4 is coming here. Why is 5 and 4 coming here? Because I have put some classes here. I will comment on them for now. I will comment on this too. I will comment on this too. I will comment on this too. You have understood the concept. So look. Here it is 1FR, 1FR, 1FR. It has become 3 columns. If I do it 1FR, 2FR, 1FR. And I do it like this. 1FR, 2FR, 1FR. So this will take from this. This will be the second column. It will be the width of the width. 1FR, 2FR, 1FR. Can you see? That is 2FR, 1FR is double. Yes. This will be set from this. So you can do it like this. So this is the use of FR units. You can use it instead of column. Or you can use it as you wish. Then another property I want to tell you is the gap. You can do the gap. If I do the gap with 34 pixels, then there will be a gap of 34 pixels. You can set the gap of each column and each gap separately. You can set the gap of each column separately. You can do the gap of each column separately. I want 10 pixels in the row gap. But I want the column gap. I want 44 pixels. So the column gap will be more or the row gap will be less. So I can do it like this. See, the column gap and the row gap are different. See, I have taken more column gaps here. So the gap between the items will be more. Don't use padding in the flex box. Or in the grid. Use the gap. Another benefit of using the gap is that you don't get padding here. You don't get any spacing here. So this is the benefit. Now I will tell you one more thing about the grid. The important thing is that if you want to justify or align the items. For which I will put the width again. I removed the width from here. I will do the width again with 55 pixels. Okay. So see, all these items have come in this way. Now I want the grid to be centered. So what can I do here? Justify items center. So see, as soon as I write the justify item center, the items inside will be centered in their cells. Then I can write align items center. Now see, the items are not centered because I haven't given any height here. Okay. If I give height to the container, then consider this container as height 50 VH. Okay. So now see, I gave this 50 VH to it. And if I write align items center. Now I am seeing why this height hasn't come right. I will do it like this. I will increase the height. I will make the height 100 VH. And if I center the align items here, then this align item, which is aligned in the center, all the items are in their cells. Okay. So I will do 100 VH so that you know what this height is. So I have 100 VH. And the justify items center. An align items center. So these align items will be centered. If I do it like this. Now if you want the center to be aligned here and there, then you can see its properties here. One is we have flex end. Then we have one. Flex start. So you can do it according to it. Okay. And try all these properties. If you end, it will come to the end. If you left. Sorry. If you start, it will come to the start. And if you stretch, it will stretch. If the settings are default, if it doesn't have height width, then you can use all these. Use end center and start. In fact, it also looks like flex end. But don't use flex end. Use end. Okay. So you can understand what it works like. Now you can apply this property on individual items. See what I have done here. I mean I just want to center it. Item 2. Or if I want to do align self. This item. Start. So look at this. Only this item came to the start. Okay. Only this item came to the start. If I want only one item to take it to the start. Then only this item came to the start. Similarly, I can justify it along with align self. So what I will do in justify self. I know I have ended. So it will be justify. Endway. This property is looking in individual cell. Okay. Keep this in mind. It is looking in individual cell. Property. I mean if I am saying start and end. This box is looking at you. Look at the box above. The box in which there is 2. It looks within that box. Vertical center, horizontal center, start and end. It will do all this within this box. It does it within the flex box. It does it within the cell. Okay. So you can do it like this. Then one more thing I want to tell you. That sometimes you have to make many columns. Like I have to repeat 1FR 5 times. So I can use the repeat function. I can say repeat 4 times 1FR. So 1FR will repeat this 4 times. So here 4 columns will be made. 1, 2, 3, 4. As you saw. Okay. I hope you have cleared this. After this there is a min max property. If I want that Minimum is 100 pixels. That will be the width of my column. And maximum is 1FR. Okay. So you see that the minimum will be 100. And the maximum will be 1FR. Which will calculate this width by dividing it into 4 pieces. The width of 1FR depends on how many times it is written. So it will keep the width as per the size. So the minimum will be this much. And then the maximum will be this much. The maximum will be this much. You can use this min max function anywhere. It is very useful. Now the confusion that is in many people is that why did we use justify items and why did we not use content. Now I will tell you when we will use content. I have given you the border of black color in the grid. You see the grid container. I have given the border of black color. And after that I have used 1FR. But what if I use only 40 pixels in this. Okay. I will do one thing. I will use 1FR to comment. So that you get the code of this. Now I will do 40 pixels. So when I am doing 40 pixels here. I have said that the column of the width of 40 pixels. And I will remove this min max. I will say 40 pixels 4 times. Okay. Do 40 pixels 4 times. And now see the grid that came out. Why it came out? I will show you. See here the container that is starting from here. This is my item starting from here. So items are starting from here. Container is here. And this container is a little big. See I have given it 44 pixels. I will do 60 pixels or 80 pixels. See here. See it came in here. Now see one thing. My container is big. And items are taking less space. I mean I want to align the contents within the container. Not the entire grid. Not the entire grid. If I want to align the contents within the container. Then I will use justify content. I will center. So the entire grid center. If I will end the entire grid end. And if I will start. Because it is default. So the entire grid starts. Okay. It will be justified content and line content only. When our container is a grid container. It is bigger. And the grid is very small in our container. Okay. And the same thing can be given vertically. Now see here. I have given this item in some way. That their width is like this. If I increase their height. I will say something like this. I will say that the grid template columns. Template columns. Sorry rows. You do the same thing in rows. I mean give me 40 pixels each. And here my rows are getting so much. I will see how many rows are getting so much. I want two rows. So I will repeat it twice. I will say give me two rows. And now see here. Your grid. The height of the container is more. The height of the grid is less. So you can put here. Align content. And align content will come in the center. It will come in the center. It will come in the end. So you can do this. If you want to do it in cell. You use items. Justify items. Align items. They will be used in the cell. And if your container is bigger. The grid is smaller. Then what will you do? Align content. Justify content. You will use it. I hope you understood. And I hope you understood CSS grid. Then there is place content and place items. I will show you. If I tell you in the container. Place content. Place content. Center. So justify content will be in the center. Align content will be in the center. So place content. This is what works. I hope you have cleared it. And you have understood. If you have not accessed the Sigma Web Development course. Then do access it. Or click on the bookmark. Or click on the save. Or I will update the code and all. That's all for now. Thank you so much for watching this video. And I will see you next time. Bye."
+}

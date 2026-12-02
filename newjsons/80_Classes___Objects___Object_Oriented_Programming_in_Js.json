@@ -1,0 +1,810 @@
+{
+    "chunks": [
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 0.0,
+            "end": 15.0,
+            "text": " In today's video, I will tell you how you can work with classes and objects in JavaScript.  We are going to see object oriented programming very closely.  What are the classes? What is the constructor?  How will we use it? How will we use it?  I will tell you all this."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 15.0,
+            "end": 33.0,
+            "text": " Like this video.  In the comments section below, do write JavaScript topics.  Let's go to the computer screen.  Let's roll the intro.  So friends, I am Chukobri from the computer screen."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 33.0,
+            "end": 51.0,
+            "text": " Today, I will tell you all about object oriented programming.  Object oriented programming is not used in the project of JavaScript.  What a great start to object oriented programming.  But when you will go towards complex JavaScript,  I will tell you that you need to read the object oriented programming a lot."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 51.0,
+            "end": 65.0,
+            "text": " That is why we are reading this topic because we are going to be a Sigma developer.  So here you see what object oriented programming is.  Let's understand it first.  Why do we need to understand object oriented programming?  Let me tell you that object oriented programming is nothing."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 65.0,
+            "end": 80.0,
+            "text": " You can achieve the work with object oriented programming.  You can also achieve it with functional programming.  The difference is that whenever you do object oriented programming,  you make real world objects with real world templates.  What does that mean?"
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 80.0,
+            "end": 104.0,
+            "text": " Suppose you go to the bank and fill your form to open your account.  If you have a person who will write your name, address, phone number, etc.  If you have a person who will write your name, you will also get all the information.  So you make a template which is called form.  Fill that template and fill it with the form of Ramesh."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 104.0,
+            "end": 110.0,
+            "text": " Ramesh's form is Rohan's form.  This is an object.  What is the class?  Class is a blueprint.  What is the template?"
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 110.0,
+            "end": 119.0,
+            "text": " The template for making objects.  You can understand the form of the class.  You can understand the full form of the object.  What is the class?  Why do we need it?"
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 119.0,
+            "end": 132.0,
+            "text": " Suppose I make an object in JavaScript.  Suppose I say let OBJ is equal to 2.  After that I write A is 1.  And B is my Harry.  This is a very simple object."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 132.0,
+            "end": 146.0,
+            "text": " And I will do console.log.  And if I show you its preview, you will see it like this.  I will show you the preview here.  And you will see that this object is looking like this.  A1, B, Harry."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 146.0,
+            "end": 157.0,
+            "text": " Now you are seeing this prototype.  There are some functions in it which can be called.  Which are not its own.  They have been added to it.  What does that mean?"
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 157.0,
+            "end": 167.0,
+            "text": " Suppose I want to run some function on this object.  It is not its own property.  It is its prototype.  Why is the prototype made?  JavaScript objects have a special property called prototype."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 167.0,
+            "end": 181.0,
+            "text": " That is either null or references another object.  So the prototype of JavaScript is another object.  If you open it, you can see this object.  There are some functions in it.  And there are many things which we can use."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 181.0,
+            "end": 195.0,
+            "text": " So basically the cool thing is that if you write here.  OBJ.A, I wrote OBJ.A, then A is 1.  But if I write OBJ.C in OBJ.  Then you see it is identified here.  Because it was not in C."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 195.0,
+            "end": 208.0,
+            "text": " But there is a chance that it could be in C's prototype.  So why do we make the prototype?  We make the prototype so that we can do the prototypal inheritance.  What is this prototypal inheritance?  Now you see this example here."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 208.0,
+            "end": 218.0,
+            "text": " Here I have made an animal name object.  In which there is an object called eatStru.  After that I have made an object called rabbit.  In which there is a property called jumpsStru.  Animal eats, rabbits jumps."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 218.0,
+            "end": 231.0,
+            "text": " But rabbits are animals.  Because rabbits are animals, I want to associate it.  And I want rabbits to be available in eats.  I don't want to copy and make eats here again.  Maybe I should write some function of eats."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 231.0,
+            "end": 241.0,
+            "text": " Maybe I should write something specific in eats.  Which I want to apply to both of them.  Or consider that there are 10-50 objects.  Apply to all of them.  So to do this, I have to do that."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 241.0,
+            "end": 257.0,
+            "text": " Or that all the objects have to be changed.  If I make different eats in that.  But you can set the prototype in JavaScript.  When we keep the object in the side of the program.  For example, if we assume that we can set the prototype by doing rabbit."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 257.0,
+            "end": 273.0,
+            "text": " Then you can see that we can set the prototype by doing rabbit.  I will introduce you to the rabbit object.  If I write rabbit here, you can see that it has jumpsStru.  But if you come to its prototype, you can see that it has eatsStru.  Which means that I can say rabbit.eats."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 273.0,
+            "end": 287.0,
+            "text": " And it will be true here and not defined.  So this thing is the true of rabbit.eats because of its prototype.  The prototype is some additional properties of an object.  Objects have their own properties.  But there is a prototype."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 287.0,
+            "end": 300.0,
+            "text": " And this prototype helps to add some additional properties.  But it is not enough.  When we want to make real-world objects through a template.  We need proper object-oriented programming.  Which is done in JavaScript with a class."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 300.0,
+            "end": 310.0,
+            "text": " We can write a class.  We can't just run the work with a prototype.  So what will I do here?  I will comment out all of them.  I will make a proper class."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 310.0,
+            "end": 323.0,
+            "text": " I will say that this class is called Animal.  And I want to write a code.  So I will write a constructor.  What is this constructor?  What will this constructor do?"
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 323.0,
+            "end": 333.0,
+            "text": " It will run whenever I make an object.  I will write object is created.  If you think that we don't understand anything.  See prototype is nothing.  Any object is created."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 333.0,
+            "end": 343.0,
+            "text": " And if you think that we don't understand anything.  Then prototype is nothing.  If I want to add some other properties in an object.  That is the way to add prototype.  Okay, you understood this much."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 343.0,
+            "end": 354.0,
+            "text": " But you can't just use this prototype.  If we want to implement a proper object-oriented programming.  Which is a method of programming.  Which is a construct of programming.  Then we will have to use proper classes."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 354.0,
+            "end": 364.0,
+            "text": " Which is done in JavaScript.  And we are seeing that.  Prototype was just this.  Now see the class.  I have written this much."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 364.0,
+            "end": 374.0,
+            "text": " I will say eat sick function.  And here.  I will write this.  I am eating.  And here I will copy this."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 374.0,
+            "end": 384.0,
+            "text": " And make a function named jumps.  And here I will write.  I will write another one.  And I will keep on jumping.  Then I can do this."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 384.0,
+            "end": 394.0,
+            "text": " And I can say that let is equal to new animal.  And console.log.  If I did something like this.  Then you can see that.  Animal object is created."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 394.0,
+            "end": 404.0,
+            "text": " See object is created here.  Animal object is created.  But it is not enough to create only animal object.  We want that.  Some properties are also set in animal object."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 404.0,
+            "end": 414.0,
+            "text": " So we will also set that.  But I want to show you.  That I can run a dot.  And a dot run is not a function.  I did not make a run."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 414.0,
+            "end": 424.0,
+            "text": " I made eats.  Okay, so I will do eats.  See I am eating.  See I am eating.  And I will jump."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 424.0,
+            "end": 434.0,
+            "text": " I am jumping.  But if I do something else than mistake.  Like a dot run.  So it is not a function.  You will get an error here."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 434.0,
+            "end": 444.0,
+            "text": " I don't know what this is.  This is our own.  Now what we will do here.  That is equal to animal.  Now I will show you."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 444.0,
+            "end": 454.0,
+            "text": " How we can pass the constructor.  Now I want.  Here the constructor name is also set.  I will do something.  That name is set here."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 454.0,
+            "end": 464.0,
+            "text": " So I want an animal.  And I want to name it bunny.  Okay, so what I will do here.  I will take argument in constructor.  And I will write here."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 464.0,
+            "end": 474.0,
+            "text": " This dot name is equal to name.  What does this keyword do?  This is a way.  For us to create properties in an object.  And that object which is being created."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 474.0,
+            "end": 484.0,
+            "text": " What does it mean?  What does it mean?  Whenever you write here.  New animal bunny.  So it will be named as name."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 484.0,
+            "end": 494.0,
+            "text": " And when I write this dot name is equal to name.  So what will happen?  This A is being created.  It will be named as name.  If I name A dot."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 494.0,
+            "end": 504.0,
+            "text": " Then it will be named as name.  So I can set many properties like this.  It is a very simple thing.  You don't have to worry.  And I will tell you."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 504.0,
+            "end": 514.0,
+            "text": " I will tell you.  I want to make a new animal.  I want to say class lion.  And I want lion roar.  And he will do many things."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 514.0,
+            "end": 524.0,
+            "text": " But he will do all things.  Which is an animal.  So instead of.  I have a way to copy this code.  And put it in lion again."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 524.0,
+            "end": 534.0,
+            "text": " And then take some additional code in lion.  Listen to me again.  I have one way to make lion class.  Like I have made an animal.  And I want to add more things."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 534.0,
+            "end": 544.0,
+            "text": " But I won't do that.  I will do the use of the word extends.  And I will write.  Extends animal.  What will happen?"
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 544.0,
+            "end": 554.0,
+            "text": " That all the things will come in lion.  But I can make lion a fresh method.  I can do what?  I write.  Let L is equal to"
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 554.0,
+            "end": 564.0,
+            "text": " New Lion.  And I write.  Shira.  And I can do console.log.  L."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 564.0,
+            "end": 574.0,
+            "text": " If I just leave it like this.  And I will see it.  You are doing exactly the same.  The prototype is animal.  You can see."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 574.0,
+            "end": 584.0,
+            "text": " In JavaScript.  This inheritance.  It is done using prototypes.  Now you see in this prototype.  There is a constructor method."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 584.0,
+            "end": 594.0,
+            "text": " And here prototype is lion animal.  Everything is here.  The constructor in lion.  Will change it.  The constructor of lion should be good."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 594.0,
+            "end": 604.0,
+            "text": " One should be neem.  And the object is created.  And he is a lion.  It should be like this.  But if I leave it like this."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 604.0,
+            "end": 614.0,
+            "text": " I will get the error.  And it will be that I have to call the super.  I will show you what it means.  It is telling me that you made a new class.  And you said that I extend the animal."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 614.0,
+            "end": 624.0,
+            "text": " But you have to call the constructor of the animal.  You have to call the constructor of the animal.  Using the super keyword.  Before using this.  I will write something like this."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 624.0,
+            "end": 634.0,
+            "text": " And when I write super.  Then this constructor will work.  And when it works.  Then I can set this dot name again.  And I don't need to do it."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 634.0,
+            "end": 644.0,
+            "text": " Because you can see.  This dot name is already set.  So if I see here.  Let me see what happened.  I called lion and lion."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 644.0,
+            "end": 654.0,
+            "text": " And I called super.  I will have to call super with name.  Because this name will go here again.  And finally this dot name will be here.  So if you see here."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 654.0,
+            "end": 664.0,
+            "text": " The name will be shared in lion.  So by combining object coordinate programming.  This is what happens.  I have told you the constructor method.  I have told you the inheritance."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 664.0,
+            "end": 674.0,
+            "text": " Which is the word of the extends.  And you can read the notes.  What is the method overriding?  The method overriding is simply.  And I am eating."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 674.0,
+            "end": 684.0,
+            "text": " And I write road.  So if I run lion eats method.  I will show you.  If I do L dot eats.  If I do L dot eats."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 684.0,
+            "end": 694.0,
+            "text": " Then you will see I am eating and crying.  But if I do A dot eats.  Then I will come here.  I am eating.  Why did this happen?"
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 694.0,
+            "end": 704.0,
+            "text": " Because I have overrided lion method.  This is called method overriding.  I have understood this way.  We have changed this method.  This was here."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 704.0,
+            "end": 714.0,
+            "text": " This is here.  So by combining object.  What is super keyword?  If you are running a super class.  You can use super keyword."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 714.0,
+            "end": 724.0,
+            "text": " When we override a method.  We don't want the method of previous class to go in vain.  We can execute using super keyword.  So here what happens.  If I run super dot."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 724.0,
+            "end": 734.0,
+            "text": " Then I can run super class.  If I do super.  Then I can run super class.  I will run super class.  Whenever I am writing."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 734.0,
+            "end": 744.0,
+            "text": " Super keyword unexpected here.  Let me see what is wrong.  Actually super doesn't have to call like this.  Super is a keyword.  We will write super dot eats like I have written in notes."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 744.0,
+            "end": 754.0,
+            "text": " Super dot run.  Now if I write L dot eats.  Then both are running.  So this is our method.  This is a super class method."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 754.0,
+            "end": 764.0,
+            "text": " So by combining object.  Then we will get a super keyword.  I have told you the same thing in this overriding instructor.  Which I have told you.  Then there are static methods."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 764.0,
+            "end": 774.0,
+            "text": " What are static methods?  They are used to implement functions that belong to a class as a whole.  And not to any particular object.  So what will happen if I make any static method.  Then I can call it from the class."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 774.0,
+            "end": 784.0,
+            "text": " Now again do you want to use it.  Do you want to use getters and setters.  If you want to make JavaScript projects.  Maybe if you are writing a library.  If you are writing a library."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 784.0,
+            "end": 794.0,
+            "text": " If you are writing a code that needs to be managed.  Then yes we will use all these things.  Otherwise if we make a website.  Let me tell you.  In most of the websites which I have delivered to my clients."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 794.0,
+            "end": 804.0,
+            "text": " I have not used object oriented programming.  This is a fact.  This is a fact.  Now many people can say that you should not do it.  You should do it."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 804.0,
+            "end": 814.0,
+            "text": " I am very happy with the way I write my code.  And I am damn sure that the code I am writing.  Is at least at par.  The quality which I want.  So my work."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 814.0,
+            "end": 824.0,
+            "text": " My client's work.  Code is running for years.  No problem.  The project is successful.  So why should I put the complexity in my project."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 824.0,
+            "end": 834.0,
+            "text": " That is how I think.  But sometimes it happens that you need to understand the classes.  So you should understand.  And I have made my understanding.  Of the whole class and objects."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 834.0,
+            "end": 844.0,
+            "text": " What are the getters and setters.  When I learnt JavaScript initially.  But I am just telling you the fact.  I thought I will not be able to do anything.  But let me tell you the fact."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 844.0,
+            "end": 854.0,
+            "text": " That it will be very less used.  But when it will be.  Then you will have to do it.  You should use it.  Or else you will be out of the project."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 854.0,
+            "end": 864.0,
+            "text": " Remember this.  So all these JavaScript concepts.  You should read them.  And implement it.  What is getter and setter."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 864.0,
+            "end": 874.0,
+            "text": " Classes may include getters and setters.  To get and set the computed properties.  It is simple.  That you can use get and set.  So just to save some time."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 874.0,
+            "end": 884.0,
+            "text": " I have a code here.  Gettersetter.js  Which I am going to plug in.  I am plugging in my script.  And plugging in gs.js."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 884.0,
+            "end": 894.0,
+            "text": " So you see what I have done here.  I have made a class called user.  And I said what will the constructor do.  He will set his name.  Then I have made it with the name get."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 894.0,
+            "end": 904.0,
+            "text": " The name I had this property.  I have made it with the name get.  And here I have made a set name.  I have actually written it wrong.  I need to correct these notes."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 904.0,
+            "end": 914.0,
+            "text": " I should have used brackets after the get name.  Which I have made a mistake here.  Now you see here.  This implementation.  What have we done here."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 914.0,
+            "end": 924.0,
+            "text": " We said let user is equal to new john.  I will do one thing.  Console.log.  I don't want to use alert.  I want to log on some console."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 924.0,
+            "end": 934.0,
+            "text": " Alerts are getting annoying.  You see I refresh it.  John has come.  Name is too short.  What happened."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 934.0,
+            "end": 944.0,
+            "text": " We have made a new user.  And when we have made a new user.  When I try to get the user.name.  What will happen.  This function will run."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 944.0,
+            "end": 954.0,
+            "text": " Why will this function run.  This function will run.  Because we are using this to get the name.  So here I have made the get name.  And when I have made the get name."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 954.0,
+            "end": 964.0,
+            "text": " This.underscore.name.  This means you will get the same thing.  That is you will get the john.  There is nothing big.  After this."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 964.0,
+            "end": 974.0,
+            "text": " When we are setting the name.  When you write user is equal to new user.  When we are setting the property of existing object.  Or if I just do this.  User.name.is.equal.to."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 974.0,
+            "end": 984.0,
+            "text": " This is what will happen.  This will run.  And after running this.  This will say name is too short.  Or if I do this."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 984.0,
+            "end": 994.0,
+            "text": " Harry.  And after this.  This function will run.  Which will set the name.  And because it will set the name."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 994.0,
+            "end": 1004.0,
+            "text": " So you can see.  Here I have made the user.  Or if I just name.  Then I will get the user.  And that is about get us and set us."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1004.0,
+            "end": 1014.0,
+            "text": " One thing you are just seeing.  In the notes. I have written a little wrong.  I will fix it.  But again.  You have to see it."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1014.0,
+            "end": 1024.0,
+            "text": " You have to understand it.  It is wrong.  I wrote it wrong.  If you want to make projects.  You have less time."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1024.0,
+            "end": 1034.0,
+            "text": " I want to give you an advice.  And this advice will be a little controversial.  Why are you not saying to learn.  I will say learn prototype.  Class constructor."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1034.0,
+            "end": 1044.0,
+            "text": " And write code of gettersetter.  And static keyword.  You should know what is for interview.  And what is super keyword.  You have to call the constructor."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1044.0,
+            "end": 1054.0,
+            "text": " If you are overwriting the constructor of derived class.  Rest I would say.  Write code write code write code.  Everything will be done.  Rest I have given a practice set."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1054.0,
+            "end": 1064.0,
+            "text": " You can solve it.  Now I want to tell you an instance of operator.  What does it do.  Like I made a user name.  I plug this script.js again."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1064.0,
+            "end": 1074.0,
+            "text": " I made a class called lion.  I made it from animals.  I made it from animals.  Now what I can do.  This is animal object."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1074.0,
+            "end": 1084.0,
+            "text": " This is lion object.  Now what I can do.  I can ask.  What is L.  Instance of."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1084.0,
+            "end": 1094.0,
+            "text": " Instance of.  Instance of.  Instance of.  And I will tap it.  Instance of a lion."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1094.0,
+            "end": 1104.0,
+            "text": " So it will tell me.  Yes, it is the object of L lion.  So here comes the object.  Here comes the class name.  Now here is a very interesting thing."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1104.0,
+            "end": 1114.0,
+            "text": " When you write L instance of animal.  Now I am asking.  Is it made from animal.  Yes, but L is made from lion.  It is not made from animal."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1114.0,
+            "end": 1124.0,
+            "text": " But lion is made from animal.  So we made lion class.  Extend animal.  Now here is the object.  Instance of class."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1124.0,
+            "end": 1134.0,
+            "text": " It returns true if object belongs to the class.  And any other class inheriting from it.  That is parent class.  But here.  Surprisingly."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1134.0,
+            "end": 1144.0,
+            "text": " If I write.  Is it the L instance of lion.  No, it is not.  Lion is made later.  Lion class."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1144.0,
+            "end": 1154.0,
+            "text": " It is made from animals.  And it is made from an object of lion.  Lion was not in the picture.  It is an object of animal.  And I have written class animal here."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1154.0,
+            "end": 1164.0,
+            "text": " And because it is an object of animal.  So this thing will return falsely.  L instance of lion.  So this instance of operator sometimes comes to work.  To find out whether any class"
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1164.0,
+            "end": 1174.0,
+            "text": " has made any object or not.  So if one object belongs to  one class or any other  super class.  Then we will know."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1174.0,
+            "end": 1184.0,
+            "text": " That was about object oriented programming.  I will tell you again.  That until you write the code  of object oriented programming.  You will not understand."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1184.0,
+            "end": 1194.0,
+            "text": " You will have to practice.  You will have to write the code yourself.  You will not understand this by watching the video.  But the things I have told you.  In this video. I would say it is the best video"
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1194.0,
+            "end": 1204.0,
+            "text": " to learn object oriented programming.  If you don't know anything.  You can see this yourself.  To understand object oriented programming.  And I will say that I have not told you much."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1204.0,
+            "end": 1214.0,
+            "text": " I am confused.  So with that said. In the upcoming videos.  A lot of things to do.  A lot of amazing projects are on the way.  Let me tell you."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1214.0,
+            "end": 1224.0,
+            "text": " And you can wait for that.  You will enjoy it.  That is all for now.  Thank you so much for watching this video.  And I will see you next time."
+        },
+        {
+            "number": "80",
+            "title": "Classes & Objects & Object Oriented Programming in Js",
+            "start": 1234.0,
+            "end": 1236.0,
+            "text": " Bye."
+        }
+    ],
+    "text": " In today's video, I will tell you how you can work with classes and objects in JavaScript. We are going to see object oriented programming very closely. What are the classes? What is the constructor? How will we use it? How will we use it? I will tell you all this. Like this video. In the comments section below, do write JavaScript topics. Let's go to the computer screen. Let's roll the intro. So friends, I am Chukobri from the computer screen. Today, I will tell you all about object oriented programming. Object oriented programming is not used in the project of JavaScript. What a great start to object oriented programming. But when you will go towards complex JavaScript, I will tell you that you need to read the object oriented programming a lot. That is why we are reading this topic because we are going to be a Sigma developer. So here you see what object oriented programming is. Let's understand it first. Why do we need to understand object oriented programming? Let me tell you that object oriented programming is nothing. You can achieve the work with object oriented programming. You can also achieve it with functional programming. The difference is that whenever you do object oriented programming, you make real world objects with real world templates. What does that mean? Suppose you go to the bank and fill your form to open your account. If you have a person who will write your name, address, phone number, etc. If you have a person who will write your name, you will also get all the information. So you make a template which is called form. Fill that template and fill it with the form of Ramesh. Ramesh's form is Rohan's form. This is an object. What is the class? Class is a blueprint. What is the template? The template for making objects. You can understand the form of the class. You can understand the full form of the object. What is the class? Why do we need it? Suppose I make an object in JavaScript. Suppose I say let OBJ is equal to 2. After that I write A is 1. And B is my Harry. This is a very simple object. And I will do console.log. And if I show you its preview, you will see it like this. I will show you the preview here. And you will see that this object is looking like this. A1, B, Harry. Now you are seeing this prototype. There are some functions in it which can be called. Which are not its own. They have been added to it. What does that mean? Suppose I want to run some function on this object. It is not its own property. It is its prototype. Why is the prototype made? JavaScript objects have a special property called prototype. That is either null or references another object. So the prototype of JavaScript is another object. If you open it, you can see this object. There are some functions in it. And there are many things which we can use. So basically the cool thing is that if you write here. OBJ.A, I wrote OBJ.A, then A is 1. But if I write OBJ.C in OBJ. Then you see it is identified here. Because it was not in C. But there is a chance that it could be in C's prototype. So why do we make the prototype? We make the prototype so that we can do the prototypal inheritance. What is this prototypal inheritance? Now you see this example here. Here I have made an animal name object. In which there is an object called eatStru. After that I have made an object called rabbit. In which there is a property called jumpsStru. Animal eats, rabbits jumps. But rabbits are animals. Because rabbits are animals, I want to associate it. And I want rabbits to be available in eats. I don't want to copy and make eats here again. Maybe I should write some function of eats. Maybe I should write something specific in eats. Which I want to apply to both of them. Or consider that there are 10-50 objects. Apply to all of them. So to do this, I have to do that. Or that all the objects have to be changed. If I make different eats in that. But you can set the prototype in JavaScript. When we keep the object in the side of the program. For example, if we assume that we can set the prototype by doing rabbit. Then you can see that we can set the prototype by doing rabbit. I will introduce you to the rabbit object. If I write rabbit here, you can see that it has jumpsStru. But if you come to its prototype, you can see that it has eatsStru. Which means that I can say rabbit.eats. And it will be true here and not defined. So this thing is the true of rabbit.eats because of its prototype. The prototype is some additional properties of an object. Objects have their own properties. But there is a prototype. And this prototype helps to add some additional properties. But it is not enough. When we want to make real-world objects through a template. We need proper object-oriented programming. Which is done in JavaScript with a class. We can write a class. We can't just run the work with a prototype. So what will I do here? I will comment out all of them. I will make a proper class. I will say that this class is called Animal. And I want to write a code. So I will write a constructor. What is this constructor? What will this constructor do? It will run whenever I make an object. I will write object is created. If you think that we don't understand anything. See prototype is nothing. Any object is created. And if you think that we don't understand anything. Then prototype is nothing. If I want to add some other properties in an object. That is the way to add prototype. Okay, you understood this much. But you can't just use this prototype. If we want to implement a proper object-oriented programming. Which is a method of programming. Which is a construct of programming. Then we will have to use proper classes. Which is done in JavaScript. And we are seeing that. Prototype was just this. Now see the class. I have written this much. I will say eat sick function. And here. I will write this. I am eating. And here I will copy this. And make a function named jumps. And here I will write. I will write another one. And I will keep on jumping. Then I can do this. And I can say that let is equal to new animal. And console.log. If I did something like this. Then you can see that. Animal object is created. See object is created here. Animal object is created. But it is not enough to create only animal object. We want that. Some properties are also set in animal object. So we will also set that. But I want to show you. That I can run a dot. And a dot run is not a function. I did not make a run. I made eats. Okay, so I will do eats. See I am eating. See I am eating. And I will jump. I am jumping. But if I do something else than mistake. Like a dot run. So it is not a function. You will get an error here. I don't know what this is. This is our own. Now what we will do here. That is equal to animal. Now I will show you. How we can pass the constructor. Now I want. Here the constructor name is also set. I will do something. That name is set here. So I want an animal. And I want to name it bunny. Okay, so what I will do here. I will take argument in constructor. And I will write here. This dot name is equal to name. What does this keyword do? This is a way. For us to create properties in an object. And that object which is being created. What does it mean? What does it mean? Whenever you write here. New animal bunny. So it will be named as name. And when I write this dot name is equal to name. So what will happen? This A is being created. It will be named as name. If I name A dot. Then it will be named as name. So I can set many properties like this. It is a very simple thing. You don't have to worry. And I will tell you. I will tell you. I want to make a new animal. I want to say class lion. And I want lion roar. And he will do many things. But he will do all things. Which is an animal. So instead of. I have a way to copy this code. And put it in lion again. And then take some additional code in lion. Listen to me again. I have one way to make lion class. Like I have made an animal. And I want to add more things. But I won't do that. I will do the use of the word extends. And I will write. Extends animal. What will happen? That all the things will come in lion. But I can make lion a fresh method. I can do what? I write. Let L is equal to New Lion. And I write. Shira. And I can do console.log. L. If I just leave it like this. And I will see it. You are doing exactly the same. The prototype is animal. You can see. In JavaScript. This inheritance. It is done using prototypes. Now you see in this prototype. There is a constructor method. And here prototype is lion animal. Everything is here. The constructor in lion. Will change it. The constructor of lion should be good. One should be neem. And the object is created. And he is a lion. It should be like this. But if I leave it like this. I will get the error. And it will be that I have to call the super. I will show you what it means. It is telling me that you made a new class. And you said that I extend the animal. But you have to call the constructor of the animal. You have to call the constructor of the animal. Using the super keyword. Before using this. I will write something like this. And when I write super. Then this constructor will work. And when it works. Then I can set this dot name again. And I don't need to do it. Because you can see. This dot name is already set. So if I see here. Let me see what happened. I called lion and lion. And I called super. I will have to call super with name. Because this name will go here again. And finally this dot name will be here. So if you see here. The name will be shared in lion. So by combining object coordinate programming. This is what happens. I have told you the constructor method. I have told you the inheritance. Which is the word of the extends. And you can read the notes. What is the method overriding? The method overriding is simply. And I am eating. And I write road. So if I run lion eats method. I will show you. If I do L dot eats. If I do L dot eats. Then you will see I am eating and crying. But if I do A dot eats. Then I will come here. I am eating. Why did this happen? Because I have overrided lion method. This is called method overriding. I have understood this way. We have changed this method. This was here. This is here. So by combining object. What is super keyword? If you are running a super class. You can use super keyword. When we override a method. We don't want the method of previous class to go in vain. We can execute using super keyword. So here what happens. If I run super dot. Then I can run super class. If I do super. Then I can run super class. I will run super class. Whenever I am writing. Super keyword unexpected here. Let me see what is wrong. Actually super doesn't have to call like this. Super is a keyword. We will write super dot eats like I have written in notes. Super dot run. Now if I write L dot eats. Then both are running. So this is our method. This is a super class method. So by combining object. Then we will get a super keyword. I have told you the same thing in this overriding instructor. Which I have told you. Then there are static methods. What are static methods? They are used to implement functions that belong to a class as a whole. And not to any particular object. So what will happen if I make any static method. Then I can call it from the class. Now again do you want to use it. Do you want to use getters and setters. If you want to make JavaScript projects. Maybe if you are writing a library. If you are writing a library. If you are writing a code that needs to be managed. Then yes we will use all these things. Otherwise if we make a website. Let me tell you. In most of the websites which I have delivered to my clients. I have not used object oriented programming. This is a fact. This is a fact. Now many people can say that you should not do it. You should do it. I am very happy with the way I write my code. And I am damn sure that the code I am writing. Is at least at par. The quality which I want. So my work. My client's work. Code is running for years. No problem. The project is successful. So why should I put the complexity in my project. That is how I think. But sometimes it happens that you need to understand the classes. So you should understand. And I have made my understanding. Of the whole class and objects. What are the getters and setters. When I learnt JavaScript initially. But I am just telling you the fact. I thought I will not be able to do anything. But let me tell you the fact. That it will be very less used. But when it will be. Then you will have to do it. You should use it. Or else you will be out of the project. Remember this. So all these JavaScript concepts. You should read them. And implement it. What is getter and setter. Classes may include getters and setters. To get and set the computed properties. It is simple. That you can use get and set. So just to save some time. I have a code here. Gettersetter.js Which I am going to plug in. I am plugging in my script. And plugging in gs.js. So you see what I have done here. I have made a class called user. And I said what will the constructor do. He will set his name. Then I have made it with the name get. The name I had this property. I have made it with the name get. And here I have made a set name. I have actually written it wrong. I need to correct these notes. I should have used brackets after the get name. Which I have made a mistake here. Now you see here. This implementation. What have we done here. We said let user is equal to new john. I will do one thing. Console.log. I don't want to use alert. I want to log on some console. Alerts are getting annoying. You see I refresh it. John has come. Name is too short. What happened. We have made a new user. And when we have made a new user. When I try to get the user.name. What will happen. This function will run. Why will this function run. This function will run. Because we are using this to get the name. So here I have made the get name. And when I have made the get name. This.underscore.name. This means you will get the same thing. That is you will get the john. There is nothing big. After this. When we are setting the name. When you write user is equal to new user. When we are setting the property of existing object. Or if I just do this. User.name.is.equal.to. This is what will happen. This will run. And after running this. This will say name is too short. Or if I do this. Harry. And after this. This function will run. Which will set the name. And because it will set the name. So you can see. Here I have made the user. Or if I just name. Then I will get the user. And that is about get us and set us. One thing you are just seeing. In the notes. I have written a little wrong. I will fix it. But again. You have to see it. You have to understand it. It is wrong. I wrote it wrong. If you want to make projects. You have less time. I want to give you an advice. And this advice will be a little controversial. Why are you not saying to learn. I will say learn prototype. Class constructor. And write code of gettersetter. And static keyword. You should know what is for interview. And what is super keyword. You have to call the constructor. If you are overwriting the constructor of derived class. Rest I would say. Write code write code write code. Everything will be done. Rest I have given a practice set. You can solve it. Now I want to tell you an instance of operator. What does it do. Like I made a user name. I plug this script.js again. I made a class called lion. I made it from animals. I made it from animals. Now what I can do. This is animal object. This is lion object. Now what I can do. I can ask. What is L. Instance of. Instance of. Instance of. Instance of. And I will tap it. Instance of a lion. So it will tell me. Yes, it is the object of L lion. So here comes the object. Here comes the class name. Now here is a very interesting thing. When you write L instance of animal. Now I am asking. Is it made from animal. Yes, but L is made from lion. It is not made from animal. But lion is made from animal. So we made lion class. Extend animal. Now here is the object. Instance of class. It returns true if object belongs to the class. And any other class inheriting from it. That is parent class. But here. Surprisingly. If I write. Is it the L instance of lion. No, it is not. Lion is made later. Lion class. It is made from animals. And it is made from an object of lion. Lion was not in the picture. It is an object of animal. And I have written class animal here. And because it is an object of animal. So this thing will return falsely. L instance of lion. So this instance of operator sometimes comes to work. To find out whether any class has made any object or not. So if one object belongs to one class or any other super class. Then we will know. That was about object oriented programming. I will tell you again. That until you write the code of object oriented programming. You will not understand. You will have to practice. You will have to write the code yourself. You will not understand this by watching the video. But the things I have told you. In this video. I would say it is the best video to learn object oriented programming. If you don't know anything. You can see this yourself. To understand object oriented programming. And I will say that I have not told you much. I am confused. So with that said. In the upcoming videos. A lot of things to do. A lot of amazing projects are on the way. Let me tell you. And you can wait for that. You will enjoy it. That is all for now. Thank you so much for watching this video. And I will see you next time. Bye."
+}

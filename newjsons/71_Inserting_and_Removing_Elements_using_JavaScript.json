@@ -1,0 +1,775 @@
+{
+    "chunks": [
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 0.0,
+            "end": 20.0,
+            "text": " We have seen a lot of DOM manipulation in JavaScript  In today's video I will tell you how you can insert elements in JavaScript  and how you can remove elements from your DOM  This is very useful when you want to make single page applications  or you want to reload a page without any work"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 20.0,
+            "end": 45.0,
+            "text": " Do like this video and do write a sigma batch in the comment section  Let's roll the intro in the computer screen  I have come to my computer screen  and I will make video number 71 and shift right away  to know when I made index.html"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 45.0,
+            "end": 63.0,
+            "text": " I will put exclamation mark here and put my boilerplate template  Today we will talk about some functions  which I have written in good numbers  You can find out the benefits of giving notes in this video  There are many functions"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 63.0,
+            "end": 81.0,
+            "text": " I have written them in the industry  For example, I have a div in this box  and there is a container in this box  I have written the spelling wrong  I will make a div.box"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 82.0,
+            "end": 102.0,
+            "text": " I have written the IMA box  I will write it in the right click and inspect  and write document.querySelector  I will write document.querySelector  I could have written get elements by class name"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 102.0,
+            "end": 118.0,
+            "text": " but I will write document.querySelector  Select the first box  and I could have written .inner.html  I will get any HTML in this box  If I do this with the container"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 118.0,
+            "end": 133.0,
+            "text": " I will get the HTML in this box  I will zoom in and show you  You can see here that  box.inner.html  I got any HTML in this box"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 133.0,
+            "end": 149.0,
+            "text": " You can see the text method  I will show you the text in this box  If I do this with the container  I will show you  You can see here that"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 149.0,
+            "end": 164.0,
+            "text": " text is only VIE  If I put two boxes  and then I say  I will show you the text of both the boxes  You can find out the text of the two boxes"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 164.0,
+            "end": 179.0,
+            "text": " You can use it  I have done this  Now I will show you how to use the rest of the methods  So I have written .inner.html  I will show you about .outer.html"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 179.0,
+            "end": 194.0,
+            "text": " So it is in the property .full.html  So if I do .outer.html  So you can see  I got the container myself  And I got the HTML in it"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 194.0,
+            "end": 209.0,
+            "text": " So you can see the HTML in the container  So in the container and in the outer  HTML you can see the difference  So this was .inner.html  And then we have the tag name or node name"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 209.0,
+            "end": 224.0,
+            "text": " I will tell you quickly  So you can tell me what is the tag name  So you can tell me what is the tag name  So sometimes you need to know  which element is in the JavaScript"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 224.0,
+            "end": 239.0,
+            "text": " And you can write a node name  So the node name is also a div  What is the difference between tag name and node name  The node name is applicable for any type of node  Like the text node"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 239.0,
+            "end": 254.0,
+            "text": " So these things are going to be very clear  I have shown you in the demo  So the text content is provided  Access to the text inside the element  So if you do .text"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 254.0,
+            "end": 269.0,
+            "text": " If you do .text content  Then you will get the text content  So I hope you have cleared this  Now you can see in the div  You can put an attribute of the hidden name"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 269.0,
+            "end": 284.0,
+            "text": " And if you put a hidden name  Then the hidden name will be hidden  And you can also do element.hidden  If I say .hidden with the container  Is this hidden? No, false"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 284.0,
+            "end": 299.0,
+            "text": " But I can do it true  Sorry, I will not use boolean  And this is also hidden  And what will you do?  So this thing will hide the element"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 299.0,
+            "end": 314.0,
+            "text": " I want to tell you one more thing  That I can change the inner HTML of any element  So I say hey I am Harry  If I do this and reload the page  So that it comes back"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 314.0,
+            "end": 329.0,
+            "text": " And I enter here, look at the content of hey I am Harry  So when I say document.querySelector.box.innerhtml  So what will you do?  Document.querySelector will select the first element  And in which class box will be located"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 329.0,
+            "end": 344.0,
+            "text": " You should clear this thing  So I have changed the inner HTML  If I say hey I am Harry  So it can look a little boring  But it is written in the notes"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 344.0,
+            "end": 359.0,
+            "text": " Remember to take the tension  Because you can download the notes  Now there are some methods of attributes  Like any element  If I add dot has attribute"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 359.0,
+            "end": 374.0,
+            "text": " And I want to check if it has this attribute  For example if I say  Is this box has attribute  Is it attribute style?  But if I add style attribute"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 374.0,
+            "end": 389.0,
+            "text": " I say style is equal to display none  I will not do display none, display flex  If I add style attribute  I will do dot style  So the box selected has attribute style"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 389.0,
+            "end": 404.0,
+            "text": " And if you want to get an attribute  Then you can get attribute  So you will get this attribute  And set attribute  This is not style, I want to do display inline"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 404.0,
+            "end": 418.0,
+            "text": " So you have set attribute  What to do?  Display inline  And this will be set  Now you see the style is set"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 418.0,
+            "end": 433.0,
+            "text": " So there are some methods  You should know  Remove attribute and all attributes will come  People do not know that  All attributes can be obtained"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 433.0,
+            "end": 448.0,
+            "text": " So knowing this will be a big thing for you  You will feel it  But you will not know  You will not know  You will not know that you can get all attributes"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 448.0,
+            "end": 463.0,
+            "text": " So you will not think about it  But you are making a project  You will be like, yes, Harry told me about video number  So I will take notes and check  This is very useful"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 463.0,
+            "end": 478.0,
+            "text": " I will tell you after I do it  You can see it after you do it  Now I can remove any attribute  I will write Harry and this will be shown in your vscode  Tap it and remove the style"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 478.0,
+            "end": 493.0,
+            "text": " I will say remove the style  And this style is removed  I will reload it  Because whatever we write here is temporary  So whatever you write here"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 493.0,
+            "end": 508.0,
+            "text": " It is temporary  You can change any website  Temporary in your browser  And you can edit and so on  You can write document.design"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 508.0,
+            "end": 523.0,
+            "text": " Mode is equal to on  If you have done this, you can change any page  I will write any website of this world  I will write TechCrunch  And I will write JavaScript"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 523.0,
+            "end": 538.0,
+            "text": " And I will say document.design  I have done on  I have done document.design  You can edit any website  Until and unless I am not redirecting"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 538.0,
+            "end": 553.0,
+            "text": " I can change it  So don't trust screenshots  You will know 90% of people  But again, some things are very important  So what you can do here"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 553.0,
+            "end": 568.0,
+            "text": " Where are my notes  You can use all these methods  Then there are data attributes  I want to give an attribute in my box  In which I can store"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 568.0,
+            "end": 583.0,
+            "text": " For some reason I want to store  Who made this element  I want to do data created by  Is equal to  So I will say data created by is equal to"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 583.0,
+            "end": 598.0,
+            "text": " I have added a data attribute  And I have written data created by  And I have added a data attribute  You can store information  You can do this"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 598.0,
+            "end": 613.0,
+            "text": " If you want to access  You can say document.queryselector.box  And you can say  .data set  And you can see that I am saying created by Harry"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 613.0,
+            "end": 628.0,
+            "text": " Why I am saying created by Harry? Because the properties of data  Are of any element  I will say data concept by is equal to  And I will write Rohan  And after that I will show you this again"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 628.0,
+            "end": 643.0,
+            "text": " So created by Harry will come, concept by Rohan  This data dash is ignored  After data dash, it is given as key value pair  Where you can do .data set in any element  So I have written all this in notes"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 643.0,
+            "end": 658.0,
+            "text": " And to be honest, I myself forget sometimes  I am telling you that after so much experience  I forget that this store is in .data set  And I have made it like this  That you are not downloading, you are saying that you are in loss"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 658.0,
+            "end": 673.0,
+            "text": " This is a big loss  I was doing this notes freely  But I am saying that if you were paid  You would have benefit  I am telling you this, let's talk about insertion methods"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 673.0,
+            "end": 688.0,
+            "text": " You can create an element from JavaScript  I will put a script tag here  And I will write let div is equal to  Document.createElement  I can create a new element"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 688.0,
+            "end": 703.0,
+            "text": " Then I can say that  In div, set attribute  Or add class  And create it  I have set the attribute like this"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 703.0,
+            "end": 718.0,
+            "text": " Now what I can do, I want to insert it in the container  So I will write document.querySelector  And I will say .container  That is the first container with class  First element with class .container"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 718.0,
+            "end": 733.0,
+            "text": " That is the first element of the container class  Now what I will do is insert it  So I will write insert here  I am getting many methods here  I have explained how to insert"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 733.0,
+            "end": 748.0,
+            "text": " I have explained many methods  But you can do it by doing inner HTML  Or by doing document.body.append  So I will tell you a very simple method  By doing .append"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 748.0,
+            "end": 763.0,
+            "text": " Now you can see how your page looks  I will reload it, I have not added content  So what can I do here  I will say div.innerhtml is equal to  I have been inserted by Harry"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 763.0,
+            "end": 778.0,
+            "text": " And I have written it like this  So you can see I have been inserted by Harry  So when you use .append  You will get that element at the end  Where you have done .append"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 778.0,
+            "end": 793.0,
+            "text": " So this .append is the easiest way  To do it, you have to do it  You can see the element here  So this .append is the easiest way  To do it"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 793.0,
+            "end": 808.0,
+            "text": " You can do it directly in the document  You can do it in the body  So this will be the .append  So you can generate dynamic elements  So when you have to do it, you get data from somewhere"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 808.0,
+            "end": 823.0,
+            "text": " And you want to reload the page  Without the DOM, you can do it  So it is very useful  Now there is an append function  There is a prepend function, before function"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 823.0,
+            "end": 838.0,
+            "text": " There is an after function, replace with a function  What will you do? You will replace this element with this node  So try out all these methods yourself  I will show you before and after  So if I do .before"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 838.0,
+            "end": 851.0,
+            "text": " And you can see here  So this body  Inserts the container before it  Insert after the .after  And if I do .append, it will be inserted at the end"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 851.0,
+            "end": 864.0,
+            "text": " And if I do prepend, it will be inserted at the end  So try out yourself  If you write in the comment, how to do it again  Do it yourself  Code word is all in the form"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 864.0,
+            "end": 874.0,
+            "text": " Everything is in the form  You can go to the link in the GitHub  Access  I know it is getting cold, but it is getting hot  So try it out"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 874.0,
+            "end": 885.0,
+            "text": " Anything is happening  Now you can see here  Try the other methods  Now there is another method  Insert adjacent HTML"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 885.0,
+            "end": 895.0,
+            "text": " We talked about the node  You have a node  You have made a node  Or you have brought it from somewhere else  You can insert it and do whatever you want to do"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 895.0,
+            "end": 905.0,
+            "text": " But what if you have HTML  That means HTML is a string  And if you want to insert it  So how will you do it  There is one method, Insert adjacent HTML"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 905.0,
+            "end": 916.0,
+            "text": " Let me show you an example  What I have told you, by creating a dynamically  Element, it was a very good thing to do  But I can say  Let .cont is equal to"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 916.0,
+            "end": 926.0,
+            "text": " This is my container  I can say  Insert adjacent HTML  Insert adjacent HTML  I will do it"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 926.0,
+            "end": 938.0,
+            "text": " And the same thing is required for Element  Insert, Adjacent, Element  You can use it  I am doing Insert Adjacent HTML here  And what I will do"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 938.0,
+            "end": 948.0,
+            "text": " If I begin before, then HTML will be inserted  Immediately before Element  After I will begin, immediately  At the beginning, it will be inserted  If I end before, then at the end"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 948.0,
+            "end": 958.0,
+            "text": " If I end after  After Element  It is hidden in its name  If you try it out yourself  You will understand it very easily"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 958.0,
+            "end": 968.0,
+            "text": " The first argument is  This and then the other is  HTML string, I will show you  It will be easy for you  So as soon as I have put a double code"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 968.0,
+            "end": 978.0,
+            "text": " Where do you want to insert it  After end  And what do you want to insert  I am  Inserted"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 978.0,
+            "end": 988.0,
+            "text": " I am under the water  Here, please help me  Please help me  Please help me  Here too much"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 988.0,
+            "end": 998.0,
+            "text": " Raining  Okay, so I have written  I have written  A string here  And I want to close the"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 998.0,
+            "end": 1008.0,
+            "text": " Bolt tag here  I have closed the Bolt tag here  So I have written this string  It will be inserted on the work  So if I show you"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1008.0,
+            "end": 1018.0,
+            "text": " What he did  After inserting  After inserting  After end  But if I want"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1018.0,
+            "end": 1028.0,
+            "text": " After begin  Where will it be inserted  It will be inserted inside  After  After"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1028.0,
+            "end": 1038.0,
+            "text": " After  Begin  If I do this  If I have to double code it  For the Situations"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1038.0,
+            "end": 1048.0,
+            "text": " If I do this  Before begin  Before begin  Before begin  After end"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1048.0,
+            "end": 1058.0,
+            "text": " After this  After that  Now you can insert HTML  You can insert text  You can insert Element"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1058.0,
+            "end": 1068.0,
+            "text": " For HTML, there is an insert  For text, there is an insert  For text, there is an insert  For Element, there is an insert  So all these functions"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1068.0,
+            "end": 1078.0,
+            "text": " From the Notes  Until you see it  Until you see it  After this, there is a node removal  How it is done"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1078.0,
+            "end": 1088.0,
+            "text": " If you remove the dot here  Then this node will be removed from DOM  You can do this for anyone  If I say that my container  Or the first element of my dot box"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1088.0,
+            "end": 1098.0,
+            "text": " If I remove the dot  Then it will be gone  If I run it again  Class is equal to box element  If I remove the dot"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1098.0,
+            "end": 1108.0,
+            "text": " It will be removed  If you have not seen it in the video  Then I will talk about the class name and class list  Because  It is very important"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1108.0,
+            "end": 1118.0,
+            "text": " If I have this container  If I give a class in this  BG green  BG green and red  I am not writing their styles"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1118.0,
+            "end": 1128.0,
+            "text": " If I say that my container  I want all the classes  So I will say that  The dot container element  If I want it, I can select it in other ways"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1128.0,
+            "end": 1138.0,
+            "text": " I have chosen the query selector method  To select this element  I could also say that document.getElements  By class name  Container"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1138.0,
+            "end": 1148.0,
+            "text": " And then with the square bracket 0  This element is selected in any way  So this is my choice  I wrote this  I will say give me its class list"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1148.0,
+            "end": 1158.0,
+            "text": " When I say class list  So you see  This class list is present in it  You can see that I got this class list  But if I say"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1158.0,
+            "end": 1168.0,
+            "text": " Dot class name  Then it will give me  Its class is equal to  The class attribute will give  The value of it"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1168.0,
+            "end": 1178.0,
+            "text": " It will give the value of it  Container  I will get it like this  I hope you have cleared this  Class name and class list"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1178.0,
+            "end": 1188.0,
+            "text": " If you want  There are some methods here  To add in the class list  You can add dot class list  And you can remove it"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1188.0,
+            "end": 1198.0,
+            "text": " It is very useful  I will show it by doing it  If I say that I want to add  The class name in its class list  Then you see that the class name will add in the end"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1198.0,
+            "end": 1208.0,
+            "text": " Suppose I want to remove  The class name in its class  Then I can use the dot remove function  If I do this  If I want to remove the red class"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1208.0,
+            "end": 1218.0,
+            "text": " Then what will I write here  Dot remove red  And you see here  This red class is also removed  If I want to insert it"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1218.0,
+            "end": 1228.0,
+            "text": " Then I will add dot  I will show you  If I add dot add red  Then the class name will be added  If I run it again and again"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1228.0,
+            "end": 1238.0,
+            "text": " Then it will be added once  Multiple times it will not be added once  Because it is already class  I will write it in the class list  Suppose I have an element"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1238.0,
+            "end": 1248.0,
+            "text": " And I want it to rotate  So I will make a class  In which I will write the animations of the rotation  And then I will toggle the class  And another method comes with this"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1248.0,
+            "end": 1258.0,
+            "text": " Dot class list  Dot toggle is one method  Toggle means  If it is open then close it  If I tell you to toggle the light switch"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1258.0,
+            "end": 1268.0,
+            "text": " If it is open then you will close it  And if it is closed then you will open it  If it is closed then it will be removed  If it is removed then it will be removed  So I will show you one thing"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1268.0,
+            "end": 1278.0,
+            "text": " I will add a style here  So that I can clear my point  It is making a little longer video  But I have to clear the concept  I will do color red"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1278.0,
+            "end": 1288.0,
+            "text": " I will do color red  Now you see  As soon as I toggle  This red class is gone from the container  I will toggle again"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1288.0,
+            "end": 1298.0,
+            "text": " Red class is here  So what can I do  When I can add or red it  Or any CSS  When I can remove it"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1298.0,
+            "end": 1308.0,
+            "text": " Using only the JavaScript line  So I will submit the CSS  And I will toggle the class  Do you understand  So we will do such projects"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1308.0,
+            "end": 1318.0,
+            "text": " You will see then it will be clear  It is being made because there will be very good projects  And all this will be used  I am telling you this will be used  So I have included the toggle class"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1318.0,
+            "end": 1328.0,
+            "text": " Access the nodes  Many people will not access the nodes  And I will not say it again  I have no benefit in this  Download the nodes in your computer"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1328.0,
+            "end": 1338.0,
+            "text": " And it will be very helpful  Trust me it will be very helpful  So that was about all the functions  That you should know  And after reading these nodes"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1338.0,
+            "end": 1348.0,
+            "text": " When you will read chapter 8  Then you will be clear  JavaScript will be in your hand  If you will access the nodes  Then you will say keep a hard copy"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1348.0,
+            "end": 1358.0,
+            "text": " Soft copy helps a lot  It is available in your phone  In iPad but hard copy is another thing  When you are making hard copies of the projects  And you are flipping the projects"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1358.0,
+            "end": 1368.0,
+            "text": " And you will see that this class was in this page number  You will remember which page  Which page was this book  So I believe in that  You should have hard copy important things"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1368.0,
+            "end": 1378.0,
+            "text": " With that said  If you have not yet accessed this playlist  Then do access it  Save it  If you want to make me happy"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1378.0,
+            "end": 1388.0,
+            "text": " Then go to the video and do a review  Of this course  In this course  Will any person  After making HTML, CSS, JavaScript and projects"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1388.0,
+            "end": 1398.0,
+            "text": " Can he become a full stack developer  Or not  You can do a review here  Till now you feel that this course is good  If it is good"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1398.0,
+            "end": 1406.0,
+            "text": " Then do a review of me from 5 stars  In the comment section  Thank you so much guys for watching this video  And I will see you next time"
+        }
+    ],
+    "text": " We have seen a lot of DOM manipulation in JavaScript In today's video I will tell you how you can insert elements in JavaScript and how you can remove elements from your DOM This is very useful when you want to make single page applications or you want to reload a page without any work Do like this video and do write a sigma batch in the comment section Let's roll the intro in the computer screen I have come to my computer screen and I will make video number 71 and shift right away to know when I made index.html I will put exclamation mark here and put my boilerplate template Today we will talk about some functions which I have written in good numbers You can find out the benefits of giving notes in this video There are many functions I have written them in the industry For example, I have a div in this box and there is a container in this box I have written the spelling wrong I will make a div.box I have written the IMA box I will write it in the right click and inspect and write document.querySelector I will write document.querySelector I could have written get elements by class name but I will write document.querySelector Select the first box and I could have written .inner.html I will get any HTML in this box If I do this with the container I will get the HTML in this box I will zoom in and show you You can see here that box.inner.html I got any HTML in this box You can see the text method I will show you the text in this box If I do this with the container I will show you You can see here that text is only VIE If I put two boxes and then I say I will show you the text of both the boxes You can find out the text of the two boxes You can use it I have done this Now I will show you how to use the rest of the methods So I have written .inner.html I will show you about .outer.html So it is in the property .full.html So if I do .outer.html So you can see I got the container myself And I got the HTML in it So you can see the HTML in the container So in the container and in the outer HTML you can see the difference So this was .inner.html And then we have the tag name or node name I will tell you quickly So you can tell me what is the tag name So you can tell me what is the tag name So sometimes you need to know which element is in the JavaScript And you can write a node name So the node name is also a div What is the difference between tag name and node name The node name is applicable for any type of node Like the text node So these things are going to be very clear I have shown you in the demo So the text content is provided Access to the text inside the element So if you do .text If you do .text content Then you will get the text content So I hope you have cleared this Now you can see in the div You can put an attribute of the hidden name And if you put a hidden name Then the hidden name will be hidden And you can also do element.hidden If I say .hidden with the container Is this hidden? No, false But I can do it true Sorry, I will not use boolean And this is also hidden And what will you do? So this thing will hide the element I want to tell you one more thing That I can change the inner HTML of any element So I say hey I am Harry If I do this and reload the page So that it comes back And I enter here, look at the content of hey I am Harry So when I say document.querySelector.box.innerhtml So what will you do? Document.querySelector will select the first element And in which class box will be located You should clear this thing So I have changed the inner HTML If I say hey I am Harry So it can look a little boring But it is written in the notes Remember to take the tension Because you can download the notes Now there are some methods of attributes Like any element If I add dot has attribute And I want to check if it has this attribute For example if I say Is this box has attribute Is it attribute style? But if I add style attribute I say style is equal to display none I will not do display none, display flex If I add style attribute I will do dot style So the box selected has attribute style And if you want to get an attribute Then you can get attribute So you will get this attribute And set attribute This is not style, I want to do display inline So you have set attribute What to do? Display inline And this will be set Now you see the style is set So there are some methods You should know Remove attribute and all attributes will come People do not know that All attributes can be obtained So knowing this will be a big thing for you You will feel it But you will not know You will not know You will not know that you can get all attributes So you will not think about it But you are making a project You will be like, yes, Harry told me about video number So I will take notes and check This is very useful I will tell you after I do it You can see it after you do it Now I can remove any attribute I will write Harry and this will be shown in your vscode Tap it and remove the style I will say remove the style And this style is removed I will reload it Because whatever we write here is temporary So whatever you write here It is temporary You can change any website Temporary in your browser And you can edit and so on You can write document.design Mode is equal to on If you have done this, you can change any page I will write any website of this world I will write TechCrunch And I will write JavaScript And I will say document.design I have done on I have done document.design You can edit any website Until and unless I am not redirecting I can change it So don't trust screenshots You will know 90% of people But again, some things are very important So what you can do here Where are my notes You can use all these methods Then there are data attributes I want to give an attribute in my box In which I can store For some reason I want to store Who made this element I want to do data created by Is equal to So I will say data created by is equal to I have added a data attribute And I have written data created by And I have added a data attribute You can store information You can do this If you want to access You can say document.queryselector.box And you can say .data set And you can see that I am saying created by Harry Why I am saying created by Harry? Because the properties of data Are of any element I will say data concept by is equal to And I will write Rohan And after that I will show you this again So created by Harry will come, concept by Rohan This data dash is ignored After data dash, it is given as key value pair Where you can do .data set in any element So I have written all this in notes And to be honest, I myself forget sometimes I am telling you that after so much experience I forget that this store is in .data set And I have made it like this That you are not downloading, you are saying that you are in loss This is a big loss I was doing this notes freely But I am saying that if you were paid You would have benefit I am telling you this, let's talk about insertion methods You can create an element from JavaScript I will put a script tag here And I will write let div is equal to Document.createElement I can create a new element Then I can say that In div, set attribute Or add class And create it I have set the attribute like this Now what I can do, I want to insert it in the container So I will write document.querySelector And I will say .container That is the first container with class First element with class .container That is the first element of the container class Now what I will do is insert it So I will write insert here I am getting many methods here I have explained how to insert I have explained many methods But you can do it by doing inner HTML Or by doing document.body.append So I will tell you a very simple method By doing .append Now you can see how your page looks I will reload it, I have not added content So what can I do here I will say div.innerhtml is equal to I have been inserted by Harry And I have written it like this So you can see I have been inserted by Harry So when you use .append You will get that element at the end Where you have done .append So this .append is the easiest way To do it, you have to do it You can see the element here So this .append is the easiest way To do it You can do it directly in the document You can do it in the body So this will be the .append So you can generate dynamic elements So when you have to do it, you get data from somewhere And you want to reload the page Without the DOM, you can do it So it is very useful Now there is an append function There is a prepend function, before function There is an after function, replace with a function What will you do? You will replace this element with this node So try out all these methods yourself I will show you before and after So if I do .before And you can see here So this body Inserts the container before it Insert after the .after And if I do .append, it will be inserted at the end And if I do prepend, it will be inserted at the end So try out yourself If you write in the comment, how to do it again Do it yourself Code word is all in the form Everything is in the form You can go to the link in the GitHub Access I know it is getting cold, but it is getting hot So try it out Anything is happening Now you can see here Try the other methods Now there is another method Insert adjacent HTML We talked about the node You have a node You have made a node Or you have brought it from somewhere else You can insert it and do whatever you want to do But what if you have HTML That means HTML is a string And if you want to insert it So how will you do it There is one method, Insert adjacent HTML Let me show you an example What I have told you, by creating a dynamically Element, it was a very good thing to do But I can say Let .cont is equal to This is my container I can say Insert adjacent HTML Insert adjacent HTML I will do it And the same thing is required for Element Insert, Adjacent, Element You can use it I am doing Insert Adjacent HTML here And what I will do If I begin before, then HTML will be inserted Immediately before Element After I will begin, immediately At the beginning, it will be inserted If I end before, then at the end If I end after After Element It is hidden in its name If you try it out yourself You will understand it very easily The first argument is This and then the other is HTML string, I will show you It will be easy for you So as soon as I have put a double code Where do you want to insert it After end And what do you want to insert I am Inserted I am under the water Here, please help me Please help me Please help me Here too much Raining Okay, so I have written I have written A string here And I want to close the Bolt tag here I have closed the Bolt tag here So I have written this string It will be inserted on the work So if I show you What he did After inserting After inserting After end But if I want After begin Where will it be inserted It will be inserted inside After After After Begin If I do this If I have to double code it For the Situations If I do this Before begin Before begin Before begin After end After this After that Now you can insert HTML You can insert text You can insert Element For HTML, there is an insert For text, there is an insert For text, there is an insert For Element, there is an insert So all these functions From the Notes Until you see it Until you see it After this, there is a node removal How it is done If you remove the dot here Then this node will be removed from DOM You can do this for anyone If I say that my container Or the first element of my dot box If I remove the dot Then it will be gone If I run it again Class is equal to box element If I remove the dot It will be removed If you have not seen it in the video Then I will talk about the class name and class list Because It is very important If I have this container If I give a class in this BG green BG green and red I am not writing their styles If I say that my container I want all the classes So I will say that The dot container element If I want it, I can select it in other ways I have chosen the query selector method To select this element I could also say that document.getElements By class name Container And then with the square bracket 0 This element is selected in any way So this is my choice I wrote this I will say give me its class list When I say class list So you see This class list is present in it You can see that I got this class list But if I say Dot class name Then it will give me Its class is equal to The class attribute will give The value of it It will give the value of it Container I will get it like this I hope you have cleared this Class name and class list If you want There are some methods here To add in the class list You can add dot class list And you can remove it It is very useful I will show it by doing it If I say that I want to add The class name in its class list Then you see that the class name will add in the end Suppose I want to remove The class name in its class Then I can use the dot remove function If I do this If I want to remove the red class Then what will I write here Dot remove red And you see here This red class is also removed If I want to insert it Then I will add dot I will show you If I add dot add red Then the class name will be added If I run it again and again Then it will be added once Multiple times it will not be added once Because it is already class I will write it in the class list Suppose I have an element And I want it to rotate So I will make a class In which I will write the animations of the rotation And then I will toggle the class And another method comes with this Dot class list Dot toggle is one method Toggle means If it is open then close it If I tell you to toggle the light switch If it is open then you will close it And if it is closed then you will open it If it is closed then it will be removed If it is removed then it will be removed So I will show you one thing I will add a style here So that I can clear my point It is making a little longer video But I have to clear the concept I will do color red I will do color red Now you see As soon as I toggle This red class is gone from the container I will toggle again Red class is here So what can I do When I can add or red it Or any CSS When I can remove it Using only the JavaScript line So I will submit the CSS And I will toggle the class Do you understand So we will do such projects You will see then it will be clear It is being made because there will be very good projects And all this will be used I am telling you this will be used So I have included the toggle class Access the nodes Many people will not access the nodes And I will not say it again I have no benefit in this Download the nodes in your computer And it will be very helpful Trust me it will be very helpful So that was about all the functions That you should know And after reading these nodes When you will read chapter 8 Then you will be clear JavaScript will be in your hand If you will access the nodes Then you will say keep a hard copy Soft copy helps a lot It is available in your phone In iPad but hard copy is another thing When you are making hard copies of the projects And you are flipping the projects And you will see that this class was in this page number You will remember which page Which page was this book So I believe in that You should have hard copy important things With that said If you have not yet accessed this playlist Then do access it Save it If you want to make me happy Then go to the video and do a review Of this course In this course Will any person After making HTML, CSS, JavaScript and projects Can he become a full stack developer Or not You can do a review here Till now you feel that this course is good If it is good Then do a review of me from 5 stars In the comment section Thank you so much guys for watching this video And I will see you next time"
+}

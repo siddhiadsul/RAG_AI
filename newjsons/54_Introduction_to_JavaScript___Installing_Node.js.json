@@ -1,0 +1,803 @@
+{
+    "chunks": [
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 0.0,
+            "end": 20.42,
+            "text": " Guys, in today's video, we are going to start JavaScript.  JavaScript is a client-side scripting language which makes it interactive on your web.  Remember, we made you a clone of Netflix in which we didn't add any interactivity.  We just added design and it can be made interactive with JavaScript.  The use of JavaScript can be used to make back-ends with the help of Node.js"
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 20.42,
+            "end": 32.42,
+            "text": " which we are going to see in this course.  You guys like this video and write JavaScript in the comment section.  If you guys are excited for JavaScript this time,  let's go and see JavaScript in the computer screen.  We will install Node.js."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 32.42,
+            "end": 56.42,
+            "text": " It's going to be fun.  Let's roll the intro.  So guys, as you can see, I have come to my computer screen.  In the name of Video54, I am going to make a folder here and open it in VS Code.  Now, look here, it's going to be fun because it's going to be fun."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 56.42,
+            "end": 77.42,
+            "text": " We are using JavaScript now and we are taking a full stack transition.  First, I will give you a boilerplate template and write JavaScript introduction.  And you guys will know what JavaScript is.  Here is our website.  I will click on this website somewhere and I want to show you an alert box when I click on it."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 77.42,
+            "end": 92.42,
+            "text": " How will we do that? We will do it with the help of JavaScript.  I have made this website by making it on Netflix.com.  In fact, I will show it once and re-visit it.  And we will talk about it.  If I open it with code, then this folder will be opened in VS Code."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 92.42,
+            "end": 103.42,
+            "text": " And if I do a preview of index.html, then you will see it like this.  But here, there are some things missing.  If I click on this button, then nothing is happening.  I would like to put my email address here.  This form is submitted."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 103.42,
+            "end": 116.42,
+            "text": " Click on it and do this kind of work with JavaScript.  We have done the whole clone, the whole design wise.  Everything is completely shaped.  But we are not able to add interactivity to it.  And where will the interactivity come from?"
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 116.42,
+            "end": 132.42000000000002,
+            "text": " The interactivity will come from the help of JavaScript.  So, how does JavaScript interact with you?  JavaScript gives us all kinds of interactivity.  For example, you will want to click on the button and submit a form.  If you want to click somewhere, then it will be a problem for the user."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 132.42000000000002,
+            "end": 145.42,
+            "text": " If you want to open another page by clicking somewhere, then it will be.  Everything will be done.  So, all these things are done by JavaScript.  To use JavaScript, if I am to use JavaScript in my computer,  I have two ways for learning purpose."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 145.42,
+            "end": 161.42,
+            "text": " One is that I can use it on front end and one is that I can use it on back end.  I told you about front end and back end in my very first video.  In which I told you that there is a client who is our client.  And this client says to Google Chrome that I should give this website to me.  And this website reaches out to the server."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 161.42,
+            "end": 171.42,
+            "text": " And after reaching out to the server, the server gives a response.  Which is who gets it, the client gets it back.  So, this will be on the computing server.  That can be done by JavaScript.  And for that, we will install Node.js."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 171.42,
+            "end": 183.42,
+            "text": " But if we want that whatever we are doing,  it will be done here in our browser.  That is, if we don't need to go somewhere,  then JavaScript code will be written here.  Let me explain the difference between them."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 183.42,
+            "end": 192.42,
+            "text": " If you don't understand, then I have a very simple website.  And I write here, div.box.  By the way, there is no need to write div.box.  I can write only box.  But I am used to it."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 192.42,
+            "end": 202.42,
+            "text": " I write div.box only.  But I am telling you, it will be written only as .box.  And if I write here, hey, I am a box.  So, I can style this box.  I won't show you that even after doing it."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 202.42,
+            "end": 214.42,
+            "text": " Because we did this in the last 52 videos.  So, now I will tell you about JavaScript.  Now, I have a button here.  And here I write submit.  And I want to add a script here."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 214.42,
+            "end": 225.42,
+            "text": " So, before closing body tag,  I will add a script here.  And what I will do in this script?  I will write alert.  And I will write hello word."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 225.42,
+            "end": 236.42,
+            "text": " And I can write my JavaScript here.  When I write alert hello word,  you will see me looking at this kind of alert.  You see, here I should see hello word.  Now, I will reload it."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 236.42,
+            "end": 242.42,
+            "text": " I saw hello word.  So, I will be able to see alert hello word.  Whenever I reload it.  See, I saw hello word.  I will do it."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 242.42,
+            "end": 252.42,
+            "text": " It will be dismissed.  So, JavaScript works like this in front end.  But we can use JavaScript in the back end.  For example, we can use JavaScript.  We can run some queries on the server side."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 252.42,
+            "end": 264.41999999999996,
+            "text": " Which we will do through MongoDB.  So, we will see all those things.  But I just want to tell you how it looks in front end JavaScript.  In front end, JavaScript is written in two ways.  First, you enter the script tag here."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 264.41999999999996,
+            "end": 272.41999999999996,
+            "text": " Like I saw in my style.  We had to put CSS here.  We have added a style tag here.  Second way is to create a JS.  Script.js."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 272.41999999999996,
+            "end": 286.42,
+            "text": " And then I will add all the content to the script.  And after that, I will back this way.  I will back this way.  Now, tell me something.  Will I refresh this after I do OK?"
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 286.42,
+            "end": 295.42,
+            "text": " Will I see alert book or not?  Write in the comment section below.  I am waiting for your comments.  OK, if you have written it, then it is very good.  I will reload and show you."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 295.42,
+            "end": 307.42,
+            "text": " It will not be seen.  And this is not seen because I removed the script tags from here.  And this script does not mean anything.  I did not link my HTML with JavaScript.  I will have to link it successfully with JavaScript."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 307.42,
+            "end": 323.42,
+            "text": " I will also show you how to link it.  So, the way you link CSS with JavaScript,  write script colon src and tell the address of this JavaScript.js.  Will it be seen now or not?  The answer is yes."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 323.42,
+            "end": 334.42,
+            "text": " Now, I will reload.  I am getting to see the Hello World here.  We will write JavaScript here at the time of practice.  If there is a small JavaScript, then we will write it here.  But if we are planning a big script,"
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 334.42,
+            "end": 345.42,
+            "text": " then we will say that this is our Netflix loan.  We will say that this is our Netflix loan.  I want to click on this button and this will happen.  If I do not write anything here, then show the error here.  That this email address is not valid."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 345.42,
+            "end": 360.42,
+            "text": " If I want to do such things,  if this email address contains or does not contain an at the rate sign,  I will write in valid email address.  So, all these things are done with JavaScript on the front end.  But JavaScript is not enough."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 360.42,
+            "end": 374.42,
+            "text": " We can run JavaScript on the back end and make the whole backend.  You can do server side scripting.  You can run server, pick queries, connect with the database,  pull the data from there and send it to the client.  You can do all these things with JavaScript."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 374.42,
+            "end": 387.42,
+            "text": " So, the role of JavaScript is very good.  And I will also clarify that modern JavaScript is very powerful.  Because we have very good functions like  Map, filter, reduce.  Things are made so easy in modern JavaScript that"
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 387.42,
+            "end": 397.42,
+            "text": " if you use them, then you can easily script.  And you will enjoy writing your code.  So, you can achieve a lot of things with JavaScript.  For example, we talked about this here.  Click on plus."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 397.42,
+            "end": 402.42,
+            "text": " It doesn't open.  It opens.  Click on plus.  I will click on plus.  It opened."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 402.42,
+            "end": 411.42,
+            "text": " And it has been converted to cross.  So, we could also do this.  If we click on plus, then its height increases.  And we could already keep the content inside it.  So, we can do such things."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 411.42,
+            "end": 420.42,
+            "text": " I have told you about alert.  There are two more things after this.  One is console log.  This is also a very important use case.  I will tell you about this."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 420.42,
+            "end": 431.42,
+            "text": " For example, with console.log, console.error is also there.  Console.warning is also there.  But console.log is the most used one.  Hey, I am console.  If I write any message like this,"
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 431.42,
+            "end": 443.42,
+            "text": " or I write that code is running.  Or triple dot.  So, this will log in console.  So, if I reload this site like this.  This is the site of JavaScript introduction."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 443.42,
+            "end": 453.42,
+            "text": " If I reload, then hello word will be shown here.  Because I have added alert.  Then you will see the console by clicking on inspect.  If your console is coming up, then it comes to the side by default.  This is how it comes."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 453.42,
+            "end": 460.42,
+            "text": " You can change its side.  It comes here by default.  If you want to change its position,  I prefer to keep it down.  You can take it out."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 460.42,
+            "end": 469.42,
+            "text": " You have two monitors.  You can un-dock it and take it out in a separate window.  You can do this too.  I do this too.  If I have a monitor, then I keep it down."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 469.42,
+            "end": 478.42,
+            "text": " So that I can see it.  Then you can see the responsiveness here.  How your site is responsive.  How it looks.  Like I showed you in Netflix loan."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 478.42,
+            "end": 486.42,
+            "text": " And how it looks on different devices.  But I have already told you that.  You can see here,  by writing console.log,  we are getting code is running here."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 486.42,
+            "end": 494.42,
+            "text": " Which means that whatever is written in the console,  we will be able to see it here.  If I add two or three more here.  Code is also running.  Code is looking like a wow."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 494.42,
+            "end": 501.42,
+            "text": " Okay.  Suppose I write like this.  Anything is written.  End name is the thing.  So, you see, I will reload it."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 501.42,
+            "end": 507.42,
+            "text": " So, I did okay.  Code is running.  Code is also running.  Code is running like a wow.  So, you can see where the execution was."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 507.42,
+            "end": 516.4200000000001,
+            "text": " It was running till here.  These all things can be learnt from console.log.  Which makes debugging easy.  Especially, when you are starting all over the script.  So, this is console.log."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 516.4200000000001,
+            "end": 525.4200000000001,
+            "text": " After this, we have prompt.  Now, what's prompt.  I will tell you about variables later.  But, you can use the where key and make the variables later.  Later, I will tell you let ,"
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 525.4200000000001,
+            "end": 530.4200000000001,
+            "text": " I will tell you the concept of let.  I will tell you the reason.  But, now, do this,  I want to prompt.  I want to write here."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 530.4200000000001,
+            "end": 540.42,
+            "text": " That,  Enter your number.  I want to write this number in the console.  So what will happen?  I will reload this number."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 540.42,
+            "end": 550.42,
+            "text": " Then I will write 34 and write it.  Then I will write 34 in A.  So if I say something like this.  Then I will write console.Lock.  And I will tell you one more thing."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 550.42,
+            "end": 560.42,
+            "text": " Don't overmail.  Your number is  And I will write you plus A.  So your number will come here.  Don't overmail."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 560.42,
+            "end": 570.42,
+            "text": " I just want to show you that if you put a number here.  Then it will come in the console.  I will reload it.  When I changed it.  I will write a number."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 570.42,
+            "end": 580.42,
+            "text": " Then your number will be 56656.  So this is how you can use JavaScript.  So this is the prompt.  Then there is a confirmation.  You can use it."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 580.42,
+            "end": 592.42,
+            "text": " If I write where is true.  And if I write here.  Are you sure you want to leave this page?  And burn your computer.  I will blast it."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 592.42,
+            "end": 602.42,
+            "text": " So if this happens.  Then I can do this.  I will write.  Blasting your computer.  I can do this."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 602.42,
+            "end": 612.42,
+            "text": " I will tell you all this.  I will give you a demo.  What can be done.  You can know.  Computer is blasting."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 612.42,
+            "end": 622.42,
+            "text": " And if it is not true.  Then I can copy it.  Here I can put.  I will reload it.  Our alert is here."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 622.42,
+            "end": 632.42,
+            "text": " This is the run.  Then I will show 3 console logs.  Then I will do OK.  And this is asking me the number.  I will write here."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 632.42,
+            "end": 642.42,
+            "text": " And I will do OK.  So as I wrote 420.  Are you sure you want to leave this computer?  And blast your computer.  I used the prompt."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 642.42,
+            "end": 652.42,
+            "text": " I should have done this.  I will confirm this.  I will do this.  And I will reload.  And I will do this."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 652.42,
+            "end": 662.42,
+            "text": " And I will put 54 again.  Are you sure you want to leave this page.  And blast your computer.  Yes. I will do OK.  Don't worry."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 662.42,
+            "end": 672.42,
+            "text": " No one will get blasted.  No.  I was joking.  This was editing.  And computer is blasting."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 672.42,
+            "end": 682.42,
+            "text": " And computer is blasting.  I used to know the part of the blasting computer.  If I say cancel.  Then your computer is not blasting.  So this time it didn't blast."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 682.42,
+            "end": 692.42,
+            "text": " So I wrote this.  You can use this kind of statements.  So I just want to tell you.  What is JavaScript capable of?  What are the things?"
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 692.42,
+            "end": 702.42,
+            "text": " And we will do it.  And our goal is that we can use  JavaScript on the front end.  To manipulate buttons.  To play with DOM."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 702.42,
+            "end": 712.42,
+            "text": " To create a query with JavaScript.  To select a query.  But the goal is to create interactive websites.  And my goal with this video is that  You can see this once."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 712.42,
+            "end": 722.42,
+            "text": " With scores.  If you see this course once.  Then you can get ready for your job.  I can do anything.  I made a very smooth video with Netflix."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 722.42,
+            "end": 732.42,
+            "text": " You can also create any website.  If you are enjoying it.  I will request you to like this video.  And write in the comment.  And if you like this video."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 732.42,
+            "end": 742.42,
+            "text": " I am excited.  So I will get two interactions with this course.  Because there are few people who are watching this video.  The last videos.  So write in the comment section."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 742.42,
+            "end": 752.42,
+            "text": " And like this video.  Now I will show you.  Now write on Google.  And you will come to this website.  Where you can install Node.js."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 752.42,
+            "end": 762.42,
+            "text": " So download this Windows.  If you have not used Node.js in your life.  Then this will be downloaded.  This is the latest version 20.  So you can update if you have installed it before."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 762.42,
+            "end": 772.42,
+            "text": " Because we are going to use the latest version.  So here.  You see it is running.  After that the installer is downloaded.  And as soon as it runs."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 772.42,
+            "end": 782.42,
+            "text": " Next.  Accept the license terms.  And install it like a game.  Now automatically install it.  I will not install it."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 782.42,
+            "end": 792.42,
+            "text": " Because it takes a lot of time.  It installs a lot of things.  And as soon as I install it.  You can see here.  I will do yes."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 792.42,
+            "end": 802.42,
+            "text": " And it is installing.  And here you can see.  I can finish it.  As soon as I finish.  Node.js will be installed."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 802.42,
+            "end": 812.42,
+            "text": " Now if you write right.  And open the terminal.  And it will only have Node.minus.version.  So what will happen?  You will type in Node.minus.version."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 812.42,
+            "end": 822.42,
+            "text": " You should show version 20.  And the latest version of Node.js.  Now let me show you one more thing.  What is Node.js?  Node.js is basically JavaScript's V8 engine."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 822.42,
+            "end": 832.42,
+            "text": " Which Chrome uses.  Chrome uses JavaScript's V8 engine to run your script.  After removing it.  It was installed in a C++ program.  To run it."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 832.42,
+            "end": 842.42,
+            "text": " And I am not sure I am pronouncing it.  Correct. But what did run it?  It was installed in C++ program.  To run JavaScript.  And what happened after that."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 842.42,
+            "end": 852.42,
+            "text": " It was like using JavaScript's powers.  Now it was able to be used in our  computer.  In our server.  Now I will run Python program directly."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 852.42,
+            "end": 862.42,
+            "text": " If you have used Python by any chance.  Or C++ C program.  Any kind of program.  If you have run it.  You can run it with Node."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 862.42,
+            "end": 872.42,
+            "text": " I will show you.  So this script.js.  If I want to run it. I will remove the terminal.  And I will simply write Node.  And I will write script.js."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 872.42,
+            "end": 882.42,
+            "text": " But I want to warn you.  That this script will not run as it is.  Because there are some elements in it.  Which are uploaded in the browser.  Like prompt, confirm."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 882.42,
+            "end": 892.42,
+            "text": " These are uploaded in the browser.  So if I write Node.  And write script.js.  So it will not run.  You can see that the term Node is not recognized."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 892.42,
+            "end": 902.42,
+            "text": " So I will restart it.  I will restart it.  Shift right click.  When I write Node.  And I will write script.js."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 902.42,
+            "end": 912.42,
+            "text": " Node.  Script.js.  It gave me an error.  It says that I don't know what is this alert.  Because it is only uploaded in the browser."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 912.42,
+            "end": 922.42,
+            "text": " So for this I will make a new script.  In the name of new.js.  And I will add console logs.  Not alert. I will add console logs.  And my first console log."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 922.42,
+            "end": 932.42,
+            "text": " Will be HelloWord.  So I will write HelloWord.  If I write Node.js.  And enter.  So you can see that everything is printed."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 932.42,
+            "end": 942.42,
+            "text": " So whatever work I was doing in my browser.  Now I can do all that work.  In script.js.  In my computer.  I can practice JavaScript."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 942.42,
+            "end": 952.42,
+            "text": " By running this Node.js script.  By using Node.js.  You can write some programs.  Like organizing some content of your folder.  Making new folders."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 952.42,
+            "end": 962.42,
+            "text": " Move files in a folder.  You can make it.  Or connect it to the internet.  And make a file down.  All these software can be made with Node.js."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 962.42,
+            "end": 972.42,
+            "text": " You can write JavaScript program.  And run it from Node.js.  And all these things are possible.  So Node.js possibilities are endless.  We will see how to make the backend of the website."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 972.42,
+            "end": 982.42,
+            "text": " With Node.js.  So I will summarize this video.  First of all you can use JavaScript in both backend and frontend.  If you use it in backend.  You can use Node.js to run this program."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 982.42,
+            "end": 992.42,
+            "text": " In frontend you can run it.  Or you can make a script.js file.  You can include it in your HTML.  Now the JavaScript Node.js running.  And the JavaScript running in your browser."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 992.42,
+            "end": 1002.42,
+            "text": " There is a big difference.  Because you get extra elements in browser.  Like prompt.  And confirm.  Document.getElementById."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1002.42,
+            "end": 1012.42,
+            "text": " Document.object  You get all that.  But you get some things here.  Like you don't get here.  You can read out the file content."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1012.42,
+            "end": 1022.42,
+            "text": " And print it.  And you can alter it.  You can do all these things in Node.js programs.  There is a high similarity.  Both are JavaScript."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1022.42,
+            "end": 1032.42,
+            "text": " The syntax is exactly the same.  Node.js uses JavaScript in backend.  And the content in script.js  Which you can include in your HTML.  Which is your JavaScript."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1032.42,
+            "end": 1042.42,
+            "text": " Which is running in browser.  Which is running in browser.  And you get elements in it.  You can change styles from JavaScript.  Like I can write something like"
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1042.42,
+            "end": 1052.42,
+            "text": " Document.  And I can write  Title is equal to  And I can write  I am good"
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1052.42,
+            "end": 1062.42,
+            "text": " I have written  I am good  And if I show you the title of this document.  I will reload it.  And I will reload it."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1062.42,
+            "end": 1072.42,
+            "text": " And I have closed the server.  If I run this index.js  I will run it again.  And I will cancel it.  And I am good."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1072.42,
+            "end": 1082.42,
+            "text": " Document.title is equal to  You can change the title.  You can change styles.  Document.body.  Style."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1082.42,
+            "end": 1092.42,
+            "text": " Background color is equal to  You can get it from CSS property  From JavaScript.  You can change the background color.  If I do something like this."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1092.42,
+            "end": 1102.42,
+            "text": " It is equal to red.  I will run it.  I will reload it.  And you see its background color is red.  And it adds inline CSS."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1102.42,
+            "end": 1112.42,
+            "text": " It will add inline CSS in body.  This code adds inline CSS.  You can use it in any element.  You can use it in any element.  We will see this later."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1112.42,
+            "end": 1122.42,
+            "text": " But just to tell you about the possibilities of JavaScript.  What can JavaScript do?  We have set up Node.js.  We have set up NPM.  By default if you write NPM."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1122.42,
+            "end": 1132.42,
+            "text": " And you will enter it.  By writing NPM.  You will get NPM installed.  You will see NPM minus minus version.  And when you write minus minus version."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1132.42,
+            "end": 1142.42,
+            "text": " You will see NPM version.  This is NPM.  Node package manager.  Which helps in installing packages in Node.js.  If someone has written a package or code."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1142.42,
+            "end": 1152.42,
+            "text": " You can use it.  In your Node.js.  In your JavaScript.  And it is very interesting.  We will use packages."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1152.42,
+            "end": 1162.42,
+            "text": " When we will make websites.  We will install packages.  We will not write every code.  We will solve our problem at hand.  With that said."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1162.42,
+            "end": 1172.42,
+            "text": " I hope you are enjoying.  Tell me in the comment section.  How is this so far?  There is one more request.  You can go to the play list of the Sigma Web Development course."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1172.42,
+            "end": 1182.42,
+            "text": " And go to the first video.  And review this course.  How is this course?  Many people are watching this course.  Many people are watching this course."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1182.42,
+            "end": 1192.42,
+            "text": " I am putting so much energy into this course.  And I am trying to create the best course out there.  So I want you to go to the first video.  And tell me the truth about this course.  So I hope you are enjoying this course."
+        },
+        {
+            "number": "54",
+            "title": "Introduction to JavaScript & Installing Node.js",
+            "start": 1192.42,
+            "end": 1210.42,
+            "text": " That's all for this video.  Thank you so much for watching this video.  And I will see you next time.  Subscribe to our channel."
+        }
+    ],
+    "text": " Guys, in today's video, we are going to start JavaScript. JavaScript is a client-side scripting language which makes it interactive on your web. Remember, we made you a clone of Netflix in which we didn't add any interactivity. We just added design and it can be made interactive with JavaScript. The use of JavaScript can be used to make back-ends with the help of Node.js which we are going to see in this course. You guys like this video and write JavaScript in the comment section. If you guys are excited for JavaScript this time, let's go and see JavaScript in the computer screen. We will install Node.js. It's going to be fun. Let's roll the intro. So guys, as you can see, I have come to my computer screen. In the name of Video54, I am going to make a folder here and open it in VS Code. Now, look here, it's going to be fun because it's going to be fun. We are using JavaScript now and we are taking a full stack transition. First, I will give you a boilerplate template and write JavaScript introduction. And you guys will know what JavaScript is. Here is our website. I will click on this website somewhere and I want to show you an alert box when I click on it. How will we do that? We will do it with the help of JavaScript. I have made this website by making it on Netflix.com. In fact, I will show it once and re-visit it. And we will talk about it. If I open it with code, then this folder will be opened in VS Code. And if I do a preview of index.html, then you will see it like this. But here, there are some things missing. If I click on this button, then nothing is happening. I would like to put my email address here. This form is submitted. Click on it and do this kind of work with JavaScript. We have done the whole clone, the whole design wise. Everything is completely shaped. But we are not able to add interactivity to it. And where will the interactivity come from? The interactivity will come from the help of JavaScript. So, how does JavaScript interact with you? JavaScript gives us all kinds of interactivity. For example, you will want to click on the button and submit a form. If you want to click somewhere, then it will be a problem for the user. If you want to open another page by clicking somewhere, then it will be. Everything will be done. So, all these things are done by JavaScript. To use JavaScript, if I am to use JavaScript in my computer, I have two ways for learning purpose. One is that I can use it on front end and one is that I can use it on back end. I told you about front end and back end in my very first video. In which I told you that there is a client who is our client. And this client says to Google Chrome that I should give this website to me. And this website reaches out to the server. And after reaching out to the server, the server gives a response. Which is who gets it, the client gets it back. So, this will be on the computing server. That can be done by JavaScript. And for that, we will install Node.js. But if we want that whatever we are doing, it will be done here in our browser. That is, if we don't need to go somewhere, then JavaScript code will be written here. Let me explain the difference between them. If you don't understand, then I have a very simple website. And I write here, div.box. By the way, there is no need to write div.box. I can write only box. But I am used to it. I write div.box only. But I am telling you, it will be written only as .box. And if I write here, hey, I am a box. So, I can style this box. I won't show you that even after doing it. Because we did this in the last 52 videos. So, now I will tell you about JavaScript. Now, I have a button here. And here I write submit. And I want to add a script here. So, before closing body tag, I will add a script here. And what I will do in this script? I will write alert. And I will write hello word. And I can write my JavaScript here. When I write alert hello word, you will see me looking at this kind of alert. You see, here I should see hello word. Now, I will reload it. I saw hello word. So, I will be able to see alert hello word. Whenever I reload it. See, I saw hello word. I will do it. It will be dismissed. So, JavaScript works like this in front end. But we can use JavaScript in the back end. For example, we can use JavaScript. We can run some queries on the server side. Which we will do through MongoDB. So, we will see all those things. But I just want to tell you how it looks in front end JavaScript. In front end, JavaScript is written in two ways. First, you enter the script tag here. Like I saw in my style. We had to put CSS here. We have added a style tag here. Second way is to create a JS. Script.js. And then I will add all the content to the script. And after that, I will back this way. I will back this way. Now, tell me something. Will I refresh this after I do OK? Will I see alert book or not? Write in the comment section below. I am waiting for your comments. OK, if you have written it, then it is very good. I will reload and show you. It will not be seen. And this is not seen because I removed the script tags from here. And this script does not mean anything. I did not link my HTML with JavaScript. I will have to link it successfully with JavaScript. I will also show you how to link it. So, the way you link CSS with JavaScript, write script colon src and tell the address of this JavaScript.js. Will it be seen now or not? The answer is yes. Now, I will reload. I am getting to see the Hello World here. We will write JavaScript here at the time of practice. If there is a small JavaScript, then we will write it here. But if we are planning a big script, then we will say that this is our Netflix loan. We will say that this is our Netflix loan. I want to click on this button and this will happen. If I do not write anything here, then show the error here. That this email address is not valid. If I want to do such things, if this email address contains or does not contain an at the rate sign, I will write in valid email address. So, all these things are done with JavaScript on the front end. But JavaScript is not enough. We can run JavaScript on the back end and make the whole backend. You can do server side scripting. You can run server, pick queries, connect with the database, pull the data from there and send it to the client. You can do all these things with JavaScript. So, the role of JavaScript is very good. And I will also clarify that modern JavaScript is very powerful. Because we have very good functions like Map, filter, reduce. Things are made so easy in modern JavaScript that if you use them, then you can easily script. And you will enjoy writing your code. So, you can achieve a lot of things with JavaScript. For example, we talked about this here. Click on plus. It doesn't open. It opens. Click on plus. I will click on plus. It opened. And it has been converted to cross. So, we could also do this. If we click on plus, then its height increases. And we could already keep the content inside it. So, we can do such things. I have told you about alert. There are two more things after this. One is console log. This is also a very important use case. I will tell you about this. For example, with console.log, console.error is also there. Console.warning is also there. But console.log is the most used one. Hey, I am console. If I write any message like this, or I write that code is running. Or triple dot. So, this will log in console. So, if I reload this site like this. This is the site of JavaScript introduction. If I reload, then hello word will be shown here. Because I have added alert. Then you will see the console by clicking on inspect. If your console is coming up, then it comes to the side by default. This is how it comes. You can change its side. It comes here by default. If you want to change its position, I prefer to keep it down. You can take it out. You have two monitors. You can un-dock it and take it out in a separate window. You can do this too. I do this too. If I have a monitor, then I keep it down. So that I can see it. Then you can see the responsiveness here. How your site is responsive. How it looks. Like I showed you in Netflix loan. And how it looks on different devices. But I have already told you that. You can see here, by writing console.log, we are getting code is running here. Which means that whatever is written in the console, we will be able to see it here. If I add two or three more here. Code is also running. Code is looking like a wow. Okay. Suppose I write like this. Anything is written. End name is the thing. So, you see, I will reload it. So, I did okay. Code is running. Code is also running. Code is running like a wow. So, you can see where the execution was. It was running till here. These all things can be learnt from console.log. Which makes debugging easy. Especially, when you are starting all over the script. So, this is console.log. After this, we have prompt. Now, what's prompt. I will tell you about variables later. But, you can use the where key and make the variables later. Later, I will tell you let , I will tell you the concept of let. I will tell you the reason. But, now, do this, I want to prompt. I want to write here. That, Enter your number. I want to write this number in the console. So what will happen? I will reload this number. Then I will write 34 and write it. Then I will write 34 in A. So if I say something like this. Then I will write console.Lock. And I will tell you one more thing. Don't overmail. Your number is And I will write you plus A. So your number will come here. Don't overmail. I just want to show you that if you put a number here. Then it will come in the console. I will reload it. When I changed it. I will write a number. Then your number will be 56656. So this is how you can use JavaScript. So this is the prompt. Then there is a confirmation. You can use it. If I write where is true. And if I write here. Are you sure you want to leave this page? And burn your computer. I will blast it. So if this happens. Then I can do this. I will write. Blasting your computer. I can do this. I will tell you all this. I will give you a demo. What can be done. You can know. Computer is blasting. And if it is not true. Then I can copy it. Here I can put. I will reload it. Our alert is here. This is the run. Then I will show 3 console logs. Then I will do OK. And this is asking me the number. I will write here. And I will do OK. So as I wrote 420. Are you sure you want to leave this computer? And blast your computer. I used the prompt. I should have done this. I will confirm this. I will do this. And I will reload. And I will do this. And I will put 54 again. Are you sure you want to leave this page. And blast your computer. Yes. I will do OK. Don't worry. No one will get blasted. No. I was joking. This was editing. And computer is blasting. And computer is blasting. I used to know the part of the blasting computer. If I say cancel. Then your computer is not blasting. So this time it didn't blast. So I wrote this. You can use this kind of statements. So I just want to tell you. What is JavaScript capable of? What are the things? And we will do it. And our goal is that we can use JavaScript on the front end. To manipulate buttons. To play with DOM. To create a query with JavaScript. To select a query. But the goal is to create interactive websites. And my goal with this video is that You can see this once. With scores. If you see this course once. Then you can get ready for your job. I can do anything. I made a very smooth video with Netflix. You can also create any website. If you are enjoying it. I will request you to like this video. And write in the comment. And if you like this video. I am excited. So I will get two interactions with this course. Because there are few people who are watching this video. The last videos. So write in the comment section. And like this video. Now I will show you. Now write on Google. And you will come to this website. Where you can install Node.js. So download this Windows. If you have not used Node.js in your life. Then this will be downloaded. This is the latest version 20. So you can update if you have installed it before. Because we are going to use the latest version. So here. You see it is running. After that the installer is downloaded. And as soon as it runs. Next. Accept the license terms. And install it like a game. Now automatically install it. I will not install it. Because it takes a lot of time. It installs a lot of things. And as soon as I install it. You can see here. I will do yes. And it is installing. And here you can see. I can finish it. As soon as I finish. Node.js will be installed. Now if you write right. And open the terminal. And it will only have Node.minus.version. So what will happen? You will type in Node.minus.version. You should show version 20. And the latest version of Node.js. Now let me show you one more thing. What is Node.js? Node.js is basically JavaScript's V8 engine. Which Chrome uses. Chrome uses JavaScript's V8 engine to run your script. After removing it. It was installed in a C++ program. To run it. And I am not sure I am pronouncing it. Correct. But what did run it? It was installed in C++ program. To run JavaScript. And what happened after that. It was like using JavaScript's powers. Now it was able to be used in our computer. In our server. Now I will run Python program directly. If you have used Python by any chance. Or C++ C program. Any kind of program. If you have run it. You can run it with Node. I will show you. So this script.js. If I want to run it. I will remove the terminal. And I will simply write Node. And I will write script.js. But I want to warn you. That this script will not run as it is. Because there are some elements in it. Which are uploaded in the browser. Like prompt, confirm. These are uploaded in the browser. So if I write Node. And write script.js. So it will not run. You can see that the term Node is not recognized. So I will restart it. I will restart it. Shift right click. When I write Node. And I will write script.js. Node. Script.js. It gave me an error. It says that I don't know what is this alert. Because it is only uploaded in the browser. So for this I will make a new script. In the name of new.js. And I will add console logs. Not alert. I will add console logs. And my first console log. Will be HelloWord. So I will write HelloWord. If I write Node.js. And enter. So you can see that everything is printed. So whatever work I was doing in my browser. Now I can do all that work. In script.js. In my computer. I can practice JavaScript. By running this Node.js script. By using Node.js. You can write some programs. Like organizing some content of your folder. Making new folders. Move files in a folder. You can make it. Or connect it to the internet. And make a file down. All these software can be made with Node.js. You can write JavaScript program. And run it from Node.js. And all these things are possible. So Node.js possibilities are endless. We will see how to make the backend of the website. With Node.js. So I will summarize this video. First of all you can use JavaScript in both backend and frontend. If you use it in backend. You can use Node.js to run this program. In frontend you can run it. Or you can make a script.js file. You can include it in your HTML. Now the JavaScript Node.js running. And the JavaScript running in your browser. There is a big difference. Because you get extra elements in browser. Like prompt. And confirm. Document.getElementById. Document.object You get all that. But you get some things here. Like you don't get here. You can read out the file content. And print it. And you can alter it. You can do all these things in Node.js programs. There is a high similarity. Both are JavaScript. The syntax is exactly the same. Node.js uses JavaScript in backend. And the content in script.js Which you can include in your HTML. Which is your JavaScript. Which is running in browser. Which is running in browser. And you get elements in it. You can change styles from JavaScript. Like I can write something like Document. And I can write Title is equal to And I can write I am good I have written I am good And if I show you the title of this document. I will reload it. And I will reload it. And I have closed the server. If I run this index.js I will run it again. And I will cancel it. And I am good. Document.title is equal to You can change the title. You can change styles. Document.body. Style. Background color is equal to You can get it from CSS property From JavaScript. You can change the background color. If I do something like this. It is equal to red. I will run it. I will reload it. And you see its background color is red. And it adds inline CSS. It will add inline CSS in body. This code adds inline CSS. You can use it in any element. You can use it in any element. We will see this later. But just to tell you about the possibilities of JavaScript. What can JavaScript do? We have set up Node.js. We have set up NPM. By default if you write NPM. And you will enter it. By writing NPM. You will get NPM installed. You will see NPM minus minus version. And when you write minus minus version. You will see NPM version. This is NPM. Node package manager. Which helps in installing packages in Node.js. If someone has written a package or code. You can use it. In your Node.js. In your JavaScript. And it is very interesting. We will use packages. When we will make websites. We will install packages. We will not write every code. We will solve our problem at hand. With that said. I hope you are enjoying. Tell me in the comment section. How is this so far? There is one more request. You can go to the play list of the Sigma Web Development course. And go to the first video. And review this course. How is this course? Many people are watching this course. Many people are watching this course. I am putting so much energy into this course. And I am trying to create the best course out there. So I want you to go to the first video. And tell me the truth about this course. So I hope you are enjoying this course. That's all for this video. Thank you so much for watching this video. And I will see you next time. Subscribe to our channel."
+}

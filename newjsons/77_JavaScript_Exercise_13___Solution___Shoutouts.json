@@ -1,0 +1,1398 @@
+{
+    "chunks": [
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 15.0,
+            "text": " Guys, I had given you guys a web page builder  and many of you guys solved that exercise in this video  First of all, I will give you guys the solution  and after that we will give shout out to those who solved it  You guys like this video and write in the comment section"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 15.0,
+            "end": 33.0,
+            "text": " Let's write sigma batch OP in the computer screen  Let's roll the intro  Music  So guys, I have come to the computer screen  and first of all I have given you guys a question in video number 73"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 33.0,
+            "end": 45.0,
+            "text": " I am going to show you guys that  and I will close it here  I will make a folder in video number 77  and the question I gave you guys is in video number 73  So let's do this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 46.0,
+            "end": 58.0,
+            "text": " Let's make a folder in video number 77  and I am going to copy the files in it  So I have copied the files in video number 73  and I am going to open it in VS code  The question was very simple"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 58.0,
+            "end": 69.0,
+            "text": " Many people said that the question was tricky  but I disagree  The question was very straightforward  We had to write a function to make a card  and as we will do that function"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 69.0,
+            "end": 78.0,
+            "text": " the card will be created  So let's start the word wrap  and start  I have made a container in index.html  What I have to do is"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 78.0,
+            "end": 87.0,
+            "text": " create a card function  and finish this function  So let's finish this  So what I will do here is  I will make a variable of html"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 87.0,
+            "end": 98.0,
+            "text": " I will write let html is equal to  I will write let html is equal to  and let html is equal to  I will write a empty string here  I have put this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 98.0,
+            "end": 106.0,
+            "text": " After putting this, what I will do is  I will add whatever I want to add here  I will do that  But first I have to make a card  I will open it"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 106.0,
+            "end": 115.0,
+            "text": " and what I have to do first is  make a display flex  So the first thing I will do is  generate this card as it is  So I will come to index.html"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 115.0,
+            "end": 125.0,
+            "text": " and I will make a div.card here  First I will put some styles  and I will write in style tag  that the one who is going to make a card  display flex in this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 125.0,
+            "end": 135.0,
+            "text": " After displaying flex  I will want  that first go to 1  and text here  So I will divide it into two parts"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 135.0,
+            "end": 145.0,
+            "text": " I will say that there is a div.image  and one of them is div.text  So this is div.image  and I will have a div.text  So I have divided it into two parts"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 145.0,
+            "end": 153.0,
+            "text": " div.image, div.text  The image part will be in it  and the image is  I have put the link here  Yes, I have put it"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 153.0,
+            "end": 160.0,
+            "text": " So I will copy it as it is  for now  and what I will do here  I will say that here  an img tag will be used"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 160.0,
+            "end": 168.0,
+            "text": " which will come like this  I will also wrap it  All set is short cut  if you don't know  So I have done this here"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 168.0,
+            "end": 175.0,
+            "text": " I will see it preview  how it looks  So now it looks like this  Okay, I have to make a bad card  So I will do one thing"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 175.0,
+            "end": 184.0,
+            "text": " which is my card  which is my card  What I will do in it  I will give the border  Border 2 pixel"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 184.0,
+            "end": 192.0,
+            "text": " Solid black  This is a temporary border  I am giving it to see this card  Okay  Now I will put text in my div.text"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 192.0,
+            "end": 202.0,
+            "text": " I want that my text  to come vertically down  First of all, I will put it in this text  So I will do  that my script.js"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 202.0,
+            "end": 210.0,
+            "text": " I will put text in it  just to show you  So I am making this  So I have put this text  And in this text"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 210.0,
+            "end": 217.0,
+            "text": " The first thing will be  It will be an H1  So I will put it in H1  and the second thing  What will be that?"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 217.0,
+            "end": 224.0,
+            "text": " It is written  Code with Harry dot views  and whatever is written  So I will put a paragraph in it  Okay, and I will write"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 224.0,
+            "end": 231.0,
+            "text": " the name of the channel here  I will write code with Harry  Okay, I will write code with Harry  First of all  Code with Harry"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 231.0,
+            "end": 237.0,
+            "text": " Okay, and after that  I will put a dot  I guess  Yes, and after that  I will write 727K views"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 237.0,
+            "end": 245.0,
+            "text": " 727K views  And after doing this  I will write here  Two months ago  Okay, after putting the dot"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 245.0,
+            "end": 253.0,
+            "text": " Two months ago  Okay  And here M small I guess  Because when I am cloning  I will do exact cloning"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 253.0,
+            "end": 261.0,
+            "text": " Okay, my target will be  I will make exact cloning  I will make anything  Okay, so I will do this  And along with this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 261.0,
+            "end": 268.0,
+            "text": " The views of 727  It is done for two months  Let's see how it looks  I know it will not look perfect  But still it looks quite right"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 268.0,
+            "end": 277.0,
+            "text": " And to make it better  I will do that  Maybe the width of this  The width of my card  I will specify here"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 277.0,
+            "end": 282.0,
+            "text": " I will say  Do the width  Maybe pixels  I will do it  400 pixels"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 282.0,
+            "end": 288.0,
+            "text": " So if I make its width  Something like this  It will definitely break  Okay  So now because I have made its width"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 288.0,
+            "end": 295.0,
+            "text": " 400 pixels  I will have to specify the width of this image  And text  And if I do not do this  Then this will break"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 295.0,
+            "end": 304.0,
+            "text": " Okay, so it is better for me  That I specify its width  So what will I do  Because the full width of the  Full width card is not going to be made"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 304.0,
+            "end": 313.0,
+            "text": " I will not make that  And I just want to make sure that  This is not going to be too much  So I will not make the full width card  So I will increase it a little"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 313.0,
+            "end": 320.0,
+            "text": " I had a zoom in the browser  Which I did not see  And I have increased it  And I think we are good  I will just give the fonts a little"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 320.0,
+            "end": 327.0,
+            "text": " Which is going to be my image  I will say that the image in the dot image  The IMG  Which is IMG  What do you do"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 327.0,
+            "end": 334.0,
+            "text": " That the width of it  200 pixels  Okay, let's see what it does  Yes, it's okay  It's okay"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 334.0,
+            "end": 343.0,
+            "text": " And after that  How is my font size  I will come back to my card  From the beginning  This is one line"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 343.0,
+            "end": 351.0,
+            "text": " And this is quite a big card  So I can make it bigger  By the way, the box  So I work  I will increase the width a little more"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 351.0,
+            "end": 356.0,
+            "text": " I will increase the width of the width  Okay  And I think this is good  This is fine  I do not think there is any problem"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 356.0,
+            "end": 362.0,
+            "text": " For now  But I will show you one more thing  If you come here  And if you come here  Look, there is padding up and down"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 362.0,
+            "end": 371.0,
+            "text": " So in H1  Which is our dot text  H1 in dot text  The padding top  Suppose you can do it"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 371.0,
+            "end": 378.0,
+            "text": " 10 pixels 0  And along with that  Along with dot H1  Which is  Sorry, in dot text"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 378.0,
+            "end": 385.0,
+            "text": " H1 and the paragraph  You can say that the padding  Will be from up and down  10 pixels  And from down"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 385.0,
+            "end": 391.0,
+            "text": " You adjust it from here  If you want to reduce it  Then you can reduce it  Sorry, you can reduce it  Okay"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 394.0,
+            "end": 400.0,
+            "text": " Okay, you can reduce it as much as you want  If you want 1 pixel  You can do 1 pixel  You can do 2 pixels  You can do 2 pixels"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 400.0,
+            "end": 406.0,
+            "text": " If you want 2 pixels  You can do 2 pixels  I will do 2 pixels for now  For now  Okay, so if I do 2 pixels"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 406.0,
+            "end": 411.0,
+            "text": " Padding  Okay  So I can do that  So I have done 2 pixels 0  And this is what it looks like"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 411.0,
+            "end": 420.0,
+            "text": " Okay, so my card is quite a big  It has been designed  Now one thing that is challenging  Is that  We have to put it in the time stamp"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 420.0,
+            "end": 426.0,
+            "text": " Okay  So how will it be put in?  Now one more thing  I would like to say that  I will center the card"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 426.0,
+            "end": 434.0,
+            "text": " In this  Justify content  Okay  And what will happen if I center the Justify content?  Everything will come in the center"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 434.0,
+            "end": 442.0,
+            "text": " And I will center the Align items  And when I center the Align items  Then it will come in the Card Center  And we can give the font  Okay"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 442.0,
+            "end": 447.0,
+            "text": " So this font  Can be given  The font  Whatever it is  If you want to make it very exact"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 447.0,
+            "end": 455.0,
+            "text": " Then how can you use the word font?  That option is available to you  So you can do this  Okay, great  Now how will this capsule be made?"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 455.0,
+            "end": 463.0,
+            "text": " So I will do this  I will make this capsule in the image  I will make it in the dot image  So I am not adding any more styles  In this card"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 463.0,
+            "end": 472.0,
+            "text": " If you want you can add it  But I will let it be like this  Now I have become the card template  I will document the format  And I will keep this card template"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 472.0,
+            "end": 479.0,
+            "text": " As  Text  As a string  So this will go as a string  In the script.js"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 479.0,
+            "end": 488.0,
+            "text": " So this is my HTML  Now I will make some variables in this HTML  I want to make a variable for the title  So because I am making a variable for the title  So what will I do here?"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 488.0,
+            "end": 493.0,
+            "text": " I will write $  And I will write here  Title which is coming from my function  And similarly  I will do this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 493.0,
+            "end": 501.0,
+            "text": " In other things  Like the channel name  So I will name the C here  Then there are so many views here  And I will have to make for that"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 501.0,
+            "end": 507.0,
+            "text": " A  Variable  So what will I do here?  I will convert it to K  Or I will do both K and M"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 507.0,
+            "end": 518.0,
+            "text": " And I will show you here  And I will name the variable here  That  Views2  I will name this variable"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 518.0,
+            "end": 527.0,
+            "text": " Or I will say that  Process Views  Or I will do something like this  That  I will do the view number"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 527.0,
+            "end": 535.0,
+            "text": " You can keep any meaning of the variable  If you keep the name  So I will say  This view number is equal to  It will be"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 535.0,
+            "end": 542.0,
+            "text": " If  If Views  If  Views is less than  Now here"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 542.0,
+            "end": 548.0,
+            "text": " Views is a string  Views is the whole number  So I will say  If Views is less than  100,000"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 548.0,
+            "end": 555.0,
+            "text": " If 100,000 is less than  Views  So what should I do now?  I will do the view number  How much?"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 555.0,
+            "end": 563.0,
+            "text": " I will do the view number  Views divided by  1000  Okay  And after this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 563.0,
+            "end": 570.0,
+            "text": " You can do this  I will keep the name ViewSTR  Okay  I will keep the name ViewSTR  ViewSTR is looking good"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 570.0,
+            "end": 576.0,
+            "text": " ViewSTR  And here  Views divided by 100  And  What will you do after this?"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 576.0,
+            "end": 585.0,
+            "text": " You will add K in this  Okay, you will add K in this  Okay  And you will do this here  And finally"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 585.0,
+            "end": 594.0,
+            "text": " Your work will be done  But if  And this thing is worth  For our nice service  It is less than 100,000"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 594.0,
+            "end": 600.0,
+            "text": " This is your worth  The whole  I will say  Up to 1 million  It is worth 1 million"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 600.0,
+            "end": 609.0,
+            "text": " If it is bigger than 1 million  Else if  Our Views  Are bigger than 1 million  So I will say"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 609.0,
+            "end": 616.0,
+            "text": " If  It is greater than 1 million  Then what will you do?  ViewSTR  You will divide it from 2 million"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 616.0,
+            "end": 622.0,
+            "text": " And you will add M  So I will see  If the logic is working  Or not  3"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 622.0,
+            "end": 628.0,
+            "text": " And 1 will be 0  And after this  Your ViewSTR will be added  Okay  So this is done"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 628.0,
+            "end": 635.0,
+            "text": " And after this  Else what will happen?  Otherwise what will you do?  It is a small account  So let ViewSTR is equal to"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 635.0,
+            "end": 641.0,
+            "text": " What will you do?  ViewSTR  And I made a mistake  I should make  Let ViewSTR"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 641.0,
+            "end": 647.0,
+            "text": " Out  Because if I do this  Then what will happen?  My  ViewSTR will never work"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 647.0,
+            "end": 652.0,
+            "text": " Okay  So now see  I have made Views  And here  What else am I giving?"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 652.0,
+            "end": 657.0,
+            "text": " What else am I passing?  I am passing the image  So the URL  That is going to come  SRC is equal to"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 657.0,
+            "end": 663.0,
+            "text": " In  This URL will also come  From here  From here  Not from the duration"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 663.0,
+            "end": 670.0,
+            "text": " It will come from the thumbnail  Okay  It will come from the thumbnail  Then months old  Will come here"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 671.0,
+            "end": 677.0,
+            "text": " And after this  Duration  Now I will make the capsule  That I had made in the capsule  Quickly"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 677.0,
+            "end": 684.0,
+            "text": " So I am writing here  That I had made  I have set the control  1306  So the capsule"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 684.0,
+            "end": 689.0,
+            "text": " First of all  What I will do is  That my  This  Image"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 689.0,
+            "end": 694.0,
+            "text": " That my image class  I will say  That my image  Position it  I will show you this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 694.0,
+            "end": 701.0,
+            "text": " From here  And I hope you are here  I hope you are here  So what I did  That I am the SRC"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 701.0,
+            "end": 706.0,
+            "text": " This element  I will open it a little  This is  This is my card image  First of all"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 706.0,
+            "end": 711.0,
+            "text": " What I will do is  I will put a position relative  It will not have anything  Position relative  Then the capsule"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 711.0,
+            "end": 716.0,
+            "text": " My class is equal to  This capsule  What I will do on this  I will put  Position"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 716.0,
+            "end": 721.0,
+            "text": " I will put more  I will put  Position absolute  Okay  After this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 721.0,
+            "end": 726.0,
+            "text": " I will put  Bottom 0  I will put bottom 0  And I will put  Z index"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 726.0,
+            "end": 731.0,
+            "text": " I will do  Z index  Okay  So its Z index  It will come up"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 731.0,
+            "end": 736.0,
+            "text": " And bottom 0  I did  And where did it go  Bottom 0  I did"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 736.0,
+            "end": 741.0,
+            "text": " Z index 10  I will do  Left  I will do  Zero"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 741.0,
+            "end": 746.0,
+            "text": " Okay  Now where did it go  Capsule  Okay  It is here"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 746.0,
+            "end": 751.0,
+            "text": " It is visible  But I have to give it  Background  Okay  So I will do"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 751.0,
+            "end": 756.0,
+            "text": " Bottom 0  I will do  Right 0  So it is visible  It is visible"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 756.0,
+            "end": 762.0,
+            "text": " In fact  What we had read  It is visible  In this video  And after making this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 762.0,
+            "end": 767.0,
+            "text": " What will I do  I think I am good  After this  I will give background color  I will give"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 767.0,
+            "end": 772.0,
+            "text": " Background  Okay  I will give gray  And I will give opacity  I will give it"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 772.0,
+            "end": 779.0,
+            "text": " 0.5  No 0.5  So it is too much  And I will not give gray  It is a little blackish type"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 779.0,
+            "end": 784.0,
+            "text": " Its color  Thumbnail is blackish type  Text color is white  Okay  So I will give"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 784.0,
+            "end": 789.0,
+            "text": " White  Okay  And it is quite black  It is not even gray  This is the color"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 789.0,
+            "end": 794.0,
+            "text": " And I will give  Then after this  Padding  Padding  I will give"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 794.0,
+            "end": 799.0,
+            "text": " 2 pixels  No  I will give  5 pixels  Is it too much"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 799.0,
+            "end": 804.0,
+            "text": " 4 pixels  3 pixels  Okay  3 pixels is good  And then"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 804.0,
+            "end": 809.0,
+            "text": " Border radius  Border  Border radius  I will give  3 pixels"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 809.0,
+            "end": 814.0,
+            "text": " And I will give  Like it  And in the bottom section  Challenge accepted  And after doing this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 814.0,
+            "end": 819.0,
+            "text": " I don't know  My keyboard is broken  I am using ROKIS  This is playing video  I don't know what is going on"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 819.0,
+            "end": 827.0,
+            "text": " I will type  And 4 pixels  Okay  And after doing this  I will copy and paste it"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 827.0,
+            "end": 832.0,
+            "text": " Okay  So it is my thumbnail  Thumbnail is good  I can do a little smaller  I will not go there"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 832.0,
+            "end": 837.0,
+            "text": " I will give  Smaller  Or smaller  Or smaller  I can do 14 pixels"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 837.0,
+            "end": 843.0,
+            "text": " Okay  You can change the font foot  I am not telling you all that  Okay  So I did this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 843.0,
+            "end": 848.0,
+            "text": " And I will put it here  In the styles  I will put it in whose styles  I will put it in this  First of all"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 848.0,
+            "end": 857.0,
+            "text": " I will do my image  I will do the position of dot image  Relative  Okay  Then after this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 857.0,
+            "end": 864.0,
+            "text": " The dot image  Capsule  Dot  Capsule  Or directly I can say"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 864.0,
+            "end": 871.0,
+            "text": " Dot Capsule  I will document it  So you see  I will reload it  So my card is ready"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 871.0,
+            "end": 878.0,
+            "text": " Okay  And then you see  Exactly how it is displayed  All that  You can do it"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 878.0,
+            "end": 883.0,
+            "text": " If you think this is black  Exact color  You can see it from here  Use the pencil  But I am not looking"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 884.0,
+            "end": 890.0,
+            "text": " And I will remove this border  There is no border in it  Maybe I will keep the border  Okay  And along with the border"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 890.0,
+            "end": 898.0,
+            "text": " Which is our card  I want to do one more thing on this  I have done the display flex  I want to add padding  I did 10-12 pixels"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 898.0,
+            "end": 903.0,
+            "text": " So that it is made far away  From each other  Okay  I have done this  Now after doing this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 903.0,
+            "end": 911.0,
+            "text": " I will simply do  The capsule here  I will put the duration in it  And it will work  Okay then I will put it in the duration"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 911.0,
+            "end": 920.0,
+            "text": " Something like this  I will put it in the duration  Okay  And what I will do now  When the function will go"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 920.0,
+            "end": 926.0,
+            "text": " Create card  So what will it do  That the HTML  It will say  Document"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 926.0,
+            "end": 932.0,
+            "text": " Dot  Query selector  And I will say  My dot container  My container class"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 932.0,
+            "end": 941.0,
+            "text": " And I will put it in double quotes  So  I did this  And I will say  Dot inner HTML"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 941.0,
+            "end": 947.0,
+            "text": " Is equal to  HTML  That's about it  Okay and I will reload this card  So here"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 947.0,
+            "end": 953.0,
+            "text": " And I should not do this  I should do this  That  Add in its inner HTML  Okay is equal to this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 954.0,
+            "end": 959.0,
+            "text": " Plus HTML  Okay  And if I do this  Then this card will come in one more place  And why did not I add padding"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 959.0,
+            "end": 966.0,
+            "text": " I had added padding in the card  Okay  With padding  I will have to add margin  So I will add margin"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 966.0,
+            "end": 975.0,
+            "text": " Maybe 5 pixels  So that we can make it far away from each other  Why did not I add margin  What is the problem  I have added margin in the card"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 975.0,
+            "end": 980.0,
+            "text": " Oh  Actually what happened  No  Nothing happened  I should have added margin"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 980.0,
+            "end": 986.0,
+            "text": " Why did not I add margin  Why did not I add margin  I had added margin  Okay I have added margin in the capsule  Oops"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 986.0,
+            "end": 992.0,
+            "text": " So I want to add  I want to add margin in the card  Okay  And here you see  It came"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 992.0,
+            "end": 998.0,
+            "text": " It came here  Okay  So you can see here  That this card has started adding  And I will run this function as many times as possible"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 998.0,
+            "end": 1009.0,
+            "text": " This will keep adding from the card  Okay so if I show you  I know  I want to run this function again  And maybe I run it for another topic"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1009.0,
+            "end": 1019.0,
+            "text": " I know I run it  I am just making sure that you see  I know I want to do 3  I know I want to do 7  8"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1019.0,
+            "end": 1024.0,
+            "text": " I want to do this  What is this  How many months old  I want to show you  Show 4 months old"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1024.0,
+            "end": 1032.0,
+            "text": " And then I want to  I will keep the same image  I will do intro 2  I will do the exp  Js"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1032.0,
+            "end": 1037.0,
+            "text": " Okay  And I will enter  See this one more card  Intro to exp  Js"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1037.0,
+            "end": 1043.0,
+            "text": " And this one is coming  Okay  So you can do all this  And I will not give the width in this video  So what will happen"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1043.0,
+            "end": 1050.0,
+            "text": " That this will take full width  So maybe I will take the width  Which is  I will take  See what is 780"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1050.0,
+            "end": 1057.0,
+            "text": " Now I will do  I will do it here  I will put a million  And I will see  What is the million"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1057.0,
+            "end": 1064.0,
+            "text": " Yes 78 million  You can see  So if I am only 78  What will happen here  If I am only 78"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1065.0,
+            "end": 1072.0,
+            "text": " So this is 78  Yes this is 0.078k  Actually  So I will have to do one thing  I will have to say"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1072.0,
+            "end": 1081.0,
+            "text": " If the views are less than 100  Okay  So I will have to do this  Less than 1000  Then do this"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1081.0,
+            "end": 1088.0,
+            "text": " And the views  Yes this will be done  Now it will be done  See if I will put  78 here"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1088.0,
+            "end": 1094.0,
+            "text": " So this is 78  Okay  It is not here  Let me see  Let's do the intro"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1094.0,
+            "end": 1101.0,
+            "text": " And I will mute it  So you can see  It is not here  0.078  Let me see"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1101.0,
+            "end": 1108.0,
+            "text": " What will happen  Okay so I should have  Views equal to Views  And not plus K  So now this should work"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1108.0,
+            "end": 1116.0,
+            "text": " So now if I do this  See 78 views are here  And if I put the old call  So you see here  78M views are here"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1116.0,
+            "end": 1124.0,
+            "text": " And if I put this call  So this will be 78k  See  Yes now our function is running  Absolutely right"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1124.0,
+            "end": 1132.0,
+            "text": " I will keep running this  It will generate the dynamic content  And my website will add it  So I can do this with a button click  You have to try it"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1132.0,
+            "end": 1138.0,
+            "text": " Make a button  Put a click in it  Put a list on it  As soon as it clicks  You can add it here"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1138.0,
+            "end": 1143.0,
+            "text": " Okay so you can do this  You can design it  That this is here  This is here  This is here"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1143.0,
+            "end": 1151.0,
+            "text": " You can do a lot of styling  But now I am going to  Shout out to all those  Who have solved this  So I hope you understand"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1151.0,
+            "end": 1158.0,
+            "text": " My solution  And I will quickly flip myself  So that you  Shout out to me  It becomes easy for me"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1158.0,
+            "end": 1168.0,
+            "text": " So I will give you this solution  I hope you understand this solution  I hope you understand it  I hope you understand it  Now what we will do"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1168.0,
+            "end": 1176.0,
+            "text": " Shout out to those who have solved it  So here shout out to Dark Code  Shout out to Rohit Kumar  Shout out to Dilip Kuchwa  Shout out to the solution"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1176.0,
+            "end": 1185.0,
+            "text": " Who has given his solution  And he has written a lot of styling  And tried to solve it  Like I tried  But let me see"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1185.0,
+            "end": 1196.0,
+            "text": " Does their solution work or not  So let's see  So what I will do here  I will quickly  Make a solution.html"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1196.0,
+            "end": 1201.0,
+            "text": " Just to see  What they have made  It doesn't work  Yes it is working  It is quite good"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1201.0,
+            "end": 1207.0,
+            "text": " But the image is not showing well  Why?  Okay so he is saying  Put it in the URL  I am not putting it"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1207.0,
+            "end": 1212.0,
+            "text": " Put it in the URL  The image also looks good  It looks good  But big shout out  Because your code works"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1212.0,
+            "end": 1219.0,
+            "text": " So here Dilip Kuchwa  First of all  Shout out to Ashish Kuchwa  Shout out to Vichal Kuchwa  Shout out to Chandranah Unique Kuchwa"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1219.0,
+            "end": 1226.0,
+            "text": " Shout out to Developer Pankaj Kuchwa  Shout out to Technical Ved  I am Shujakhan Shakeel Ahmed  Yusuf Kunwar  And Musseeb Zahid"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1226.0,
+            "end": 1233.0,
+            "text": " And Sonu Center  It's Mihir  Musaib Zahir  Developer Shakeel Ahmed  User Zubair"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1233.0,
+            "end": 1242.0,
+            "text": " Islamic Center  And Dhokliya  Shakeel then paper  Then Musaib  Musaib Zahir"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1242.0,
+            "end": 1248.0,
+            "text": " Okay  Shout out to JoyXP Programmer  Shout out to Musaib  Shout out to Shivam  Shout out to FFYNX"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1248.0,
+            "end": 1257.0,
+            "text": " Shout out to Ankita Kree  Shout out to Sharma  Shout out to Rohan Das  See what Rohan Das did  Can he solve it or not"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1257.0,
+            "end": 1265.0,
+            "text": " Or just put it in the air  He will see the solution  Okay  And  Let's see"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1265.0,
+            "end": 1273.0,
+            "text": " What is this?  Why don't you see the image?  But I am the same person  Their font and the item  They are looking better"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1273.0,
+            "end": 1280.0,
+            "text": " They have also taken the font  from Google  I mean  It's a good thing  That they have taken the font"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1280.0,
+            "end": 1287.0,
+            "text": " I liked it  Why didn't they put the URL of the image  They have put the URL of the image  22.wappy  22.wappy"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1287.0,
+            "end": 1295.0,
+            "text": " I will have to put it on my computer  They have put the URL of 22.wappy  But it's okay  It's okay  They did a great job"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1295.0,
+            "end": 1304.0,
+            "text": " And they assumed  That I  Will put it in my URL  You can see it now  So in this solution"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1304.0,
+            "end": 1310.0,
+            "text": " Or I think his fonts are very good  The solution  Wow  This is looking amazing  Just looking like a wow"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1310.0,
+            "end": 1318.0,
+            "text": " Okay  And you can see here  How to get a shout out on Pisensee  They have put it here  Rohan Das has got 1 million views"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1318.0,
+            "end": 1324.0,
+            "text": " For the end  Okay big shout out  Then we will give shout out  Now we have  Parida Kaushivam shorts"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1324.0,
+            "end": 1330.0,
+            "text": " Raul VGL  Nani Chan  Bicorder games  Kome  Ayush Sharma"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1330.0,
+            "end": 1335.0,
+            "text": " Coding  To with Udham  Coding to with Udham  Let's see the solution  And this will be the last solution"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1335.0,
+            "end": 1340.0,
+            "text": " After this  We will end the video  Okay  So here they have put  Some links of the videos"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1340.0,
+            "end": 1349.0,
+            "text": " Which I think are very good  Okay  So what will I do  That their solution  I will run it quickly"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1349.0,
+            "end": 1358.0,
+            "text": " What happened brother  What happened brother  Your solution is not coming  It's not coming  Your solution is not coming"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1358.0,
+            "end": 1365.0,
+            "text": " It's not coming  What happened  See what's the problem  What happened  In their solution"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1365.0,
+            "end": 1371.0,
+            "text": " They are not making this  Bracket brookity  They didn't put it in common  No problem  Okay"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1371.0,
+            "end": 1378.0,
+            "text": " See fixed name  It's correct  But  They have also put it in Dham  And it's not a little bit"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1378.0,
+            "end": 1386.0,
+            "text": " It's a little bit  See how well they have made it  So shout out  They also make it big  So here we shout out"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1386.0,
+            "end": 1392.0,
+            "text": " Coding 2 with Udham  Big shout out  Tarun Payam  Gula Mustava  Chetan Singh"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1392.0,
+            "end": 1402.0,
+            "text": " Vicky Shukla  Teeth Raj  Jhanvi Adi Tex  The Alvar 0-2  Code with Rohit"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1402.0,
+            "end": 1411.0,
+            "text": " Ravindra Vallant  Mahi Farooqi  MD Irfan  Aishwarya Sinha  So here we have given"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1411.0,
+            "end": 1417.0,
+            "text": " Many shout outs  In the upcoming videos  There will be more exercises  You will get a shout out in that  So you guys access the playlist"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1417.0,
+            "end": 1427.0,
+            "text": " And I have updated all the source code  On the Github  You will see the updated source code  Up to video number 76  That's all for now guys"
+        },
+        {
+            "number": "77",
+            "title": "JavaScript Exercise 13 & Solution & Shoutouts",
+            "start": 1427.0,
+            "end": 1432.0,
+            "text": " Thank you so much guys  For watching this video  And I will see you next time"
+        }
+    ],
+    "text": " Guys, I had given you guys a web page builder and many of you guys solved that exercise in this video First of all, I will give you guys the solution and after that we will give shout out to those who solved it You guys like this video and write in the comment section Let's write sigma batch OP in the computer screen Let's roll the intro Music So guys, I have come to the computer screen and first of all I have given you guys a question in video number 73 I am going to show you guys that and I will close it here I will make a folder in video number 77 and the question I gave you guys is in video number 73 So let's do this Let's make a folder in video number 77 and I am going to copy the files in it So I have copied the files in video number 73 and I am going to open it in VS code The question was very simple Many people said that the question was tricky but I disagree The question was very straightforward We had to write a function to make a card and as we will do that function the card will be created So let's start the word wrap and start I have made a container in index.html What I have to do is create a card function and finish this function So let's finish this So what I will do here is I will make a variable of html I will write let html is equal to I will write let html is equal to and let html is equal to I will write a empty string here I have put this After putting this, what I will do is I will add whatever I want to add here I will do that But first I have to make a card I will open it and what I have to do first is make a display flex So the first thing I will do is generate this card as it is So I will come to index.html and I will make a div.card here First I will put some styles and I will write in style tag that the one who is going to make a card display flex in this After displaying flex I will want that first go to 1 and text here So I will divide it into two parts I will say that there is a div.image and one of them is div.text So this is div.image and I will have a div.text So I have divided it into two parts div.image, div.text The image part will be in it and the image is I have put the link here Yes, I have put it So I will copy it as it is for now and what I will do here I will say that here an img tag will be used which will come like this I will also wrap it All set is short cut if you don't know So I have done this here I will see it preview how it looks So now it looks like this Okay, I have to make a bad card So I will do one thing which is my card which is my card What I will do in it I will give the border Border 2 pixel Solid black This is a temporary border I am giving it to see this card Okay Now I will put text in my div.text I want that my text to come vertically down First of all, I will put it in this text So I will do that my script.js I will put text in it just to show you So I am making this So I have put this text And in this text The first thing will be It will be an H1 So I will put it in H1 and the second thing What will be that? It is written Code with Harry dot views and whatever is written So I will put a paragraph in it Okay, and I will write the name of the channel here I will write code with Harry Okay, I will write code with Harry First of all Code with Harry Okay, and after that I will put a dot I guess Yes, and after that I will write 727K views 727K views And after doing this I will write here Two months ago Okay, after putting the dot Two months ago Okay And here M small I guess Because when I am cloning I will do exact cloning Okay, my target will be I will make exact cloning I will make anything Okay, so I will do this And along with this The views of 727 It is done for two months Let's see how it looks I know it will not look perfect But still it looks quite right And to make it better I will do that Maybe the width of this The width of my card I will specify here I will say Do the width Maybe pixels I will do it 400 pixels So if I make its width Something like this It will definitely break Okay So now because I have made its width 400 pixels I will have to specify the width of this image And text And if I do not do this Then this will break Okay, so it is better for me That I specify its width So what will I do Because the full width of the Full width card is not going to be made I will not make that And I just want to make sure that This is not going to be too much So I will not make the full width card So I will increase it a little I had a zoom in the browser Which I did not see And I have increased it And I think we are good I will just give the fonts a little Which is going to be my image I will say that the image in the dot image The IMG Which is IMG What do you do That the width of it 200 pixels Okay, let's see what it does Yes, it's okay It's okay And after that How is my font size I will come back to my card From the beginning This is one line And this is quite a big card So I can make it bigger By the way, the box So I work I will increase the width a little more I will increase the width of the width Okay And I think this is good This is fine I do not think there is any problem For now But I will show you one more thing If you come here And if you come here Look, there is padding up and down So in H1 Which is our dot text H1 in dot text The padding top Suppose you can do it 10 pixels 0 And along with that Along with dot H1 Which is Sorry, in dot text H1 and the paragraph You can say that the padding Will be from up and down 10 pixels And from down You adjust it from here If you want to reduce it Then you can reduce it Sorry, you can reduce it Okay Okay, you can reduce it as much as you want If you want 1 pixel You can do 1 pixel You can do 2 pixels You can do 2 pixels If you want 2 pixels You can do 2 pixels I will do 2 pixels for now For now Okay, so if I do 2 pixels Padding Okay So I can do that So I have done 2 pixels 0 And this is what it looks like Okay, so my card is quite a big It has been designed Now one thing that is challenging Is that We have to put it in the time stamp Okay So how will it be put in? Now one more thing I would like to say that I will center the card In this Justify content Okay And what will happen if I center the Justify content? Everything will come in the center And I will center the Align items And when I center the Align items Then it will come in the Card Center And we can give the font Okay So this font Can be given The font Whatever it is If you want to make it very exact Then how can you use the word font? That option is available to you So you can do this Okay, great Now how will this capsule be made? So I will do this I will make this capsule in the image I will make it in the dot image So I am not adding any more styles In this card If you want you can add it But I will let it be like this Now I have become the card template I will document the format And I will keep this card template As Text As a string So this will go as a string In the script.js So this is my HTML Now I will make some variables in this HTML I want to make a variable for the title So because I am making a variable for the title So what will I do here? I will write $ And I will write here Title which is coming from my function And similarly I will do this In other things Like the channel name So I will name the C here Then there are so many views here And I will have to make for that A Variable So what will I do here? I will convert it to K Or I will do both K and M And I will show you here And I will name the variable here That Views2 I will name this variable Or I will say that Process Views Or I will do something like this That I will do the view number You can keep any meaning of the variable If you keep the name So I will say This view number is equal to It will be If If Views If Views is less than Now here Views is a string Views is the whole number So I will say If Views is less than 100,000 If 100,000 is less than Views So what should I do now? I will do the view number How much? I will do the view number Views divided by 1000 Okay And after this You can do this I will keep the name ViewSTR Okay I will keep the name ViewSTR ViewSTR is looking good ViewSTR And here Views divided by 100 And What will you do after this? You will add K in this Okay, you will add K in this Okay And you will do this here And finally Your work will be done But if And this thing is worth For our nice service It is less than 100,000 This is your worth The whole I will say Up to 1 million It is worth 1 million If it is bigger than 1 million Else if Our Views Are bigger than 1 million So I will say If It is greater than 1 million Then what will you do? ViewSTR You will divide it from 2 million And you will add M So I will see If the logic is working Or not 3 And 1 will be 0 And after this Your ViewSTR will be added Okay So this is done And after this Else what will happen? Otherwise what will you do? It is a small account So let ViewSTR is equal to What will you do? ViewSTR And I made a mistake I should make Let ViewSTR Out Because if I do this Then what will happen? My ViewSTR will never work Okay So now see I have made Views And here What else am I giving? What else am I passing? I am passing the image So the URL That is going to come SRC is equal to In This URL will also come From here From here Not from the duration It will come from the thumbnail Okay It will come from the thumbnail Then months old Will come here And after this Duration Now I will make the capsule That I had made in the capsule Quickly So I am writing here That I had made I have set the control 1306 So the capsule First of all What I will do is That my This Image That my image class I will say That my image Position it I will show you this From here And I hope you are here I hope you are here So what I did That I am the SRC This element I will open it a little This is This is my card image First of all What I will do is I will put a position relative It will not have anything Position relative Then the capsule My class is equal to This capsule What I will do on this I will put Position I will put more I will put Position absolute Okay After this I will put Bottom 0 I will put bottom 0 And I will put Z index I will do Z index Okay So its Z index It will come up And bottom 0 I did And where did it go Bottom 0 I did Z index 10 I will do Left I will do Zero Okay Now where did it go Capsule Okay It is here It is visible But I have to give it Background Okay So I will do Bottom 0 I will do Right 0 So it is visible It is visible In fact What we had read It is visible In this video And after making this What will I do I think I am good After this I will give background color I will give Background Okay I will give gray And I will give opacity I will give it 0.5 No 0.5 So it is too much And I will not give gray It is a little blackish type Its color Thumbnail is blackish type Text color is white Okay So I will give White Okay And it is quite black It is not even gray This is the color And I will give Then after this Padding Padding I will give 2 pixels No I will give 5 pixels Is it too much 4 pixels 3 pixels Okay 3 pixels is good And then Border radius Border Border radius I will give 3 pixels And I will give Like it And in the bottom section Challenge accepted And after doing this I don't know My keyboard is broken I am using ROKIS This is playing video I don't know what is going on I will type And 4 pixels Okay And after doing this I will copy and paste it Okay So it is my thumbnail Thumbnail is good I can do a little smaller I will not go there I will give Smaller Or smaller Or smaller I can do 14 pixels Okay You can change the font foot I am not telling you all that Okay So I did this And I will put it here In the styles I will put it in whose styles I will put it in this First of all I will do my image I will do the position of dot image Relative Okay Then after this The dot image Capsule Dot Capsule Or directly I can say Dot Capsule I will document it So you see I will reload it So my card is ready Okay And then you see Exactly how it is displayed All that You can do it If you think this is black Exact color You can see it from here Use the pencil But I am not looking And I will remove this border There is no border in it Maybe I will keep the border Okay And along with the border Which is our card I want to do one more thing on this I have done the display flex I want to add padding I did 10-12 pixels So that it is made far away From each other Okay I have done this Now after doing this I will simply do The capsule here I will put the duration in it And it will work Okay then I will put it in the duration Something like this I will put it in the duration Okay And what I will do now When the function will go Create card So what will it do That the HTML It will say Document Dot Query selector And I will say My dot container My container class And I will put it in double quotes So I did this And I will say Dot inner HTML Is equal to HTML That's about it Okay and I will reload this card So here And I should not do this I should do this That Add in its inner HTML Okay is equal to this Plus HTML Okay And if I do this Then this card will come in one more place And why did not I add padding I had added padding in the card Okay With padding I will have to add margin So I will add margin Maybe 5 pixels So that we can make it far away from each other Why did not I add margin What is the problem I have added margin in the card Oh Actually what happened No Nothing happened I should have added margin Why did not I add margin Why did not I add margin I had added margin Okay I have added margin in the capsule Oops So I want to add I want to add margin in the card Okay And here you see It came It came here Okay So you can see here That this card has started adding And I will run this function as many times as possible This will keep adding from the card Okay so if I show you I know I want to run this function again And maybe I run it for another topic I know I run it I am just making sure that you see I know I want to do 3 I know I want to do 7 8 I want to do this What is this How many months old I want to show you Show 4 months old And then I want to I will keep the same image I will do intro 2 I will do the exp Js Okay And I will enter See this one more card Intro to exp Js And this one is coming Okay So you can do all this And I will not give the width in this video So what will happen That this will take full width So maybe I will take the width Which is I will take See what is 780 Now I will do I will do it here I will put a million And I will see What is the million Yes 78 million You can see So if I am only 78 What will happen here If I am only 78 So this is 78 Yes this is 0.078k Actually So I will have to do one thing I will have to say If the views are less than 100 Okay So I will have to do this Less than 1000 Then do this And the views Yes this will be done Now it will be done See if I will put 78 here So this is 78 Okay It is not here Let me see Let's do the intro And I will mute it So you can see It is not here 0.078 Let me see What will happen Okay so I should have Views equal to Views And not plus K So now this should work So now if I do this See 78 views are here And if I put the old call So you see here 78M views are here And if I put this call So this will be 78k See Yes now our function is running Absolutely right I will keep running this It will generate the dynamic content And my website will add it So I can do this with a button click You have to try it Make a button Put a click in it Put a list on it As soon as it clicks You can add it here Okay so you can do this You can design it That this is here This is here This is here You can do a lot of styling But now I am going to Shout out to all those Who have solved this So I hope you understand My solution And I will quickly flip myself So that you Shout out to me It becomes easy for me So I will give you this solution I hope you understand this solution I hope you understand it I hope you understand it Now what we will do Shout out to those who have solved it So here shout out to Dark Code Shout out to Rohit Kumar Shout out to Dilip Kuchwa Shout out to the solution Who has given his solution And he has written a lot of styling And tried to solve it Like I tried But let me see Does their solution work or not So let's see So what I will do here I will quickly Make a solution.html Just to see What they have made It doesn't work Yes it is working It is quite good But the image is not showing well Why? Okay so he is saying Put it in the URL I am not putting it Put it in the URL The image also looks good It looks good But big shout out Because your code works So here Dilip Kuchwa First of all Shout out to Ashish Kuchwa Shout out to Vichal Kuchwa Shout out to Chandranah Unique Kuchwa Shout out to Developer Pankaj Kuchwa Shout out to Technical Ved I am Shujakhan Shakeel Ahmed Yusuf Kunwar And Musseeb Zahid And Sonu Center It's Mihir Musaib Zahir Developer Shakeel Ahmed User Zubair Islamic Center And Dhokliya Shakeel then paper Then Musaib Musaib Zahir Okay Shout out to JoyXP Programmer Shout out to Musaib Shout out to Shivam Shout out to FFYNX Shout out to Ankita Kree Shout out to Sharma Shout out to Rohan Das See what Rohan Das did Can he solve it or not Or just put it in the air He will see the solution Okay And Let's see What is this? Why don't you see the image? But I am the same person Their font and the item They are looking better They have also taken the font from Google I mean It's a good thing That they have taken the font I liked it Why didn't they put the URL of the image They have put the URL of the image 22.wappy 22.wappy I will have to put it on my computer They have put the URL of 22.wappy But it's okay It's okay They did a great job And they assumed That I Will put it in my URL You can see it now So in this solution Or I think his fonts are very good The solution Wow This is looking amazing Just looking like a wow Okay And you can see here How to get a shout out on Pisensee They have put it here Rohan Das has got 1 million views For the end Okay big shout out Then we will give shout out Now we have Parida Kaushivam shorts Raul VGL Nani Chan Bicorder games Kome Ayush Sharma Coding To with Udham Coding to with Udham Let's see the solution And this will be the last solution After this We will end the video Okay So here they have put Some links of the videos Which I think are very good Okay So what will I do That their solution I will run it quickly What happened brother What happened brother Your solution is not coming It's not coming Your solution is not coming It's not coming What happened See what's the problem What happened In their solution They are not making this Bracket brookity They didn't put it in common No problem Okay See fixed name It's correct But They have also put it in Dham And it's not a little bit It's a little bit See how well they have made it So shout out They also make it big So here we shout out Coding 2 with Udham Big shout out Tarun Payam Gula Mustava Chetan Singh Vicky Shukla Teeth Raj Jhanvi Adi Tex The Alvar 0-2 Code with Rohit Ravindra Vallant Mahi Farooqi MD Irfan Aishwarya Sinha So here we have given Many shout outs In the upcoming videos There will be more exercises You will get a shout out in that So you guys access the playlist And I have updated all the source code On the Github You will see the updated source code Up to video number 76 That's all for now guys Thank you so much guys For watching this video And I will see you next time"
+}

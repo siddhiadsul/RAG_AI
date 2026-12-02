@@ -1,0 +1,551 @@
+{
+    "chunks": [
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 0.0,
+            "end": 17.0,
+            "text": " Guys, we talked about Selectors in CSS and we said that  Selectors are used to select any element  which is going to apply style.  Now how can we apply style on elements and how can we select those elements?  For example, Element with an ID, Element with a class"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 17.0,
+            "end": 33.0,
+            "text": " We can target the element by its name  And we can also decide that if a particular type of element is applied in a particular type of element  then we can apply the styling.  I will explain the rules of applying this styling in this video  and I will explain the Selectors."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 33.0,
+            "end": 46.0,
+            "text": " It's fun to write down the Sigma patch in the comment section.  We have to maintain the high energy throughout the course.  I want to give you a heads up.  This video is a very important video of CSS.  So increase your excitement."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 46.0,
+            "end": 65.0,
+            "text": " Let's go to the computer screen.  Let's roll the intro.  Alright, guys, so I have already reached the computer screen.  The first thing I am going to do is to make a video of the 17th.  I will call the video 17 as the CSS."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 65.0,
+            "end": 78.0,
+            "text": " It is one of the most important videos.  Because if you consider it as a Selector,  then your work will be very easy.  So I will make a video of the 17th.  I will make an index.html here."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 78.0,
+            "end": 91.0,
+            "text": " And I am going to use the internal CSS.  I will not make a style sheet.  So that you can see how I am doing it.  I will do a lot of things here.  I will turn on the word wrap, screencast mode."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 91.0,
+            "end": 103.0,
+            "text": " So that you can know what button I am pressing.  And I will write CSS Selectors here.  And I will make a div here.  And I made a div here.  I am a div here."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 103.0,
+            "end": 117.0,
+            "text": " Guys, if you haven't accessed the Sigma web development playlist yet,  and the source code is getting updated.  So you should not be tensed about that.  Now I am going to do a simple thing.  I will preview it first."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 117.0,
+            "end": 129.0,
+            "text": " And I want to red the background of the div.  Now why do you want to red the background of the div?  Because I want to take the space of the div.  That is why I want to red it.  So I want to red it."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 129.0,
+            "end": 140.0,
+            "text": " So I will give the background of the div.  So I will call the div here.  I will set a style tag.  I will call the div.  Do the background."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 140.0,
+            "end": 150.0,
+            "text": " Do the background color.  Now this is our property.  This is the value.  I will tell you about other properties and values.  But for now you will understand that this is the property."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 150.0,
+            "end": 160.0,
+            "text": " And this is the value.  So what I did here.  This was Element Selector.  So I will write Element Selector.  And I will comment on it."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 160.0,
+            "end": 170.0,
+            "text": " In CSS, comments are written like this.  Here, forward slash star.  Whatever we write in the middle of star, forward slash,  are the comments in CSS.  So this is Element Selector."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 170.0,
+            "end": 180.0,
+            "text": " So the background is red.  This was our Element Selector.  Another basic Selector.  Now Element Selector, which I made here.  It is called Drop X."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 180.0,
+            "end": 190.0,
+            "text": " Drop X is that the moment I add another div here.  So what will happen?  The background of this div will also be red.  And it is possible that you want  to red the background of this div."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 190.0,
+            "end": 200.0,
+            "text": " So if you don't want  to red the background of this div.  What will you do?  You will use any other type of Selector.  And you will want to use any specific"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 200.0,
+            "end": 210.0,
+            "text": " Selector.  So I can say that do one thing.  Where the class is red, just red the div.  So I have redded the class.  Now because I have redded the class."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 210.0,
+            "end": 220.0,
+            "text": " Will you be able to see here?  If I write dot red.  And after that  if I red the background color.  I will comment on it."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 220.0,
+            "end": 230.0,
+            "text": " I don't want the div to be red.  So I will write  all the red.  So I will show you that this div will be red.  As you can see here."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 230.0,
+            "end": 240.0,
+            "text": " So here that is why I used  the class selector.  So this is our class selector.  I will write here.  The next selector I am going to tell you is"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 240.0,
+            "end": 250.0,
+            "text": " ID selector.  And you must have guessed  as soon as you heard the ID selector.  Let us say that I want that  the hashtag red"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 250.0,
+            "end": 260.0,
+            "text": " or let's do one thing.  Let's make an ID with the name green.  And if I write the background color green.  Wherever I give the ID green  it will be green."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 260.0,
+            "end": 270.0,
+            "text": " Here you can see that our  I am another div.  This is not a color. It is not a background color.  But as soon as I give it the ID green.  I will write here."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 270.0,
+            "end": 280.0,
+            "text": " I will give this ID.  Green. And you can see that  in the ID called green.  The background color will be green.  So this is our ID selector."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 280.0,
+            "end": 290.0,
+            "text": " It was simple.  We make things simple.  Now let me tell you what is the child selector.  And the source code  will do the same thing."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 290.0,
+            "end": 300.0,
+            "text": " So what is the child selector.  If I want  that the paragraph in the div  becomes blue.  So I say that the paragraph"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 300.0,
+            "end": 310.0,
+            "text": " in the div  becomes blue and the background color  becomes brown.  I want this.  So if I put a paragraph"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 310.0,
+            "end": 320.0,
+            "text": " in any div.  I am a  inside div.  So what will happen? This selector  will be lagoon."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 320.0,
+            "end": 330.0,
+            "text": " Because this is the child div.  This paragraph is the child div.  And I said that if any paragraph  is a child.  So what will happen?"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 330.0,
+            "end": 340.0,
+            "text": " So the background color will be brown.  And the color will be blue.  As simple as that.  So let me wrap this in a div.  Be careful."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 340.0,
+            "end": 350.0,
+            "text": " I will not do the div.  I will put it in the main  or any other element.  I will use the article tag.  So now this"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 350.0,
+            "end": 360.0,
+            "text": " paragraph is not in the div.  Now this paragraph is in the div.  So this will not be the lagoon property.  I will show you.  Now this is not the lagoon property."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 360.0,
+            "end": 370.0,
+            "text": " Because this selector means that if the div  is directly in the div.  Then what will happen?  This selector will be applied or not.  This is not the direct child."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 370.0,
+            "end": 380.0,
+            "text": " This is the article in the div.  Then this is the div.  But if I want  that if any paragraph  is a div descendant."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 380.0,
+            "end": 390.0,
+            "text": " Then this will be the property.  Then what will I do?  I have another way.  I will say  Descendant selector."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 390.0,
+            "end": 400.0,
+            "text": " Descendant selector.  Descendant selector is  simply  written like this.  I will write div."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 400.0,
+            "end": 410.0,
+            "text": " Then I will write space and then write p.  I am saying that the div should be  p in any element.  Whether it is in the article,  in the main, in the footer."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 410.0,
+            "end": 420.0,
+            "text": " It should be in the div.  Then it should be applied.  That means it should be a descendant of the div.  So you see here that this property is  lagoon again."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 420.0,
+            "end": 430.0,
+            "text": " So child selector should be  direct child.  I hope this makes sense to you.  Now there is one more universal selector.  This means all the elements"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 430.0,
+            "end": 440.0,
+            "text": " I want to give margin  0 and padding  0.  I will write p0.  I can write padding 0."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 440.0,
+            "end": 450.0,
+            "text": " All the elements have  margin 0 and padding 0.  The margin and padding that was  giving by default was our google chrome.  The margin and padding is over."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 450.0,
+            "end": 460.0,
+            "text": " As you have seen.  I hope you have understood.  There are many other selectors.  But these are the most used selectors.  Now I will tell you about"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 460.0,
+            "end": 470.0,
+            "text": " other selectors.  But these are the ones we will develop our web.  I don't want to confuse you.  And you can't learn  from the main selectors."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 470.0,
+            "end": 480.0,
+            "text": " So I want you to stay in this.  This is the most important.  It is made through 95%  of the web.  So let's focus on these."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 480.0,
+            "end": 490.0,
+            "text": " I hope you have understood.  You understood it very well.  There is one more selector.  I will tell you more.  It is called Cudo Selectors."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 490.0,
+            "end": 500.0,
+            "text": " I want to give you a link.  I will write  universal selector.  Universal  selector."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 500.0,
+            "end": 510.0,
+            "text": " Universal selector.  What is happening?  Why is the comment not working?  It is working.  Now I will write"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 510.0,
+            "end": 520.0,
+            "text": " PCudo  PCudo  I know it is called Cudo.  Don't write in the comment.  It is not PCudo."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 520.0,
+            "end": 530.0,
+            "text": " It is Pneumonia.  It is Psilent.  So tell me in the comment section.  When it was silent.  So let it be."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 530.0,
+            "end": 540.0,
+            "text": " Tell me in the comment section.  I will share the knowledge with you.  It is Cudo Selectors.  I have a link.  I have a link."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 540.0,
+            "end": 550.0,
+            "text": " I will write  Https  www.google.com  I will write Go to Google.  Go to Google."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 550.0,
+            "end": 560.0,
+            "text": " And  It is very good.  You will go to Google.  I want it to be white.  I will not keep it white."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 560.0,
+            "end": 570.0,
+            "text": " It will be yellow.  I will visit it.  I want it to be yellow.  A visitate  What will be its color?"
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 570.0,
+            "end": 580.0,
+            "text": " Its color will be yellow.  I will yellow the color.  Will it be yellow?  Yes.  If I want to see the yellow color after visiting."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 580.0,
+            "end": 590.0,
+            "text": " I can use the Cudo selector.  Okay.  You can see the color change here.  If you  do a link."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 590.0,
+            "end": 600.0,
+            "text": " That is the link  which is not visited.  If you want the color to be green.  I will put any link.  I will go to Facebook."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 600.0,
+            "end": 610.0,
+            "text": " I will go to Facebook.  I will do Google's G.  I will do Google's G.  Will it be green?  No."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 610.0,
+            "end": 620.0,
+            "text": " I have already visited Facebook.  I will have to write Facebook here.  I will write Facebook.  I will write Facebook.  I will do Facebook2."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 620.0,
+            "end": 630.0,
+            "text": " I will do Facebook2.  I have visited Facebook.  If you remember.  In initial few lectures.  I will tell you about two more selectors."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 630.0,
+            "end": 640.0,
+            "text": " Link related.  A active.  I will tell you.  If you type Cudo selector.  It will show you the image."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 640.0,
+            "end": 650.0,
+            "text": " If I want the background color to be red.  I will click on the link.  It will show you the background color red.  It means when you are clicking.  It will show you the background red."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 650.0,
+            "end": 660.0,
+            "text": " I will click on the link.  I know you don't want to use the background color red.  But that is just an example.  To show you how it works.  The easiest thing for me is to red the background color."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 660.0,
+            "end": 670.0,
+            "text": " Because you will know it directly.  Now.  Apart from AnkerTech.  We have some Cudo selectors.  The answer is yes."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 670.0,
+            "end": 680.0,
+            "text": " Definitely.  If I want.  To hover on AnkerTech.  Okay.  I want the background color to be red."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 680.0,
+            "end": 690.0,
+            "text": " The background color to be yellow.  If I hover.  You can see.  The background color to be yellow.  As I am hovering."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 690.0,
+            "end": 700.0,
+            "text": " I have written A hover.  The background color to be yellow.  So these are some Cudo selectors.  I will tell you one more Cudo selector.  If I want."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 700.0,
+            "end": 710.0,
+            "text": " There is a div.  The class.  It is a selector.  I am a selector.  I will name it one."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 710.0,
+            "end": 720.0,
+            "text": " You will not get confused with the selector.  ONE1.  I will tell you about the first child Cudo selector.  Because it will be a little tricky.  And this category is Cudo selector."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 720.0,
+            "end": 730.0,
+            "text": " This Cudo selector.  If I write P.  First child's background color.  That means.  Wherever P is the first child of your parent."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 730.0,
+            "end": 740.0,
+            "text": " The background color will be equal.  As you can see.  I have put a main tag here.  And here it is written P.  I am first."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 740.0,
+            "end": 750.0,
+            "text": " Here you can see.  Wherever the first child P is.  Which is here.  Which is P.  This class will be applied."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 750.0,
+            "end": 760.0,
+            "text": " So here.  The background color is equal.  But I will tell you again.  This is used when you develop web.  Soushing Cudo classes like this."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 760.0,
+            "end": 770.0,
+            "text": " What I will do in the description.  What I will do in the description.  I will put links about this type of things.  So if you want additional reading material.  If you want to see more Cudo classes."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 770.0,
+            "end": 780.0,
+            "text": " The link is in the description.  You will get it.  Maybe I will put it in pinned comment.  And if I forget. Please remind me.  If you have not given the link."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 780.0,
+            "end": 790.0,
+            "text": " I will give you all the links.  You can read about selectors from there.  We will read about this course.  And we will read about the main things.  Because we have to come on very fast projects."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 790.0,
+            "end": 800.0,
+            "text": " And make good real-world apps.  And then we have to do back-end.  We have to build the pace here.  I hope you are enjoying the course.  If you have not done this bookmark yet."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 800.0,
+            "end": 810.0,
+            "text": " Then click on this bookmark.  Save it.  So access the playlist.  Access the GitHub code.  Like the video. Share it."
+        },
+        {
+            "number": "17",
+            "title": "CSS Selectors MasterClass",
+            "start": 810.0,
+            "end": 816.0,
+            "text": " And meet me in the next video.  Thank you so much guys for watching this video.  And I will see you next time."
+        }
+    ],
+    "text": " Guys, we talked about Selectors in CSS and we said that Selectors are used to select any element which is going to apply style. Now how can we apply style on elements and how can we select those elements? For example, Element with an ID, Element with a class We can target the element by its name And we can also decide that if a particular type of element is applied in a particular type of element then we can apply the styling. I will explain the rules of applying this styling in this video and I will explain the Selectors. It's fun to write down the Sigma patch in the comment section. We have to maintain the high energy throughout the course. I want to give you a heads up. This video is a very important video of CSS. So increase your excitement. Let's go to the computer screen. Let's roll the intro. Alright, guys, so I have already reached the computer screen. The first thing I am going to do is to make a video of the 17th. I will call the video 17 as the CSS. It is one of the most important videos. Because if you consider it as a Selector, then your work will be very easy. So I will make a video of the 17th. I will make an index.html here. And I am going to use the internal CSS. I will not make a style sheet. So that you can see how I am doing it. I will do a lot of things here. I will turn on the word wrap, screencast mode. So that you can know what button I am pressing. And I will write CSS Selectors here. And I will make a div here. And I made a div here. I am a div here. Guys, if you haven't accessed the Sigma web development playlist yet, and the source code is getting updated. So you should not be tensed about that. Now I am going to do a simple thing. I will preview it first. And I want to red the background of the div. Now why do you want to red the background of the div? Because I want to take the space of the div. That is why I want to red it. So I want to red it. So I will give the background of the div. So I will call the div here. I will set a style tag. I will call the div. Do the background. Do the background color. Now this is our property. This is the value. I will tell you about other properties and values. But for now you will understand that this is the property. And this is the value. So what I did here. This was Element Selector. So I will write Element Selector. And I will comment on it. In CSS, comments are written like this. Here, forward slash star. Whatever we write in the middle of star, forward slash, are the comments in CSS. So this is Element Selector. So the background is red. This was our Element Selector. Another basic Selector. Now Element Selector, which I made here. It is called Drop X. Drop X is that the moment I add another div here. So what will happen? The background of this div will also be red. And it is possible that you want to red the background of this div. So if you don't want to red the background of this div. What will you do? You will use any other type of Selector. And you will want to use any specific Selector. So I can say that do one thing. Where the class is red, just red the div. So I have redded the class. Now because I have redded the class. Will you be able to see here? If I write dot red. And after that if I red the background color. I will comment on it. I don't want the div to be red. So I will write all the red. So I will show you that this div will be red. As you can see here. So here that is why I used the class selector. So this is our class selector. I will write here. The next selector I am going to tell you is ID selector. And you must have guessed as soon as you heard the ID selector. Let us say that I want that the hashtag red or let's do one thing. Let's make an ID with the name green. And if I write the background color green. Wherever I give the ID green it will be green. Here you can see that our I am another div. This is not a color. It is not a background color. But as soon as I give it the ID green. I will write here. I will give this ID. Green. And you can see that in the ID called green. The background color will be green. So this is our ID selector. It was simple. We make things simple. Now let me tell you what is the child selector. And the source code will do the same thing. So what is the child selector. If I want that the paragraph in the div becomes blue. So I say that the paragraph in the div becomes blue and the background color becomes brown. I want this. So if I put a paragraph in any div. I am a inside div. So what will happen? This selector will be lagoon. Because this is the child div. This paragraph is the child div. And I said that if any paragraph is a child. So what will happen? So the background color will be brown. And the color will be blue. As simple as that. So let me wrap this in a div. Be careful. I will not do the div. I will put it in the main or any other element. I will use the article tag. So now this paragraph is not in the div. Now this paragraph is in the div. So this will not be the lagoon property. I will show you. Now this is not the lagoon property. Because this selector means that if the div is directly in the div. Then what will happen? This selector will be applied or not. This is not the direct child. This is the article in the div. Then this is the div. But if I want that if any paragraph is a div descendant. Then this will be the property. Then what will I do? I have another way. I will say Descendant selector. Descendant selector. Descendant selector is simply written like this. I will write div. Then I will write space and then write p. I am saying that the div should be p in any element. Whether it is in the article, in the main, in the footer. It should be in the div. Then it should be applied. That means it should be a descendant of the div. So you see here that this property is lagoon again. So child selector should be direct child. I hope this makes sense to you. Now there is one more universal selector. This means all the elements I want to give margin 0 and padding 0. I will write p0. I can write padding 0. All the elements have margin 0 and padding 0. The margin and padding that was giving by default was our google chrome. The margin and padding is over. As you have seen. I hope you have understood. There are many other selectors. But these are the most used selectors. Now I will tell you about other selectors. But these are the ones we will develop our web. I don't want to confuse you. And you can't learn from the main selectors. So I want you to stay in this. This is the most important. It is made through 95% of the web. So let's focus on these. I hope you have understood. You understood it very well. There is one more selector. I will tell you more. It is called Cudo Selectors. I want to give you a link. I will write universal selector. Universal selector. Universal selector. What is happening? Why is the comment not working? It is working. Now I will write PCudo PCudo I know it is called Cudo. Don't write in the comment. It is not PCudo. It is Pneumonia. It is Psilent. So tell me in the comment section. When it was silent. So let it be. Tell me in the comment section. I will share the knowledge with you. It is Cudo Selectors. I have a link. I have a link. I will write Https www.google.com I will write Go to Google. Go to Google. And It is very good. You will go to Google. I want it to be white. I will not keep it white. It will be yellow. I will visit it. I want it to be yellow. A visitate What will be its color? Its color will be yellow. I will yellow the color. Will it be yellow? Yes. If I want to see the yellow color after visiting. I can use the Cudo selector. Okay. You can see the color change here. If you do a link. That is the link which is not visited. If you want the color to be green. I will put any link. I will go to Facebook. I will go to Facebook. I will do Google's G. I will do Google's G. Will it be green? No. I have already visited Facebook. I will have to write Facebook here. I will write Facebook. I will write Facebook. I will do Facebook2. I will do Facebook2. I have visited Facebook. If you remember. In initial few lectures. I will tell you about two more selectors. Link related. A active. I will tell you. If you type Cudo selector. It will show you the image. If I want the background color to be red. I will click on the link. It will show you the background color red. It means when you are clicking. It will show you the background red. I will click on the link. I know you don't want to use the background color red. But that is just an example. To show you how it works. The easiest thing for me is to red the background color. Because you will know it directly. Now. Apart from AnkerTech. We have some Cudo selectors. The answer is yes. Definitely. If I want. To hover on AnkerTech. Okay. I want the background color to be red. The background color to be yellow. If I hover. You can see. The background color to be yellow. As I am hovering. I have written A hover. The background color to be yellow. So these are some Cudo selectors. I will tell you one more Cudo selector. If I want. There is a div. The class. It is a selector. I am a selector. I will name it one. You will not get confused with the selector. ONE1. I will tell you about the first child Cudo selector. Because it will be a little tricky. And this category is Cudo selector. This Cudo selector. If I write P. First child's background color. That means. Wherever P is the first child of your parent. The background color will be equal. As you can see. I have put a main tag here. And here it is written P. I am first. Here you can see. Wherever the first child P is. Which is here. Which is P. This class will be applied. So here. The background color is equal. But I will tell you again. This is used when you develop web. Soushing Cudo classes like this. What I will do in the description. What I will do in the description. I will put links about this type of things. So if you want additional reading material. If you want to see more Cudo classes. The link is in the description. You will get it. Maybe I will put it in pinned comment. And if I forget. Please remind me. If you have not given the link. I will give you all the links. You can read about selectors from there. We will read about this course. And we will read about the main things. Because we have to come on very fast projects. And make good real-world apps. And then we have to do back-end. We have to build the pace here. I hope you are enjoying the course. If you have not done this bookmark yet. Then click on this bookmark. Save it. So access the playlist. Access the GitHub code. Like the video. Share it. And meet me in the next video. Thank you so much guys for watching this video. And I will see you next time."
+}

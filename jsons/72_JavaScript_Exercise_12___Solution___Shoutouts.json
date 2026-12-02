@@ -1,0 +1,2378 @@
+{
+    "chunks": [
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 2.7600000000000002,
+            "text": " I gave you guys a domes and related exercise"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 2.7600000000000002,
+            "end": 5.26,
+            "text": " Many of you guys solved it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 5.26,
+            "end": 8.26,
+            "text": " I will give you the solution in this video"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 8.26,
+            "end": 11.26,
+            "text": " After that we will give you a shoutout to those who solved it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 11.26,
+            "end": 14.26,
+            "text": " Like this video and write down in the comment section"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 14.26,
+            "end": 17.26,
+            "text": " Let's roll the intro"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 26.26,
+            "end": 29.26,
+            "text": " Alright guys, the question I gave you guys"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 29.26,
+            "end": 32.260000000000005,
+            "text": " It's time to give you guys a question"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 32.260000000000005,
+            "end": 35.260000000000005,
+            "text": " Some people wrote that this question was difficult"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 35.260000000000005,
+            "end": 38.260000000000005,
+            "text": " But I am saying that everyone has their own level"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 38.260000000000005,
+            "end": 41.260000000000005,
+            "text": " And you guys will take some time to build your own level"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 41.260000000000005,
+            "end": 44.260000000000005,
+            "text": " Not a problem at all"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 44.260000000000005,
+            "end": 47.260000000000005,
+            "text": " So the exercise 12, I said"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 47.260000000000005,
+            "end": 50.260000000000005,
+            "text": " That you guys have to do color boxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 50.260000000000005,
+            "end": 53.260000000000005,
+            "text": " So here you guys see that we have to generate random colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 53.260000000000005,
+            "end": 56.260000000000005,
+            "text": " So this question was given 5 boxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 56.26,
+            "end": 59.26,
+            "text": " And a random color and a random background to each box"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 59.26,
+            "end": 62.26,
+            "text": " Using domes concepts"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 62.26,
+            "end": 65.25999999999999,
+            "text": " I will show you guys how you can generate random numbers"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 65.25999999999999,
+            "end": 68.25999999999999,
+            "text": " And how you can generate random colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 68.25999999999999,
+            "end": 71.25999999999999,
+            "text": " There are many ways to generate random colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 71.25999999999999,
+            "end": 74.25999999999999,
+            "text": " But what will happen if you take a layman method"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 74.25999999999999,
+            "end": 77.25999999999999,
+            "text": " What will happen if you take a layman method"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 77.25999999999999,
+            "end": 80.25999999999999,
+            "text": " I will show you how many boxes there are"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 80.25999999999999,
+            "end": 83.25999999999999,
+            "text": " In fact it would be better if I take a video number"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 83.26,
+            "end": 86.26,
+            "text": " 70, I will take a video number of 70"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 86.26,
+            "end": 89.26,
+            "text": " If I copy this index.html"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 89.26,
+            "end": 92.26,
+            "text": " By the way you can also open it by dragging and dropping"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 92.26,
+            "end": 95.26,
+            "text": " If you don't know, it would be better if you take this file"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 95.26,
+            "end": 98.26,
+            "text": " So I did this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 98.26,
+            "end": 101.26,
+            "text": " Now what I am doing here is"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 101.26,
+            "end": 104.26,
+            "text": " I am saying that I have to assign these boxes to random colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 104.26,
+            "end": 107.26,
+            "text": " So I will write a function"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 107.26,
+            "end": 110.26,
+            "text": " First I will put a script here"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 110.26,
+            "end": 113.26,
+            "text": " Because we will not be able to create small projects"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 113.26,
+            "end": 116.26,
+            "text": " We will create big projects"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 116.26,
+            "end": 119.26,
+            "text": " When we create big projects, we will have to"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 119.26,
+            "end": 122.26,
+            "text": " make a lot of files like script.js"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 122.26,
+            "end": 125.26,
+            "text": " Or else things will go wrong"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 125.26,
+            "end": 128.26,
+            "text": " We have a problem, we don't want that"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 128.26,
+            "end": 131.26,
+            "text": " So it is very important to organize things"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 131.26,
+            "end": 134.26,
+            "text": " And I always write my script here"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 134.26,
+            "end": 137.26,
+            "text": " When you are a beginner, then write it less"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 137.26,
+            "end": 140.26,
+            "text": " What will happen to that?"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 140.26,
+            "end": 143.26,
+            "text": " You will get to know that your script is working"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 143.26,
+            "end": 146.26,
+            "text": " I will first take all the boxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 146.26,
+            "end": 149.26,
+            "text": " Or I will take all the elements of the container"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 149.26,
+            "end": 152.26,
+            "text": " Or I will target this class"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 152.26,
+            "end": 155.26,
+            "text": " I will target this class"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 155.26,
+            "end": 158.26,
+            "text": " Or I will tell you the counter intuitive method"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 158.26,
+            "end": 161.26,
+            "text": " Document.getElementsByClassName"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 161.26,
+            "end": 164.26,
+            "text": " I will say let boxes is equal to document.getElementByCn"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 165.26,
+            "end": 168.26,
+            "text": " And enter"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 168.26,
+            "end": 171.26,
+            "text": " And after entering the control, I will write"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 171.26,
+            "end": 174.26,
+            "text": " console.logBoxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 174.26,
+            "end": 177.26,
+            "text": " And if you run it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 177.26,
+            "end": 180.26,
+            "text": " and run index.html"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 180.26,
+            "end": 183.26,
+            "text": " Then you will see that when you will do the inspect element"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 183.26,
+            "end": 186.26,
+            "text": " Then you will get the 5.5 boxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 186.26,
+            "end": 189.26,
+            "text": " You can iterate it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 189.26,
+            "end": 192.26,
+            "text": " You can say that by array.from"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 192.26,
+            "end": 195.26,
+            "text": " box is an array"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 195.26,
+            "end": 198.26,
+            "text": " Because by array is an HTML collection"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 198.26,
+            "end": 201.26,
+            "text": " And HTML collection does not have a for each method"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 201.26,
+            "end": 204.26,
+            "text": " You have to understand this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 204.26,
+            "end": 207.26,
+            "text": " And I will write console.log"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 207.26,
+            "end": 210.26,
+            "text": " I am printing this in E"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 210.26,
+            "end": 213.26,
+            "text": " And this is another way"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 213.26,
+            "end": 216.26,
+            "text": " You have to tell me"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 216.26,
+            "end": 219.26,
+            "text": " So I will tell you all the ways"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 219.26,
+            "end": 222.26,
+            "text": " I will write document.getElementBy"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 222.26,
+            "end": 225.26,
+            "text": " Or querySelector"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 225.26,
+            "end": 228.26,
+            "text": " So I have taken the container"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 228.26,
+            "end": 231.26,
+            "text": " Then I will write dot"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 231.26,
+            "end": 234.26,
+            "text": " And I will write children"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 234.26,
+            "end": 237.26,
+            "text": " Children will be same"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 237.26,
+            "end": 240.26,
+            "text": " You will get 5 boxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 240.26,
+            "end": 243.26,
+            "text": " Why? Because all the children of the container"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 243.26,
+            "end": 246.26,
+            "text": " Or all the child elements"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 246.26,
+            "end": 249.26,
+            "text": " Are the same as the box elements"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 249.26,
+            "end": 252.26,
+            "text": " If class is not in the box"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 252.26,
+            "end": 255.26,
+            "text": " Then this method would be useful"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 255.26,
+            "end": 258.26,
+            "text": " You should know this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 258.26,
+            "end": 261.26,
+            "text": " So I will write console.log"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 261.26,
+            "end": 264.26,
+            "text": " And I will write a function"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 264.26,
+            "end": 267.26,
+            "text": " And what will be that function"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 267.26,
+            "end": 270.26,
+            "text": " I will write a function"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 270.26,
+            "end": 273.26,
+            "text": " Or I can write an arrow function"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 273.26,
+            "end": 276.26,
+            "text": " And it would be better if I say getRandomColor"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 276.26,
+            "end": 279.26,
+            "text": " So getRandomColor is a function"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 279.26,
+            "end": 282.26,
+            "text": " Which generates a random color for me"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 282.26,
+            "end": 285.26,
+            "text": " If I put a css in the box"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 285.26,
+            "end": 289.26,
+            "text": " ColorRed, suppose I have put color red"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 289.26,
+            "end": 292.26,
+            "text": " So what can I do?"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 292.26,
+            "end": 295.26,
+            "text": " If I want to convert it to number"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 295.26,
+            "end": 298.26,
+            "text": " Then I can take the values of RGB"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 298.26,
+            "end": 301.26,
+            "text": " So this is a color"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 301.26,
+            "end": 304.26,
+            "text": " From 0 to 255"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 304.26,
+            "end": 307.26,
+            "text": " So these are the values"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 307.26,
+            "end": 310.26,
+            "text": " So let's do this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 310.26,
+            "end": 313.26,
+            "text": " So what I will do here"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 313.26,
+            "end": 316.26,
+            "text": " That value is"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 316.26,
+            "end": 319.26,
+            "text": " What is the first value?"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 319.26,
+            "end": 322.26,
+            "text": " Suppose it is 244"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 322.26,
+            "end": 325.26,
+            "text": " So what is value 2?"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 325.26,
+            "end": 328.26,
+            "text": " So value 2 is"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 328.26,
+            "end": 330.26,
+            "text": " 24"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 330.26,
+            "end": 334.26,
+            "text": " And suppose my value is 1"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 334.26,
+            "end": 337.26,
+            "text": " So I can say return"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 337.26,
+            "end": 340.26,
+            "text": " Return this value"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 340.26,
+            "end": 343.26,
+            "text": " But don't return this value"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 343.26,
+            "end": 346.26,
+            "text": " Put value 1 and value 2"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 346.26,
+            "end": 349.26,
+            "text": " I told you the template later"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 349.26,
+            "end": 352.26,
+            "text": " Otherwise I will show you the video again"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 352.26,
+            "end": 355.26,
+            "text": " In the playlist"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 355.26,
+            "end": 358.26,
+            "text": " I will show you the video again"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 358.26,
+            "end": 361.26,
+            "text": " In the playlist"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 361.26,
+            "end": 364.26,
+            "text": " And you can see the random color will return"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 364.26,
+            "end": 367.26,
+            "text": " So I will do a simple work"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 367.26,
+            "end": 370.26,
+            "text": " I will say e.style."
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 370.26,
+            "end": 373.26,
+            "text": " And I will say backgroundColor"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 373.26,
+            "end": 376.26,
+            "text": " Is equal to a random color"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 376.26,
+            "end": 379.26,
+            "text": " So how will I get random color?"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 379.26,
+            "end": 382.26,
+            "text": " I will call the function"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 382.26,
+            "end": 385.26,
+            "text": " And I will remove the color red"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 385.26,
+            "end": 388.26,
+            "text": " I just applied it like this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 388.26,
+            "end": 391.26,
+            "text": " So I generated a random color"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 391.26,
+            "end": 394.26,
+            "text": " And the color I have is the same value"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 394.26,
+            "end": 397.26,
+            "text": " I didn't generate a random color"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 397.26,
+            "end": 400.26,
+            "text": " But this is my function"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 400.26,
+            "end": 403.26,
+            "text": " And I will do the same for the color"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 403.26,
+            "end": 406.26,
+            "text": " And this function will return a random color"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 406.26,
+            "end": 409.26,
+            "text": " So what will I do here?"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 409.26,
+            "end": 412.26,
+            "text": " I will do the math.random"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 412.26,
+            "end": 415.26,
+            "text": " And I want to show you what does math.random"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 415.26,
+            "end": 418.26,
+            "text": " Now I don't want to be mathematical"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 418.26,
+            "end": 421.26,
+            "text": " And I don't want to bore you"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 421.26,
+            "end": 424.26,
+            "text": " But I will tell you a simple concept"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 424.26,
+            "end": 427.26,
+            "text": " If you want to generate random numbers between a and b"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 427.26,
+            "end": 430.26,
+            "text": " Then you write a plus"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 430.26,
+            "end": 433.26,
+            "text": " And I will say r"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 433.26,
+            "end": 436.26,
+            "text": " And do it in to b minus"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 436.26,
+            "end": 439.26,
+            "text": " So here r is a random number between 0 and 1"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 439.26,
+            "end": 442.26,
+            "text": " If r is 0, you will get a"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 442.26,
+            "end": 445.26,
+            "text": " If r is 1, you will get b"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 445.26,
+            "end": 448.26,
+            "text": " And if r is 0 and 1, you will get a random number"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 448.26,
+            "end": 451.26,
+            "text": " Which will lie between a and b"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 451.26,
+            "end": 454.26,
+            "text": " Including a and b"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 454.26,
+            "end": 457.26,
+            "text": " So with that said"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 457.26,
+            "end": 460.26,
+            "text": " We will use this formula"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 460.26,
+            "end": 463.26,
+            "text": " And in this formula"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 463.26,
+            "end": 466.26,
+            "text": " And here a is 0 and b is 255"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 466.26,
+            "end": 469.26,
+            "text": " So 255 minus 0 will be 255"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 469.26,
+            "end": 472.26,
+            "text": " So this will always generate random numbers"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 472.26,
+            "end": 475.26,
+            "text": " From 0 to 255"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 475.26,
+            "end": 478.26,
+            "text": " But I want to give this to me"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 478.26,
+            "end": 481.26,
+            "text": " An integer"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 481.26,
+            "end": 484.26,
+            "text": " So I will say math.seal"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 484.26,
+            "end": 487.26,
+            "text": " And this will give me an integer"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 487.26,
+            "end": 490.26,
+            "text": " Now the math.seal is what does it mean"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 490.26,
+            "end": 493.26,
+            "text": " It will give me a big integer"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 493.26,
+            "end": 496.26,
+            "text": " So I am doing the same"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 496.26,
+            "end": 499.26,
+            "text": " So this is my random color"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 499.26,
+            "end": 502.26,
+            "text": " Is it equal or not? Tell me in the comment"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 502.26,
+            "end": 505.26,
+            "text": " Everyone write it is equal"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 505.26,
+            "end": 508.26,
+            "text": " And if it is too much for someone, then try to learn it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 508.26,
+            "end": 511.26,
+            "text": " It takes so much math in programming"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 511.26,
+            "end": 514.26,
+            "text": " And I told it too soon"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 514.26,
+            "end": 517.26,
+            "text": " Let's see what someone has told on Google"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 517.26,
+            "end": 520.26,
+            "text": " We need to know the numbers"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 520.26,
+            "end": 523.26,
+            "text": " Someone has explained this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 523.26,
+            "end": 526.26,
+            "text": " In Stack Overflow"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 526.26,
+            "end": 529.26,
+            "text": " They have used it too"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 529.26,
+            "end": 532.26,
+            "text": " So these formulas are"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 532.26,
+            "end": 535.26,
+            "text": " As I told you"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 535.26,
+            "end": 538.26,
+            "text": " You can watch the video once more"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 538.26,
+            "end": 541.26,
+            "text": " They have used min plus max minus min into math.ren"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 541.26,
+            "end": 544.26,
+            "text": " So all these things should come"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 544.26,
+            "end": 547.26,
+            "text": " And if you don't know"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 547.26,
+            "end": 550.26,
+            "text": " And I will say it is not simple"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 550.26,
+            "end": 553.26,
+            "text": " I had to do the same thing"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 553.26,
+            "end": 556.26,
+            "text": " So you will get different colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 556.26,
+            "end": 559.26,
+            "text": " If I reload it will change colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 559.26,
+            "end": 562.26,
+            "text": " So every time it will be reloaded"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 562.26,
+            "end": 565.26,
+            "text": " This color will change"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 565.26,
+            "end": 568.26,
+            "text": " So this is it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 568.26,
+            "end": 571.26,
+            "text": " So I hope you liked this method"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 571.26,
+            "end": 574.26,
+            "text": " You can generate hexadecimal numbers"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 574.26,
+            "end": 577.26,
+            "text": " With the help of hex color generator"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 577.26,
+            "end": 580.26,
+            "text": " But I want to see what you have done"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 580.26,
+            "end": 583.26,
+            "text": " And how you have solved it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 583.26,
+            "end": 586.26,
+            "text": " I want to see this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 586.26,
+            "end": 589.26,
+            "text": " First shout out to Amish Iqbal"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 589.26,
+            "end": 592.26,
+            "text": " Then shout out to Esprinz"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 592.26,
+            "end": 595.26,
+            "text": " Shout out to Mr. Kaladoo"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 595.26,
+            "end": 598.26,
+            "text": " Shout out to NINJA"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 598.26,
+            "end": 601.26,
+            "text": " Shout out to Kudwara"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 601.26,
+            "end": 604.26,
+            "text": " Shout out to Patel"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 604.26,
+            "end": 607.26,
+            "text": " Shout out to Amne"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 607.26,
+            "end": 610.26,
+            "text": " Shout out to RKS Bhatt"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 610.26,
+            "end": 613.26,
+            "text": " Shout out to virusbaba"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 613.26,
+            "end": 616.26,
+            "text": " Shout out to Amun"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 616.26,
+            "end": 619.26,
+            "text": " Shout out to Laksharaj Das"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 619.26,
+            "end": 622.26,
+            "text": " Shout out to Yvonne Yadav"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 622.26,
+            "end": 625.26,
+            "text": " Shout out to Ashish"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 625.26,
+            "end": 628.26,
+            "text": " Shout out to Shivam"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 628.26,
+            "end": 631.26,
+            "text": " Shout out to Rishabh"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 631.26,
+            "end": 634.26,
+            "text": " And the first solution is to Rohan Das"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 634.26,
+            "end": 637.26,
+            "text": " I am listening to this but I want to see the solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 637.26,
+            "end": 640.26,
+            "text": " And I will see if this solution can be solved"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 640.26,
+            "end": 643.26,
+            "text": " I will comment on this solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 643.26,
+            "end": 646.26,
+            "text": " And I will check it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 646.26,
+            "end": 649.26,
+            "text": " I will see if it is working"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 649.26,
+            "end": 652.26,
+            "text": " So this is not working"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 652.26,
+            "end": 655.26,
+            "text": " So this is not working"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 655.26,
+            "end": 658.26,
+            "text": " So boxes are equal to"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 658.26,
+            "end": 661.26,
+            "text": " So I have written it as boxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 661.26,
+            "end": 664.26,
+            "text": " And they are working and they are getting the same color"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 664.26,
+            "end": 667.26,
+            "text": " They have created a problem on a different level"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 667.26,
+            "end": 670.26,
+            "text": " So I will tell you the background of this solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 670.26,
+            "end": 673.26,
+            "text": " That the value is from 0 to 0"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 673.26,
+            "end": 676.26,
+            "text": " If you generate a value"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 676.26,
+            "end": 679.26,
+            "text": " And then you convert it to hexadecimal"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 679.26,
+            "end": 682.26,
+            "text": " If you take your mouse"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 682.26,
+            "end": 685.26,
+            "text": " You will know that you can give an argument in the two string method"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 685.26,
+            "end": 687.26,
+            "text": " Which is 16"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 687.26,
+            "end": 690.26,
+            "text": " And you can generate random colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 690.26,
+            "end": 693.26,
+            "text": " So this is a good way to generate random colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 693.26,
+            "end": 696.26,
+            "text": " And 16777215 is white"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 696.26,
+            "end": 699.26,
+            "text": " And it has different colors from 0 to 0"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 699.26,
+            "end": 702.26,
+            "text": " And you can convert them to hexadecimal"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 702.26,
+            "end": 705.26,
+            "text": " Which is great"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 705.26,
+            "end": 708.26,
+            "text": " And it has different colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 708.26,
+            "end": 711.26,
+            "text": " And they have shown the color code here"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 711.26,
+            "end": 714.26,
+            "text": " Great, awesome"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 714.26,
+            "end": 717.26,
+            "text": " Now I will check the next solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 717.26,
+            "end": 720.26,
+            "text": " I will show you the shotout of William, Deva Jyoti,"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 720.26,
+            "end": 723.26,
+            "text": " LearnCb, Coding, and Jadu"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 723.26,
+            "end": 726.26,
+            "text": " And this is Navin Gupta"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 726.26,
+            "end": 729.26,
+            "text": " I can only give JavaScript"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 729.26,
+            "end": 732.26,
+            "text": " But this is not good"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 732.26,
+            "end": 735.26,
+            "text": " When I see a lot of code"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 735.26,
+            "end": 738.26,
+            "text": " I am not unhappy"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 738.26,
+            "end": 741.26,
+            "text": " Because there is no point in writing a lot of code"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 741.26,
+            "end": 744.26,
+            "text": " What are you doing?"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 744.26,
+            "end": 747.26,
+            "text": " You generate numbers from 0 to 20"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 747.26,
+            "end": 750.26,
+            "text": " And divide it into 5 states"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 750.26,
+            "end": 753.26,
+            "text": " No, this is not a good solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 753.26,
+            "end": 756.26,
+            "text": " I have seen what you did there"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 756.26,
+            "end": 759.26,
+            "text": " But you have used red, blue, green, yellow, aqua"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 759.26,
+            "end": 762.26,
+            "text": " You have to generate random colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 762.26,
+            "end": 765.26,
+            "text": " So, nice try"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 765.26,
+            "end": 768.26,
+            "text": " By the way, nice try"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 768.26,
+            "end": 770.26,
+            "text": " And it is working"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 770.26,
+            "end": 773.26,
+            "text": " I really appreciate your solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 773.26,
+            "end": 776.26,
+            "text": " But still, you see my solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 776.26,
+            "end": 779.26,
+            "text": " Maybe you did not understand the question correctly"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 779.26,
+            "end": 782.26,
+            "text": " Navin Gupta, I have read a big shoutout to you"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 782.26,
+            "end": 785.26,
+            "text": " Because you solved it, wrote so much code"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 785.26,
+            "end": 788.26,
+            "text": " And accepted the challenge, also wrote Sigma patch op"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 788.26,
+            "end": 790.26,
+            "text": " Big shoutout"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 790.26,
+            "end": 793.26,
+            "text": " And Pratik Sharma, Kasim Ali official"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 793.26,
+            "end": 796.26,
+            "text": " We will also see the solution of itsmeher"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 796.26,
+            "end": 799.26,
+            "text": " So, what is happening in itsmeher solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 799.26,
+            "end": 802.26,
+            "text": " What Rohan has done"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 802.26,
+            "end": 805.26,
+            "text": " And why I see this line by line"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 805.26,
+            "end": 808.26,
+            "text": " But, maybe the two thoughts are matching"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 808.26,
+            "end": 811.26,
+            "text": " That exactly solved"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 811.26,
+            "end": 814.26,
+            "text": " Great, awesome, I love your solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 814.26,
+            "end": 817.26,
+            "text": " Same solution, I will run this solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 817.26,
+            "end": 820.26,
+            "text": " And this is very similar to Rohan's solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 820.26,
+            "end": 823.26,
+            "text": " But, nice"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 823.26,
+            "end": 826.26,
+            "text": " Great, you did it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 826.26,
+            "end": 829.26,
+            "text": " I will keep bringing such unique questions"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 829.26,
+            "end": 832.26,
+            "text": " And I will keep giving you fun"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 832.26,
+            "end": 835.26,
+            "text": " And here is one more, Abdu Shamath Khan"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 835.26,
+            "end": 838.26,
+            "text": " Abu Shad Khan"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 838.26,
+            "end": 841.26,
+            "text": " So, what did he do here, Vandu Trivand"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 841.26,
+            "end": 844.26,
+            "text": " And he did ABCDE"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 844.26,
+            "end": 847.26,
+            "text": " I want to understand this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 847.26,
+            "end": 850.26,
+            "text": " Maybe I don't understand this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 850.26,
+            "end": 853.26,
+            "text": " And you will also tell me what he did"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 853.26,
+            "end": 856.26,
+            "text": " First let's see, is he doing this or not"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 856.26,
+            "end": 859.26,
+            "text": " Because he is not doing anything"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 859.26,
+            "end": 862.26,
+            "text": " And he is doing it in three boxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 862.26,
+            "end": 865.26,
+            "text": " So, he made a function from the name dump"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 865.26,
+            "end": 868.26,
+            "text": " And he gave letters from one to F"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 868.26,
+            "end": 871.26,
+            "text": " And he tried to make a random color from these letters"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 871.26,
+            "end": 874.26,
+            "text": " And you know what is the problem"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 874.26,
+            "end": 877.26,
+            "text": " The problem is that"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 877.26,
+            "end": 880.26,
+            "text": " You have given some boxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 880.26,
+            "end": 883.26,
+            "text": " Why not sub boxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 883.26,
+            "end": 886.26,
+            "text": " Why not sub boxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 886.26,
+            "end": 889.26,
+            "text": " You have given i is equal to 0"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 889.26,
+            "end": 892.26,
+            "text": " And color is equal to this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 892.26,
+            "end": 895.26,
+            "text": " A1, A0, A9, A0"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 895.26,
+            "end": 898.26,
+            "text": " You have given c, small"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 898.26,
+            "end": 901.26,
+            "text": " You have given capital"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 901.26,
+            "end": 904.26,
+            "text": " And A1, A2, A3"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 904.26,
+            "end": 907.26,
+            "text": " But the colors you are generating"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 907.26,
+            "end": 910.26,
+            "text": " Are not valid colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 910.26,
+            "end": 913.26,
+            "text": " Because of which your colors are not valid"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 913.26,
+            "end": 916.26,
+            "text": " And they are not set"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 916.26,
+            "end": 919.26,
+            "text": " So, it is not a good solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 919.26,
+            "end": 922.26,
+            "text": " But it is nice try"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 922.26,
+            "end": 925.26,
+            "text": " You don't have to understand"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 925.26,
+            "end": 928.26,
+            "text": " And you will be great big shout out to"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 928.26,
+            "end": 931.26,
+            "text": " Abu Shat Khan"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 931.26,
+            "end": 934.26,
+            "text": " Then Anuja, Kunal, Mishri"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 934.26,
+            "end": 937.26,
+            "text": " Kodvidru, Harjad, Abhi, Ram, Cs"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 937.26,
+            "end": 940.26,
+            "text": " Keerthan, Rathol, Professor"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 940.26,
+            "end": 943.26,
+            "text": " Barkat, Arthrik, developer"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 943.26,
+            "end": 945.26,
+            "text": " Yaddish, Jay, Laksh"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 945.26,
+            "end": 948.26,
+            "text": " Android, KINGDOM, Webdev"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 948.26,
+            "end": 951.26,
+            "text": " UTOBI, Devil, Raj"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 951.26,
+            "end": 954.26,
+            "text": " Shout out to"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 954.26,
+            "end": 957.26,
+            "text": " Kodi, Anderson"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 957.26,
+            "end": 960.26,
+            "text": " Razha, Ranjesh, Aftab"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 960.26,
+            "end": 963.26,
+            "text": " Solve it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 963.26,
+            "end": 966.26,
+            "text": " Let's see the solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 966.26,
+            "end": 969.26,
+            "text": " Currently, this guy has 50 lakh plus"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 969.26,
+            "end": 972.26,
+            "text": " I think many people"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 972.26,
+            "end": 975.26,
+            "text": " Are not calculating"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 975.26,
+            "end": 978.26,
+            "text": " But they are not calculating"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 978.26,
+            "end": 981.26,
+            "text": " The corporates"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 981.26,
+            "end": 984.26,
+            "text": " They say if you sell it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 984.26,
+            "end": 987.26,
+            "text": " You will get so much money"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 987.26,
+            "end": 990.26,
+            "text": " Initially I planned to pay it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 990.26,
+            "end": 993.26,
+            "text": " But many DMs came and said"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 993.26,
+            "end": 996.26,
+            "text": " I will not learn from web development"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 996.26,
+            "end": 999.26,
+            "text": " So, I have kept it free"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 999.26,
+            "end": 1002.26,
+            "text": " Hope everyone is enjoying it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 1002.26,
+            "end": 1005.26,
+            "text": " And all the people have accessed it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 1005.26,
+            "end": 1008.26,
+            "text": " So, I hope you will be able to"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 1008.26,
+            "end": 1011.26,
+            "text": " Complete it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 1011.26,
+            "end": 1014.26,
+            "text": " I hope you are enjoying it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 1014.26,
+            "end": 1017.26,
+            "text": " That's all for now"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 1017.26,
+            "end": 1020.26,
+            "text": " Thank you so much for watching"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 1020.26,
+            "end": 1023.26,
+            "text": " I will see you next time"
+        }
+    ],
+    "text": " I gave you guys a domes and related exercise Many of you guys solved it I will give you the solution in this video After that we will give you a shoutout to those who solved it Like this video and write down in the comment section Let's roll the intro Alright guys, the question I gave you guys It's time to give you guys a question Some people wrote that this question was difficult But I am saying that everyone has their own level And you guys will take some time to build your own level Not a problem at all So the exercise 12, I said That you guys have to do color boxes So here you guys see that we have to generate random colors So this question was given 5 boxes And a random color and a random background to each box Using domes concepts I will show you guys how you can generate random numbers And how you can generate random colors There are many ways to generate random colors But what will happen if you take a layman method What will happen if you take a layman method I will show you how many boxes there are In fact it would be better if I take a video number 70, I will take a video number of 70 If I copy this index.html By the way you can also open it by dragging and dropping If you don't know, it would be better if you take this file So I did this Now what I am doing here is I am saying that I have to assign these boxes to random colors So I will write a function First I will put a script here Because we will not be able to create small projects We will create big projects When we create big projects, we will have to make a lot of files like script.js Or else things will go wrong We have a problem, we don't want that So it is very important to organize things And I always write my script here When you are a beginner, then write it less What will happen to that? You will get to know that your script is working I will first take all the boxes Or I will take all the elements of the container Or I will target this class I will target this class Or I will tell you the counter intuitive method Document.getElementsByClassName I will say let boxes is equal to document.getElementByCn And enter And after entering the control, I will write console.logBoxes And if you run it and run index.html Then you will see that when you will do the inspect element Then you will get the 5.5 boxes You can iterate it You can say that by array.from box is an array Because by array is an HTML collection And HTML collection does not have a for each method You have to understand this And I will write console.log I am printing this in E And this is another way You have to tell me So I will tell you all the ways I will write document.getElementBy Or querySelector So I have taken the container Then I will write dot And I will write children Children will be same You will get 5 boxes Why? Because all the children of the container Or all the child elements Are the same as the box elements If class is not in the box Then this method would be useful You should know this So I will write console.log And I will write a function And what will be that function I will write a function Or I can write an arrow function And it would be better if I say getRandomColor So getRandomColor is a function Which generates a random color for me If I put a css in the box ColorRed, suppose I have put color red So what can I do? If I want to convert it to number Then I can take the values of RGB So this is a color From 0 to 255 So these are the values So let's do this So what I will do here That value is What is the first value? Suppose it is 244 So what is value 2? So value 2 is 24 And suppose my value is 1 So I can say return Return this value But don't return this value Put value 1 and value 2 I told you the template later Otherwise I will show you the video again In the playlist I will show you the video again In the playlist And you can see the random color will return So I will do a simple work I will say e.style. And I will say backgroundColor Is equal to a random color So how will I get random color? I will call the function And I will remove the color red I just applied it like this So I generated a random color And the color I have is the same value I didn't generate a random color But this is my function And I will do the same for the color And this function will return a random color So what will I do here? I will do the math.random And I want to show you what does math.random Now I don't want to be mathematical And I don't want to bore you But I will tell you a simple concept If you want to generate random numbers between a and b Then you write a plus And I will say r And do it in to b minus So here r is a random number between 0 and 1 If r is 0, you will get a If r is 1, you will get b And if r is 0 and 1, you will get a random number Which will lie between a and b Including a and b So with that said We will use this formula And in this formula And here a is 0 and b is 255 So 255 minus 0 will be 255 So this will always generate random numbers From 0 to 255 But I want to give this to me An integer So I will say math.seal And this will give me an integer Now the math.seal is what does it mean It will give me a big integer So I am doing the same So this is my random color Is it equal or not? Tell me in the comment Everyone write it is equal And if it is too much for someone, then try to learn it It takes so much math in programming And I told it too soon Let's see what someone has told on Google We need to know the numbers Someone has explained this In Stack Overflow They have used it too So these formulas are As I told you You can watch the video once more They have used min plus max minus min into math.ren So all these things should come And if you don't know And I will say it is not simple I had to do the same thing So you will get different colors If I reload it will change colors So every time it will be reloaded This color will change So this is it So I hope you liked this method You can generate hexadecimal numbers With the help of hex color generator But I want to see what you have done And how you have solved it I want to see this First shout out to Amish Iqbal Then shout out to Esprinz Shout out to Mr. Kaladoo Shout out to NINJA Shout out to Kudwara Shout out to Patel Shout out to Amne Shout out to RKS Bhatt Shout out to virusbaba Shout out to Amun Shout out to Laksharaj Das Shout out to Yvonne Yadav Shout out to Ashish Shout out to Shivam Shout out to Rishabh And the first solution is to Rohan Das I am listening to this but I want to see the solution And I will see if this solution can be solved I will comment on this solution And I will check it I will see if it is working So this is not working So this is not working So boxes are equal to So I have written it as boxes And they are working and they are getting the same color They have created a problem on a different level So I will tell you the background of this solution That the value is from 0 to 0 If you generate a value And then you convert it to hexadecimal If you take your mouse You will know that you can give an argument in the two string method Which is 16 And you can generate random colors So this is a good way to generate random colors And 16777215 is white And it has different colors from 0 to 0 And you can convert them to hexadecimal Which is great And it has different colors And they have shown the color code here Great, awesome Now I will check the next solution I will show you the shotout of William, Deva Jyoti, LearnCb, Coding, and Jadu And this is Navin Gupta I can only give JavaScript But this is not good When I see a lot of code I am not unhappy Because there is no point in writing a lot of code What are you doing? You generate numbers from 0 to 20 And divide it into 5 states No, this is not a good solution I have seen what you did there But you have used red, blue, green, yellow, aqua You have to generate random colors So, nice try By the way, nice try And it is working I really appreciate your solution But still, you see my solution Maybe you did not understand the question correctly Navin Gupta, I have read a big shoutout to you Because you solved it, wrote so much code And accepted the challenge, also wrote Sigma patch op Big shoutout And Pratik Sharma, Kasim Ali official We will also see the solution of itsmeher So, what is happening in itsmeher solution What Rohan has done And why I see this line by line But, maybe the two thoughts are matching That exactly solved Great, awesome, I love your solution Same solution, I will run this solution And this is very similar to Rohan's solution But, nice Great, you did it I will keep bringing such unique questions And I will keep giving you fun And here is one more, Abdu Shamath Khan Abu Shad Khan So, what did he do here, Vandu Trivand And he did ABCDE I want to understand this Maybe I don't understand this And you will also tell me what he did First let's see, is he doing this or not Because he is not doing anything And he is doing it in three boxes So, he made a function from the name dump And he gave letters from one to F And he tried to make a random color from these letters And you know what is the problem The problem is that You have given some boxes Why not sub boxes Why not sub boxes You have given i is equal to 0 And color is equal to this A1, A0, A9, A0 You have given c, small You have given capital And A1, A2, A3 But the colors you are generating Are not valid colors Because of which your colors are not valid And they are not set So, it is not a good solution But it is nice try You don't have to understand And you will be great big shout out to Abu Shat Khan Then Anuja, Kunal, Mishri Kodvidru, Harjad, Abhi, Ram, Cs Keerthan, Rathol, Professor Barkat, Arthrik, developer Yaddish, Jay, Laksh Android, KINGDOM, Webdev UTOBI, Devil, Raj Shout out to Kodi, Anderson Razha, Ranjesh, Aftab Solve it Let's see the solution Currently, this guy has 50 lakh plus I think many people Are not calculating But they are not calculating The corporates They say if you sell it You will get so much money Initially I planned to pay it But many DMs came and said I will not learn from web development So, I have kept it free Hope everyone is enjoying it And all the people have accessed it So, I hope you will be able to Complete it I hope you are enjoying it That's all for now Thank you so much for watching I will see you next time"
+}

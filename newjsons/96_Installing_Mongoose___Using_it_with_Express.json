@@ -1,0 +1,957 @@
+{
+    "chunks": [
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 0.0,
+            "end": 15.0,
+            "text": " Today we are going to install the MongoDB based ODM in this video  Why we are going to use it and what is the benefit of using it?  I am going to tell you in this video  Like this video and write a sigma patch in the comment section  Let's go to the computer screen"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 15.0,
+            "end": 32.0,
+            "text": " Let's roll the intro  MongoDB  I remember one thing when I heard the name of MongoDB  I was coding for MongoDB for a long time  I searched for MongoDB on YouTube"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 32.0,
+            "end": 47.0,
+            "text": " When I searched for MongoDB, I found MongoDB vs Snake fight  I watched that fight for half an hour  When I was watching the fight for half an hour  I realized that I was coding for MongoDB vs Snake fight  So what is MongoDB?"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 47.0,
+            "end": 60.0,
+            "text": " If you look at the images of MongoDB, this is MongoDB  But this is not MongoDB  The ones who are coding are the Javascript library  Which makes validation easy  And gives a schema based solution"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 60.0,
+            "end": 74.0,
+            "text": " What does this mean?  This means that typecasting, validation, query building  It becomes easy for us  There is a package called MongoDB  But this package is very raw"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 74.0,
+            "end": 84.0,
+            "text": " And beginners like it very much  Because it is a very raw package  There are no restrictions  You can easily install it in NPM  And do credit operations in MongoDB"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 84.0,
+            "end": 96.0,
+            "text": " Like this  You can simply wait  First connect to the client  And then you can do whatever you want  Insert and update"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 96.0,
+            "end": 108.0,
+            "text": " You can create and delete  So this is a package  It is called MongoDB  It is an advanced package  And the users don't like it"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 108.0,
+            "end": 118.0,
+            "text": " They say it is a very difficult thing  Why do we have to read it?  But today I will clear this board out  So NPM in it minus y  And I am going to make a file"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 118.0,
+            "end": 128.0,
+            "text": " By doing this  I will give you the link of this package  Which is MongoDB  Exploring it is an easy package  You have to do this yourself"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 128.0,
+            "end": 138.0,
+            "text": " And then you have to do NPM i  MongoDB  And I want to tell you  Before any confusion  MongoDB is a package"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 138.0,
+            "end": 148.0,
+            "text": " There is nothing more than this  We use it in our Express apps  We use a very good database  We can connect with MongoDB  Very easily"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 148.0,
+            "end": 158.0,
+            "text": " And we get to see very good queries  So this is installing  And you see here it has installed MongoDB 8  So if by any chance MongoDB update  It will be there"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 158.0,
+            "end": 168.0,
+            "text": " But that should not bother you  MongoDB is a very easy thing  You have understood the core  Why we use it  So what is MongoDB"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 168.0,
+            "end": 178.0,
+            "text": " We will start in MongoDB  First of all which MongoDB is equal to  We will require MongoDB  And then we will connect with MongoDB  But I will tell you what I will do"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 178.0,
+            "end": 188.0,
+            "text": " I will do type module here  Because the documentation  I don't know why it is written with the old approach  I will do the same  And here I will write"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 188.0,
+            "end": 198.0,
+            "text": " Import Mongo from Mongo  And here I will write  awaitmongus.connect  And here I will put my MongoDB  String"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 198.0,
+            "end": 208.0,
+            "text": " So I have connected here  And here I will do copy connection string  And this connection string is my copy  So this is basically the connection string of MongoDB  This is installed in my local computer"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 208.0,
+            "end": 218.0,
+            "text": " MongoDB is why connection string is so easy  Sometimes the connection string  is complicated  There are many things in it  But let's start by keeping things simple"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 218.0,
+            "end": 228.0,
+            "text": " And if you are thinking  How did I write without await without async function  And I also wrote  And why did I run without this program  So here it is working"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 228.0,
+            "end": 238.0,
+            "text": " It is going well  So what I will do is  I will do NPMI express  Because I want to install express  And I will do express add the rate 4"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 238.0,
+            "end": 248.0,
+            "text": " Because I am installing express 4th version  Till then you can watch this video  There is a good chance that express 5th version will be here  The syntax is going to be quite similar  So don't worry"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 248.0,
+            "end": 258.0,
+            "text": " Now the reason for using Mongo is  That I am using this raw package  You can also use this  But when we make big applications  Mongo gives us some built-in things"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 258.0,
+            "end": 268.0,
+            "text": " Which make our application  Easy  Like validation and other built-in  You can impose a schema  Like I told you in MongoDB"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 268.0,
+            "end": 278.0,
+            "text": " There is no schema  If you have made a user  In which you have put name, age  You have put employee status  You have put address"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 278.0,
+            "end": 288.0,
+            "text": " And if you have not put address  For any other user  Or if you have put address for any other user  Suppose you have put the phone number  Then it will work"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 288.0,
+            "end": 298.0,
+            "text": " So no one follows a set schema  But what does Mongo do?  It can enforce this  And you can set a schema  So you can say that"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 298.0,
+            "end": 308.0,
+            "text": " You have to keep a string  Name is not a number  So out of the box  You get these kind of validations  So here we do one thing"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 308.0,
+            "end": 318.0,
+            "text": " Let's run the server of express  So I will run the program  Of the hello word  And now you see  To run the hello word of express"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 318.0,
+            "end": 328.0,
+            "text": " I will not use the required  I will simply use import  Express  So here import express from express  And I will write it like this"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 328.0,
+            "end": 338.0,
+            "text": " And now I will run it  Express is declared  But its value is never read  Why is it saying this?  I don't know, let's try it out"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 338.0,
+            "end": 348.0,
+            "text": " And here the error is here  What is the error?  Import pkg from express  Express is equal to pkg  Don't do this"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 348.0,
+            "end": 358.0,
+            "text": " So I will do one thing  I will do import express  So I will have to do something like this  Import express from express  And it will run"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 358.0,
+            "end": 368.0,
+            "text": " And the reason for this is  The second export is  Our default export  So here you see that import express from express  I have done an express app"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 368.0,
+            "end": 378.0,
+            "text": " I have connected it with MongoDB  And an example app is running  So what can I do?  First let's see how  We can make any kind of model"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 378.0,
+            "end": 388.0,
+            "text": " And what I will do here  I will connect it with a database  And suppose I am making a blog  Or suppose I am making a todo app  So I will do slash todo"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 388.0,
+            "end": 398.0,
+            "text": " Is it a todo database or not?  We all know this  So I will refresh it  So here it is not a todo database  But it will automatically be a todo database"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 398.0,
+            "end": 408.0,
+            "text": " So what we will do is we will make a folder  What is the meaning of models?  The meaning of models is  As per your scheme  As per your database"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 408.0,
+            "end": 418.0,
+            "text": " You want to store values in your database  So I have made a file here  In the name of capital todo.js  What I will do now?  I have made capital todo.js"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 418.0,
+            "end": 428.0,
+            "text": " I will tell you  That I can make a schema  So I can say that  I have to make a schema like this  So I will copy the code first"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 428.0,
+            "end": 438.0,
+            "text": " And then I will explain  How it works  And here I will export it  So what I will do here  And here I will import mongoos"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 438.0,
+            "end": 448.0,
+            "text": " Import mongoos from mongoos  And here  I will call it todo schema  I will not call it kitten  So wherever I have written kitten"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 448.0,
+            "end": 458.0,
+            "text": " I will call it todo  To do schema  I will call it todo and here I will call it todo schema  So I have done this  And"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 458.0,
+            "end": 468.0,
+            "text": " Now what I will do? I will say that there will be two things in todo  One is the title and one is D.E.S.C  Both will be strings  And here  Is done"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 468.0,
+            "end": 478.0,
+            "text": " I want to boolean this  So  It will be title and D.E.S.C  And it is done  I want to do this"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 478.0,
+            "end": 488.0,
+            "text": " And I have exported todo schema  So I have written that const todo is equal to  And I have written  I will export const todo  Now what I will do here?"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 488.0,
+            "end": 498.0,
+            "text": " Import todo from model todo  So what I have done  I have made a schema here  See  Whenever we will make todo"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 498.0,
+            "end": 508.0,
+            "text": " It should be title, description  It should be title, string  And description should be string  And it should be boolean  It should be true and false"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 508.0,
+            "end": 518.0,
+            "text": " You can't do anything else  What is the use of doing this?  Why are we imposing conditions?  MongoDB package is used  What was the problem?"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 518.0,
+            "end": 528.0,
+            "text": " You don't have to impose a condition  In your application  No one will impose a condition  Someone has written in title  Molo77"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 528.0,
+            "end": 538.0,
+            "text": " If you are using mongoDB package  You will have to check it yourself  And you will get your application  That it is filled with iffls  You are saying if title is not string"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 538.0,
+            "end": 548.0,
+            "text": " You have to do such checks  Mongo is out of the box  So let's understand  Why are we doing this?  Suppose I want"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 548.0,
+            "end": 558.0,
+            "text": " To do a todo  I want  To do a todo  I will write  First connect with mongo"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 558.0,
+            "end": 568.0,
+            "text": " I will keep the connection  I will keep the connection  And as I will write  Here you can see  Many things"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 568.0,
+            "end": 578.0,
+            "text": " I have made a connection  With this database  Now it is recommended  That you bring the code  For documentation"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 578.0,
+            "end": 588.0,
+            "text": " Because whatever version  You are using  You will use the same way  As written in documentation  So what I have done here"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 588.0,
+            "end": 598.0,
+            "text": " I will do it simply  That I can save it  I can say const  I can say const  And I basically did"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 598.0,
+            "end": 608.0,
+            "text": " To do is equal to  To do is equal to  New to do  And here  I will give title"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 608.0,
+            "end": 618.0,
+            "text": " I will say title  First to do  And after that I will say  Description of this to do  As I do"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 618.0,
+            "end": 628.0,
+            "text": " Description of this to do  And after that  I will do done  I will say true  I will say true"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 628.0,
+            "end": 638.0,
+            "text": " Initially to do false  So what we will do  To do dot save  As I will do const to do  To do dot save"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 638.0,
+            "end": 648.0,
+            "text": " I will write here  I will run the application  With nodemon  And I will tell you one more thing  That you can make a custom command"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 648.0,
+            "end": 658.0,
+            "text": " You can say  That the script name  You can say  That script name  Will run npm"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 658.0,
+            "end": 668.0,
+            "text": " Sorry nodemon  And main.js  And when you write here  npm run dev  Then nodemon"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 668.0,
+            "end": 678.0,
+            "text": " Main.js will run  My application is crashed  Let me find out what is the problem  So here it is saying  How to import"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 678.0,
+            "end": 688.0,
+            "text": " Import to do is equal to  You have imported  But do you want to do  To do with dot.slash  To do with dot.slash"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 688.0,
+            "end": 698.0,
+            "text": " Import const to do is equal to  And  Why is this happening  So I imported to do  To do"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 698.0,
+            "end": 708.0,
+            "text": " Import to do  To do  So here I have to write the name of the file  To do dot js  And as I will write to do dot js"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 708.0,
+            "end": 718.0,
+            "text": " It should work  But let me do one thing  I will run npm run dev  So that nodemon will run automatically  And here it is listening to 3000 port"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 718.0,
+            "end": 728.0,
+            "text": " So if I go to localhost  Like this  So hello word is coming  But let's see if it is inserted in database  Or is it inserted in database"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 728.0,
+            "end": 738.0,
+            "text": " Or refresh the name of to do  Yes it is  Did it insert properly  Wow it works  So this is working"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 738.0,
+            "end": 748.0,
+            "text": " So the more I will reload  The more I will insert  Yes the more I will reload  I have already done the documents  And what is happening"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 748.0,
+            "end": 758.0,
+            "text": " As I am going to this end point  This code is running and this code is inserting to do  What will happen  If I run title one  I have suddenly run title one"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 758.0,
+            "end": 768.0,
+            "text": " Which is a number which is wrong  And I reload it  So will it insert one  Will it insert one here  Let's see"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 768.0,
+            "end": 778.0,
+            "text": " So here it inserted one  Yes it inserted one  But it inserted one here  As a string  Which is amazing because one can"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 778.0,
+            "end": 788.0,
+            "text": " Be converted into a string  Will it insert an object here  Yes it will but it will make a string  Okay  If I number"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 788.0,
+            "end": 798.0,
+            "text": " The number here  Suppose I change the title  And I say  What do I want  I want here"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 798.0,
+            "end": 808.0,
+            "text": " Suppose  How many days this should be  I will number it  And I will put days  I will close the documents"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 808.0,
+            "end": 818.0,
+            "text": " I will put days  Suppose in how many days  I will put Harry in days  First I will put 3 in days  And I will run script code again"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 818.0,
+            "end": 828.0,
+            "text": " And I will reload  This should be inserted  So if I show you here in MongoDB  And I will reload  10 documents and 10 documents"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 828.0,
+            "end": 838.0,
+            "text": " Because there is a number  Suppose I do Harry in days  I made a mistake  I did Harry in days  He is reloading"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 838.0,
+            "end": 848.0,
+            "text": " Now if I do this  Look here  To do validation failed  He says no I can't insert Harry  This is kind number"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 848.0,
+            "end": 858.0,
+            "text": " So this kind of validation is automatically found  MongoDB is like a traffic police  That you will go without helmet  You have something  You broke the rule"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 858.0,
+            "end": 868.0,
+            "text": " You are going on the road  Before that this traffic police will stop  No, we won't let it go  Why won't you let it go  Put helmet"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 868.0,
+            "end": 878.0,
+            "text": " Let it go, what is the problem with helmet  Even if you don't put helmet  There is not 100% chance of accident  But if you put helmet  Security increases"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 878.0,
+            "end": 888.0,
+            "text": " MongoDB is doing the same  Or MongoDB stopped it  MongoDB said cast to number failed  MongoDB said  Casting failed"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 888.0,
+            "end": 898.0,
+            "text": " So validation  Helps you to do MongoDB  If you do anything wrong  You can't do it  So if I do"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 898.0,
+            "end": 908.0,
+            "text": " 6  Or I do it here  Mad dot floor  And mad dot random  Multiply by"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 908.0,
+            "end": 918.0,
+            "text": " 56 plus  Mad dot random  I am trying to generate a random number  I am doing it  I am generating a random number"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 918.0,
+            "end": 928.0,
+            "text": " I don't know  What is it  To do dot create is not a constructor  Oops, I have to do new to do  I have to do new to do"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 928.0,
+            "end": 938.0,
+            "text": " This is how it will work  And if I open  Compass  I have opened MongoDB  Compass"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 938.0,
+            "end": 948.0,
+            "text": " And if I start  To do  To do  All the documents we created  I can delete"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 948.0,
+            "end": 958.0,
+            "text": " I can say  To do  And I can write  The code here  And I can say"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 958.0,
+            "end": 968.0,
+            "text": " db dot  To do dot  Delete many  It is a dangerous query  I will do it in production database"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 968.0,
+            "end": 978.0,
+            "text": " But I have not added anything  To do dot to do  To do dot to do  Dot to do  Dot"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 978.0,
+            "end": 988.0,
+            "text": " Delete many  Let me see  I have made a big mistake  The name of the collection  Space to do"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 988.0,
+            "end": 998.0,
+            "text": " I shouldn't do it  Space is confused because of this  Space to do  I have to do  I can't do it"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 998.0,
+            "end": 1008.0,
+            "text": " I have to do  db dot  To do  Delete many  I can do it"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1008.0,
+            "end": 1018.0,
+            "text": " I will give it an empty  And it will be deleted  I will close it  Delete  I will refresh it"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1018.0,
+            "end": 1028.0,
+            "text": " If I want  The whole collection to be removed  I can remove it  I have to write to do  And I have dropped the database"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1028.0,
+            "end": 1038.0,
+            "text": " Because I have made a mistake  I have written space to do  I am making it again  And if I restart the server  It is a good idea"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1038.0,
+            "end": 1048.0,
+            "text": " To restart  I will reload it  And you will see  That it will be made  I will refresh it"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1048.0,
+            "end": 1058.0,
+            "text": " I will refresh the whole collection  To do  And you see  To do, to do and a document is inserted  So basically MongoDB"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1058.0,
+            "end": 1068.0,
+            "text": " To do credit operations  The Mongos help you  To do credit operations  How can you do credit operations  How can you find"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1068.0,
+            "end": 1078.0,
+            "text": " To do dot  To do dot find  To do find by id  To delete  When we make applications"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1078.0,
+            "end": 1088.0,
+            "text": " You will know how we can do it  But let me show you something  Suppose I copy  The get  And when we copy it"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1088.0,
+            "end": 1098.0,
+            "text": " In this way  Suppose I say  Let to do is equal to  To do dot find one  Dot find one"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1098.0,
+            "end": 1108.0,
+            "text": " And I give it an empty object  So that it finds me  And if I send  Rest dot jason  And I say send to to do"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1108.0,
+            "end": 1118.0,
+            "text": " So what will happen if I do  Slash A  And I do it  And it is about  Slash A"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1118.0,
+            "end": 1128.0,
+            "text": " So it is saying that  Jason is not looking good  Because it has id  So what I will do  I will say"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1128.0,
+            "end": 1138.0,
+            "text": " To do  And I will write  To do dot title  And I will write  To do dot"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1138.0,
+            "end": 1148.0,
+            "text": " Desc  I will do it  And if I do this  What is this  I will reload it"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1148.0,
+            "end": 1158.0,
+            "text": " Slash about me  Slash A  And here an empty object is here  I don't know why it is empty  Why is it like this"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1158.0,
+            "end": 1168.0,
+            "text": " I have imported to do  To do is equal to  To do dot find one  And here  And I refresh"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1168.0,
+            "end": 1178.0,
+            "text": " Okay  So here I got a big one  I didn't wait  I will have to wait  To do is equal to"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1178.0,
+            "end": 1188.0,
+            "text": " To do dot  And I will have to make this function  And as soon as I will do  So my to do is here  I can delete it"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1188.0,
+            "end": 1198.0,
+            "text": " I can update it  The functions are similar  And when we will make an application  You will get better clarity  How we will use this"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1198.0,
+            "end": 1208.0,
+            "text": " For Mongoose  So in Mongoose you can make multiple models  One more thing I want to tell you  What can you do  By making models"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1208.0,
+            "end": 1218.0,
+            "text": " You can make an object like this  And you can tell that  This is our schema  Somewhere  Somewhere about the schema"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1218.0,
+            "end": 1228.0,
+            "text": " That this schema can be an object  The schema can be a string  Or something like this  I will show you here  Your schema"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1228.0,
+            "end": 1238.0,
+            "text": " You can do something like this  You can make it an object  And you can tell that  The type will be string  And required will be true"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1238.0,
+            "end": 1248.0,
+            "text": " And default value  Will be hay  So if I  Don't give it  Title"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1248.0,
+            "end": 1258.0,
+            "text": " And this time I refreshed it  I refreshed localhost 3000  So what will happen  If I show you  Refresh it"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1258.0,
+            "end": 1268.0,
+            "text": " And go inside to do  So here I gave default hay  So here hay  Title is automatically taken  So I didn't give hay"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1268.0,
+            "end": 1278.0,
+            "text": " So title is automatically taken  If I say something like this  I can do many things  Which I will show you  Where you will know"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1278.0,
+            "end": 1288.0,
+            "text": " Like if you see here  Type number min18max65  You can say that what will be the minimum  What will be the maximum  You can impose all these things"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1288.0,
+            "end": 1298.0,
+            "text": " So minimum 18 is maximum 65  Type date is default  Value date dot now  Whenever the database will be hit  Default value will be dated"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1298.0,
+            "end": 1308.0,
+            "text": " So you can use this  So type  After that there are many options  Like minimum, maximum  All these"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1308.0,
+            "end": 1318.0,
+            "text": " You will get to see here  So here you can  Tell that you want  You can give default value  Along with that you can"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1318.0,
+            "end": 1328.0,
+            "text": " Apply custom validator function  So understanding mongoose  Can be intimidating initially  But I will make a project  Where mongoose will understand you very easily"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1328.0,
+            "end": 1338.0,
+            "text": " So don't worry  If you come to the Sigma web development course  And you will learn with guarantee  If you just want to watch videos  All these"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1338.0,
+            "end": 1348.0,
+            "text": " And as I said exercise  You have to write code  You have to write code  You should not be mobile in your hand  I hope you understand why I am saying this"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1348.0,
+            "end": 1358.0,
+            "text": " You are a understander  Okay  I don't need to tell much  I don't need to say much  You guys can bookmark this playlist"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1358.0,
+            "end": 1368.0,
+            "text": " And if possible  Give a review  That this course is so star  Of 5  As you feel you have seen so many videos"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1368.0,
+            "end": 1378.0,
+            "text": " I will try to continue  You guys do go to the first video and do reviews  That's all for now guys  Thank you so much for watching this video  And I will see you next time"
+        },
+        {
+            "number": "96",
+            "title": "Installing Mongoose & Using it with Express",
+            "start": 1390.0,
+            "end": 1398.0,
+            "text": " Subscribe"
+        }
+    ],
+    "text": " Today we are going to install the MongoDB based ODM in this video Why we are going to use it and what is the benefit of using it? I am going to tell you in this video Like this video and write a sigma patch in the comment section Let's go to the computer screen Let's roll the intro MongoDB I remember one thing when I heard the name of MongoDB I was coding for MongoDB for a long time I searched for MongoDB on YouTube When I searched for MongoDB, I found MongoDB vs Snake fight I watched that fight for half an hour When I was watching the fight for half an hour I realized that I was coding for MongoDB vs Snake fight So what is MongoDB? If you look at the images of MongoDB, this is MongoDB But this is not MongoDB The ones who are coding are the Javascript library Which makes validation easy And gives a schema based solution What does this mean? This means that typecasting, validation, query building It becomes easy for us There is a package called MongoDB But this package is very raw And beginners like it very much Because it is a very raw package There are no restrictions You can easily install it in NPM And do credit operations in MongoDB Like this You can simply wait First connect to the client And then you can do whatever you want Insert and update You can create and delete So this is a package It is called MongoDB It is an advanced package And the users don't like it They say it is a very difficult thing Why do we have to read it? But today I will clear this board out So NPM in it minus y And I am going to make a file By doing this I will give you the link of this package Which is MongoDB Exploring it is an easy package You have to do this yourself And then you have to do NPM i MongoDB And I want to tell you Before any confusion MongoDB is a package There is nothing more than this We use it in our Express apps We use a very good database We can connect with MongoDB Very easily And we get to see very good queries So this is installing And you see here it has installed MongoDB 8 So if by any chance MongoDB update It will be there But that should not bother you MongoDB is a very easy thing You have understood the core Why we use it So what is MongoDB We will start in MongoDB First of all which MongoDB is equal to We will require MongoDB And then we will connect with MongoDB But I will tell you what I will do I will do type module here Because the documentation I don't know why it is written with the old approach I will do the same And here I will write Import Mongo from Mongo And here I will write awaitmongus.connect And here I will put my MongoDB String So I have connected here And here I will do copy connection string And this connection string is my copy So this is basically the connection string of MongoDB This is installed in my local computer MongoDB is why connection string is so easy Sometimes the connection string is complicated There are many things in it But let's start by keeping things simple And if you are thinking How did I write without await without async function And I also wrote And why did I run without this program So here it is working It is going well So what I will do is I will do NPMI express Because I want to install express And I will do express add the rate 4 Because I am installing express 4th version Till then you can watch this video There is a good chance that express 5th version will be here The syntax is going to be quite similar So don't worry Now the reason for using Mongo is That I am using this raw package You can also use this But when we make big applications Mongo gives us some built-in things Which make our application Easy Like validation and other built-in You can impose a schema Like I told you in MongoDB There is no schema If you have made a user In which you have put name, age You have put employee status You have put address And if you have not put address For any other user Or if you have put address for any other user Suppose you have put the phone number Then it will work So no one follows a set schema But what does Mongo do? It can enforce this And you can set a schema So you can say that You have to keep a string Name is not a number So out of the box You get these kind of validations So here we do one thing Let's run the server of express So I will run the program Of the hello word And now you see To run the hello word of express I will not use the required I will simply use import Express So here import express from express And I will write it like this And now I will run it Express is declared But its value is never read Why is it saying this? I don't know, let's try it out And here the error is here What is the error? Import pkg from express Express is equal to pkg Don't do this So I will do one thing I will do import express So I will have to do something like this Import express from express And it will run And the reason for this is The second export is Our default export So here you see that import express from express I have done an express app I have connected it with MongoDB And an example app is running So what can I do? First let's see how We can make any kind of model And what I will do here I will connect it with a database And suppose I am making a blog Or suppose I am making a todo app So I will do slash todo Is it a todo database or not? We all know this So I will refresh it So here it is not a todo database But it will automatically be a todo database So what we will do is we will make a folder What is the meaning of models? The meaning of models is As per your scheme As per your database You want to store values in your database So I have made a file here In the name of capital todo.js What I will do now? I have made capital todo.js I will tell you That I can make a schema So I can say that I have to make a schema like this So I will copy the code first And then I will explain How it works And here I will export it So what I will do here And here I will import mongoos Import mongoos from mongoos And here I will call it todo schema I will not call it kitten So wherever I have written kitten I will call it todo To do schema I will call it todo and here I will call it todo schema So I have done this And Now what I will do? I will say that there will be two things in todo One is the title and one is D.E.S.C Both will be strings And here Is done I want to boolean this So It will be title and D.E.S.C And it is done I want to do this And I have exported todo schema So I have written that const todo is equal to And I have written I will export const todo Now what I will do here? Import todo from model todo So what I have done I have made a schema here See Whenever we will make todo It should be title, description It should be title, string And description should be string And it should be boolean It should be true and false You can't do anything else What is the use of doing this? Why are we imposing conditions? MongoDB package is used What was the problem? You don't have to impose a condition In your application No one will impose a condition Someone has written in title Molo77 If you are using mongoDB package You will have to check it yourself And you will get your application That it is filled with iffls You are saying if title is not string You have to do such checks Mongo is out of the box So let's understand Why are we doing this? Suppose I want To do a todo I want To do a todo I will write First connect with mongo I will keep the connection I will keep the connection And as I will write Here you can see Many things I have made a connection With this database Now it is recommended That you bring the code For documentation Because whatever version You are using You will use the same way As written in documentation So what I have done here I will do it simply That I can save it I can say const I can say const And I basically did To do is equal to To do is equal to New to do And here I will give title I will say title First to do And after that I will say Description of this to do As I do Description of this to do And after that I will do done I will say true I will say true Initially to do false So what we will do To do dot save As I will do const to do To do dot save I will write here I will run the application With nodemon And I will tell you one more thing That you can make a custom command You can say That the script name You can say That script name Will run npm Sorry nodemon And main.js And when you write here npm run dev Then nodemon Main.js will run My application is crashed Let me find out what is the problem So here it is saying How to import Import to do is equal to You have imported But do you want to do To do with dot.slash To do with dot.slash Import const to do is equal to And Why is this happening So I imported to do To do Import to do To do So here I have to write the name of the file To do dot js And as I will write to do dot js It should work But let me do one thing I will run npm run dev So that nodemon will run automatically And here it is listening to 3000 port So if I go to localhost Like this So hello word is coming But let's see if it is inserted in database Or is it inserted in database Or refresh the name of to do Yes it is Did it insert properly Wow it works So this is working So the more I will reload The more I will insert Yes the more I will reload I have already done the documents And what is happening As I am going to this end point This code is running and this code is inserting to do What will happen If I run title one I have suddenly run title one Which is a number which is wrong And I reload it So will it insert one Will it insert one here Let's see So here it inserted one Yes it inserted one But it inserted one here As a string Which is amazing because one can Be converted into a string Will it insert an object here Yes it will but it will make a string Okay If I number The number here Suppose I change the title And I say What do I want I want here Suppose How many days this should be I will number it And I will put days I will close the documents I will put days Suppose in how many days I will put Harry in days First I will put 3 in days And I will run script code again And I will reload This should be inserted So if I show you here in MongoDB And I will reload 10 documents and 10 documents Because there is a number Suppose I do Harry in days I made a mistake I did Harry in days He is reloading Now if I do this Look here To do validation failed He says no I can't insert Harry This is kind number So this kind of validation is automatically found MongoDB is like a traffic police That you will go without helmet You have something You broke the rule You are going on the road Before that this traffic police will stop No, we won't let it go Why won't you let it go Put helmet Let it go, what is the problem with helmet Even if you don't put helmet There is not 100% chance of accident But if you put helmet Security increases MongoDB is doing the same Or MongoDB stopped it MongoDB said cast to number failed MongoDB said Casting failed So validation Helps you to do MongoDB If you do anything wrong You can't do it So if I do 6 Or I do it here Mad dot floor And mad dot random Multiply by 56 plus Mad dot random I am trying to generate a random number I am doing it I am generating a random number I don't know What is it To do dot create is not a constructor Oops, I have to do new to do I have to do new to do This is how it will work And if I open Compass I have opened MongoDB Compass And if I start To do To do All the documents we created I can delete I can say To do And I can write The code here And I can say db dot To do dot Delete many It is a dangerous query I will do it in production database But I have not added anything To do dot to do To do dot to do Dot to do Dot Delete many Let me see I have made a big mistake The name of the collection Space to do I shouldn't do it Space is confused because of this Space to do I have to do I can't do it I have to do db dot To do Delete many I can do it I will give it an empty And it will be deleted I will close it Delete I will refresh it If I want The whole collection to be removed I can remove it I have to write to do And I have dropped the database Because I have made a mistake I have written space to do I am making it again And if I restart the server It is a good idea To restart I will reload it And you will see That it will be made I will refresh it I will refresh the whole collection To do And you see To do, to do and a document is inserted So basically MongoDB To do credit operations The Mongos help you To do credit operations How can you do credit operations How can you find To do dot To do dot find To do find by id To delete When we make applications You will know how we can do it But let me show you something Suppose I copy The get And when we copy it In this way Suppose I say Let to do is equal to To do dot find one Dot find one And I give it an empty object So that it finds me And if I send Rest dot jason And I say send to to do So what will happen if I do Slash A And I do it And it is about Slash A So it is saying that Jason is not looking good Because it has id So what I will do I will say To do And I will write To do dot title And I will write To do dot Desc I will do it And if I do this What is this I will reload it Slash about me Slash A And here an empty object is here I don't know why it is empty Why is it like this I have imported to do To do is equal to To do dot find one And here And I refresh Okay So here I got a big one I didn't wait I will have to wait To do is equal to To do dot And I will have to make this function And as soon as I will do So my to do is here I can delete it I can update it The functions are similar And when we will make an application You will get better clarity How we will use this For Mongoose So in Mongoose you can make multiple models One more thing I want to tell you What can you do By making models You can make an object like this And you can tell that This is our schema Somewhere Somewhere about the schema That this schema can be an object The schema can be a string Or something like this I will show you here Your schema You can do something like this You can make it an object And you can tell that The type will be string And required will be true And default value Will be hay So if I Don't give it Title And this time I refreshed it I refreshed localhost 3000 So what will happen If I show you Refresh it And go inside to do So here I gave default hay So here hay Title is automatically taken So I didn't give hay So title is automatically taken If I say something like this I can do many things Which I will show you Where you will know Like if you see here Type number min18max65 You can say that what will be the minimum What will be the maximum You can impose all these things So minimum 18 is maximum 65 Type date is default Value date dot now Whenever the database will be hit Default value will be dated So you can use this So type After that there are many options Like minimum, maximum All these You will get to see here So here you can Tell that you want You can give default value Along with that you can Apply custom validator function So understanding mongoose Can be intimidating initially But I will make a project Where mongoose will understand you very easily So don't worry If you come to the Sigma web development course And you will learn with guarantee If you just want to watch videos All these And as I said exercise You have to write code You have to write code You should not be mobile in your hand I hope you understand why I am saying this You are a understander Okay I don't need to tell much I don't need to say much You guys can bookmark this playlist And if possible Give a review That this course is so star Of 5 As you feel you have seen so many videos I will try to continue You guys do go to the first video and do reviews That's all for now guys Thank you so much for watching this video And I will see you next time Subscribe"
+}

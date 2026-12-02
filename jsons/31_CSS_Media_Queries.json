@@ -1,0 +1,2308 @@
+{
+    "chunks": [
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 0.0,
+            "end": 3.04,
+            "text": " There was a time when you were making a website for a client"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 3.04,
+            "end": 8.0,
+            "text": " So you had to specifically tell that client that you have to give my website a responsive look"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 8.0,
+            "end": 11.0,
+            "text": " But today, if you want to make a website by default,"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 11.0,
+            "end": 13.5,
+            "text": " then you have to give it a responsive look."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 13.5,
+            "end": 14.5,
+            "text": " This is a default setting."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 14.5,
+            "end": 18.0,
+            "text": " For responsiveness, the most important thing is the media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 18.0,
+            "end": 21.0,
+            "text": " For which you have to write an additional quote."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 21.0,
+            "end": 25.5,
+            "text": " And you can also adapt the website that looks good on your desktop for mobile phones."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 25.5,
+            "end": 30.5,
+            "text": " To show your websites in mobile, you have to use media queries"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 30.5,
+            "end": 34.5,
+            "text": " which are very simple and are very straightforward in the syntax."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 34.5,
+            "end": 38.5,
+            "text": " Like the video in the comments section below and also write a sigma batch."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 38.5,
+            "end": 40.5,
+            "text": " I am always very excited."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 40.5,
+            "end": 42.5,
+            "text": " Let's go to the computer stream."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 42.5,
+            "end": 52.5,
+            "text": " Let's go into it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 52.5,
+            "end": 56.5,
+            "text": " So guys, to save time, I have opened the VS Code"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 56.5,
+            "end": 59.5,
+            "text": " and I have already made an index.html file."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 59.5,
+            "end": 62.5,
+            "text": " I have given a title to this page in the name of CSS Media Query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 62.5,
+            "end": 65.5,
+            "text": " And here I will tell you what media query is."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 65.5,
+            "end": 68.5,
+            "text": " I will put a very strange style here and I will say,"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 68.5,
+            "end": 70.5,
+            "text": " you can color the background of the body."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 70.5,
+            "end": 74.5,
+            "text": " And if you color the background of the body, I will do it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 74.5,
+            "end": 78.5,
+            "text": " And I will write in the div, hey, I am a red body guy."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 78.5,
+            "end": 80.5,
+            "text": " Who is a red body guy?"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 80.5,
+            "end": 83.5,
+            "text": " I mean, not a red body guy, but a body tag of red."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 83.5,
+            "end": 84.5,
+            "text": " So this is what I mean."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 84.5,
+            "end": 87.5,
+            "text": " If you haven't access the playlist of Sigma Web Development,"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 87.5,
+            "end": 90.5,
+            "text": " then you can click on the button here and save it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 90.5,
+            "end": 92.5,
+            "text": " And you can access the GitHub code as well."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 92.5,
+            "end": 94.5,
+            "text": " Now see what we have to do."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 94.5,
+            "end": 96.5,
+            "text": " We have to preview it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 96.5,
+            "end": 98.5,
+            "text": " And after previewing it, you will say,"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 98.5,
+            "end": 100.5,
+            "text": " yes, it's okay, it's time to save."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 100.5,
+            "end": 102.5,
+            "text": " The body is very good."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 102.5,
+            "end": 104.5,
+            "text": " But what I have come to tell you today is that"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 104.5,
+            "end": 106.5,
+            "text": " you can change styles."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 106.5,
+            "end": 108.5,
+            "text": " You are in which device?"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 108.5,
+            "end": 110.5,
+            "text": " On its basis."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 110.5,
+            "end": 112.5,
+            "text": " I will tell you a little story."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 112.5,
+            "end": 114.5,
+            "text": " I will tell you a story like grandpa tells his grandson"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 114.5,
+            "end": 116.5,
+            "text": " that we used to have this on our time."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 116.5,
+            "end": 119.5,
+            "text": " I don't know about my time, but when CSS2 came first,"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 119.5,
+            "end": 123.5,
+            "text": " then a query was introduced in the name of media."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 123.5,
+            "end": 125.5,
+            "text": " And its purpose was only that"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 125.5,
+            "end": 127.5,
+            "text": " the media query was that"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 127.5,
+            "end": 131.5,
+            "text": " if a person is accessing a device on a different device,"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 131.5,
+            "end": 133.5,
+            "text": " then styles could be changed."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 133.5,
+            "end": 135.5,
+            "text": " It was only this purpose."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 135.5,
+            "end": 138.5,
+            "text": " It was called media rule, which was introduced in CSS2."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 138.5,
+            "end": 140.5,
+            "text": " In CSS3, the name of this media rule was changed"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 140.5,
+            "end": 142.5,
+            "text": " and the media query was done."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 142.5,
+            "end": 144.5,
+            "text": " So in CSS2, how did the media rule work?"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 144.5,
+            "end": 145.5,
+            "text": " Forget it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 145.5,
+            "end": 148.5,
+            "text": " I will tell you in CSS3 how the media query works."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 148.5,
+            "end": 151.5,
+            "text": " So in CSS3, the syntax of media query is that"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 151.5,
+            "end": 155.5,
+            "text": " you first write"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 155.5,
+            "end": 157.5,
+            "text": " Add the rate media."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 157.5,
+            "end": 159.5,
+            "text": " This means you are writing a media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 159.5,
+            "end": 162.5,
+            "text": " Now what device do you want to write media query?"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 162.5,
+            "end": 163.5,
+            "text": " You tell me this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 163.5,
+            "end": 165.5,
+            "text": " And before that, there is a notia only."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 165.5,
+            "end": 168.5,
+            "text": " I can write media only screen."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 168.5,
+            "end": 172.5,
+            "text": " Means only on screen, then it will be applied here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 172.5,
+            "end": 174.5,
+            "text": " So a typical syntax of media query is like this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 174.5,
+            "end": 176.5,
+            "text": " Media notia only."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 176.5,
+            "end": 178.5,
+            "text": " We write that either don't show this media type"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 178.5,
+            "end": 181.5,
+            "text": " or only show this media type."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 181.5,
+            "end": 183.5,
+            "text": " After that, we write some expressions here"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 183.5,
+            "end": 185.5,
+            "text": " which I will tell you about."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 185.5,
+            "end": 187.5,
+            "text": " And in this, we write the CSS code which will be applied"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 187.5,
+            "end": 189.5,
+            "text": " when this thing will be satisfied."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 189.5,
+            "end": 193.5,
+            "text": " Now I will tell you how you can use this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 193.5,
+            "end": 195.5,
+            "text": " I will write media here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 195.5,
+            "end": 197.5,
+            "text": " Most of the cases we write only because we want"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 197.5,
+            "end": 199.5,
+            "text": " that only then the media query matches"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 199.5,
+            "end": 201.5,
+            "text": " when we are on screen."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 201.5,
+            "end": 203.5,
+            "text": " When the media type is on screen."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 203.5,
+            "end": 205.5,
+            "text": " And which media type are you can add all."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 205.5,
+            "end": 207.5,
+            "text": " Means all the media types."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 207.5,
+            "end": 210.5,
+            "text": " You can add print which is a view of the printer."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 210.5,
+            "end": 212.5,
+            "text": " You will see that."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 212.5,
+            "end": 214.5,
+            "text": " Another media type is screen which is most common."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 214.5,
+            "end": 217.5,
+            "text": " In the phone, laptop or in your iPad."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 217.5,
+            "end": 219.5,
+            "text": " If you are showing it, it is screen."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 219.5,
+            "end": 221.5,
+            "text": " There is one more."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 221.5,
+            "end": 223.5,
+            "text": " Speech devices which are used for those who cannot see."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 223.5,
+            "end": 225.5,
+            "text": " So speech is added here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 225.5,
+            "end": 227.5,
+            "text": " If you want that this CSS style is applied only"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 227.5,
+            "end": 229.5,
+            "text": " when there is a speech device here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 229.5,
+            "end": 231.5,
+            "text": " You will write speech here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 231.5,
+            "end": 233.5,
+            "text": " But most of the cases you will write screen here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 233.5,
+            "end": 235.5,
+            "text": " And after that you will write end here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 235.5,
+            "end": 237.5,
+            "text": " And you will write one more condition."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 237.5,
+            "end": 239.5,
+            "text": " For example, I will write max width."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 239.5,
+            "end": 241.5,
+            "text": " It should be 455 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 241.5,
+            "end": 243.5,
+            "text": " And if this happens."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 243.5,
+            "end": 245.5,
+            "text": " Then the background color should be red."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 245.5,
+            "end": 247.5,
+            "text": " So I will write body here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 247.5,
+            "end": 249.5,
+            "text": " And I will write background color blue."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 249.5,
+            "end": 251.5,
+            "text": " Here I will blue the background color."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 251.5,
+            "end": 253.5,
+            "text": " So if the max width is 45 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 253.5,
+            "end": 255.5,
+            "text": " Then the background color will be blue."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 255.5,
+            "end": 257.5,
+            "text": " So I will show you what it means."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 257.5,
+            "end": 259.5,
+            "text": " I will reduce it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 259.5,
+            "end": 261.5,
+            "text": " I will reduce it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 261.5,
+            "end": 263.5,
+            "text": " Here you can see the width."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 263.5,
+            "end": 265.5,
+            "text": " I will show you the width."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 265.5,
+            "end": 267.5,
+            "text": " If the max width of this is 455 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 267.5,
+            "end": 269.5,
+            "text": " This will look like this CSS style."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 269.5,
+            "end": 271.5,
+            "text": " That is, if it is smaller than 455."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 271.5,
+            "end": 273.5,
+            "text": " Then this style will look like this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 273.5,
+            "end": 275.5,
+            "text": " And if it is bigger than 455."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 275.5,
+            "end": 277.5,
+            "text": " Then the style which is written in it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 277.5,
+            "end": 279.5,
+            "text": " Will not look like that."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 279.5,
+            "end": 281.5,
+            "text": " So this is how the media query works."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 281.5,
+            "end": 283.5,
+            "text": " And this is 90% media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 283.5,
+            "end": 285.5,
+            "text": " As I have told you so far."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 285.5,
+            "end": 287.5,
+            "text": " This is the syntax."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 287.5,
+            "end": 289.5,
+            "text": " You will be able to apply this syntax."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 289.5,
+            "end": 291.5,
+            "text": " In 90 to 95% of the cases."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 291.5,
+            "end": 293.5,
+            "text": " Media only screen and max width."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 293.5,
+            "end": 295.5,
+            "text": " 455."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 295.5,
+            "end": 297.5,
+            "text": " You can also give the max width."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 297.5,
+            "end": 299.5,
+            "text": " If I do this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 299.5,
+            "end": 301.5,
+            "text": " Then what will happen?"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 301.5,
+            "end": 303.5,
+            "text": " If I do this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 303.5,
+            "end": 305.5,
+            "text": " Then this will be applied after."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 305.5,
+            "end": 307.5,
+            "text": " I have given 455 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 307.5,
+            "end": 309.5,
+            "text": " You can see here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 309.5,
+            "end": 311.5,
+            "text": " This media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 311.5,
+            "end": 313.5,
+            "text": " Has been enabled."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 313.5,
+            "end": 315.5,
+            "text": " Because the width is more than 455 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 315.5,
+            "end": 317.5,
+            "text": " I will reduce it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 317.5,
+            "end": 319.5,
+            "text": " So the media query has gone."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 319.5,
+            "end": 321.5,
+            "text": " Because this media query is not present."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 321.5,
+            "end": 323.5,
+            "text": " All these CSS styles will not look like this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 323.5,
+            "end": 325.5,
+            "text": " So this media query is not visible."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 325.5,
+            "end": 327.5,
+            "text": " As I will increase it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 327.5,
+            "end": 329.5,
+            "text": " It is said that this media query has been activated."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 329.5,
+            "end": 331.5,
+            "text": " So these styles will not work."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 331.5,
+            "end": 333.5,
+            "text": " That's all about media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 333.5,
+            "end": 335.5,
+            "text": " To summarize the media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 335.5,
+            "end": 337.5,
+            "text": " It is used to make responsive designs."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 337.5,
+            "end": 339.5,
+            "text": " For example, I have two boxes."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 339.5,
+            "end": 341.5,
+            "text": " I make two boxes here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 341.5,
+            "end": 343.5,
+            "text": " And I will do div.box."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 343.5,
+            "end": 345.5,
+            "text": " And here I will do div.box."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 345.5,
+            "end": 347.5,
+            "text": " And I will put some more boxes."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 347.5,
+            "end": 349.5,
+            "text": " And here I will put some more boxes."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 349.5,
+            "end": 351.5,
+            "text": " In the div.box."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 351.5,
+            "end": 353.5,
+            "text": " I will say that the div.box."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 353.5,
+            "end": 355.5,
+            "text": " I want to reduce it to 344 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 355.5,
+            "end": 357.5,
+            "text": " And I want to increase it to 344 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 357.5,
+            "end": 359.5,
+            "text": " And I want to increase it to 344 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 359.5,
+            "end": 361.5,
+            "text": " By the way, why did I choose 344?"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 361.5,
+            "end": 363.5,
+            "text": " For this example."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 363.5,
+            "end": 365.5,
+            "text": " If you have any idea."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 365.5,
+            "end": 367.5,
+            "text": " Tell me which Isaac Newton's brain."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 367.5,
+            "end": 369.5,
+            "text": " Which I used for 344 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 369.5,
+            "end": 371.5,
+            "text": " Why didn't I do 392?"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 371.5,
+            "end": 373.5,
+            "text": " Tell me."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 373.5,
+            "end": 375.5,
+            "text": " If you know in the comment section."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 375.5,
+            "end": 377.5,
+            "text": " I have given the box's width."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 377.5,
+            "end": 379.5,
+            "text": " I give the background color."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 379.5,
+            "end": 381.5,
+            "text": " And I give the background color."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 381.5,
+            "end": 383.5,
+            "text": " Let us say steel blue."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 383.5,
+            "end": 385.5,
+            "text": " I have given the background color."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 385.5,
+            "end": 387.5,
+            "text": " Steel blue. You will get these boxes."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 387.5,
+            "end": 389.5,
+            "text": " I give padding and margin."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 389.5,
+            "end": 391.5,
+            "text": " If I give padding 2 3 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 391.5,
+            "end": 393.5,
+            "text": " Margin 2 3 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 393.5,
+            "end": 395.5,
+            "text": " You can see."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 395.5,
+            "end": 397.5,
+            "text": " That after giving padding and margin."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 397.5,
+            "end": 399.5,
+            "text": " I want to show you."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 399.5,
+            "end": 401.5,
+            "text": " The boxes."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 401.5,
+            "end": 403.5,
+            "text": " I want to show you."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 403.5,
+            "end": 405.5,
+            "text": " Some boxes."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 405.5,
+            "end": 407.5,
+            "text": " See."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 407.5,
+            "end": 409.5,
+            "text": " Let us say."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 409.5,
+            "end": 411.5,
+            "text": " This is a flex box."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 411.5,
+            "end": 413.5,
+            "text": " I know you didn't tell me."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 413.5,
+            "end": 415.5,
+            "text": " I just want to."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 415.5,
+            "end": 417.5,
+            "text": " Flex it here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 417.5,
+            "end": 419.5,
+            "text": " To give an example."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 419.5,
+            "end": 421.5,
+            "text": " If you don't know."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 421.5,
+            "end": 423.5,
+            "text": " Flex box."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 423.5,
+            "end": 425.5,
+            "text": " But if you put a display flex."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 425.5,
+            "end": 427.5,
+            "text": " It will come in this kind of container."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 427.5,
+            "end": 429.5,
+            "text": " I will make it smaller."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 429.5,
+            "end": 431.5,
+            "text": " See."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 431.5,
+            "end": 433.5,
+            "text": " I am making it smaller."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 433.5,
+            "end": 435.5,
+            "text": " Let us say."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 435.5,
+            "end": 437.5,
+            "text": " When this red break point is coming."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 437.5,
+            "end": 439.5,
+            "text": " 388 pixel is coming."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 439.5,
+            "end": 441.5,
+            "text": " I will tell you."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 441.5,
+            "end": 443.5,
+            "text": " The flex direction of this is column."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 443.5,
+            "end": 445.5,
+            "text": " This is an example."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 445.5,
+            "end": 447.5,
+            "text": " This is not the best way to do this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 447.5,
+            "end": 449.5,
+            "text": " I will tell you."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 449.5,
+            "end": 451.5,
+            "text": " I will tell you."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 451.5,
+            "end": 453.5,
+            "text": " The flex direction of this box."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 453.5,
+            "end": 455.5,
+            "text": " Flex direction column."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 455.5,
+            "end": 457.5,
+            "text": " So what will happen if I make it smaller."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 457.5,
+            "end": 459.5,
+            "text": " See."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 459.5,
+            "end": 461.5,
+            "text": " I will make it smaller."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 461.5,
+            "end": 463.5,
+            "text": " I will make it max."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 463.5,
+            "end": 465.5,
+            "text": " I will not make it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 465.5,
+            "end": 467.5,
+            "text": " See."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 467.5,
+            "end": 469.5,
+            "text": " This is how it looks."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 469.5,
+            "end": 471.5,
+            "text": " As it is small."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 471.5,
+            "end": 473.5,
+            "text": " See."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 473.5,
+            "end": 475.5,
+            "text": " I will tell you."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 475.5,
+            "end": 477.5,
+            "text": " The smaller devices."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 477.5,
+            "end": 479.5,
+            "text": " I have given the number."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 479.5,
+            "end": 481.5,
+            "text": " 400 something."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 481.5,
+            "end": 483.5,
+            "text": " 455 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 483.5,
+            "end": 485.5,
+            "text": " I will give the number."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 485.5,
+            "end": 487.5,
+            "text": " Now."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 487.5,
+            "end": 489.5,
+            "text": " Let's break the red."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 489.5,
+            "end": 491.5,
+            "text": " The phone devices."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 491.5,
+            "end": 493.5,
+            "text": " It is below 455 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 493.5,
+            "end": 495.5,
+            "text": " This is an arbitrary number."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 495.5,
+            "end": 497.5,
+            "text": " Take a good approximation of this number."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 497.5,
+            "end": 499.5,
+            "text": " But I will tell you an example."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 499.5,
+            "end": 501.5,
+            "text": " The bigger devices."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 501.5,
+            "end": 503.5,
+            "text": " From 455 to 750."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 503.5,
+            "end": 505.5,
+            "text": " We will ask them for tablets."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 505.5,
+            "end": 507.5,
+            "text": " They will be like tablets."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 507.5,
+            "end": 509.5,
+            "text": " We will apply some other styles."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 509.5,
+            "end": 511.5,
+            "text": " The devices above."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 511.5,
+            "end": 513.5,
+            "text": " From 1080 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 513.5,
+            "end": 515.5,
+            "text": " We will say."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 515.5,
+            "end": 517.5,
+            "text": " The pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 517.5,
+            "end": 519.5,
+            "text": " The wide screen."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 519.5,
+            "end": 521.5,
+            "text": " There will be a particular style."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 521.5,
+            "end": 523.5,
+            "text": " There are some ultra wide monitors."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 523.5,
+            "end": 525.5,
+            "text": " The width of which is very high."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 525.5,
+            "end": 527.5,
+            "text": " We want to show our website in a different way."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 527.5,
+            "end": 529.5,
+            "text": " So we can show our website in those ultra wide monitors."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 529.5,
+            "end": 531.5,
+            "text": " We can do some other media queries."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 531.5,
+            "end": 533.5,
+            "text": " We can style."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 533.5,
+            "end": 535.5,
+            "text": " So I hope you understood the media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 535.5,
+            "end": 537.5,
+            "text": " Now I will use the media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 537.5,
+            "end": 539.5,
+            "text": " When we will make projects."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 539.5,
+            "end": 541.5,
+            "text": " I will use the media queries a lot."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 541.5,
+            "end": 543.5,
+            "text": " When you are writing raw CSS."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 543.5,
+            "end": 545.5,
+            "text": " You will definitely use the media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 545.5,
+            "end": 547.5,
+            "text": " If you are using frameworks."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 547.5,
+            "end": 549.5,
+            "text": " You will not use the media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 549.5,
+            "end": 551.5,
+            "text": " Because frameworks."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 551.5,
+            "end": 553.5,
+            "text": " Like Tailwind CSS."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 553.5,
+            "end": 555.5,
+            "text": " The media query uses the bootstrap."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 555.5,
+            "end": 557.5,
+            "text": " The media query uses the bootstrap."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 557.5,
+            "end": 559.5,
+            "text": " But we will write raw CSS."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 559.5,
+            "end": 561.5,
+            "text": " We will make projects in raw CSS."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 561.5,
+            "end": 563.5,
+            "text": " You will see."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 563.5,
+            "end": 565.5,
+            "text": " How I will use the media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 565.5,
+            "end": 567.5,
+            "text": " Before leaving."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 567.5,
+            "end": 569.5,
+            "text": " I want to show you one more thing."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 569.5,
+            "end": 571.5,
+            "text": " There is a media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 571.5,
+            "end": 573.5,
+            "text": " Let's do it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 573.5,
+            "end": 575.5,
+            "text": " I will write and."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 575.5,
+            "end": 577.5,
+            "text": " I will write orientation."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 577.5,
+            "end": 579.5,
+            "text": " I will say landscape."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 579.5,
+            "end": 581.5,
+            "text": " When orientation is our landscape."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 581.5,
+            "end": 583.5,
+            "text": " I want to color background."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 583.5,
+            "end": 585.5,
+            "text": " Purple."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 585.5,
+            "end": 587.5,
+            "text": " I want to color background of body."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 587.5,
+            "end": 589.5,
+            "text": " I want to color body."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 589.5,
+            "end": 591.5,
+            "text": " I will color body."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 591.5,
+            "end": 593.5,
+            "text": " I will color body."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 593.5,
+            "end": 595.5,
+            "text": " I will color body."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 595.5,
+            "end": 597.5,
+            "text": " I have colored body."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 597.5,
+            "end": 599.5,
+            "text": " When did I purple?"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 599.5,
+            "end": 601.5,
+            "text": " I have not written anything."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 601.5,
+            "end": 603.5,
+            "text": " I will add border in body."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 603.5,
+            "end": 605.5,
+            "text": " I will add border."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 605.5,
+            "end": 607.5,
+            "text": " 2px solid purple."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 607.5,
+            "end": 609.5,
+            "text": " I have done this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 609.5,
+            "end": 611.5,
+            "text": " You can see 2px solid purple."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 611.5,
+            "end": 613.5,
+            "text": " You can see this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 613.5,
+            "end": 615.5,
+            "text": " You can see this when my orientation is landscape."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 615.5,
+            "end": 617.5,
+            "text": " But if my orientation is landscape."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 617.5,
+            "end": 619.5,
+            "text": " Portrait will disappear."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 619.5,
+            "end": 621.5,
+            "text": " Portrait means."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 621.5,
+            "end": 623.5,
+            "text": " Portrait means."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 623.5,
+            "end": 625.5,
+            "text": " The height."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 625.5,
+            "end": 627.5,
+            "text": " This height is portrait."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 627.5,
+            "end": 629.5,
+            "text": " This height is width."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 629.5,
+            "end": 631.5,
+            "text": " Width is landscape."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 631.5,
+            "end": 633.5,
+            "text": " You can see border."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 633.5,
+            "end": 635.5,
+            "text": " You can also portrait."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 635.5,
+            "end": 637.5,
+            "text": " Portrait."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 637.5,
+            "end": 639.5,
+            "text": " Portrait."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 639.5,
+            "end": 641.5,
+            "text": " You can see this in portrait."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 641.5,
+            "end": 643.5,
+            "text": " You can see border."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 643.5,
+            "end": 645.5,
+            "text": " If you want your style is landscape."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 645.5,
+            "end": 647.5,
+            "text": " Portrait."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 647.5,
+            "end": 649.5,
+            "text": " You can use this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 649.5,
+            "end": 651.5,
+            "text": " This media query is popular."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 651.5,
+            "end": 653.5,
+            "text": " Most of the cases."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 653.5,
+            "end": 655.5,
+            "text": " You can use this media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 655.5,
+            "end": 657.5,
+            "text": " You can see this in portrait."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 657.5,
+            "end": 659.5,
+            "text": " With that said."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 659.5,
+            "end": 661.5,
+            "text": " If you have not done playlists success."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 661.5,
+            "end": 663.5,
+            "text": " I am coming home."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 663.5,
+            "end": 665.5,
+            "text": " I will update the source code."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 665.5,
+            "end": 667.5,
+            "text": " You can access it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 667.5,
+            "end": 669.5,
+            "text": " Like the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 669.5,
+            "end": 671.5,
+            "text": " Share the playlist."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 671.5,
+            "end": 673.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 673.5,
+            "end": 675.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 675.5,
+            "end": 677.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 677.5,
+            "end": 679.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 679.5,
+            "end": 681.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 681.5,
+            "end": 683.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 683.5,
+            "end": 685.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 685.5,
+            "end": 687.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 687.5,
+            "end": 689.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 689.5,
+            "end": 691.5,
+            "text": " Follow has its own equipment."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 691.5,
+            "end": 693.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 693.5,
+            "end": 695.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 695.5,
+            "end": 697.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 697.5,
+            "end": 699.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 699.5,
+            "end": 701.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 701.5,
+            "end": 703.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 703.5,
+            "end": 705.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 705.5,
+            "end": 707.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 707.5,
+            "end": 709.5,
+            "text": " Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 709.5,
+            "end": 711.5,
+            "text": " Share the video."
+        }
+    ],
+    "text": " There was a time when you were making a website for a client So you had to specifically tell that client that you have to give my website a responsive look But today, if you want to make a website by default, then you have to give it a responsive look. This is a default setting. For responsiveness, the most important thing is the media query. For which you have to write an additional quote. And you can also adapt the website that looks good on your desktop for mobile phones. To show your websites in mobile, you have to use media queries which are very simple and are very straightforward in the syntax. Like the video in the comments section below and also write a sigma batch. I am always very excited. Let's go to the computer stream. Let's go into it. So guys, to save time, I have opened the VS Code and I have already made an index.html file. I have given a title to this page in the name of CSS Media Query. And here I will tell you what media query is. I will put a very strange style here and I will say, you can color the background of the body. And if you color the background of the body, I will do it. And I will write in the div, hey, I am a red body guy. Who is a red body guy? I mean, not a red body guy, but a body tag of red. So this is what I mean. If you haven't access the playlist of Sigma Web Development, then you can click on the button here and save it. And you can access the GitHub code as well. Now see what we have to do. We have to preview it. And after previewing it, you will say, yes, it's okay, it's time to save. The body is very good. But what I have come to tell you today is that you can change styles. You are in which device? On its basis. I will tell you a little story. I will tell you a story like grandpa tells his grandson that we used to have this on our time. I don't know about my time, but when CSS2 came first, then a query was introduced in the name of media. And its purpose was only that the media query was that if a person is accessing a device on a different device, then styles could be changed. It was only this purpose. It was called media rule, which was introduced in CSS2. In CSS3, the name of this media rule was changed and the media query was done. So in CSS2, how did the media rule work? Forget it. I will tell you in CSS3 how the media query works. So in CSS3, the syntax of media query is that you first write Add the rate media. This means you are writing a media query. Now what device do you want to write media query? You tell me this. And before that, there is a notia only. I can write media only screen. Means only on screen, then it will be applied here. So a typical syntax of media query is like this. Media notia only. We write that either don't show this media type or only show this media type. After that, we write some expressions here which I will tell you about. And in this, we write the CSS code which will be applied when this thing will be satisfied. Now I will tell you how you can use this. I will write media here. Most of the cases we write only because we want that only then the media query matches when we are on screen. When the media type is on screen. And which media type are you can add all. Means all the media types. You can add print which is a view of the printer. You will see that. Another media type is screen which is most common. In the phone, laptop or in your iPad. If you are showing it, it is screen. There is one more. Speech devices which are used for those who cannot see. So speech is added here. If you want that this CSS style is applied only when there is a speech device here. You will write speech here. But most of the cases you will write screen here. And after that you will write end here. And you will write one more condition. For example, I will write max width. It should be 455 pixels. And if this happens. Then the background color should be red. So I will write body here. And I will write background color blue. Here I will blue the background color. So if the max width is 45 pixels. Then the background color will be blue. So I will show you what it means. I will reduce it. I will reduce it. Here you can see the width. I will show you the width. If the max width of this is 455 pixels. This will look like this CSS style. That is, if it is smaller than 455. Then this style will look like this. And if it is bigger than 455. Then the style which is written in it. Will not look like that. So this is how the media query works. And this is 90% media query. As I have told you so far. This is the syntax. You will be able to apply this syntax. In 90 to 95% of the cases. Media only screen and max width. 455. You can also give the max width. If I do this. Then what will happen? If I do this. Then this will be applied after. I have given 455 pixels. You can see here. This media query. Has been enabled. Because the width is more than 455 pixels. I will reduce it. So the media query has gone. Because this media query is not present. All these CSS styles will not look like this. So this media query is not visible. As I will increase it. It is said that this media query has been activated. So these styles will not work. That's all about media query. To summarize the media query. It is used to make responsive designs. For example, I have two boxes. I make two boxes here. And I will do div.box. And here I will do div.box. And I will put some more boxes. And here I will put some more boxes. In the div.box. I will say that the div.box. I want to reduce it to 344 pixels. And I want to increase it to 344 pixels. And I want to increase it to 344 pixels. By the way, why did I choose 344? For this example. If you have any idea. Tell me which Isaac Newton's brain. Which I used for 344 pixels. Why didn't I do 392? Tell me. If you know in the comment section. I have given the box's width. I give the background color. And I give the background color. Let us say steel blue. I have given the background color. Steel blue. You will get these boxes. I give padding and margin. If I give padding 2 3 pixels. Margin 2 3 pixels. You can see. That after giving padding and margin. I want to show you. The boxes. I want to show you. Some boxes. See. Let us say. This is a flex box. I know you didn't tell me. I just want to. Flex it here. To give an example. If you don't know. Flex box. But if you put a display flex. It will come in this kind of container. I will make it smaller. See. I am making it smaller. Let us say. When this red break point is coming. 388 pixel is coming. I will tell you. The flex direction of this is column. This is an example. This is not the best way to do this. I will tell you. I will tell you. The flex direction of this box. Flex direction column. So what will happen if I make it smaller. See. I will make it smaller. I will make it max. I will not make it. See. This is how it looks. As it is small. See. I will tell you. The smaller devices. I have given the number. 400 something. 455 pixels. I will give the number. Now. Let's break the red. The phone devices. It is below 455 pixels. This is an arbitrary number. Take a good approximation of this number. But I will tell you an example. The bigger devices. From 455 to 750. We will ask them for tablets. They will be like tablets. We will apply some other styles. The devices above. From 1080 pixels. We will say. The pixels. The wide screen. There will be a particular style. There are some ultra wide monitors. The width of which is very high. We want to show our website in a different way. So we can show our website in those ultra wide monitors. We can do some other media queries. We can style. So I hope you understood the media query. Now I will use the media query. When we will make projects. I will use the media queries a lot. When you are writing raw CSS. You will definitely use the media query. If you are using frameworks. You will not use the media query. Because frameworks. Like Tailwind CSS. The media query uses the bootstrap. The media query uses the bootstrap. But we will write raw CSS. We will make projects in raw CSS. You will see. How I will use the media query. Before leaving. I want to show you one more thing. There is a media query. Let's do it. I will write and. I will write orientation. I will say landscape. When orientation is our landscape. I want to color background. Purple. I want to color background of body. I want to color body. I will color body. I will color body. I will color body. I have colored body. When did I purple? I have not written anything. I will add border in body. I will add border. 2px solid purple. I have done this. You can see 2px solid purple. You can see this. You can see this when my orientation is landscape. But if my orientation is landscape. Portrait will disappear. Portrait means. Portrait means. The height. This height is portrait. This height is width. Width is landscape. You can see border. You can also portrait. Portrait. Portrait. You can see this in portrait. You can see border. If you want your style is landscape. Portrait. You can use this. This media query is popular. Most of the cases. You can use this media query. You can see this in portrait. With that said. If you have not done playlists success. I am coming home. I will update the source code. You can access it. Like the video. Share the playlist. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Follow has its own equipment. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video."
+}

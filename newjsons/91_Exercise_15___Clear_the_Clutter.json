@@ -1,0 +1,145 @@
+{
+    "chunks": [
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 0.0,
+            "end": 12.4,
+            "text": " We have seen a lot of the concepts of Node.js.  In today's video, we will use those concepts and clear the clutter in a folder.  I have explained the question to you guys.  And then you guys have to solve it.  And I will give a shoutout to whoever will solve it."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 12.4,
+            "end": 30.3,
+            "text": " You guys can like this video and comment below.  I will definitely write the challenge accepted.  Let's go to the computer screen and see what the question is.  Let's roll the intro.  So guys, we have done 90 videos so far."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 30.3,
+            "end": 76.3,
+            "text": " Today's exercise will explain to you guys how you can clear a folder clutter.  So what you have to do is, first of all, I will open it in VS code and tell you the problem statement.  And I will make an index.js here.  And I will write here as index.js.  Into different folders."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 76.3,
+            "end": 95.3,
+            "text": " So what will happen if you have folders?  We have a file here.  Name.jpg  Name.png  We have a list.pdf"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 95.3,
+            "end": 105.3,
+            "text": " We have a harry.zip  We have a list.pdf  We have a list.pdf  We have a list.pdf  We have a list.pdf"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 105.3,
+            "end": 117.3,
+            "text": " We have a list.pdf  We have a list.pdf  We have a list.pdf  So what will happen if we have a folder of all these files?  What will become of these files?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 117.3,
+            "end": 131.3,
+            "text": " This.  And I will put this in multi-line comments so that we can have a proper presentation.  So what will happen if we have all these files?  In this, we will have a folder named jpg  And name.jpg will come in it."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 131.3,
+            "end": 143.3,
+            "text": " And along with that,  It will come in jpg.  CAD.jpg  So basically, what is the folder of every extension?  After meeting the full, this is the problem."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 143.3,
+            "end": 157.3,
+            "text": " Now you can do two ways.  One is that you see which extensions are in that folder.  So first of all, you have to see which extensions are present in this folder.  Then you will make a folder of those extensions.  Then you will collect the files and put them in corresponding folders."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 157.3,
+            "end": 164.3,
+            "text": " Many people can say that this is a difficult question.  What did you give?  Brother, the level is increasing.  Level is increasing.  Okay."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 164.3,
+            "end": 182.3,
+            "text": " Name.png will become our png slash name.png.  Here it will become png slash png slash name.png  There is no other png.  Then a zip folder will become zip slash harry dot zip.  And one will become zip slash rohan dot zip."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 182.3,
+            "end": 189.3,
+            "text": " What is this?  Okay.  Rohan dot zip.  So all these files will be collected.  A folder of pdf will also be created."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 189.3,
+            "end": 201.3,
+            "text": " So pdf.  I mean you understood.  If there was another pdf here, 7 Malwek would have been harry dot pdf.  So that too would have come here in this pdf folder.  So basically, what are we doing?"
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 201.3,
+            "end": 215.3,
+            "text": " We are making a folder of every extension.  And after making that folder, what are we doing?  We are putting this file in it.  harry dot pdf this dot pdf.  So by combining the goals, our clutter is getting organized."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 215.3,
+            "end": 223.3,
+            "text": " You can see your downloads folder.  You yourself know how it is.  So files are being failed in it.  Now what will happen?  It will be organized like this."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 223.3,
+            "end": 236.3,
+            "text": " There can be a different criteria to organize.  Suppose there is something in the name of a file.  If you have a lot of log files, you can detect them.  Logically, according to that.  But for the sake of this exercise, you write this program."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 236.3,
+            "end": 244.3,
+            "text": " Write it down in the family.  index.js  I hope you will enjoy this challenge.  If you haven't accessed the playlist, then click on it.  Click on it and save it."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 244.3,
+            "end": 254.3,
+            "text": " Now no one writes in the comment section of the sigma batch opp.  Very few people are watching.  We have come quite far.  We are on the way to the end.  After that, I will say that a lot has been left."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 254.3,
+            "end": 263.3,
+            "text": " A lot is yet to come.  So keep watching the videos.  But very few people are watching.  But there are people who are still watching.  But still I am happy that we have come so far."
+        },
+        {
+            "number": "91",
+            "title": "Exercise 15 & Clear the Clutter",
+            "start": 263.3,
+            "end": 270.3,
+            "text": " And we will go further from here.  That's all for now.  Thank you so much for watching this video.  And I will see you next time."
+        }
+    ],
+    "text": " We have seen a lot of the concepts of Node.js. In today's video, we will use those concepts and clear the clutter in a folder. I have explained the question to you guys. And then you guys have to solve it. And I will give a shoutout to whoever will solve it. You guys can like this video and comment below. I will definitely write the challenge accepted. Let's go to the computer screen and see what the question is. Let's roll the intro. So guys, we have done 90 videos so far. Today's exercise will explain to you guys how you can clear a folder clutter. So what you have to do is, first of all, I will open it in VS code and tell you the problem statement. And I will make an index.js here. And I will write here as index.js. Into different folders. So what will happen if you have folders? We have a file here. Name.jpg Name.png We have a list.pdf We have a harry.zip We have a list.pdf We have a list.pdf We have a list.pdf We have a list.pdf We have a list.pdf We have a list.pdf We have a list.pdf So what will happen if we have a folder of all these files? What will become of these files? This. And I will put this in multi-line comments so that we can have a proper presentation. So what will happen if we have all these files? In this, we will have a folder named jpg And name.jpg will come in it. And along with that, It will come in jpg. CAD.jpg So basically, what is the folder of every extension? After meeting the full, this is the problem. Now you can do two ways. One is that you see which extensions are in that folder. So first of all, you have to see which extensions are present in this folder. Then you will make a folder of those extensions. Then you will collect the files and put them in corresponding folders. Many people can say that this is a difficult question. What did you give? Brother, the level is increasing. Level is increasing. Okay. Name.png will become our png slash name.png. Here it will become png slash png slash name.png There is no other png. Then a zip folder will become zip slash harry dot zip. And one will become zip slash rohan dot zip. What is this? Okay. Rohan dot zip. So all these files will be collected. A folder of pdf will also be created. So pdf. I mean you understood. If there was another pdf here, 7 Malwek would have been harry dot pdf. So that too would have come here in this pdf folder. So basically, what are we doing? We are making a folder of every extension. And after making that folder, what are we doing? We are putting this file in it. harry dot pdf this dot pdf. So by combining the goals, our clutter is getting organized. You can see your downloads folder. You yourself know how it is. So files are being failed in it. Now what will happen? It will be organized like this. There can be a different criteria to organize. Suppose there is something in the name of a file. If you have a lot of log files, you can detect them. Logically, according to that. But for the sake of this exercise, you write this program. Write it down in the family. index.js I hope you will enjoy this challenge. If you haven't accessed the playlist, then click on it. Click on it and save it. Now no one writes in the comment section of the sigma batch opp. Very few people are watching. We have come quite far. We are on the way to the end. After that, I will say that a lot has been left. A lot is yet to come. So keep watching the videos. But very few people are watching. But there are people who are still watching. But still I am happy that we have come so far. And we will go further from here. That's all for now. Thank you so much for watching this video. And I will see you next time."
+}

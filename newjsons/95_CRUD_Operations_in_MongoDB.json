@@ -1,0 +1,649 @@
+{
+    "chunks": [
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 0.0,
+            "end": 19.64,
+            "text": " In today's video, I am going to teach you how to do crud operations in MongoDB.  Crud operations in MongoDB, i.e. it is very easy to create, read, update and delete.  It is very easy to get it from Syntex documentation.  Now, do like this video and do write a sigma patch in the comment section below.  Let's go to the computer screen."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 19.64,
+            "end": 38.64,
+            "text": " Let's roll the intro.  How to learn crud operations in MongoDB?  Today, we are going to learn how to do crud operations in MongoDB.  I am going to make a video 95.  This was video number 94."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 38.64,
+            "end": 55.64,
+            "text": " In the last video, I have learnt the basics of MongoDB.  Today, I am going to tell you how to do crud operations in code.  You can learn crud operations in MongoDB.  I will open it and code it.  I have already told you about the extension."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 55.64,
+            "end": 76.64,
+            "text": " I have connected it to localhost colon 27017.  I have a MongoDB instance of local computer.  I will click on Create new playground.  I can save it or create a new file.  I can say crud.mongodb.js."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 76.64,
+            "end": 97.64,
+            "text": " If I create anything from .mongodb.js,  it will start running as a MongoDB playground script.  If I write use and I write cruddb,  I have created a database called cruddb.  If I run it and give it a confirmation,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 97.64,
+            "end": 111.64,
+            "text": " it will switch to cruddb.  It has created a cruddb and switched it on.  How to do crud operations?  First of all, what I want to tell you is that  you don't need to remember anything."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 111.64,
+            "end": 128.64,
+            "text": " How to create a database in MongoDB?  You will get it in MongoDB documentation.  How to create a collection in MongoDB?  You will get it here.  But let me tell you that I have remembered something."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 128.64,
+            "end": 141.64,
+            "text": " I have also created a cruddb.  If I do console.log and I do db,  and run the script,  I want to show you that it comes in the output.  You can see cruddb here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 141.64,
+            "end": 156.64,
+            "text": " My db is also using cruddb.  I can say db.db.  What can I do to create a new collection?  I can say create collection and I can say  create a collection called courses."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 156.64,
+            "end": 168.64,
+            "text": " As soon as I run it,  you can see that it is okay.  The courses called collection are ready.  You can see it from here.  You can refresh it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 168.64,
+            "end": 181.64,
+            "text": " There is no document in cruddb.  To insert the document,  we will move the script forward.  We will say db.  I will say courses."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 181.64,
+            "end": 192.64,
+            "text": " The db that we are using,  which is our cruddb,  there is a collection called courses.  What we want to do is  insert the document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 192.64,
+            "end": 206.64,
+            "text": " I can insert one document here.  I want to insert one document here.  I want to say that the name is  Harry's Web Dev.  Free course."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 206.64,
+            "end": 223.64,
+            "text": " And the price of it is 0.  Free course.  Assignments.  There are 12 assignments.  Projects."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 223.64,
+            "end": 234.64,
+            "text": " Projects.  45.  I have written a code to insert.  I will run it.  You can disable it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 234.64,
+            "end": 248.64,
+            "text": " I don't want to disable it.  It is always good when you are running  the database.  The document is inserted.  You can see the document in cruddb."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 248.64,
+            "end": 258.64,
+            "text": " You can see the document.  It is the ID of the document.  Every document has a unique ID.  A new ID is given.  You will understand it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 258.64,
+            "end": 268.64,
+            "text": " I can add more.  If I run this script again,  it will insert another document.  Now the document will be 2.  I will refresh it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 268.64,
+            "end": 288.64,
+            "text": " You can see it.  You can see the documents.  You can create a collection.  You can insert a document.  You can insert a document insert from many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 288.64,
+            "end": 301.64,
+            "text": " You can also say that  db.courses.insertmany.  You can give an array of objects.  I will copy it.  I will say with chatGBT"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 301.64,
+            "end": 317.64,
+            "text": " that I will copy and paste the old problem.  I will say that I will create more.  I will say create 10 such dummy documents for me.  I will enter.  I will create 10 more dummy documents for me."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 317.64,
+            "end": 328.64,
+            "text": " It has started to be made.  All the courses are being made.  Assignments are randomly made.  You can use chatGBT.  Let me do one thing."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 328.64,
+            "end": 338.64,
+            "text": " Generate it once.  I will copy it.  I will give this array of objects.  I will insert many.  I will remove the array block."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 338.64,
+            "end": 348.64,
+            "text": " I will give it.  I will run it.  I will open MongoDB Compus.  I will right click here.  I will refresh it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 348.64,
+            "end": 358.64,
+            "text": " I will refresh it.  I have created a current db.  I have created a current db.  I have created two documents in the current db.  You can refresh it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 358.64,
+            "end": 368.64,
+            "text": " I will run the script.  You will see that I will insert many.  You will see that I will insert all the documents.  You will see that I will insert all the documents.  All the documents are inserted."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 368.64,
+            "end": 378.64,
+            "text": " The price is zero.  Assignment is 15.  The project is C.  The price is zero.  The price of chatGBT is zero."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 378.64,
+            "end": 388.64,
+            "text": " The course is zero.  I don't know why I want to do this.  But it's okay.  I will close the list.  I have seen the insert many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 388.64,
+            "end": 398.64,
+            "text": " You can collapse it.  You can see the power code.  I have seen how to create the collection.  I have seen the insertion.  How to insert the document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 398.64,
+            "end": 408.64,
+            "text": " I have created a new document.  I have put the database.  Read.  Find.  I will say that"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 408.64,
+            "end": 418.64,
+            "text": " I will give the courses.  What is it?  The price is zero.  I will write  Let A is equal to"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 418.64,
+            "end": 428.64,
+            "text": " the course.  I will say console.log A.  If I run it.  You will see it.  I will do it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 428.64,
+            "end": 438.64,
+            "text": " You will see that all the  documents are inserted.  The price is zero.  You will see that.  Web Dev."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 438.64,
+            "end": 448.64,
+            "text": " Free course.  After writing A.  I will return the course.  I will write console.log A.  If I write A."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 448.64,
+            "end": 458.64,
+            "text": " I will write  how many documents are there.  I will write 46 documents.  I have inserted many times.  I have created 46 documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 458.64,
+            "end": 468.64,
+            "text": " There are many duplicates.  If I want to give the full result.  I can say  .2 array.  By the way."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 468.64,
+            "end": 478.64,
+            "text": " The insert menu is increasing.  The documents are increasing.  I will run it as many times.  It will insert me.  You can see it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 478.64,
+            "end": 488.64,
+            "text": " It has given me all the documents.  You can use .2 array to return all the documents.  I am using this script.  I will connect it with express.  I will tell you."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 488.64,
+            "end": 498.64,
+            "text": " How to connect it with express.  You will connect the MongoDB.  This is our read.  It also has find 1.  I will tell you how to do find 1."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 498.64,
+            "end": 508.64,
+            "text": " I will copy it.  I will tell you how to do find 1.  I will call it B.  We should not have a low variable name.  If I call it find 1."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 508.64,
+            "end": 518.64,
+            "text": " The first search result  will give me with price 0.  There will be only one document.  I will not have to give 2 array.  I will have to give 2 array in cursor."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 518.64,
+            "end": 528.64,
+            "text": " When there will be multiple results.  Here it will return me one document.  How to do it?  So this is how we read.  So how we created it?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 528.64,
+            "end": 538.64,
+            "text": " How we read it?  Now I will go to update and delete.  Now how to update?  So I will do one thing.  I will write here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 538.64,
+            "end": 548.64,
+            "text": " First of all  I will write here credit operations.  It is also good to organize.  Because I want you to use it as notes.  So I have written here create,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 548.64,
+            "end": 558.64,
+            "text": " create, delete, delete.  Now I will tell you the update.  Suppose I want to update a document.  Or I want to update all those documents.  whose price is 0."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 558.64,
+            "end": 568.64,
+            "text": " I have realized that if I am not earning from price 0.  Then why should I update the price?  So either I can update or I can't update.  So I can say db.courses.update.  And here if I write update."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 568.64,
+            "end": 578.64,
+            "text": " I will write update many.  And I will write update 1.  What happens in update?  That an existing document or documents in a collection.  Modifies this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 578.64,
+            "end": 588.64,
+            "text": " You can read more about this.  From documentation.  If you think I don't know  how it is happening.  Now I want to tell you that the update method is"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 588.64,
+            "end": 598.64,
+            "text": " deprecated. You can use update 1, update many.  Now I will tell you this.  If I say db.courses.update1  And I will say  the first document"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 598.64,
+            "end": 608.64,
+            "text": " of my first document is  Selector.  If I say  update price 0.  And if I go to its documentation."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 608.64,
+            "end": 618.64,
+            "text": " I never recommend you to know.  So the first argument  is the filter.  The second is update.  What can you do?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 618.64,
+            "end": 628.64,
+            "text": " I will search for its example.  You can say  I want to update  this document.  And what do you want to update?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 628.64,
+            "end": 638.64,
+            "text": " I will tell you.  I am saying that if price 0 is updated.  Then you can do it.  If I run this  then you will see"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 638.64,
+            "end": 648.64,
+            "text": " that the output  is coming here.  I will comment it out.  Otherwise it will  insert when I run the script."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 648.64,
+            "end": 658.64,
+            "text": " By the way I made  separate script.  I don't want to make it.  I am running it again.  And it says update"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 658.64,
+            "end": 668.64,
+            "text": " document requires atomic operators.  There is another error.  Because I have to  use atomic operators.  I will have to do something like this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 668.64,
+            "end": 678.64,
+            "text": " Set price as  I will make it an object.  Set price as 100.  If I run it now.  It said"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 678.64,
+            "end": 688.64,
+            "text": " we have acknowledged  inserted id  null, matched count 0, modified count 0.  So modify it.  Let me check."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 688.64,
+            "end": 698.64,
+            "text": " I did not run price 100.  I said  I have to do the courses.  This was my mistake.  And now it will tell me"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 698.64,
+            "end": 708.64,
+            "text": " that one match is done.  If I reload it.  Then price 100 is done.  You can change it.  In a very similar fashion."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 708.64,
+            "end": 718.64,
+            "text": " You can do update many.  If I do update many.  What will happen?  I will hover the update many command.  I will get documentation of it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 718.64,
+            "end": 728.64,
+            "text": " Or I will see the update many.  I will see it from here.  And it is always better to go to  documentation.  What is the benefit of that?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 728.64,
+            "end": 738.64,
+            "text": " You get updated syntax.  Here is the filter and update.  And here you will do  when you will put the filter and update.  If I put it in the same way."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 738.64,
+            "end": 748.64,
+            "text": " This time it will not be a document.  It will price for all documents.  I want to make the price 1000 for all.  I will do yes.  The price will be 100."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 748.64,
+            "end": 758.64,
+            "text": " Then it will be 1000.  That means it should be 1000.  And it is 1000.  Like you did.  I made a mistake."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 758.64,
+            "end": 768.64,
+            "text": " I did not update the courses.  I selected price 0.  And I made 1000 for them.  What will happen?  If I reload it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 768.64,
+            "end": 778.64,
+            "text": " Where the price was 0.  It will be 1000.  Where it was 100.  It is 100.  So this update has made multiple documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 778.64,
+            "end": 788.64,
+            "text": " Like this.  Delete.  What can I do in delete documents?  Delete.  Delete 1 and delete many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 788.64,
+            "end": 798.64,
+            "text": " I want to delete one document.  I want to say that the price where 100 is  I want to delete 100.  I want to delete 100.  And this time I will run it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 798.64,
+            "end": 808.64,
+            "text": " Te1 is not defined.  What happened?  Let me see.  I will run it again.  Look at this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 808.64,
+            "end": 818.64,
+            "text": " The 100 will be deleted.  The price is not 100.  What is going on?  Let me check.  I have written the course."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 818.64,
+            "end": 828.64,
+            "text": " I don't know why I write the course.  And this is deleted.  If I show you here.  The document is deleted.  If I run it again."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 828.64,
+            "end": 838.64,
+            "text": " And this time it will be deleted.  If I run it again.  It will not get anything.  So how much I have deleted.  So what we will do after doing this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 838.64,
+            "end": 848.64,
+            "text": " I know that 1000 people will delete.  All.  The more I will run.  The more I will delete.  But who will do this one by one."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 848.64,
+            "end": 858.64,
+            "text": " How about I delete all the documents.  Select.  I will use delete many.  And here you see how many documents.  There are 26 documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 858.64,
+            "end": 868.64,
+            "text": " The price of all is 1000.  And as soon as I run a query.  It is completely clean.  Look at this.  Until and unless the price of someone else is not there."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 868.64,
+            "end": 878.64,
+            "text": " The document will not be here.  The price of all documents is 1000.  So this was delete one and delete many.  In most of the cases.  You must be using these operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 878.64,
+            "end": 888.64,
+            "text": " And sometimes you just have to use  some special operators.  In MongoDB.  What have I done.  I have closed the browser."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 888.64,
+            "end": 898.64,
+            "text": " MongoDB operators.  And why these operators are important.  Because they are used.  So here you see.  Query and projection operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 898.64,
+            "end": 908.64,
+            "text": " So what are the query and projection operators.  Which is dollar EQ.  What does it do. It matches.  Values that are equal to a specified value.  How do we use it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 908.64,
+            "end": 918.64,
+            "text": " This is equal to greater than or greater than equal to.  This means that if someone is in an area.  Then what is less than.  What is less than equal to.  What is not equal to."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 918.64,
+            "end": 928.64,
+            "text": " Now look at dollar EQ.  How will you use it.  Suppose you want to select the price.  Where the price is not equal to.  Let us say 5."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 928.64,
+            "end": 938.64,
+            "text": " So you will say the price.  And you will say dollar N  E means not equal to.  Matches all values that are not equal to a specified value.  And whatever value you write."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 938.64,
+            "end": 948.64,
+            "text": " If you write 5.  And here are many examples.  I want you to run these examples.  And look at it yourself.  These are all the query and projection operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 948.64,
+            "end": 958.64,
+            "text": " You will do it yourself.  I do not know.  Because you will have to do it.  And you will do it yourself.  So do not say that you have not told the query and projection operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 958.64,
+            "end": 968.64,
+            "text": " I want all of you to do it yourself.  Because we will spend time on the projects.  I do not want to tell you this by fitting a spoon.  And here are logical operators.  Element operator."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 968.64,
+            "end": 978.64,
+            "text": " Check it.  You do not have to remember.  You should know that this happens.  That's it.  And when the number of use in the project will come."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 978.64,
+            "end": 988.64,
+            "text": " You will do it yourself.  This is my claim from you.  So keep this in mind.  And things will be great for you.  I hope you enjoyed watching this video."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 988.64,
+            "end": 998.64,
+            "text": " I do not want this Sigma course to be  MongoDB extensive course.  Because I want to build some good projects.  And you will have at least  time to do it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 998.64,
+            "end": 1008.64,
+            "text": " So I hope you enjoyed this video.  We will do a lot of things in MongoDB.  We will do things that will be used  by Express and MongoDB.  We will touch up on all of them."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1008.64,
+            "end": 1018.64,
+            "text": " So for the upcoming videos.  Stay tuned for this video.  That's it guys.  Thank you so much for watching this video.  And I will see you next time."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1026.64,
+            "end": 1028.64,
+            "text": " Bye."
+        }
+    ],
+    "text": " In today's video, I am going to teach you how to do crud operations in MongoDB. Crud operations in MongoDB, i.e. it is very easy to create, read, update and delete. It is very easy to get it from Syntex documentation. Now, do like this video and do write a sigma patch in the comment section below. Let's go to the computer screen. Let's roll the intro. How to learn crud operations in MongoDB? Today, we are going to learn how to do crud operations in MongoDB. I am going to make a video 95. This was video number 94. In the last video, I have learnt the basics of MongoDB. Today, I am going to tell you how to do crud operations in code. You can learn crud operations in MongoDB. I will open it and code it. I have already told you about the extension. I have connected it to localhost colon 27017. I have a MongoDB instance of local computer. I will click on Create new playground. I can save it or create a new file. I can say crud.mongodb.js. If I create anything from .mongodb.js, it will start running as a MongoDB playground script. If I write use and I write cruddb, I have created a database called cruddb. If I run it and give it a confirmation, it will switch to cruddb. It has created a cruddb and switched it on. How to do crud operations? First of all, what I want to tell you is that you don't need to remember anything. How to create a database in MongoDB? You will get it in MongoDB documentation. How to create a collection in MongoDB? You will get it here. But let me tell you that I have remembered something. I have also created a cruddb. If I do console.log and I do db, and run the script, I want to show you that it comes in the output. You can see cruddb here. My db is also using cruddb. I can say db.db. What can I do to create a new collection? I can say create collection and I can say create a collection called courses. As soon as I run it, you can see that it is okay. The courses called collection are ready. You can see it from here. You can refresh it. There is no document in cruddb. To insert the document, we will move the script forward. We will say db. I will say courses. The db that we are using, which is our cruddb, there is a collection called courses. What we want to do is insert the document. I can insert one document here. I want to insert one document here. I want to say that the name is Harry's Web Dev. Free course. And the price of it is 0. Free course. Assignments. There are 12 assignments. Projects. Projects. 45. I have written a code to insert. I will run it. You can disable it. I don't want to disable it. It is always good when you are running the database. The document is inserted. You can see the document in cruddb. You can see the document. It is the ID of the document. Every document has a unique ID. A new ID is given. You will understand it. I can add more. If I run this script again, it will insert another document. Now the document will be 2. I will refresh it. You can see it. You can see the documents. You can create a collection. You can insert a document. You can insert a document insert from many. You can also say that db.courses.insertmany. You can give an array of objects. I will copy it. I will say with chatGBT that I will copy and paste the old problem. I will say that I will create more. I will say create 10 such dummy documents for me. I will enter. I will create 10 more dummy documents for me. It has started to be made. All the courses are being made. Assignments are randomly made. You can use chatGBT. Let me do one thing. Generate it once. I will copy it. I will give this array of objects. I will insert many. I will remove the array block. I will give it. I will run it. I will open MongoDB Compus. I will right click here. I will refresh it. I will refresh it. I have created a current db. I have created a current db. I have created two documents in the current db. You can refresh it. I will run the script. You will see that I will insert many. You will see that I will insert all the documents. You will see that I will insert all the documents. All the documents are inserted. The price is zero. Assignment is 15. The project is C. The price is zero. The price of chatGBT is zero. The course is zero. I don't know why I want to do this. But it's okay. I will close the list. I have seen the insert many. You can collapse it. You can see the power code. I have seen how to create the collection. I have seen the insertion. How to insert the document. I have created a new document. I have put the database. Read. Find. I will say that I will give the courses. What is it? The price is zero. I will write Let A is equal to the course. I will say console.log A. If I run it. You will see it. I will do it. You will see that all the documents are inserted. The price is zero. You will see that. Web Dev. Free course. After writing A. I will return the course. I will write console.log A. If I write A. I will write how many documents are there. I will write 46 documents. I have inserted many times. I have created 46 documents. There are many duplicates. If I want to give the full result. I can say .2 array. By the way. The insert menu is increasing. The documents are increasing. I will run it as many times. It will insert me. You can see it. It has given me all the documents. You can use .2 array to return all the documents. I am using this script. I will connect it with express. I will tell you. How to connect it with express. You will connect the MongoDB. This is our read. It also has find 1. I will tell you how to do find 1. I will copy it. I will tell you how to do find 1. I will call it B. We should not have a low variable name. If I call it find 1. The first search result will give me with price 0. There will be only one document. I will not have to give 2 array. I will have to give 2 array in cursor. When there will be multiple results. Here it will return me one document. How to do it? So this is how we read. So how we created it? How we read it? Now I will go to update and delete. Now how to update? So I will do one thing. I will write here. First of all I will write here credit operations. It is also good to organize. Because I want you to use it as notes. So I have written here create, create, delete, delete. Now I will tell you the update. Suppose I want to update a document. Or I want to update all those documents. whose price is 0. I have realized that if I am not earning from price 0. Then why should I update the price? So either I can update or I can't update. So I can say db.courses.update. And here if I write update. I will write update many. And I will write update 1. What happens in update? That an existing document or documents in a collection. Modifies this. You can read more about this. From documentation. If you think I don't know how it is happening. Now I want to tell you that the update method is deprecated. You can use update 1, update many. Now I will tell you this. If I say db.courses.update1 And I will say the first document of my first document is Selector. If I say update price 0. And if I go to its documentation. I never recommend you to know. So the first argument is the filter. The second is update. What can you do? I will search for its example. You can say I want to update this document. And what do you want to update? I will tell you. I am saying that if price 0 is updated. Then you can do it. If I run this then you will see that the output is coming here. I will comment it out. Otherwise it will insert when I run the script. By the way I made separate script. I don't want to make it. I am running it again. And it says update document requires atomic operators. There is another error. Because I have to use atomic operators. I will have to do something like this. Set price as I will make it an object. Set price as 100. If I run it now. It said we have acknowledged inserted id null, matched count 0, modified count 0. So modify it. Let me check. I did not run price 100. I said I have to do the courses. This was my mistake. And now it will tell me that one match is done. If I reload it. Then price 100 is done. You can change it. In a very similar fashion. You can do update many. If I do update many. What will happen? I will hover the update many command. I will get documentation of it. Or I will see the update many. I will see it from here. And it is always better to go to documentation. What is the benefit of that? You get updated syntax. Here is the filter and update. And here you will do when you will put the filter and update. If I put it in the same way. This time it will not be a document. It will price for all documents. I want to make the price 1000 for all. I will do yes. The price will be 100. Then it will be 1000. That means it should be 1000. And it is 1000. Like you did. I made a mistake. I did not update the courses. I selected price 0. And I made 1000 for them. What will happen? If I reload it. Where the price was 0. It will be 1000. Where it was 100. It is 100. So this update has made multiple documents. Like this. Delete. What can I do in delete documents? Delete. Delete 1 and delete many. I want to delete one document. I want to say that the price where 100 is I want to delete 100. I want to delete 100. And this time I will run it. Te1 is not defined. What happened? Let me see. I will run it again. Look at this. The 100 will be deleted. The price is not 100. What is going on? Let me check. I have written the course. I don't know why I write the course. And this is deleted. If I show you here. The document is deleted. If I run it again. And this time it will be deleted. If I run it again. It will not get anything. So how much I have deleted. So what we will do after doing this. I know that 1000 people will delete. All. The more I will run. The more I will delete. But who will do this one by one. How about I delete all the documents. Select. I will use delete many. And here you see how many documents. There are 26 documents. The price of all is 1000. And as soon as I run a query. It is completely clean. Look at this. Until and unless the price of someone else is not there. The document will not be here. The price of all documents is 1000. So this was delete one and delete many. In most of the cases. You must be using these operators. And sometimes you just have to use some special operators. In MongoDB. What have I done. I have closed the browser. MongoDB operators. And why these operators are important. Because they are used. So here you see. Query and projection operators. So what are the query and projection operators. Which is dollar EQ. What does it do. It matches. Values that are equal to a specified value. How do we use it. This is equal to greater than or greater than equal to. This means that if someone is in an area. Then what is less than. What is less than equal to. What is not equal to. Now look at dollar EQ. How will you use it. Suppose you want to select the price. Where the price is not equal to. Let us say 5. So you will say the price. And you will say dollar N E means not equal to. Matches all values that are not equal to a specified value. And whatever value you write. If you write 5. And here are many examples. I want you to run these examples. And look at it yourself. These are all the query and projection operators. You will do it yourself. I do not know. Because you will have to do it. And you will do it yourself. So do not say that you have not told the query and projection operators. I want all of you to do it yourself. Because we will spend time on the projects. I do not want to tell you this by fitting a spoon. And here are logical operators. Element operator. Check it. You do not have to remember. You should know that this happens. That's it. And when the number of use in the project will come. You will do it yourself. This is my claim from you. So keep this in mind. And things will be great for you. I hope you enjoyed watching this video. I do not want this Sigma course to be MongoDB extensive course. Because I want to build some good projects. And you will have at least time to do it. So I hope you enjoyed this video. We will do a lot of things in MongoDB. We will do things that will be used by Express and MongoDB. We will touch up on all of them. So for the upcoming videos. Stay tuned for this video. That's it guys. Thank you so much for watching this video. And I will see you next time. Bye."
+}

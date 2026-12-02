@@ -1,0 +1,656 @@
+{
+    "chunks": [
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 0.0,
+            "end": 20.0,
+            "text": " In today's video, I will tell you how to work with files and FS modules in JavaScript.  We will look at paths, files, how to work with Node.js modules.  We will see all these details in this video.  Like this video and write JavaScript on the comment section.  Let's roll the intro in the computer screen."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 20.0,
+            "end": 42.0,
+            "text": " Let's start the intro.  We have seen a lot of things in the last set of videos.  Today's topic is FS module.  How can you read the file system using FS module?  How can you read the file using promises?"
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 42.0,
+            "end": 62.0,
+            "text": " And then you will get a very practical demonstration here.  I will write the name of the file.  I am not using any package for Node.js.  But I have written the name of the file.  Always go to initialize a Node.js project."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 62.0,
+            "end": 84.0,
+            "text": " I will write import FS.  I will have to do the required FS.  I will run this code.  Let me show you one thing.  If I write console.log FS, then the FS module will be printed."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 84.0,
+            "end": 99.0,
+            "text": " And all the functions related to this are the append file function,  append file sync, access, access sync, chown, chsync.  There are many functions here.  I will tell you some functions for work.  And if you need anything else, you can do it yourself."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 99.0,
+            "end": 114.0,
+            "text": " And all the functions are not possible.  So you can see here, I have to create a file.  I will write FS.  And here I will write right file.  And right file is called right file sync."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 114.0,
+            "end": 127.0,
+            "text": " Suppose I have written right file sync.  And I will say here that I have to write a file named Harry.txt.  Harry is a good boy.  Suppose I have to write this.  And as soon as I run this program, I will write console.log."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 127.0,
+            "end": 140.0,
+            "text": " And I will write starting.  And what I will do here is, I will write console.log and ending.  So I will write two things.  Starting and ending.  And here I have started and then I have ended."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 140.0,
+            "end": 155.0,
+            "text": " And what happened is that this file was also right.  Now what happens is that this will be run first.  Then after this, if you do FS.right file sync, then this will run.  That is, your file will be right.  And once your file is right, then this will run."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 155.0,
+            "end": 168.0,
+            "text": " So what does right file sync do?  It writes writing code.  That is, your main thread will be blocked.  And after blocking it, then when it will be right,  the content will be processed in the program only after that."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 168.0,
+            "end": 180.0,
+            "text": " But this approach is not good.  Because JavaScript runs on asynchronous approach.  I would like this writing operation to start.  And as soon as it is right, something happens.  So for that, FS.right."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 180.0,
+            "end": 193.0,
+            "text": " And FS.right is different in how.  I mean, I write Harry2.txt.  And here I will put content.  And I will write Harry is a good boy.  And after that I will give a callback."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 193.0,
+            "end": 203.0,
+            "text": " And I will give a callback and this callback function will run when it is right.  So console.log will come here.  Done.  So it will start first.  Then this will be scheduled."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 203.0,
+            "end": 214.0,
+            "text": " And as soon as it happens, then done console.log will be done.  But the ending will come before that.  So I will run it if the program.  Here I have given some error.  Let me see what issue I have created here."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 214.0,
+            "end": 224.0,
+            "text": " I will put console.log FS here.  Because of this, I can't see the console.  And I will make a new terminal for this.  So that I can see the error properly.  So here I am getting an error."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 224.0,
+            "end": 234.0,
+            "text": " And this is the key starting.  And I have got a new error here.  I am seeing what is the error.  This is my print.  And after that invalid arg type."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 234.0,
+            "end": 242.0,
+            "text": " I mean, I have done something global here.  So FS.right file.  Sorry, this is not right. This is the function.  This is the right file.  My bad."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 242.0,
+            "end": 252.0,
+            "text": " The ending came.  I mean, first this is done.  After that this is not done.  This is scheduled.  And as soon as it is completed, the right operation"
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 252.0,
+            "end": 262.0,
+            "text": " It gets very fast.  It is also less than milliseconds.  But we don't see it.  So the program is very fast.  So this will be the start."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 262.0,
+            "end": 272.0,
+            "text": " After this, this is scheduled.  And this will be the first.  And once you have completed this right operation, you will see done.  This will be your file.  If I write 2 here."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 272.0,
+            "end": 282.0,
+            "text": " Harry is a good boy too.  And run.  So you will get 2 in Harry2.txt.  So you can write like this.  Which one to use?"
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 282.0,
+            "end": 292.0,
+            "text": " Right file sync or right to use?  Right file to use.  Because right file sync  Will create that problem.  Now look, I want to write this file once."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 292.0,
+            "end": 302.0,
+            "text": " And when it is right, I will read it.  So what will I do?  I will say FS.right file.  And I will write in this.  FS.read file."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 302.0,
+            "end": 312.0,
+            "text": " And I will write here.  Harry2.txt.  And after this, the second argument.  That is a callback.  And what will happen in that?"
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 312.0,
+            "end": 322.0,
+            "text": " There will be 2 things in callback.  That is error. And the second comes data.  And here I will do console.log.  Error and data.  So I will run it."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 322.0,
+            "end": 332.0,
+            "text": " So what will happen?  That it will start, end, and then done.  And error was null.  But what is it writing in data?  Buffer. How will I read it?"
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 332.0,
+            "end": 342.0,
+            "text": " So what will you have to do?  To read it. To read it in the starting and ending error.  What will you have to do?  To string data.  And now I will run this code."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 342.0,
+            "end": 352.0,
+            "text": " Harry is a good boy too.  Now think about it.  I am doing this with many files.  I said I will write one file.  Then I will read another."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 352.0,
+            "end": 362.0,
+            "text": " Then I will write one more.  Then it will go down.  And it is called callback.  The first practical example of callback.  In our sigma web development series."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 362.0,
+            "end": 372.0,
+            "text": " So what is it?  I want to write another file.  I want to do it in some kind of operation.  What direction is the code going?  Look at it going in this direction."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 372.0,
+            "end": 382.0,
+            "text": " And I will continue it.  I will do one thing. I will not spoil the main code.  I will make you callback.  I did this.  Now I will do this work again."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 382.0,
+            "end": 392.0,
+            "text": " I want to do this work again.  What will I do?  I will copy it.  I want to do this work again.  I want to do this work again."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 392.0,
+            "end": 402.0,
+            "text": " Do you know what is this code?  Do you know what is this code?  Where will you keep reading?  Where will you keep reading?  Callback hell."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 402.0,
+            "end": 412.0,
+            "text": " This is not good.  This is hell.  So let's stop this callback hell.  And now we will see the promises.  This is also a function."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 412.0,
+            "end": 422.0,
+            "text": " You can use fs.append file and append file sync.  It is very similar.  I will not tell you.  I will do this work.  I will do ed.data and here I will do console.log."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 422.0,
+            "end": 432.0,
+            "text": " I will do d.to string.  And I will show you what to append.  So here is one thing.  The syntax of this.  The first argument is path."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 432.0,
+            "end": 442.0,
+            "text": " Then there is data.  And then there is callback.  Path is data and then callback.  And then you want to append this.  I want to append this."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 442.0,
+            "end": 452.0,
+            "text": " I want to do Harry Robo.  And I will run this.  So you see what he is saying.  Cannot read properties of undefined.  I have done something."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 452.0,
+            "end": 462.0,
+            "text": " Let me see what is wrong here.  Error.data.console.log.d.to string.  What happened?  Did you see Harry Robo Append?  No, I did not append the append file."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 462.0,
+            "end": 472.0,
+            "text": " Why did not you run it?  This is the same.  The first argument was path.  The second argument was data.  Then there was callback."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 472.0,
+            "end": 482.0,
+            "text": " So I do this.  I do it here.  I will run it.  So I will run it.  So I have done it."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 482.0,
+            "end": 492.0,
+            "text": " I have done it.  I have done it.  I should have done it in Harry.txt.  So I will do it in Harry.txt.  So it will come here."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 492.0,
+            "end": 502.0,
+            "text": " Harry Robo.  I will run it.  So do it yourself.  If you are confused, do it yourself.  You will not understand it."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 502.0,
+            "end": 512.0,
+            "text": " Write code.  Take it from me.  I do not want you to watch videos.  You write code.  Go and do something."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 512.0,
+            "end": 522.0,
+            "text": " Then you will be successful.  You have done it.  You have done it.  You have made projects.  You have made something."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 522.0,
+            "end": 532.0,
+            "text": " You have made it.  So I want that.  So as I have told you, this was our FS module.  But  To avoid callback health,"
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 532.0,
+            "end": 542.0,
+            "text": " FS has given a new module.  Which uses promises.  Do I need a require syntax in FS?  No.  If I want, I can type it in package.json."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 542.0,
+            "end": 552.0,
+            "text": " I can also give it a common JS.  I do it in double code.  I can also give it in common JS.  But I do it in double code.  I can also give it in double code."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 552.0,
+            "end": 562.0,
+            "text": " But I do it in square type.  I am going to make a main promise.js.  I will import FS.  I will write from  FS"
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 562.0,
+            "end": 572.0,
+            "text": " From FS  From FS promises.  I have done import from FS promises.  I can use FS promises.  I can say fs.create"
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 572.0,
+            "end": 582.0,
+            "text": " fs.readfile  I will read file.  I will read file.  I will write fs.txt.  I can directly await"
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 582.0,
+            "end": 592.0,
+            "text": " Because I am in module.  Because this is a module.  I can wait like this.  I don't need to be in async function.  If I write console.log"
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 592.0,
+            "end": 602.0,
+            "text": " a.to string  Then you can see what happens  Harry is a good boy.  This file is read.  I can write like this."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 602.0,
+            "end": 612.0,
+            "text": " Let b is equal  to await fs.  I can say write in Harry.txt.  This is amazing  promise."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 612.0,
+            "end": 622.0,
+            "text": " I want to give backslash.  I want to give backslash.  I want to give backslash.  I can give backslash.  I can give backslash."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 622.0,
+            "end": 632.0,
+            "text": " I have not done this.  I will run it.  I will run console.log.  When I run it.  It has not done any return."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 632.0,
+            "end": 642.0,
+            "text": " But if I show you the file.  It has not done any return.  I have read it.  The content was displayed.  The content was displayed."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 642.0,
+            "end": 652.0,
+            "text": " Then I write the content.  I want to append it.  I want to file the append.  I don't want to spoil the content.  I can use append code."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 652.0,
+            "end": 662.0,
+            "text": " I can write here.  Harry is amazing.  A nice boy.  After this.  I will run it."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 662.0,
+            "end": 672.0,
+            "text": " I will run the code.  Here in Harry.txt.  This is amazing.  I will run this code.  It will append as many times as I want."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 672.0,
+            "end": 682.0,
+            "text": " It has been appended.  I can append as many times as I want.  I can use append code.  Do you have any return?  All the functions."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 682.0,
+            "end": 692.0,
+            "text": " No.  You can see here.  There is a lot of information.  There is a path module.  You can read out."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 692.0,
+            "end": 702.0,
+            "text": " But documentation is given a lot.  Sometimes you will get bored.  You will not understand.  So watch the video.  You will learn a lot."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 702.0,
+            "end": 712.0,
+            "text": " You will be very useful.  One more thing.  I will tell you.  About path.js.  I want to tell you about path.js."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 712.0,
+            "end": 722.0,
+            "text": " I will write here.  Import path from path.  If I write here.  I will show you.  Run it."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 722.0,
+            "end": 732.0,
+            "text": " You will get the functions.  in the path module.  Part.resolve.  Normalize.  Dispatch."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 732.0,
+            "end": 742.0,
+            "text": " Base name.  It is all.  You can use it.  I told you about fs module.  I told you about fs promise."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 742.0,
+            "end": 754.0,
+            "text": " It is not necessary that you have to use fs promise.  You can use it in common.  You can use it in common.  You can say.  fs is equal to require fs promises."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 754.0,
+            "end": 764.0,
+            "text": " You can import it.  No problem.  No such foundation.  You can use it as you like.  But I will tell you."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 764.0,
+            "end": 774.0,
+            "text": " How to use path module.  It is a basic idea.  I have a new path.  I copy this path.  I copy from here to here."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 774.0,
+            "end": 784.0,
+            "text": " This is path in my computer.  My path is equal to.  My path is equal to.  I told you.  This is my path."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 784.0,
+            "end": 794.0,
+            "text": " Now I want to do.  I am making this string.  I will have to use double slash.  Otherwise it will be a escape sequence.  So I will have to make this path."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 794.0,
+            "end": 804.0,
+            "text": " I will have to make this path.  Console.log.path.extename.  Console.log.path.extename.  My path.  I want to use."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 804.0,
+            "end": 814.0,
+            "text": " Harry.txt.  Which is in this folder.  I will run.  My path is not defined.  What I did wrong."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 814.0,
+            "end": 824.0,
+            "text": " My path is not defined.  Because I am using let.  Let.  You can see.  What it did."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 824.0,
+            "end": 834.0,
+            "text": " It told me.  The file you are working with.  extension.txt.  You can do many other things.  You can do part.dername."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 834.0,
+            "end": 844.0,
+            "text": " I will show you.  Console.log.  Part.dername.  Part.dername.  When you do part.dername."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 844.0,
+            "end": 854.0,
+            "text": " You will have to run this function.  And you will have to put path.  I will write.  My path.  You can see."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 854.0,
+            "end": 864.0,
+            "text": " It gave me the name of the directory.  Which has this file.  Now.  Along with.  I want the name of this file."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 864.0,
+            "end": 874.0,
+            "text": " I can know its base name.  The name of the base name.  Which I can know.  And this will tell me.  So."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 874.0,
+            "end": 884.0,
+            "text": " Find extension.  Find out.  What is the base name.  Which will tell you the name.  You can do all these."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 884.0,
+            "end": 894.0,
+            "text": " I will tell you one more thing.  You can do part.join.  You can join.  You can write c.  You can write c."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 894.0,
+            "end": 904.0,
+            "text": " And in c.  You can write programs.  And you can use this format.  Backslash.  And in this."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 904.0,
+            "end": 914.0,
+            "text": " You can write.  This path.  This path.  This path.  But the path module."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 914.0,
+            "end": 924.0,
+            "text": " You can write.  You can join.  It will give you.  Programs.  And I will run it."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 924.0,
+            "end": 934.0,
+            "text": " It has done.  C programs.  henni.txt.  It has done.  It has done."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 934.0,
+            "end": 947.0,
+            "text": " So I can use this path.  So this.  Packet.  It solves many things.  So many people comment that it is morning and what is happening?"
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 947.0,
+            "end": 966.0,
+            "text": " This package will solve many problems.  You can use this kind of functions like EXT name, DER name, base name.  And your work will be very easy.  So that was about FS module, that was about FS promises and that was about path.  I hope you all enjoyed it."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 966.0,
+            "end": 982.0,
+            "text": " Thank you so much guys for watching this video.  If you haven't done the playlist access then do it.  And for extended documentation, you can go to FS system documentation.  Although I don't want you to read it.  Don't read it."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 982.0,
+            "end": 995.0,
+            "text": " Okay, make projects as I have taught you.  By the way, if you want to know about a function, how it is, how it is,  its raw line is open here.  If you have time then read it.  I mean I am not saying that you have to read it."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 995.0,
+            "end": 1005.0,
+            "text": " Sometimes you need to read it.  I know a lot about documentation.  If I want to know about a function in detail.  But it is not ideal for a beginner.  You are just studying from the beginning to learn."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 1005.0,
+            "end": 1017.0,
+            "text": " I don't know how to read it.  And you are just reading it.  Import, open, close, from no def, sorry.  No, it doesn't work like that.  And at the same time, the documentation trash is also wrong."
+        },
+        {
+            "number": "87",
+            "title": "Working with Files fs and path Modules",
+            "start": 1017.0,
+            "end": 1029.0,
+            "text": " It happened before.  You understand that if you reach an advanced level then documentation will start making sense.  With that said, you all can access the playlist.  Thank you so much guys for watching this video.  And I will see you next time."
+        }
+    ],
+    "text": " In today's video, I will tell you how to work with files and FS modules in JavaScript. We will look at paths, files, how to work with Node.js modules. We will see all these details in this video. Like this video and write JavaScript on the comment section. Let's roll the intro in the computer screen. Let's start the intro. We have seen a lot of things in the last set of videos. Today's topic is FS module. How can you read the file system using FS module? How can you read the file using promises? And then you will get a very practical demonstration here. I will write the name of the file. I am not using any package for Node.js. But I have written the name of the file. Always go to initialize a Node.js project. I will write import FS. I will have to do the required FS. I will run this code. Let me show you one thing. If I write console.log FS, then the FS module will be printed. And all the functions related to this are the append file function, append file sync, access, access sync, chown, chsync. There are many functions here. I will tell you some functions for work. And if you need anything else, you can do it yourself. And all the functions are not possible. So you can see here, I have to create a file. I will write FS. And here I will write right file. And right file is called right file sync. Suppose I have written right file sync. And I will say here that I have to write a file named Harry.txt. Harry is a good boy. Suppose I have to write this. And as soon as I run this program, I will write console.log. And I will write starting. And what I will do here is, I will write console.log and ending. So I will write two things. Starting and ending. And here I have started and then I have ended. And what happened is that this file was also right. Now what happens is that this will be run first. Then after this, if you do FS.right file sync, then this will run. That is, your file will be right. And once your file is right, then this will run. So what does right file sync do? It writes writing code. That is, your main thread will be blocked. And after blocking it, then when it will be right, the content will be processed in the program only after that. But this approach is not good. Because JavaScript runs on asynchronous approach. I would like this writing operation to start. And as soon as it is right, something happens. So for that, FS.right. And FS.right is different in how. I mean, I write Harry2.txt. And here I will put content. And I will write Harry is a good boy. And after that I will give a callback. And I will give a callback and this callback function will run when it is right. So console.log will come here. Done. So it will start first. Then this will be scheduled. And as soon as it happens, then done console.log will be done. But the ending will come before that. So I will run it if the program. Here I have given some error. Let me see what issue I have created here. I will put console.log FS here. Because of this, I can't see the console. And I will make a new terminal for this. So that I can see the error properly. So here I am getting an error. And this is the key starting. And I have got a new error here. I am seeing what is the error. This is my print. And after that invalid arg type. I mean, I have done something global here. So FS.right file. Sorry, this is not right. This is the function. This is the right file. My bad. The ending came. I mean, first this is done. After that this is not done. This is scheduled. And as soon as it is completed, the right operation It gets very fast. It is also less than milliseconds. But we don't see it. So the program is very fast. So this will be the start. After this, this is scheduled. And this will be the first. And once you have completed this right operation, you will see done. This will be your file. If I write 2 here. Harry is a good boy too. And run. So you will get 2 in Harry2.txt. So you can write like this. Which one to use? Right file sync or right to use? Right file to use. Because right file sync Will create that problem. Now look, I want to write this file once. And when it is right, I will read it. So what will I do? I will say FS.right file. And I will write in this. FS.read file. And I will write here. Harry2.txt. And after this, the second argument. That is a callback. And what will happen in that? There will be 2 things in callback. That is error. And the second comes data. And here I will do console.log. Error and data. So I will run it. So what will happen? That it will start, end, and then done. And error was null. But what is it writing in data? Buffer. How will I read it? So what will you have to do? To read it. To read it in the starting and ending error. What will you have to do? To string data. And now I will run this code. Harry is a good boy too. Now think about it. I am doing this with many files. I said I will write one file. Then I will read another. Then I will write one more. Then it will go down. And it is called callback. The first practical example of callback. In our sigma web development series. So what is it? I want to write another file. I want to do it in some kind of operation. What direction is the code going? Look at it going in this direction. And I will continue it. I will do one thing. I will not spoil the main code. I will make you callback. I did this. Now I will do this work again. I want to do this work again. What will I do? I will copy it. I want to do this work again. I want to do this work again. Do you know what is this code? Do you know what is this code? Where will you keep reading? Where will you keep reading? Callback hell. This is not good. This is hell. So let's stop this callback hell. And now we will see the promises. This is also a function. You can use fs.append file and append file sync. It is very similar. I will not tell you. I will do this work. I will do ed.data and here I will do console.log. I will do d.to string. And I will show you what to append. So here is one thing. The syntax of this. The first argument is path. Then there is data. And then there is callback. Path is data and then callback. And then you want to append this. I want to append this. I want to do Harry Robo. And I will run this. So you see what he is saying. Cannot read properties of undefined. I have done something. Let me see what is wrong here. Error.data.console.log.d.to string. What happened? Did you see Harry Robo Append? No, I did not append the append file. Why did not you run it? This is the same. The first argument was path. The second argument was data. Then there was callback. So I do this. I do it here. I will run it. So I will run it. So I have done it. I have done it. I have done it. I should have done it in Harry.txt. So I will do it in Harry.txt. So it will come here. Harry Robo. I will run it. So do it yourself. If you are confused, do it yourself. You will not understand it. Write code. Take it from me. I do not want you to watch videos. You write code. Go and do something. Then you will be successful. You have done it. You have done it. You have made projects. You have made something. You have made it. So I want that. So as I have told you, this was our FS module. But To avoid callback health, FS has given a new module. Which uses promises. Do I need a require syntax in FS? No. If I want, I can type it in package.json. I can also give it a common JS. I do it in double code. I can also give it in common JS. But I do it in double code. I can also give it in double code. But I do it in square type. I am going to make a main promise.js. I will import FS. I will write from FS From FS From FS promises. I have done import from FS promises. I can use FS promises. I can say fs.create fs.readfile I will read file. I will read file. I will write fs.txt. I can directly await Because I am in module. Because this is a module. I can wait like this. I don't need to be in async function. If I write console.log a.to string Then you can see what happens Harry is a good boy. This file is read. I can write like this. Let b is equal to await fs. I can say write in Harry.txt. This is amazing promise. I want to give backslash. I want to give backslash. I want to give backslash. I can give backslash. I can give backslash. I have not done this. I will run it. I will run console.log. When I run it. It has not done any return. But if I show you the file. It has not done any return. I have read it. The content was displayed. The content was displayed. Then I write the content. I want to append it. I want to file the append. I don't want to spoil the content. I can use append code. I can write here. Harry is amazing. A nice boy. After this. I will run it. I will run the code. Here in Harry.txt. This is amazing. I will run this code. It will append as many times as I want. It has been appended. I can append as many times as I want. I can use append code. Do you have any return? All the functions. No. You can see here. There is a lot of information. There is a path module. You can read out. But documentation is given a lot. Sometimes you will get bored. You will not understand. So watch the video. You will learn a lot. You will be very useful. One more thing. I will tell you. About path.js. I want to tell you about path.js. I will write here. Import path from path. If I write here. I will show you. Run it. You will get the functions. in the path module. Part.resolve. Normalize. Dispatch. Base name. It is all. You can use it. I told you about fs module. I told you about fs promise. It is not necessary that you have to use fs promise. You can use it in common. You can use it in common. You can say. fs is equal to require fs promises. You can import it. No problem. No such foundation. You can use it as you like. But I will tell you. How to use path module. It is a basic idea. I have a new path. I copy this path. I copy from here to here. This is path in my computer. My path is equal to. My path is equal to. I told you. This is my path. Now I want to do. I am making this string. I will have to use double slash. Otherwise it will be a escape sequence. So I will have to make this path. I will have to make this path. Console.log.path.extename. Console.log.path.extename. My path. I want to use. Harry.txt. Which is in this folder. I will run. My path is not defined. What I did wrong. My path is not defined. Because I am using let. Let. You can see. What it did. It told me. The file you are working with. extension.txt. You can do many other things. You can do part.dername. I will show you. Console.log. Part.dername. Part.dername. When you do part.dername. You will have to run this function. And you will have to put path. I will write. My path. You can see. It gave me the name of the directory. Which has this file. Now. Along with. I want the name of this file. I can know its base name. The name of the base name. Which I can know. And this will tell me. So. Find extension. Find out. What is the base name. Which will tell you the name. You can do all these. I will tell you one more thing. You can do part.join. You can join. You can write c. You can write c. And in c. You can write programs. And you can use this format. Backslash. And in this. You can write. This path. This path. This path. But the path module. You can write. You can join. It will give you. Programs. And I will run it. It has done. C programs. henni.txt. It has done. It has done. So I can use this path. So this. Packet. It solves many things. So many people comment that it is morning and what is happening? This package will solve many problems. You can use this kind of functions like EXT name, DER name, base name. And your work will be very easy. So that was about FS module, that was about FS promises and that was about path. I hope you all enjoyed it. Thank you so much guys for watching this video. If you haven't done the playlist access then do it. And for extended documentation, you can go to FS system documentation. Although I don't want you to read it. Don't read it. Okay, make projects as I have taught you. By the way, if you want to know about a function, how it is, how it is, its raw line is open here. If you have time then read it. I mean I am not saying that you have to read it. Sometimes you need to read it. I know a lot about documentation. If I want to know about a function in detail. But it is not ideal for a beginner. You are just studying from the beginning to learn. I don't know how to read it. And you are just reading it. Import, open, close, from no def, sorry. No, it doesn't work like that. And at the same time, the documentation trash is also wrong. It happened before. You understand that if you reach an advanced level then documentation will start making sense. With that said, you all can access the playlist. Thank you so much guys for watching this video. And I will see you next time."
+}

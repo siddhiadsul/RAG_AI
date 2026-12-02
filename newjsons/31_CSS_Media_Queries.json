@@ -1,0 +1,467 @@
+{
+    "chunks": [
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 0.0,
+            "end": 14.5,
+            "text": " There was a time when you were making a website for a client  So you had to specifically tell that client that you have to give my website a responsive look  But today, if you want to make a website by default,  then you have to give it a responsive look.  This is a default setting."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 14.5,
+            "end": 34.5,
+            "text": " For responsiveness, the most important thing is the media query.  For which you have to write an additional quote.  And you can also adapt the website that looks good on your desktop for mobile phones.  To show your websites in mobile, you have to use media queries  which are very simple and are very straightforward in the syntax."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 34.5,
+            "end": 56.5,
+            "text": " Like the video in the comments section below and also write a sigma batch.  I am always very excited.  Let's go to the computer stream.  Let's go into it.  So guys, to save time, I have opened the VS Code"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 56.5,
+            "end": 70.5,
+            "text": " and I have already made an index.html file.  I have given a title to this page in the name of CSS Media Query.  And here I will tell you what media query is.  I will put a very strange style here and I will say,  you can color the background of the body."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 70.5,
+            "end": 84.5,
+            "text": " And if you color the background of the body, I will do it.  And I will write in the div, hey, I am a red body guy.  Who is a red body guy?  I mean, not a red body guy, but a body tag of red.  So this is what I mean."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 84.5,
+            "end": 96.5,
+            "text": " If you haven't access the playlist of Sigma Web Development,  then you can click on the button here and save it.  And you can access the GitHub code as well.  Now see what we have to do.  We have to preview it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 96.5,
+            "end": 106.5,
+            "text": " And after previewing it, you will say,  yes, it's okay, it's time to save.  The body is very good.  But what I have come to tell you today is that  you can change styles."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 106.5,
+            "end": 116.5,
+            "text": " You are in which device?  On its basis.  I will tell you a little story.  I will tell you a story like grandpa tells his grandson  that we used to have this on our time."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 116.5,
+            "end": 131.5,
+            "text": " I don't know about my time, but when CSS2 came first,  then a query was introduced in the name of media.  And its purpose was only that  the media query was that  if a person is accessing a device on a different device,"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 131.5,
+            "end": 142.5,
+            "text": " then styles could be changed.  It was only this purpose.  It was called media rule, which was introduced in CSS2.  In CSS3, the name of this media rule was changed  and the media query was done."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 142.5,
+            "end": 155.5,
+            "text": " So in CSS2, how did the media rule work?  Forget it.  I will tell you in CSS3 how the media query works.  So in CSS3, the syntax of media query is that  you first write"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 155.5,
+            "end": 165.5,
+            "text": " Add the rate media.  This means you are writing a media query.  Now what device do you want to write media query?  You tell me this.  And before that, there is a notia only."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 165.5,
+            "end": 178.5,
+            "text": " I can write media only screen.  Means only on screen, then it will be applied here.  So a typical syntax of media query is like this.  Media notia only.  We write that either don't show this media type"
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 178.5,
+            "end": 189.5,
+            "text": " or only show this media type.  After that, we write some expressions here  which I will tell you about.  And in this, we write the CSS code which will be applied  when this thing will be satisfied."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 189.5,
+            "end": 201.5,
+            "text": " Now I will tell you how you can use this.  I will write media here.  Most of the cases we write only because we want  that only then the media query matches  when we are on screen."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 201.5,
+            "end": 212.5,
+            "text": " When the media type is on screen.  And which media type are you can add all.  Means all the media types.  You can add print which is a view of the printer.  You will see that."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 212.5,
+            "end": 223.5,
+            "text": " Another media type is screen which is most common.  In the phone, laptop or in your iPad.  If you are showing it, it is screen.  There is one more.  Speech devices which are used for those who cannot see."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 223.5,
+            "end": 233.5,
+            "text": " So speech is added here.  If you want that this CSS style is applied only  when there is a speech device here.  You will write speech here.  But most of the cases you will write screen here."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 233.5,
+            "end": 243.5,
+            "text": " And after that you will write end here.  And you will write one more condition.  For example, I will write max width.  It should be 455 pixels.  And if this happens."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 243.5,
+            "end": 253.5,
+            "text": " Then the background color should be red.  So I will write body here.  And I will write background color blue.  Here I will blue the background color.  So if the max width is 45 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 253.5,
+            "end": 263.5,
+            "text": " Then the background color will be blue.  So I will show you what it means.  I will reduce it.  I will reduce it.  Here you can see the width."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 263.5,
+            "end": 273.5,
+            "text": " I will show you the width.  If the max width of this is 455 pixels.  This will look like this CSS style.  That is, if it is smaller than 455.  Then this style will look like this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 273.5,
+            "end": 283.5,
+            "text": " And if it is bigger than 455.  Then the style which is written in it.  Will not look like that.  So this is how the media query works.  And this is 90% media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 283.5,
+            "end": 293.5,
+            "text": " As I have told you so far.  This is the syntax.  You will be able to apply this syntax.  In 90 to 95% of the cases.  Media only screen and max width."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 293.5,
+            "end": 303.5,
+            "text": " 455.  You can also give the max width.  If I do this.  Then what will happen?  If I do this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 303.5,
+            "end": 313.5,
+            "text": " Then this will be applied after.  I have given 455 pixels.  You can see here.  This media query.  Has been enabled."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 313.5,
+            "end": 323.5,
+            "text": " Because the width is more than 455 pixels.  I will reduce it.  So the media query has gone.  Because this media query is not present.  All these CSS styles will not look like this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 323.5,
+            "end": 333.5,
+            "text": " So this media query is not visible.  As I will increase it.  It is said that this media query has been activated.  So these styles will not work.  That's all about media query."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 333.5,
+            "end": 343.5,
+            "text": " To summarize the media query.  It is used to make responsive designs.  For example, I have two boxes.  I make two boxes here.  And I will do div.box."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 343.5,
+            "end": 353.5,
+            "text": " And here I will do div.box.  And I will put some more boxes.  And here I will put some more boxes.  In the div.box.  I will say that the div.box."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 353.5,
+            "end": 363.5,
+            "text": " I want to reduce it to 344 pixels.  And I want to increase it to 344 pixels.  And I want to increase it to 344 pixels.  By the way, why did I choose 344?  For this example."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 363.5,
+            "end": 373.5,
+            "text": " If you have any idea.  Tell me which Isaac Newton's brain.  Which I used for 344 pixels.  Why didn't I do 392?  Tell me."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 373.5,
+            "end": 383.5,
+            "text": " If you know in the comment section.  I have given the box's width.  I give the background color.  And I give the background color.  Let us say steel blue."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 383.5,
+            "end": 393.5,
+            "text": " I have given the background color.  Steel blue. You will get these boxes.  I give padding and margin.  If I give padding 2 3 pixels.  Margin 2 3 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 393.5,
+            "end": 403.5,
+            "text": " You can see.  That after giving padding and margin.  I want to show you.  The boxes.  I want to show you."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 403.5,
+            "end": 413.5,
+            "text": " Some boxes.  See.  Let us say.  This is a flex box.  I know you didn't tell me."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 413.5,
+            "end": 423.5,
+            "text": " I just want to.  Flex it here.  To give an example.  If you don't know.  Flex box."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 423.5,
+            "end": 433.5,
+            "text": " But if you put a display flex.  It will come in this kind of container.  I will make it smaller.  See.  I am making it smaller."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 433.5,
+            "end": 443.5,
+            "text": " Let us say.  When this red break point is coming.  388 pixel is coming.  I will tell you.  The flex direction of this is column."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 443.5,
+            "end": 453.5,
+            "text": " This is an example.  This is not the best way to do this.  I will tell you.  I will tell you.  The flex direction of this box."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 453.5,
+            "end": 463.5,
+            "text": " Flex direction column.  So what will happen if I make it smaller.  See.  I will make it smaller.  I will make it max."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 463.5,
+            "end": 473.5,
+            "text": " I will not make it.  See.  This is how it looks.  As it is small.  See."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 473.5,
+            "end": 483.5,
+            "text": " I will tell you.  The smaller devices.  I have given the number.  400 something.  455 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 483.5,
+            "end": 493.5,
+            "text": " I will give the number.  Now.  Let's break the red.  The phone devices.  It is below 455 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 493.5,
+            "end": 503.5,
+            "text": " This is an arbitrary number.  Take a good approximation of this number.  But I will tell you an example.  The bigger devices.  From 455 to 750."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 503.5,
+            "end": 513.5,
+            "text": " We will ask them for tablets.  They will be like tablets.  We will apply some other styles.  The devices above.  From 1080 pixels."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 513.5,
+            "end": 523.5,
+            "text": " We will say.  The pixels.  The wide screen.  There will be a particular style.  There are some ultra wide monitors."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 523.5,
+            "end": 533.5,
+            "text": " The width of which is very high.  We want to show our website in a different way.  So we can show our website in those ultra wide monitors.  We can do some other media queries.  We can style."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 533.5,
+            "end": 543.5,
+            "text": " So I hope you understood the media query.  Now I will use the media query.  When we will make projects.  I will use the media queries a lot.  When you are writing raw CSS."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 543.5,
+            "end": 553.5,
+            "text": " You will definitely use the media query.  If you are using frameworks.  You will not use the media query.  Because frameworks.  Like Tailwind CSS."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 553.5,
+            "end": 563.5,
+            "text": " The media query uses the bootstrap.  The media query uses the bootstrap.  But we will write raw CSS.  We will make projects in raw CSS.  You will see."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 563.5,
+            "end": 573.5,
+            "text": " How I will use the media query.  Before leaving.  I want to show you one more thing.  There is a media query.  Let's do it."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 573.5,
+            "end": 583.5,
+            "text": " I will write and.  I will write orientation.  I will say landscape.  When orientation is our landscape.  I want to color background."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 583.5,
+            "end": 593.5,
+            "text": " Purple.  I want to color background of body.  I want to color body.  I will color body.  I will color body."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 593.5,
+            "end": 603.5,
+            "text": " I will color body.  I have colored body.  When did I purple?  I have not written anything.  I will add border in body."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 603.5,
+            "end": 613.5,
+            "text": " I will add border.  2px solid purple.  I have done this.  You can see 2px solid purple.  You can see this."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 613.5,
+            "end": 623.5,
+            "text": " You can see this when my orientation is landscape.  But if my orientation is landscape.  Portrait will disappear.  Portrait means.  Portrait means."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 623.5,
+            "end": 633.5,
+            "text": " The height.  This height is portrait.  This height is width.  Width is landscape.  You can see border."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 633.5,
+            "end": 643.5,
+            "text": " You can also portrait.  Portrait.  Portrait.  You can see this in portrait.  You can see border."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 643.5,
+            "end": 653.5,
+            "text": " If you want your style is landscape.  Portrait.  You can use this.  This media query is popular.  Most of the cases."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 653.5,
+            "end": 663.5,
+            "text": " You can use this media query.  You can see this in portrait.  With that said.  If you have not done playlists success.  I am coming home."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 663.5,
+            "end": 673.5,
+            "text": " I will update the source code.  You can access it.  Like the video.  Share the playlist.  Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 673.5,
+            "end": 683.5,
+            "text": " Share the video.  Share the video.  Share the video.  Share the video.  Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 683.5,
+            "end": 693.5,
+            "text": " Share the video.  Share the video.  Share the video.  Follow has its own equipment.  Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 693.5,
+            "end": 703.5,
+            "text": " Share the video.  Share the video.  Share the video.  Share the video.  Share the video."
+        },
+        {
+            "number": "31",
+            "title": "CSS Media Queries",
+            "start": 703.5,
+            "end": 711.5,
+            "text": " Share the video.  Share the video.  Share the video.  Share the video."
+        }
+    ],
+    "text": " There was a time when you were making a website for a client So you had to specifically tell that client that you have to give my website a responsive look But today, if you want to make a website by default, then you have to give it a responsive look. This is a default setting. For responsiveness, the most important thing is the media query. For which you have to write an additional quote. And you can also adapt the website that looks good on your desktop for mobile phones. To show your websites in mobile, you have to use media queries which are very simple and are very straightforward in the syntax. Like the video in the comments section below and also write a sigma batch. I am always very excited. Let's go to the computer stream. Let's go into it. So guys, to save time, I have opened the VS Code and I have already made an index.html file. I have given a title to this page in the name of CSS Media Query. And here I will tell you what media query is. I will put a very strange style here and I will say, you can color the background of the body. And if you color the background of the body, I will do it. And I will write in the div, hey, I am a red body guy. Who is a red body guy? I mean, not a red body guy, but a body tag of red. So this is what I mean. If you haven't access the playlist of Sigma Web Development, then you can click on the button here and save it. And you can access the GitHub code as well. Now see what we have to do. We have to preview it. And after previewing it, you will say, yes, it's okay, it's time to save. The body is very good. But what I have come to tell you today is that you can change styles. You are in which device? On its basis. I will tell you a little story. I will tell you a story like grandpa tells his grandson that we used to have this on our time. I don't know about my time, but when CSS2 came first, then a query was introduced in the name of media. And its purpose was only that the media query was that if a person is accessing a device on a different device, then styles could be changed. It was only this purpose. It was called media rule, which was introduced in CSS2. In CSS3, the name of this media rule was changed and the media query was done. So in CSS2, how did the media rule work? Forget it. I will tell you in CSS3 how the media query works. So in CSS3, the syntax of media query is that you first write Add the rate media. This means you are writing a media query. Now what device do you want to write media query? You tell me this. And before that, there is a notia only. I can write media only screen. Means only on screen, then it will be applied here. So a typical syntax of media query is like this. Media notia only. We write that either don't show this media type or only show this media type. After that, we write some expressions here which I will tell you about. And in this, we write the CSS code which will be applied when this thing will be satisfied. Now I will tell you how you can use this. I will write media here. Most of the cases we write only because we want that only then the media query matches when we are on screen. When the media type is on screen. And which media type are you can add all. Means all the media types. You can add print which is a view of the printer. You will see that. Another media type is screen which is most common. In the phone, laptop or in your iPad. If you are showing it, it is screen. There is one more. Speech devices which are used for those who cannot see. So speech is added here. If you want that this CSS style is applied only when there is a speech device here. You will write speech here. But most of the cases you will write screen here. And after that you will write end here. And you will write one more condition. For example, I will write max width. It should be 455 pixels. And if this happens. Then the background color should be red. So I will write body here. And I will write background color blue. Here I will blue the background color. So if the max width is 45 pixels. Then the background color will be blue. So I will show you what it means. I will reduce it. I will reduce it. Here you can see the width. I will show you the width. If the max width of this is 455 pixels. This will look like this CSS style. That is, if it is smaller than 455. Then this style will look like this. And if it is bigger than 455. Then the style which is written in it. Will not look like that. So this is how the media query works. And this is 90% media query. As I have told you so far. This is the syntax. You will be able to apply this syntax. In 90 to 95% of the cases. Media only screen and max width. 455. You can also give the max width. If I do this. Then what will happen? If I do this. Then this will be applied after. I have given 455 pixels. You can see here. This media query. Has been enabled. Because the width is more than 455 pixels. I will reduce it. So the media query has gone. Because this media query is not present. All these CSS styles will not look like this. So this media query is not visible. As I will increase it. It is said that this media query has been activated. So these styles will not work. That's all about media query. To summarize the media query. It is used to make responsive designs. For example, I have two boxes. I make two boxes here. And I will do div.box. And here I will do div.box. And I will put some more boxes. And here I will put some more boxes. In the div.box. I will say that the div.box. I want to reduce it to 344 pixels. And I want to increase it to 344 pixels. And I want to increase it to 344 pixels. By the way, why did I choose 344? For this example. If you have any idea. Tell me which Isaac Newton's brain. Which I used for 344 pixels. Why didn't I do 392? Tell me. If you know in the comment section. I have given the box's width. I give the background color. And I give the background color. Let us say steel blue. I have given the background color. Steel blue. You will get these boxes. I give padding and margin. If I give padding 2 3 pixels. Margin 2 3 pixels. You can see. That after giving padding and margin. I want to show you. The boxes. I want to show you. Some boxes. See. Let us say. This is a flex box. I know you didn't tell me. I just want to. Flex it here. To give an example. If you don't know. Flex box. But if you put a display flex. It will come in this kind of container. I will make it smaller. See. I am making it smaller. Let us say. When this red break point is coming. 388 pixel is coming. I will tell you. The flex direction of this is column. This is an example. This is not the best way to do this. I will tell you. I will tell you. The flex direction of this box. Flex direction column. So what will happen if I make it smaller. See. I will make it smaller. I will make it max. I will not make it. See. This is how it looks. As it is small. See. I will tell you. The smaller devices. I have given the number. 400 something. 455 pixels. I will give the number. Now. Let's break the red. The phone devices. It is below 455 pixels. This is an arbitrary number. Take a good approximation of this number. But I will tell you an example. The bigger devices. From 455 to 750. We will ask them for tablets. They will be like tablets. We will apply some other styles. The devices above. From 1080 pixels. We will say. The pixels. The wide screen. There will be a particular style. There are some ultra wide monitors. The width of which is very high. We want to show our website in a different way. So we can show our website in those ultra wide monitors. We can do some other media queries. We can style. So I hope you understood the media query. Now I will use the media query. When we will make projects. I will use the media queries a lot. When you are writing raw CSS. You will definitely use the media query. If you are using frameworks. You will not use the media query. Because frameworks. Like Tailwind CSS. The media query uses the bootstrap. The media query uses the bootstrap. But we will write raw CSS. We will make projects in raw CSS. You will see. How I will use the media query. Before leaving. I want to show you one more thing. There is a media query. Let's do it. I will write and. I will write orientation. I will say landscape. When orientation is our landscape. I want to color background. Purple. I want to color background of body. I want to color body. I will color body. I will color body. I will color body. I have colored body. When did I purple? I have not written anything. I will add border in body. I will add border. 2px solid purple. I have done this. You can see 2px solid purple. You can see this. You can see this when my orientation is landscape. But if my orientation is landscape. Portrait will disappear. Portrait means. Portrait means. The height. This height is portrait. This height is width. Width is landscape. You can see border. You can also portrait. Portrait. Portrait. You can see this in portrait. You can see border. If you want your style is landscape. Portrait. You can use this. This media query is popular. Most of the cases. You can use this media query. You can see this in portrait. With that said. If you have not done playlists success. I am coming home. I will update the source code. You can access it. Like the video. Share the playlist. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Follow has its own equipment. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video. Share the video."
+}

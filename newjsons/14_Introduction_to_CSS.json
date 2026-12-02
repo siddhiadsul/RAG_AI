@@ -1,0 +1,390 @@
+{
+    "chunks": [
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 0.0,
+            "end": 13.4,
+            "text": " Guys, today's video is about to start with CSS.  We've gone far ahead in this course.  We've finished the whole HTML.  And out of you, people have shown a lot of enthusiasm.  Don't decline your interest in this video."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 13.4,
+            "end": 33.6,
+            "text": " Like this video and write a sigma batch op in the comments section with high energy.  I'm maintaining such high energy throughout the course.  CSS stands for Cascading Style Sheets.  And with the help of Cascading Style Sheets, we supplement HTML with some styles.  The reason for using HTML was that it was never intended to create styled pages."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 33.6,
+            "end": 53.6,
+            "text": " That is, HTML's work was to create a basic website structure.  And CSS takes responsibility to style the page.  There are selectors in CSS who help select any element.  I'll tell you in this video what is a selector and how CSS is written.  In the upcoming videos, we're going to raise the bar like anything."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 53.6,
+            "end": 66.6,
+            "text": " We'll make real-world websites.  And websites like Amazon, Flipkart, Netflix, YouTube.  You'll be able to make these websites.  I'm very excited.  Let's go to the computer screen."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 66.6,
+            "end": 84.6,
+            "text": " Let's roll the intro.  I'm in my computer screen.  Like always, I'll make a folder here.  And I'll make a folder in the name of Video 14.  It's really fun in this course."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 84.6,
+            "end": 100.6,
+            "text": " Because honestly speaking, I've never made this course.  Now, I'll tell you about CSS first.  Why would you use CSS?  HTML was never meant to style web pages.  HTML was always meant to create a skeleton."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 100.6,
+            "end": 112.6,
+            "text": " There were many tags in HTML that were deployed.  Like font tag.  Because HTML was responsible for creating a skeleton website.  That's about it.  The work after that was to handle the whole CSS."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 112.6,
+            "end": 125.6,
+            "text": " Now, in this video, we'll make real-world websites.  And if you haven't done the playlist, you can do that too.  The source code is coming here.  Codewithherry.com.  If you go there, you can download HTML's notes."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 125.6,
+            "end": 137.6,
+            "text": " You'll get additional things to see.  So, as soon as you click on PDF notes, you'll get HTML's PDF notes.  This is written by my hand in handwriting.  Handwritten notes.  It's written with a lot of effort."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 137.6,
+            "end": 148.6,
+            "text": " So, everyone should download it.  I'll put the link in the description.  I've told you something.  If the HTML is the body of a car,  the roof of a car,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 148.6,
+            "end": 161.6,
+            "text": " then CSS is the paint, decoration, designs,  seeds, interior, all these things.  And JavaScript is Engine and internal logic.  Anyway, we'll talk about Engine and internal logic later.  We've completed HTML."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 161.6,
+            "end": 172.6,
+            "text": " Now, we're talking about CSS.  Now, I'll tell you some more examples.  Like, your human body.  There's a skeleton in the human body.  You can consider it as HTML."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 172.6,
+            "end": 185.6,
+            "text": " It's skin, hair.  You can consider it as CSS.  And the brain, nerves, neurons,  all constitute our JavaScript.  I hope this thing is clear to you."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 185.6,
+            "end": 196.6,
+            "text": " So, by combining the tools, HTML was never intended to style websites.  This is what CSS took responsibility for.  CSS said, HTML, you've got enough.  Now, I'm here.  And I'll help you complete this styling."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 196.6,
+            "end": 207.6,
+            "text": " So, CSS took responsibility for styling pages.  So, you must download HTML.  Anyway, spoiler alert.  CSS is also very important.  But listen to me first."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 207.6,
+            "end": 218.6,
+            "text": " I've already given you a spoiler.  But don't download it yet.  I've taken a lot of time and effort to do this.  So, there are many things to meet.  And I've never made a course of this level."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 218.6,
+            "end": 232.6,
+            "text": " This is the whole thing.  If I click Shift and open with code,  then this video 14 folder is in my VS code.  Now, I'll make an index.html file.  And by clicking the exclamation mark,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 232.6,
+            "end": 244.6,
+            "text": " I'll create a boilerplate code.  As we were doing in our HTML course.  We'll do it like in HTML videos.  And I'll write CSS in the title.  And consider me in the body, I'll write a div in it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 244.6,
+            "end": 254.6,
+            "text": " Hey, I am Harry.  And today, I am in CSS mode.  Okay, I didn't write it.  And I'll preview it.  So, as soon as I click on preview,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 254.6,
+            "end": 263.6,
+            "text": " you can see here,  Hey, I am Harry.  And today, I am in CSS mode.  So, what is CSS?  You can add CSS by using style tag."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 263.6,
+            "end": 272.6,
+            "text": " There are two other ways.  Which I'll tell you in the upcoming videos.  I'll tell you a lot of things.  Now, if I say,  look, the div is,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 272.6,
+            "end": 279.6,
+            "text": " the div is,  color it red.  Let me say this.  I said,  color the div red."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 279.6,
+            "end": 287.6,
+            "text": " So, in this div,  the div is the selector.  And this is our declaration.  So, selector and declaration.  What is selector?"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 287.6,
+            "end": 293.6,
+            "text": " Div.  That is, all the divs of this page,  the color,  which is our key,  this is our value,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 293.6,
+            "end": 298.6,
+            "text": " this is our property,  this is the value of that property.  Red the color.  Okay.  So, this is our declaration."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 298.6,
+            "end": 305.6,
+            "text": " And this is our selector.  I hope you understood.  So, here,  if I show you the page,  then see what color it is."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 305.6,
+            "end": 310.6,
+            "text": " Red.  Because I said,  whatever is the div in this page,  color it red.  Okay."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 310.6,
+            "end": 317.6,
+            "text": " So, if I make another div here,  and write,  I am good,  then that I am good color will be ready.  As you can see."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 317.6,
+            "end": 326.6,
+            "text": " And if I put another declaration in it,  and write background yellow,  then here,  its background is also yellow.  Its background is also yellow."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 326.6,
+            "end": 334.6,
+            "text": " Whatever matches this selector,  that element's background will be yellow.  Like here,  I said div.  And here,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 334.6,
+            "end": 340.6,
+            "text": " this was the div.  And this was the div.  If I make a span here,  and write,  I am also good."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 340.6,
+            "end": 345.6,
+            "text": " Okay.  So, what will happen?  So, will this also be red?  No.  Its color will not be red."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 345.6,
+            "end": 354.6,
+            "text": " Because this selector,  and these declarations  are not applicable on these elements.  Okay.  Any element which is not div."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 354.6,
+            "end": 362.6,
+            "text": " Okay.  If I put a paragraph here,  and put loram 435 in it.  Oops.  I think 435 is too much."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 362.6,
+            "end": 368.6,
+            "text": " 43 is enough.  Okay.  I have put a very big loram here.  Because it will make our page very big.  In this,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 368.6,
+            "end": 375.6,
+            "text": " the declaration was,  this was not applicable.  This was not applicable in this too.  I had only said div.  So,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 375.6,
+            "end": 382.6,
+            "text": " all these conditions are applied in div.  Now,  you can put comma here  and select multiple elements.  I say,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 382.6,
+            "end": 389.6,
+            "text": " do this in both the divorce pan.  So, divorce pan will be red in both the colors.  And here,  the background color will be yellow.  And what is divorce pan?"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 389.6,
+            "end": 395.6,
+            "text": " It is my selector.  So,  in multiple selectors,  these declarations are applied.  This is property."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 395.6,
+            "end": 400.6,
+            "text": " Background color is a property.  Its value is yellow.  The color is a property.  Its value is red.  Okay."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 400.6,
+            "end": 407.6,
+            "text": " Here,  you can see,  wherever there is a div,  wherever there is a span,  this thing will be applied there."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 407.6,
+            "end": 416.6,
+            "text": " And that's pretty much how CSS works.  That's it.  Now,  what we are learning in the coming videos,  that this property is this."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 416.6,
+            "end": 425.6,
+            "text": " And this selector is this.  I will tell you about different selectors.  That's about it.  It's as simple as that.  And using these selectors,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 425.6,
+            "end": 433.6,
+            "text": " we can use them to create  an Amazon website,  a Flipkart website,  a Facebook website,  an Instagram website."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 433.6,
+            "end": 442.6,
+            "text": " We can create all these.  And nowadays,  there are such technologies in the market,  which you can code like this,  and create mobile apps."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 442.6,
+            "end": 453.6,
+            "text": " We will explore all these things.  It will be a very extensive course.  It will be fun.  We will be touching so many things.  I gave you an exercise in video number 12."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 453.6,
+            "end": 463.6,
+            "text": " If you haven't posted your answer,  then quickly post your answer.  Because I will give a shout out  in the comments section.  Make sure you go to video 12"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 463.6,
+            "end": 472.6,
+            "text": " and solve the pure HTML player exercise.  Because there will be two interactions.  It will be fun.  We will talk from both sides.  I will give you a shout out from here."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 472.6,
+            "end": 480.6,
+            "text": " You will solve it.  It will be fun.  So, do solve it.  I want to tell you about the replete.  Many people say that we have a phone."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 480.6,
+            "end": 488.6,
+            "text": " We don't have a laptop.  Many people have problems.  So, replete is an amazing platform.  You can try out it.  You just have to sign up here."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 488.6,
+            "end": 497.6,
+            "text": " And you will be able to write HTML,  CSS and JavaScript here.  And it works very well.  I have used it for my production and  great projects."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 497.6,
+            "end": 507.6,
+            "text": " And I have made a lot of videos on replete on this channel.  So, we have done it in 100 days of code.  So, you can use it.  If you don't have a laptop,  you can code it on your phone."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 507.6,
+            "end": 517.6,
+            "text": " You will have a very good experience.  If you write in the comment section below,  tell me if it is fun or not.  Because I want you to write in the comment section below,  if it is fun."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 517.6,
+            "end": 527.6,
+            "text": " Do access this playlist.  Do access the source code too.  I have updated the source code of all the videos.  And name the land of both the villages.  That is all for now."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 527.6,
+            "end": 541.6,
+            "text": " Thank you so much for watching this video.  And I will see you next time.  Bye."
+        }
+    ],
+    "text": " Guys, today's video is about to start with CSS. We've gone far ahead in this course. We've finished the whole HTML. And out of you, people have shown a lot of enthusiasm. Don't decline your interest in this video. Like this video and write a sigma batch op in the comments section with high energy. I'm maintaining such high energy throughout the course. CSS stands for Cascading Style Sheets. And with the help of Cascading Style Sheets, we supplement HTML with some styles. The reason for using HTML was that it was never intended to create styled pages. That is, HTML's work was to create a basic website structure. And CSS takes responsibility to style the page. There are selectors in CSS who help select any element. I'll tell you in this video what is a selector and how CSS is written. In the upcoming videos, we're going to raise the bar like anything. We'll make real-world websites. And websites like Amazon, Flipkart, Netflix, YouTube. You'll be able to make these websites. I'm very excited. Let's go to the computer screen. Let's roll the intro. I'm in my computer screen. Like always, I'll make a folder here. And I'll make a folder in the name of Video 14. It's really fun in this course. Because honestly speaking, I've never made this course. Now, I'll tell you about CSS first. Why would you use CSS? HTML was never meant to style web pages. HTML was always meant to create a skeleton. There were many tags in HTML that were deployed. Like font tag. Because HTML was responsible for creating a skeleton website. That's about it. The work after that was to handle the whole CSS. Now, in this video, we'll make real-world websites. And if you haven't done the playlist, you can do that too. The source code is coming here. Codewithherry.com. If you go there, you can download HTML's notes. You'll get additional things to see. So, as soon as you click on PDF notes, you'll get HTML's PDF notes. This is written by my hand in handwriting. Handwritten notes. It's written with a lot of effort. So, everyone should download it. I'll put the link in the description. I've told you something. If the HTML is the body of a car, the roof of a car, then CSS is the paint, decoration, designs, seeds, interior, all these things. And JavaScript is Engine and internal logic. Anyway, we'll talk about Engine and internal logic later. We've completed HTML. Now, we're talking about CSS. Now, I'll tell you some more examples. Like, your human body. There's a skeleton in the human body. You can consider it as HTML. It's skin, hair. You can consider it as CSS. And the brain, nerves, neurons, all constitute our JavaScript. I hope this thing is clear to you. So, by combining the tools, HTML was never intended to style websites. This is what CSS took responsibility for. CSS said, HTML, you've got enough. Now, I'm here. And I'll help you complete this styling. So, CSS took responsibility for styling pages. So, you must download HTML. Anyway, spoiler alert. CSS is also very important. But listen to me first. I've already given you a spoiler. But don't download it yet. I've taken a lot of time and effort to do this. So, there are many things to meet. And I've never made a course of this level. This is the whole thing. If I click Shift and open with code, then this video 14 folder is in my VS code. Now, I'll make an index.html file. And by clicking the exclamation mark, I'll create a boilerplate code. As we were doing in our HTML course. We'll do it like in HTML videos. And I'll write CSS in the title. And consider me in the body, I'll write a div in it. Hey, I am Harry. And today, I am in CSS mode. Okay, I didn't write it. And I'll preview it. So, as soon as I click on preview, you can see here, Hey, I am Harry. And today, I am in CSS mode. So, what is CSS? You can add CSS by using style tag. There are two other ways. Which I'll tell you in the upcoming videos. I'll tell you a lot of things. Now, if I say, look, the div is, the div is, color it red. Let me say this. I said, color the div red. So, in this div, the div is the selector. And this is our declaration. So, selector and declaration. What is selector? Div. That is, all the divs of this page, the color, which is our key, this is our value, this is our property, this is the value of that property. Red the color. Okay. So, this is our declaration. And this is our selector. I hope you understood. So, here, if I show you the page, then see what color it is. Red. Because I said, whatever is the div in this page, color it red. Okay. So, if I make another div here, and write, I am good, then that I am good color will be ready. As you can see. And if I put another declaration in it, and write background yellow, then here, its background is also yellow. Its background is also yellow. Whatever matches this selector, that element's background will be yellow. Like here, I said div. And here, this was the div. And this was the div. If I make a span here, and write, I am also good. Okay. So, what will happen? So, will this also be red? No. Its color will not be red. Because this selector, and these declarations are not applicable on these elements. Okay. Any element which is not div. Okay. If I put a paragraph here, and put loram 435 in it. Oops. I think 435 is too much. 43 is enough. Okay. I have put a very big loram here. Because it will make our page very big. In this, the declaration was, this was not applicable. This was not applicable in this too. I had only said div. So, all these conditions are applied in div. Now, you can put comma here and select multiple elements. I say, do this in both the divorce pan. So, divorce pan will be red in both the colors. And here, the background color will be yellow. And what is divorce pan? It is my selector. So, in multiple selectors, these declarations are applied. This is property. Background color is a property. Its value is yellow. The color is a property. Its value is red. Okay. Here, you can see, wherever there is a div, wherever there is a span, this thing will be applied there. And that's pretty much how CSS works. That's it. Now, what we are learning in the coming videos, that this property is this. And this selector is this. I will tell you about different selectors. That's about it. It's as simple as that. And using these selectors, we can use them to create an Amazon website, a Flipkart website, a Facebook website, an Instagram website. We can create all these. And nowadays, there are such technologies in the market, which you can code like this, and create mobile apps. We will explore all these things. It will be a very extensive course. It will be fun. We will be touching so many things. I gave you an exercise in video number 12. If you haven't posted your answer, then quickly post your answer. Because I will give a shout out in the comments section. Make sure you go to video 12 and solve the pure HTML player exercise. Because there will be two interactions. It will be fun. We will talk from both sides. I will give you a shout out from here. You will solve it. It will be fun. So, do solve it. I want to tell you about the replete. Many people say that we have a phone. We don't have a laptop. Many people have problems. So, replete is an amazing platform. You can try out it. You just have to sign up here. And you will be able to write HTML, CSS and JavaScript here. And it works very well. I have used it for my production and great projects. And I have made a lot of videos on replete on this channel. So, we have done it in 100 days of code. So, you can use it. If you don't have a laptop, you can code it on your phone. You will have a very good experience. If you write in the comment section below, tell me if it is fun or not. Because I want you to write in the comment section below, if it is fun. Do access this playlist. Do access the source code too. I have updated the source code of all the videos. And name the land of both the villages. That is all for now. Thank you so much for watching this video. And I will see you next time. Bye."
+}

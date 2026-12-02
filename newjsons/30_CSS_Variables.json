@@ -1,0 +1,509 @@
+{
+    "chunks": [
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 0.0,
+            "end": 20.66,
+            "text": " Sometimes when you make templates, you want to keep some variables in mind.  For example, you have made a website whose theme is a little blackish.  Now you want to convert it to red color theme or to blue color theme.  You can do this.  By changing the value of one variable, it can be possible through CSS variables."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 20.66,
+            "end": 30.6,
+            "text": " What are the variables?  Why do we use them?  How do we use them?  I will explain in this video.  Like this video with high energy and write a sigma batch in the comment section."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 30.6,
+            "end": 54.18,
+            "text": " Let's go to the computer screen.  Let's roll the intro.  If you haven't access the playlists of Sigma Web Development yet, then do it.  Because today we are going to learn about CSS variables.  If you do programming, then in programming language, you must have heard a lot about variables."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 54.18,
+            "end": 77.38,
+            "text": " The role of variables is almost the same here.  Let's make a folder called video30.  I will make a video 30 and open the vscode.  The first thing I am going to do is to put a boilerplate template.  I am going to write CSS variables here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 77.38,
+            "end": 87.58,
+            "text": " I will definitely put a style tag here.  I am writing inline CSS.  Don't write inline CSS.  Try not to write inline CSS.  Make external sheets whenever you are making production websites."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 87.58,
+            "end": 103.58,
+            "text": " But don't worry.  I will also make production websites here.  You will get a better idea of how to make websites from there.  So here I have a div and let's say a nav bar.  I have put a ul, an ally in it."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 103.58,
+            "end": 118.58,
+            "text": " I have written home here.  And here I have written about.  I have written contact here.  And I won't waste time to make a beautiful website here.  Because I have come here to tell you something."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 118.58,
+            "end": 130.57999999999998,
+            "text": " And here I will write loram45.  And you will tell me in the comment section why I wrote loram45.  What was the logic?  Did my Albert Einstein's answer was that I wrote loram45.  So what am I going to do here?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 130.57999999999998,
+            "end": 145.58,
+            "text": " I will click here and open it.  And you will not be shocked at all by seeing how it is coming.  Let's put backgrounds here.  So I will say that our div is our first child.  So what should I do?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 145.58,
+            "end": 159.58,
+            "text": " Make the background red.  It looks very strange.  If you want, you can choose something else.  By the way, if I do nav class here,  then I don't need to do this first child."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 159.58,
+            "end": 173.58,
+            "text": " I can navigate it directly by doing dot nav.  And here I want to keep the color green.  I want to keep the color green.  And here I have kept the color green.  I want the container to be green."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 173.58,
+            "end": 183.58,
+            "text": " So whatever color I have,  I will keep the color of the container a little bit.  I will keep it a little bit.  It is not much different.  I will keep it a little bit."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 183.58,
+            "end": 193.58,
+            "text": " If it is green, then it will be a little light green.  So I will see something like this.  Dark green is light green.  So my website is basically green theme.  So you can understand."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 193.58,
+            "end": 206.58,
+            "text": " Now let me do one more thing here.  I will write star here.  And I will write m0 here.  And p colon 0 here.  And here the padding will be 0."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 206.58,
+            "end": 215.58,
+            "text": " So it will look like this.  And when I have done this much,  I will do one more thing here.  I will say that the li in the ul,  The list type of the list,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 215.58,
+            "end": 223.58,
+            "text": " NUN.  NUN the list style.  And along with that,  make the ul.  What to do?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 223.58,
+            "end": 231.58,
+            "text": " Make the ul here.  Display flex.  Now I have not told you about the display flex.  I know that.  But I just want to make it horizontal like this."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 231.58,
+            "end": 238.58,
+            "text": " I can also align it.  But that is not a good idea.  So I am not doing it.  But what happens with the display flex?  We will see in the next video."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 238.58,
+            "end": 249.58,
+            "text": " But for now, you will understand that  where the lower items were falling,  I have put the horizontal line.  So I have done the ul display flex here.  And I will also add padding and margin in the li."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 249.58,
+            "end": 257.58000000000004,
+            "text": " And I know you must be thinking that  stop styling it.  Tell me something pointy.  So let me tell you something pointy.  I can declare variables in CSS."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 257.58000000000004,
+            "end": 267.58000000000004,
+            "text": " And I can say that  there are some global variables in me.  So you will not write global variables like  in JavaScript or in C language.  That is equal to 2, is equal to 3."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 267.58000000000004,
+            "end": 277.58,
+            "text": " There is no programming language in CSS.  You declare the root scope first.  So you say in root,  do minus minus color.  Say blue."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 277.58,
+            "end": 288.58,
+            "text": " I have done some color blue.  And I have done minus minus color.  Let me do blue.  But it has become a little light blue.  It will be a little light blue."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 288.58,
+            "end": 298.58,
+            "text": " You can see it here.  So I have declared a variable here.  And after that, I have declared  a secondary color of that color.  The light version of that color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 298.58,
+            "end": 309.58,
+            "text": " Now I want to use it.  I want the color theme to be here.  So I will use the var function here.  And I will say minus minus color.  And here I will use the var function."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 309.58,
+            "end": 319.58,
+            "text": " And I will say minus minus secondary color.  And here in the second color,  you will see this variable will take it.  And what can I do here?  I can change the colors here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 319.58,
+            "end": 331.58,
+            "text": " Suppose I want primary color here.  And I want secondary color here.  And wherever my primary secondary color is used,  it will change in the whole website.  So just by changing two variables,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 331.58,
+            "end": 344.58,
+            "text": " I can change the color of my website.  Now this color can be used 50 times in the whole website.  This color can be used 2, 4, 5, 6, and other places.  So the work I have to do individually  for different elements,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 344.58,
+            "end": 353.58,
+            "text": " I have done that work easily.  How did I do it easily?  I made a variable.  I made a global variable.  So we make a global variable in the root."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 353.58,
+            "end": 363.58,
+            "text": " Whatever happens in the root, it is a global variable.  Now if I want,  just for this UL.  I want color for this UL.  Or suppose UL is the first child."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 363.58,
+            "end": 373.58,
+            "text": " UL, Li is the first child.  UL, Li is the first child.  First child.  So I want this color to be...  Let us say background color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 373.58,
+            "end": 383.58,
+            "text": " For some reason, I want a dark color.  For some reason, I want a dark color.  So I want to change the color variable.  So I can change this color.  So I can change this color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 383.58,
+            "end": 393.58,
+            "text": " And I can make this a local variable.  So when I make a local variable here,  then this color will be used.  Okay.  And if I have made a global variable here,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 393.58,
+            "end": 403.58,
+            "text": " then wherever I will use this color variable,  this global variable will be used.  But because I have overrided  this block.  For the color variable,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 403.58,
+            "end": 413.58,
+            "text": " you all see here.  I will make it green.  Or let us go for orange.  Okay. Orange.  I will make it orange."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 413.58,
+            "end": 423.58,
+            "text": " So I have made it orange.  Li is the first child.  So I can do something like this.  Li is the first child.  And if I want"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 423.58,
+            "end": 433.58,
+            "text": " to change the color  or the secondary color,  then I can do that too.  Suppose I want my Li  to be equal to the secondary color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 433.58,
+            "end": 443.58,
+            "text": " So I can do that too.  So wherever I will refer the color  in this block,  whatever I have overrided and written,  it will be used."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 443.58,
+            "end": 453.58,
+            "text": " This was our local variable.  This is the thing in the CSS variable.  Why do we use it?  If your entire website is used 50 times,  then will you change it one by one?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 453.58,
+            "end": 463.58,
+            "text": " No. You will change the color theme  by changing just one value.  This is the concept of the variable in CSS.  There is no big rocket science.  Now one more question is, what will happen if the variable is not found?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 463.58,
+            "end": 473.58,
+            "text": " If the variable is not found,  then for a fallback variable,  you can live like this here.  Suppose there is no value in the name of color.  I will remove it here too."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 473.58,
+            "end": 483.58,
+            "text": " There is no value in the name of color.  So I am saying here that the variable is of the color name.  If the color name does not get the variable,  then use the blue color.  So you can see here that the blue color will be used in my website."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 483.58,
+            "end": 493.58,
+            "text": " Because the color name  of the variable is not available here.  I have commented it out.  But as soon as I make it visible here,  you can see that no work"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 493.58,
+            "end": 503.58,
+            "text": " has been done on this blue color.  Because the color property is defined.  So these are the properties of CSS.  Now if you want,  you can use it in the border."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 503.58,
+            "end": 513.5799999999999,
+            "text": " Let's say I decide to  give border 2 pixel  solid  and suppose I want to give  in the name of minus color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 513.5799999999999,
+            "end": 523.5799999999999,
+            "text": " I want to give this border.  So I can give the border here.  And because the background is the same as this one.  So we have to see the color here.  2 pixel solid."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 523.5799999999999,
+            "end": 533.58,
+            "text": " And here I have given the color to this one.  So this should be in every line.  Let me see what the problem is.  Here  why the border is not applied."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 533.58,
+            "end": 543.58,
+            "text": " 2 pixel solid.  Actually the border color is the same  as the color of this element.  Because of which it is not visible.  So if I want to see the border color,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 543.58,
+            "end": 553.58,
+            "text": " then maybe I will add  the background color of my L.I.E.  or I will red the background color of the nav.  Or I will  color-seq it here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 553.58,
+            "end": 563.58,
+            "text": " Or I will add the border secondary color.  So the border will be visible.  So I will add the border secondary color here.  Minus color-seq.  Seq color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 563.58,
+            "end": 573.58,
+            "text": " And now  the border of secondary color is here.  So what was my secondary color?  My secondary color is this.  And I have given a very big border of 12 pixel."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 573.58,
+            "end": 583.58,
+            "text": " So I will make it smaller.  The variable  is like this.  I hope you understood the concept of the variable.  Now one more thing I want to tell you"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 583.58,
+            "end": 593.58,
+            "text": " is that there is no need to use CSS  variable to hold colors.  CSS variables can hold your other properties.  For example,  if I show you the default"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 593.58,
+            "end": 603.58,
+            "text": " default padding  of Mallow minus minus  Def Pad.  So instead of giving a padding,  I can use the var"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 603.58,
+            "end": 613.58,
+            "text": " and I can use Def Pad.  I said that I want  to use this variable.  And if I show you  Def Pad,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 613.58,
+            "end": 623.58,
+            "text": " you can see how much padding  Def Pad is 23 pixel.  So here  the length of the pixels are there.  You can use them here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 623.58,
+            "end": 633.58,
+            "text": " And along with that  you can use other things here.  I want to do opacity.  Let us say  I want to say"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 633.58,
+            "end": 643.58,
+            "text": " that its opacity  becomes 0.3.  I want to say  that its opacity is 0.3.  See how much it has faded."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 643.58,
+            "end": 653.58,
+            "text": " So I can save this opacity.  And I can  make a variable  by the name of  Def Op."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 653.58,
+            "end": 663.58,
+            "text": " And here I will use  Def Op.  I will say var  and Def Op.  And you can see that its opacity"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 663.58,
+            "end": 673.58,
+            "text": " will become 0.2.  How to know that it is 0.2?  Def Op.  You can see it here.  I have put Def Op."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 673.58,
+            "end": 683.58,
+            "text": " Let me see. I have put it on Li.  So I select Li.  And here you see Def Op.  It is 0.2.  So Def Op."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 683.58,
+            "end": 693.58,
+            "text": " It is 0.2.  I hope you understand this.  If I want  the default opacity  to change everywhere,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 693.58,
+            "end": 703.58,
+            "text": " I will do 0.4.  It is unclear to you.  If you want to decode  the value of Def Op.  Then you can use"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 703.58,
+            "end": 713.58,
+            "text": " CSS variables.  That's pretty much about CSS variables.  It is not necessary.  It is asked in the interview that  can CSS variables hold colors?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 713.58,
+            "end": 723.58,
+            "text": " You can say no.  They can hold values.  And you have to tell how they can hold.  These background URLs,  strings, numbers,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 723.58,
+            "end": 733.58,
+            "text": " things can hold.  So basically,  you can change  the things you want in your websites.  10 or 50 places."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 733.58,
+            "end": 743.58,
+            "text": " You can make it  one variable and change it.  Whenever we make websites,  we will use CSS variables very quickly.  We will change it one place."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 743.58,
+            "end": 753.58,
+            "text": " We will make color with the theme.  If you want the same website,  you can choose your color  in the theme of any other color.  It is clear to you."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 753.58,
+            "end": 763.58,
+            "text": " I hope you are enjoying this course.  If you haven't accessed the playlist,  click here to save the bookmark.  I hope you have accessed  the GitHub code"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 763.58,
+            "end": 773.58,
+            "text": " which I have provided you.  It will be fun.  Let me know in the comment section.  That's all for now.  Do name your village and uncle's land."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 773.58,
+            "end": 783.58,
+            "text": " Thank you so much for watching this video.  I will see you next time.  Bye."
+        }
+    ],
+    "text": " Sometimes when you make templates, you want to keep some variables in mind. For example, you have made a website whose theme is a little blackish. Now you want to convert it to red color theme or to blue color theme. You can do this. By changing the value of one variable, it can be possible through CSS variables. What are the variables? Why do we use them? How do we use them? I will explain in this video. Like this video with high energy and write a sigma batch in the comment section. Let's go to the computer screen. Let's roll the intro. If you haven't access the playlists of Sigma Web Development yet, then do it. Because today we are going to learn about CSS variables. If you do programming, then in programming language, you must have heard a lot about variables. The role of variables is almost the same here. Let's make a folder called video30. I will make a video 30 and open the vscode. The first thing I am going to do is to put a boilerplate template. I am going to write CSS variables here. I will definitely put a style tag here. I am writing inline CSS. Don't write inline CSS. Try not to write inline CSS. Make external sheets whenever you are making production websites. But don't worry. I will also make production websites here. You will get a better idea of how to make websites from there. So here I have a div and let's say a nav bar. I have put a ul, an ally in it. I have written home here. And here I have written about. I have written contact here. And I won't waste time to make a beautiful website here. Because I have come here to tell you something. And here I will write loram45. And you will tell me in the comment section why I wrote loram45. What was the logic? Did my Albert Einstein's answer was that I wrote loram45. So what am I going to do here? I will click here and open it. And you will not be shocked at all by seeing how it is coming. Let's put backgrounds here. So I will say that our div is our first child. So what should I do? Make the background red. It looks very strange. If you want, you can choose something else. By the way, if I do nav class here, then I don't need to do this first child. I can navigate it directly by doing dot nav. And here I want to keep the color green. I want to keep the color green. And here I have kept the color green. I want the container to be green. So whatever color I have, I will keep the color of the container a little bit. I will keep it a little bit. It is not much different. I will keep it a little bit. If it is green, then it will be a little light green. So I will see something like this. Dark green is light green. So my website is basically green theme. So you can understand. Now let me do one more thing here. I will write star here. And I will write m0 here. And p colon 0 here. And here the padding will be 0. So it will look like this. And when I have done this much, I will do one more thing here. I will say that the li in the ul, The list type of the list, NUN. NUN the list style. And along with that, make the ul. What to do? Make the ul here. Display flex. Now I have not told you about the display flex. I know that. But I just want to make it horizontal like this. I can also align it. But that is not a good idea. So I am not doing it. But what happens with the display flex? We will see in the next video. But for now, you will understand that where the lower items were falling, I have put the horizontal line. So I have done the ul display flex here. And I will also add padding and margin in the li. And I know you must be thinking that stop styling it. Tell me something pointy. So let me tell you something pointy. I can declare variables in CSS. And I can say that there are some global variables in me. So you will not write global variables like in JavaScript or in C language. That is equal to 2, is equal to 3. There is no programming language in CSS. You declare the root scope first. So you say in root, do minus minus color. Say blue. I have done some color blue. And I have done minus minus color. Let me do blue. But it has become a little light blue. It will be a little light blue. You can see it here. So I have declared a variable here. And after that, I have declared a secondary color of that color. The light version of that color. Now I want to use it. I want the color theme to be here. So I will use the var function here. And I will say minus minus color. And here I will use the var function. And I will say minus minus secondary color. And here in the second color, you will see this variable will take it. And what can I do here? I can change the colors here. Suppose I want primary color here. And I want secondary color here. And wherever my primary secondary color is used, it will change in the whole website. So just by changing two variables, I can change the color of my website. Now this color can be used 50 times in the whole website. This color can be used 2, 4, 5, 6, and other places. So the work I have to do individually for different elements, I have done that work easily. How did I do it easily? I made a variable. I made a global variable. So we make a global variable in the root. Whatever happens in the root, it is a global variable. Now if I want, just for this UL. I want color for this UL. Or suppose UL is the first child. UL, Li is the first child. UL, Li is the first child. First child. So I want this color to be... Let us say background color. For some reason, I want a dark color. For some reason, I want a dark color. So I want to change the color variable. So I can change this color. So I can change this color. And I can make this a local variable. So when I make a local variable here, then this color will be used. Okay. And if I have made a global variable here, then wherever I will use this color variable, this global variable will be used. But because I have overrided this block. For the color variable, you all see here. I will make it green. Or let us go for orange. Okay. Orange. I will make it orange. So I have made it orange. Li is the first child. So I can do something like this. Li is the first child. And if I want to change the color or the secondary color, then I can do that too. Suppose I want my Li to be equal to the secondary color. So I can do that too. So wherever I will refer the color in this block, whatever I have overrided and written, it will be used. This was our local variable. This is the thing in the CSS variable. Why do we use it? If your entire website is used 50 times, then will you change it one by one? No. You will change the color theme by changing just one value. This is the concept of the variable in CSS. There is no big rocket science. Now one more question is, what will happen if the variable is not found? If the variable is not found, then for a fallback variable, you can live like this here. Suppose there is no value in the name of color. I will remove it here too. There is no value in the name of color. So I am saying here that the variable is of the color name. If the color name does not get the variable, then use the blue color. So you can see here that the blue color will be used in my website. Because the color name of the variable is not available here. I have commented it out. But as soon as I make it visible here, you can see that no work has been done on this blue color. Because the color property is defined. So these are the properties of CSS. Now if you want, you can use it in the border. Let's say I decide to give border 2 pixel solid and suppose I want to give in the name of minus color. I want to give this border. So I can give the border here. And because the background is the same as this one. So we have to see the color here. 2 pixel solid. And here I have given the color to this one. So this should be in every line. Let me see what the problem is. Here why the border is not applied. 2 pixel solid. Actually the border color is the same as the color of this element. Because of which it is not visible. So if I want to see the border color, then maybe I will add the background color of my L.I.E. or I will red the background color of the nav. Or I will color-seq it here. Or I will add the border secondary color. So the border will be visible. So I will add the border secondary color here. Minus color-seq. Seq color. And now the border of secondary color is here. So what was my secondary color? My secondary color is this. And I have given a very big border of 12 pixel. So I will make it smaller. The variable is like this. I hope you understood the concept of the variable. Now one more thing I want to tell you is that there is no need to use CSS variable to hold colors. CSS variables can hold your other properties. For example, if I show you the default default padding of Mallow minus minus Def Pad. So instead of giving a padding, I can use the var and I can use Def Pad. I said that I want to use this variable. And if I show you Def Pad, you can see how much padding Def Pad is 23 pixel. So here the length of the pixels are there. You can use them here. And along with that you can use other things here. I want to do opacity. Let us say I want to say that its opacity becomes 0.3. I want to say that its opacity is 0.3. See how much it has faded. So I can save this opacity. And I can make a variable by the name of Def Op. And here I will use Def Op. I will say var and Def Op. And you can see that its opacity will become 0.2. How to know that it is 0.2? Def Op. You can see it here. I have put Def Op. Let me see. I have put it on Li. So I select Li. And here you see Def Op. It is 0.2. So Def Op. It is 0.2. I hope you understand this. If I want the default opacity to change everywhere, I will do 0.4. It is unclear to you. If you want to decode the value of Def Op. Then you can use CSS variables. That's pretty much about CSS variables. It is not necessary. It is asked in the interview that can CSS variables hold colors? You can say no. They can hold values. And you have to tell how they can hold. These background URLs, strings, numbers, things can hold. So basically, you can change the things you want in your websites. 10 or 50 places. You can make it one variable and change it. Whenever we make websites, we will use CSS variables very quickly. We will change it one place. We will make color with the theme. If you want the same website, you can choose your color in the theme of any other color. It is clear to you. I hope you are enjoying this course. If you haven't accessed the playlist, click here to save the bookmark. I hope you have accessed the GitHub code which I have provided you. It will be fun. Let me know in the comment section. That's all for now. Do name your village and uncle's land. Thank you so much for watching this video. I will see you next time. Bye."
+}

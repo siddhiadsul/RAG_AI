@@ -1,0 +1,551 @@
+{
+    "chunks": [
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 0.0,
+            "end": 3.96,
+            "text": " Javascript is used to make a lot of SaaS products."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 3.96,
+            "end": 6.16,
+            "text": " SaaS stands for Software as a Service."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 6.16,
+            "end": 11.24,
+            "text": " Today we will make a SaaS product which will be a very simple business name generator."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 11.24,
+            "end": 14.040000000000001,
+            "text": " A very good SaaS product example is Canva."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 14.040000000000001,
+            "end": 18.0,
+            "text": " Who used Javascript and created a product like this in front of the world."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 18.0,
+            "end": 19.92,
+            "text": " Which is making the world's attention in designing."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 19.92,
+            "end": 25.12,
+            "text": " Today I want you to understand this question and try to make this business name generator."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 25.12,
+            "end": 29.8,
+            "text": " This will help you to know how to solve real world problems with Javascript."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 29.8,
+            "end": 34.0,
+            "text": " So like this video and write a challenge accepted in the comment section."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 34.0,
+            "end": 37.32,
+            "text": " If you accept this challenge, let's go to the computer screen."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 37.32,
+            "end": 39.32,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 47.32,
+            "end": 49.64,
+            "text": " In the morning I want to give you an exercise."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 49.64,
+            "end": 51.32,
+            "text": " So I will make a new folder here."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 51.32,
+            "end": 53.84,
+            "text": " And the name of this folder is Video62."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 53.84,
+            "end": 56.72,
+            "text": " And you have to make a business name generator on this."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 56.72,
+            "end": 58.2,
+            "text": " What is this business name generator?"
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 59.120000000000005,
+            "end": 61.120000000000005,
+            "text": " You will write index.js."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 61.120000000000005,
+            "end": 64.72,
+            "text": " So you will make a new file of index.js."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 64.72,
+            "end": 66.72,
+            "text": " What will I do here?"
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 66.72,
+            "end": 76.12,
+            "text": " I will create a business name generator by combining list of adjectives."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 76.12,
+            "end": 80.12,
+            "text": " I will toggle the word wrap here."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 80.12,
+            "end": 83.12,
+            "text": " By combining list of adjectives."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 84.04,
+            "end": 86.04,
+            "text": " And shop name."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 86.04,
+            "end": 88.04,
+            "text": " And another word."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 91.04,
+            "end": 97.04,
+            "text": " So by combining three types of words, you have to generate a business name here."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 97.04,
+            "end": 99.04,
+            "text": " So how will that business name generate?"
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 99.04,
+            "end": 102.04,
+            "text": " So here I will give you some adjectives."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 102.04,
+            "end": 104.04,
+            "text": " Like I will give you crazy."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 104.04,
+            "end": 106.04,
+            "text": " I will give amazing."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 106.04,
+            "end": 108.04,
+            "text": " I will give fire."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 108.04,
+            "end": 111.04,
+            "text": " These three have to be used in the starting."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 111.96000000000001,
+            "end": 113.96000000000001,
+            "text": " So this is our adjectives list."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 113.96000000000001,
+            "end": 116.96000000000001,
+            "text": " And I want to tell you that you don't have to use arrays."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 116.96000000000001,
+            "end": 118.96000000000001,
+            "text": " If you use arrays in CarBatase."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 118.96000000000001,
+            "end": 122.96000000000001,
+            "text": " I will believe that you are depending on arrays."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 122.96000000000001,
+            "end": 124.96000000000001,
+            "text": " And you are not a good JavaScript developer."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 124.96000000000001,
+            "end": 126.96000000000001,
+            "text": " Because I am giving you a restriction here."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 126.96000000000001,
+            "end": 130.96,
+            "text": " I am telling you that you have to do something like this."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 130.96,
+            "end": 132.96,
+            "text": " You will not use arrays."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 132.96,
+            "end": 134.96,
+            "text": " You will use functions."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 134.96,
+            "end": 136.96,
+            "text": " And you will use strings."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 136.96,
+            "end": 138.96,
+            "text": " So you have to use these adjectives in the first word."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 139.88,
+            "end": 141.88,
+            "text": " And then you have to use the shop name."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 141.88,
+            "end": 143.88,
+            "text": " You have to use it in some way."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 143.88,
+            "end": 145.88,
+            "text": " Engine."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 145.88,
+            "end": 147.88,
+            "text": " Or you have to do it."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 147.88,
+            "end": 149.88,
+            "text": " Foods."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 149.88,
+            "end": 151.88,
+            "text": " You can do it after that."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 151.88,
+            "end": 153.88,
+            "text": " Open the shop."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 153.88,
+            "end": 155.88,
+            "text": " Garments."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 155.88,
+            "end": 157.88,
+            "text": " And then you have to use another word."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 161.88,
+            "end": 163.88,
+            "text": " You have to use a bros."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 163.88,
+            "end": 165.88,
+            "text": " You have to use a limited."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 165.88,
+            "end": 167.88,
+            "text": " And you have to use one."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 168.79999999999998,
+            "end": 170.79999999999998,
+            "text": " And you have to use a hub."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 170.79999999999998,
+            "end": 172.79999999999998,
+            "text": " You have to take one word from this."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 172.79999999999998,
+            "end": 174.79999999999998,
+            "text": " And take one word from this randomly."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 174.79999999999998,
+            "end": 176.79999999999998,
+            "text": " And generate a new name."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 176.79999999999998,
+            "end": 178.79999999999998,
+            "text": " A business name."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 178.79999999999998,
+            "end": 180.79999999999998,
+            "text": " Like Crazy Foods Limited."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 180.79999999999998,
+            "end": 182.79999999999998,
+            "text": " Crazy Engine Hub."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 182.79999999999998,
+            "end": 184.8,
+            "text": " Don't use arrays."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 184.8,
+            "end": 186.8,
+            "text": " You will not use arrays."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 186.8,
+            "end": 188.8,
+            "text": " You will do it with disqualified exercise."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 188.8,
+            "end": 190.8,
+            "text": " You have to write it as a string."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 190.8,
+            "end": 192.8,
+            "text": " You have to put the if else."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 192.8,
+            "end": 194.8,
+            "text": " You have to generate random numbers."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 194.8,
+            "end": 196.8,
+            "text": " You can use functions."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 197.72,
+            "end": 199.72,
+            "text": " I am not teaching you with this."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 199.72,
+            "end": 201.72,
+            "text": " You will not use arrays."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 201.72,
+            "end": 203.72,
+            "text": " If you see the arrays,"
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 203.72,
+            "end": 205.72,
+            "text": " disqualify."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 205.72,
+            "end": 207.72,
+            "text": " I hope you will solve this exercise."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 207.72,
+            "end": 209.72,
+            "text": " That is it for now."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 209.72,
+            "end": 211.72,
+            "text": " If you haven't done playlist access,"
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 211.72,
+            "end": 213.72000000000003,
+            "text": " do it."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 213.72000000000003,
+            "end": 215.72000000000003,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "62",
+            "title": "JavaScript Exercise 10 & Business Name Generator",
+            "start": 215.72000000000003,
+            "end": 217.72000000000003,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " Javascript is used to make a lot of SaaS products. SaaS stands for Software as a Service. Today we will make a SaaS product which will be a very simple business name generator. A very good SaaS product example is Canva. Who used Javascript and created a product like this in front of the world. Which is making the world's attention in designing. Today I want you to understand this question and try to make this business name generator. This will help you to know how to solve real world problems with Javascript. So like this video and write a challenge accepted in the comment section. If you accept this challenge, let's go to the computer screen. Let's roll the intro. In the morning I want to give you an exercise. So I will make a new folder here. And the name of this folder is Video62. And you have to make a business name generator on this. What is this business name generator? You will write index.js. So you will make a new file of index.js. What will I do here? I will create a business name generator by combining list of adjectives. I will toggle the word wrap here. By combining list of adjectives. And shop name. And another word. So by combining three types of words, you have to generate a business name here. So how will that business name generate? So here I will give you some adjectives. Like I will give you crazy. I will give amazing. I will give fire. These three have to be used in the starting. So this is our adjectives list. And I want to tell you that you don't have to use arrays. If you use arrays in CarBatase. I will believe that you are depending on arrays. And you are not a good JavaScript developer. Because I am giving you a restriction here. I am telling you that you have to do something like this. You will not use arrays. You will use functions. And you will use strings. So you have to use these adjectives in the first word. And then you have to use the shop name. You have to use it in some way. Engine. Or you have to do it. Foods. You can do it after that. Open the shop. Garments. And then you have to use another word. You have to use a bros. You have to use a limited. And you have to use one. And you have to use a hub. You have to take one word from this. And take one word from this randomly. And generate a new name. A business name. Like Crazy Foods Limited. Crazy Engine Hub. Don't use arrays. You will not use arrays. You will do it with disqualified exercise. You have to write it as a string. You have to put the if else. You have to generate random numbers. You can use functions. I am not teaching you with this. You will not use arrays. If you see the arrays, disqualify. I hope you will solve this exercise. That is it for now. If you haven't done playlist access, do it. Thank you so much for watching this video. And I will see you next time."
+}

@@ -1,0 +1,3197 @@
+{
+    "chunks": [
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 0.0,
+            "end": 5.44,
+            "text": " In today's video, I am going to teach you how to do crud operations in MongoDB."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 5.44,
+            "end": 11.44,
+            "text": " Crud operations in MongoDB, i.e. it is very easy to create, read, update and delete."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 11.44,
+            "end": 14.24,
+            "text": " It is very easy to get it from Syntex documentation."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 14.24,
+            "end": 18.16,
+            "text": " Now, do like this video and do write a sigma patch in the comment section below."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 18.16,
+            "end": 19.64,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 19.64,
+            "end": 21.64,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 21.64,
+            "end": 29.64,
+            "text": " How to learn crud operations in MongoDB?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 29.64,
+            "end": 33.64,
+            "text": " Today, we are going to learn how to do crud operations in MongoDB."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 33.64,
+            "end": 36.64,
+            "text": " I am going to make a video 95."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 36.64,
+            "end": 38.64,
+            "text": " This was video number 94."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 38.64,
+            "end": 41.64,
+            "text": " In the last video, I have learnt the basics of MongoDB."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 41.64,
+            "end": 45.64,
+            "text": " Today, I am going to tell you how to do crud operations in code."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 45.64,
+            "end": 49.64,
+            "text": " You can learn crud operations in MongoDB."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 49.64,
+            "end": 52.64,
+            "text": " I will open it and code it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 52.64,
+            "end": 55.64,
+            "text": " I have already told you about the extension."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 55.64,
+            "end": 60.64,
+            "text": " I have connected it to localhost colon 27017."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 60.64,
+            "end": 62.64,
+            "text": " I have a MongoDB instance of local computer."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 62.64,
+            "end": 65.64,
+            "text": " I will click on Create new playground."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 65.64,
+            "end": 70.64,
+            "text": " I can save it or create a new file."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 70.64,
+            "end": 76.64,
+            "text": " I can say crud.mongodb.js."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 76.64,
+            "end": 79.64,
+            "text": " If I create anything from .mongodb.js,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 79.64,
+            "end": 84.64,
+            "text": " it will start running as a MongoDB playground script."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 84.64,
+            "end": 91.64,
+            "text": " If I write use and I write cruddb,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 91.64,
+            "end": 93.64,
+            "text": " I have created a database called cruddb."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 93.64,
+            "end": 97.64,
+            "text": " If I run it and give it a confirmation,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 97.64,
+            "end": 100.64,
+            "text": " it will switch to cruddb."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 100.64,
+            "end": 103.64,
+            "text": " It has created a cruddb and switched it on."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 103.64,
+            "end": 105.64,
+            "text": " How to do crud operations?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 105.64,
+            "end": 109.64,
+            "text": " First of all, what I want to tell you is that"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 109.64,
+            "end": 111.64,
+            "text": " you don't need to remember anything."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 111.64,
+            "end": 116.64,
+            "text": " How to create a database in MongoDB?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 116.64,
+            "end": 120.64,
+            "text": " You will get it in MongoDB documentation."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 120.64,
+            "end": 123.64,
+            "text": " How to create a collection in MongoDB?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 123.64,
+            "end": 125.64,
+            "text": " You will get it here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 125.64,
+            "end": 128.64,
+            "text": " But let me tell you that I have remembered something."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 128.64,
+            "end": 130.64,
+            "text": " I have also created a cruddb."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 130.64,
+            "end": 135.64,
+            "text": " If I do console.log and I do db,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 135.64,
+            "end": 137.64,
+            "text": " and run the script,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 137.64,
+            "end": 139.64,
+            "text": " I want to show you that it comes in the output."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 139.64,
+            "end": 141.64,
+            "text": " You can see cruddb here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 141.64,
+            "end": 143.64,
+            "text": " My db is also using cruddb."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 143.64,
+            "end": 147.64,
+            "text": " I can say db.db."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 147.64,
+            "end": 151.64,
+            "text": " What can I do to create a new collection?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 151.64,
+            "end": 154.64,
+            "text": " I can say create collection and I can say"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 154.64,
+            "end": 156.64,
+            "text": " create a collection called courses."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 156.64,
+            "end": 158.64,
+            "text": " As soon as I run it,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 158.64,
+            "end": 162.64,
+            "text": " you can see that it is okay."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 162.64,
+            "end": 165.64,
+            "text": " The courses called collection are ready."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 165.64,
+            "end": 167.64,
+            "text": " You can see it from here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 167.64,
+            "end": 168.64,
+            "text": " You can refresh it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 168.64,
+            "end": 172.64,
+            "text": " There is no document in cruddb."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 172.64,
+            "end": 174.64,
+            "text": " To insert the document,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 174.64,
+            "end": 176.64,
+            "text": " we will move the script forward."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 176.64,
+            "end": 178.64,
+            "text": " We will say db."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 178.64,
+            "end": 181.64,
+            "text": " I will say courses."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 181.64,
+            "end": 183.64,
+            "text": " The db that we are using,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 183.64,
+            "end": 185.64,
+            "text": " which is our cruddb,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 185.64,
+            "end": 188.64,
+            "text": " there is a collection called courses."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 188.64,
+            "end": 190.64,
+            "text": " What we want to do is"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 190.64,
+            "end": 192.64,
+            "text": " insert the document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 192.64,
+            "end": 194.64,
+            "text": " I can insert one document here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 194.64,
+            "end": 196.64,
+            "text": " I want to insert one document here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 196.64,
+            "end": 200.64,
+            "text": " I want to say that the name is"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 200.64,
+            "end": 204.64,
+            "text": " Harry's Web Dev."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 204.64,
+            "end": 206.64,
+            "text": " Free course."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 206.64,
+            "end": 211.64,
+            "text": " And the price of it is 0."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 211.64,
+            "end": 213.64,
+            "text": " Free course."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 213.64,
+            "end": 217.64,
+            "text": " Assignments."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 217.64,
+            "end": 221.64,
+            "text": " There are 12 assignments."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 221.64,
+            "end": 223.64,
+            "text": " Projects."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 223.64,
+            "end": 225.64,
+            "text": " Projects."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 225.64,
+            "end": 227.64,
+            "text": " 45."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 227.64,
+            "end": 230.64,
+            "text": " I have written a code to insert."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 230.64,
+            "end": 232.64,
+            "text": " I will run it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 232.64,
+            "end": 234.64,
+            "text": " You can disable it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 234.64,
+            "end": 236.64,
+            "text": " I don't want to disable it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 236.64,
+            "end": 238.64,
+            "text": " It is always good when you are running"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 238.64,
+            "end": 240.64,
+            "text": " the database."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 240.64,
+            "end": 242.64,
+            "text": " The document is inserted."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 242.64,
+            "end": 248.64,
+            "text": " You can see the document in cruddb."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 248.64,
+            "end": 250.64,
+            "text": " You can see the document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 250.64,
+            "end": 252.64,
+            "text": " It is the ID of the document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 252.64,
+            "end": 254.64,
+            "text": " Every document has a unique ID."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 254.64,
+            "end": 256.64,
+            "text": " A new ID is given."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 256.64,
+            "end": 258.64,
+            "text": " You will understand it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 258.64,
+            "end": 260.64,
+            "text": " I can add more."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 260.64,
+            "end": 262.64,
+            "text": " If I run this script again,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 262.64,
+            "end": 264.64,
+            "text": " it will insert another document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 264.64,
+            "end": 266.64,
+            "text": " Now the document will be 2."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 266.64,
+            "end": 268.64,
+            "text": " I will refresh it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 268.64,
+            "end": 270.64,
+            "text": " You can see it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 270.64,
+            "end": 274.64,
+            "text": " You can see the documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 274.64,
+            "end": 279.64,
+            "text": " You can create a collection."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 279.64,
+            "end": 283.64,
+            "text": " You can insert a document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 283.64,
+            "end": 288.64,
+            "text": " You can insert a document insert from many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 288.64,
+            "end": 290.64,
+            "text": " You can also say that"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 290.64,
+            "end": 294.64,
+            "text": " db.courses.insertmany."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 294.64,
+            "end": 297.64,
+            "text": " You can give an array of objects."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 297.64,
+            "end": 299.64,
+            "text": " I will copy it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 299.64,
+            "end": 301.64,
+            "text": " I will say with chatGBT"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 301.64,
+            "end": 308.64,
+            "text": " that I will copy and paste the old problem."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 308.64,
+            "end": 310.64,
+            "text": " I will say that I will create more."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 310.64,
+            "end": 313.64,
+            "text": " I will say create 10 such dummy documents for me."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 313.64,
+            "end": 315.64,
+            "text": " I will enter."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 315.64,
+            "end": 317.64,
+            "text": " I will create 10 more dummy documents for me."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 317.64,
+            "end": 319.64,
+            "text": " It has started to be made."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 319.64,
+            "end": 322.64,
+            "text": " All the courses are being made."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 322.64,
+            "end": 324.64,
+            "text": " Assignments are randomly made."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 324.64,
+            "end": 326.64,
+            "text": " You can use chatGBT."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 326.64,
+            "end": 328.64,
+            "text": " Let me do one thing."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 328.64,
+            "end": 330.64,
+            "text": " Generate it once."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 330.64,
+            "end": 332.64,
+            "text": " I will copy it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 332.64,
+            "end": 334.64,
+            "text": " I will give this array of objects."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 334.64,
+            "end": 336.64,
+            "text": " I will insert many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 336.64,
+            "end": 338.64,
+            "text": " I will remove the array block."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 338.64,
+            "end": 340.64,
+            "text": " I will give it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 340.64,
+            "end": 342.64,
+            "text": " I will run it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 342.64,
+            "end": 344.64,
+            "text": " I will open MongoDB Compus."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 344.64,
+            "end": 346.64,
+            "text": " I will right click here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 346.64,
+            "end": 348.64,
+            "text": " I will refresh it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 348.64,
+            "end": 350.64,
+            "text": " I will refresh it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 350.64,
+            "end": 352.64,
+            "text": " I have created a current db."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 352.64,
+            "end": 354.64,
+            "text": " I have created a current db."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 354.64,
+            "end": 356.64,
+            "text": " I have created two documents in the current db."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 356.64,
+            "end": 358.64,
+            "text": " You can refresh it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 358.64,
+            "end": 360.64,
+            "text": " I will run the script."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 360.64,
+            "end": 362.64,
+            "text": " You will see that I will insert many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 362.64,
+            "end": 364.64,
+            "text": " You will see that I will insert all the documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 364.64,
+            "end": 366.64,
+            "text": " You will see that I will insert all the documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 366.64,
+            "end": 368.64,
+            "text": " All the documents are inserted."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 368.64,
+            "end": 370.64,
+            "text": " The price is zero."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 370.64,
+            "end": 372.64,
+            "text": " Assignment is 15."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 372.64,
+            "end": 374.64,
+            "text": " The project is C."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 374.64,
+            "end": 376.64,
+            "text": " The price is zero."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 376.64,
+            "end": 378.64,
+            "text": " The price of chatGBT is zero."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 378.64,
+            "end": 380.64,
+            "text": " The course is zero."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 380.64,
+            "end": 382.64,
+            "text": " I don't know why I want to do this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 382.64,
+            "end": 384.64,
+            "text": " But it's okay."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 384.64,
+            "end": 386.64,
+            "text": " I will close the list."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 386.64,
+            "end": 388.64,
+            "text": " I have seen the insert many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 388.64,
+            "end": 390.64,
+            "text": " You can collapse it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 390.64,
+            "end": 392.64,
+            "text": " You can see the power code."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 392.64,
+            "end": 394.64,
+            "text": " I have seen how to create the collection."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 394.64,
+            "end": 396.64,
+            "text": " I have seen the insertion."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 396.64,
+            "end": 398.64,
+            "text": " How to insert the document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 398.64,
+            "end": 400.64,
+            "text": " I have created a new document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 400.64,
+            "end": 402.64,
+            "text": " I have put the database."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 402.64,
+            "end": 404.64,
+            "text": " Read."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 404.64,
+            "end": 406.64,
+            "text": " Find."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 406.64,
+            "end": 408.64,
+            "text": " I will say that"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 408.64,
+            "end": 410.64,
+            "text": " I will give the courses."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 410.64,
+            "end": 412.64,
+            "text": " What is it?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 412.64,
+            "end": 414.64,
+            "text": " The price is zero."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 414.64,
+            "end": 416.64,
+            "text": " I will write"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 416.64,
+            "end": 418.64,
+            "text": " Let A is equal to"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 418.64,
+            "end": 420.64,
+            "text": " the course."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 420.64,
+            "end": 422.64,
+            "text": " I will say console.log A."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 422.64,
+            "end": 424.64,
+            "text": " If I run it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 424.64,
+            "end": 426.64,
+            "text": " You will see it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 426.64,
+            "end": 428.64,
+            "text": " I will do it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 428.64,
+            "end": 430.64,
+            "text": " You will see that all the"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 430.64,
+            "end": 432.64,
+            "text": " documents are inserted."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 432.64,
+            "end": 434.64,
+            "text": " The price is zero."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 434.64,
+            "end": 436.64,
+            "text": " You will see that."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 436.64,
+            "end": 438.64,
+            "text": " Web Dev."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 438.64,
+            "end": 440.64,
+            "text": " Free course."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 440.64,
+            "end": 442.64,
+            "text": " After writing A."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 442.64,
+            "end": 444.64,
+            "text": " I will return the course."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 444.64,
+            "end": 446.64,
+            "text": " I will write console.log A."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 446.64,
+            "end": 448.64,
+            "text": " If I write A."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 448.64,
+            "end": 450.64,
+            "text": " I will write"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 450.64,
+            "end": 452.64,
+            "text": " how many documents are there."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 452.64,
+            "end": 454.64,
+            "text": " I will write 46 documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 454.64,
+            "end": 456.64,
+            "text": " I have inserted many times."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 456.64,
+            "end": 458.64,
+            "text": " I have created 46 documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 458.64,
+            "end": 460.64,
+            "text": " There are many duplicates."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 460.64,
+            "end": 462.64,
+            "text": " If I want to give the full result."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 462.64,
+            "end": 464.64,
+            "text": " I can say"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 464.64,
+            "end": 466.64,
+            "text": " .2 array."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 466.64,
+            "end": 468.64,
+            "text": " By the way."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 468.64,
+            "end": 470.64,
+            "text": " The insert menu is increasing."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 470.64,
+            "end": 472.64,
+            "text": " The documents are increasing."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 472.64,
+            "end": 474.64,
+            "text": " I will run it as many times."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 474.64,
+            "end": 476.64,
+            "text": " It will insert me."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 476.64,
+            "end": 478.64,
+            "text": " You can see it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 478.64,
+            "end": 480.64,
+            "text": " It has given me all the documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 480.64,
+            "end": 482.64,
+            "text": " You can use .2 array to return all the documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 482.64,
+            "end": 484.64,
+            "text": " I am using this script."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 484.64,
+            "end": 486.64,
+            "text": " I will connect it with express."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 486.64,
+            "end": 488.64,
+            "text": " I will tell you."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 488.64,
+            "end": 490.64,
+            "text": " How to connect it with express."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 490.64,
+            "end": 492.64,
+            "text": " You will connect the MongoDB."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 492.64,
+            "end": 494.64,
+            "text": " This is our read."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 494.64,
+            "end": 496.64,
+            "text": " It also has find 1."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 496.64,
+            "end": 498.64,
+            "text": " I will tell you how to do find 1."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 498.64,
+            "end": 500.64,
+            "text": " I will copy it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 500.64,
+            "end": 502.64,
+            "text": " I will tell you how to do find 1."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 502.64,
+            "end": 504.64,
+            "text": " I will call it B."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 504.64,
+            "end": 506.64,
+            "text": " We should not have a low variable name."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 506.64,
+            "end": 508.64,
+            "text": " If I call it find 1."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 508.64,
+            "end": 510.64,
+            "text": " The first search result"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 510.64,
+            "end": 512.64,
+            "text": " will give me with price 0."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 512.64,
+            "end": 514.64,
+            "text": " There will be only one document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 514.64,
+            "end": 516.64,
+            "text": " I will not have to give 2 array."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 516.64,
+            "end": 518.64,
+            "text": " I will have to give 2 array in cursor."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 518.64,
+            "end": 520.64,
+            "text": " When there will be multiple results."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 520.64,
+            "end": 522.64,
+            "text": " Here it will return me one document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 522.64,
+            "end": 524.64,
+            "text": " How to do it?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 524.64,
+            "end": 526.64,
+            "text": " So this is how we read."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 526.64,
+            "end": 528.64,
+            "text": " So how we created it?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 528.64,
+            "end": 530.64,
+            "text": " How we read it?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 530.64,
+            "end": 532.64,
+            "text": " Now I will go to update and delete."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 532.64,
+            "end": 534.64,
+            "text": " Now how to update?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 534.64,
+            "end": 536.64,
+            "text": " So I will do one thing."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 536.64,
+            "end": 538.64,
+            "text": " I will write here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 538.64,
+            "end": 540.64,
+            "text": " First of all"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 540.64,
+            "end": 542.64,
+            "text": " I will write here credit operations."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 542.64,
+            "end": 544.64,
+            "text": " It is also good to organize."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 544.64,
+            "end": 546.64,
+            "text": " Because I want you to use it as notes."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 546.64,
+            "end": 548.64,
+            "text": " So I have written here create,"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 548.64,
+            "end": 550.64,
+            "text": " create, delete, delete."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 550.64,
+            "end": 552.64,
+            "text": " Now I will tell you the update."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 552.64,
+            "end": 554.64,
+            "text": " Suppose I want to update a document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 554.64,
+            "end": 556.64,
+            "text": " Or I want to update all those documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 556.64,
+            "end": 558.64,
+            "text": " whose price is 0."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 558.64,
+            "end": 560.64,
+            "text": " I have realized that if I am not earning from price 0."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 560.64,
+            "end": 562.64,
+            "text": " Then why should I update the price?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 562.64,
+            "end": 564.64,
+            "text": " So either I can update or I can't update."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 564.64,
+            "end": 566.64,
+            "text": " So I can say db.courses.update."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 566.64,
+            "end": 568.64,
+            "text": " And here if I write update."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 568.64,
+            "end": 570.64,
+            "text": " I will write update many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 570.64,
+            "end": 572.64,
+            "text": " And I will write update 1."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 572.64,
+            "end": 574.64,
+            "text": " What happens in update?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 574.64,
+            "end": 576.64,
+            "text": " That an existing document or documents in a collection."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 576.64,
+            "end": 578.64,
+            "text": " Modifies this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 578.64,
+            "end": 580.64,
+            "text": " You can read more about this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 580.64,
+            "end": 582.64,
+            "text": " From documentation."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 582.64,
+            "end": 584.64,
+            "text": " If you think I don't know"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 584.64,
+            "end": 586.64,
+            "text": " how it is happening."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 586.64,
+            "end": 588.64,
+            "text": " Now I want to tell you that the update method is"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 588.64,
+            "end": 590.64,
+            "text": " deprecated. You can use update 1, update many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 590.64,
+            "end": 592.64,
+            "text": " Now I will tell you this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 592.64,
+            "end": 594.64,
+            "text": " If I say db.courses.update1"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 594.64,
+            "end": 596.64,
+            "text": " And I will say"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 596.64,
+            "end": 598.64,
+            "text": " the first document"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 598.64,
+            "end": 600.64,
+            "text": " of my first document is"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 600.64,
+            "end": 602.64,
+            "text": " Selector."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 602.64,
+            "end": 604.64,
+            "text": " If I say"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 604.64,
+            "end": 606.64,
+            "text": " update price 0."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 606.64,
+            "end": 608.64,
+            "text": " And if I go to its documentation."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 608.64,
+            "end": 610.64,
+            "text": " I never recommend you to know."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 610.64,
+            "end": 612.64,
+            "text": " So the first argument"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 612.64,
+            "end": 614.64,
+            "text": " is the filter."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 614.64,
+            "end": 616.64,
+            "text": " The second is update."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 616.64,
+            "end": 618.64,
+            "text": " What can you do?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 618.64,
+            "end": 620.64,
+            "text": " I will search for its example."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 620.64,
+            "end": 622.64,
+            "text": " You can say"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 622.64,
+            "end": 624.64,
+            "text": " I want to update"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 624.64,
+            "end": 626.64,
+            "text": " this document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 626.64,
+            "end": 628.64,
+            "text": " And what do you want to update?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 628.64,
+            "end": 630.64,
+            "text": " I will tell you."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 630.64,
+            "end": 632.64,
+            "text": " I am saying that if price 0 is updated."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 632.64,
+            "end": 634.64,
+            "text": " Then you can do it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 634.64,
+            "end": 636.64,
+            "text": " If I run this"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 636.64,
+            "end": 638.64,
+            "text": " then you will see"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 638.64,
+            "end": 640.64,
+            "text": " that the output"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 640.64,
+            "end": 642.64,
+            "text": " is coming here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 642.64,
+            "end": 644.64,
+            "text": " I will comment it out."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 644.64,
+            "end": 646.64,
+            "text": " Otherwise it will"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 646.64,
+            "end": 648.64,
+            "text": " insert when I run the script."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 648.64,
+            "end": 650.64,
+            "text": " By the way I made"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 650.64,
+            "end": 652.64,
+            "text": " separate script."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 652.64,
+            "end": 654.64,
+            "text": " I don't want to make it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 654.64,
+            "end": 656.64,
+            "text": " I am running it again."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 656.64,
+            "end": 658.64,
+            "text": " And it says update"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 658.64,
+            "end": 660.64,
+            "text": " document requires atomic operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 660.64,
+            "end": 662.64,
+            "text": " There is another error."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 662.64,
+            "end": 664.64,
+            "text": " Because I have to"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 664.64,
+            "end": 666.64,
+            "text": " use atomic operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 666.64,
+            "end": 668.64,
+            "text": " I will have to do something like this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 668.64,
+            "end": 670.64,
+            "text": " Set price as"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 670.64,
+            "end": 672.64,
+            "text": " I will make it an object."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 672.64,
+            "end": 674.64,
+            "text": " Set price as 100."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 674.64,
+            "end": 676.64,
+            "text": " If I run it now."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 676.64,
+            "end": 678.64,
+            "text": " It said"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 678.64,
+            "end": 680.64,
+            "text": " we have acknowledged"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 680.64,
+            "end": 682.64,
+            "text": " inserted id"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 682.64,
+            "end": 684.64,
+            "text": " null, matched count 0, modified count 0."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 684.64,
+            "end": 686.64,
+            "text": " So modify it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 686.64,
+            "end": 688.64,
+            "text": " Let me check."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 688.64,
+            "end": 690.64,
+            "text": " I did not run price 100."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 690.64,
+            "end": 692.64,
+            "text": " I said"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 692.64,
+            "end": 694.64,
+            "text": " I have to do the courses."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 694.64,
+            "end": 696.64,
+            "text": " This was my mistake."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 696.64,
+            "end": 698.64,
+            "text": " And now it will tell me"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 698.64,
+            "end": 700.64,
+            "text": " that one match is done."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 700.64,
+            "end": 702.64,
+            "text": " If I reload it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 702.64,
+            "end": 704.64,
+            "text": " Then price 100 is done."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 704.64,
+            "end": 706.64,
+            "text": " You can change it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 706.64,
+            "end": 708.64,
+            "text": " In a very similar fashion."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 708.64,
+            "end": 710.64,
+            "text": " You can do update many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 710.64,
+            "end": 712.64,
+            "text": " If I do update many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 712.64,
+            "end": 714.64,
+            "text": " What will happen?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 714.64,
+            "end": 716.64,
+            "text": " I will hover the update many command."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 716.64,
+            "end": 718.64,
+            "text": " I will get documentation of it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 718.64,
+            "end": 720.64,
+            "text": " Or I will see the update many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 720.64,
+            "end": 722.64,
+            "text": " I will see it from here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 722.64,
+            "end": 724.64,
+            "text": " And it is always better to go to"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 724.64,
+            "end": 726.64,
+            "text": " documentation."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 726.64,
+            "end": 728.64,
+            "text": " What is the benefit of that?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 728.64,
+            "end": 730.64,
+            "text": " You get updated syntax."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 730.64,
+            "end": 732.64,
+            "text": " Here is the filter and update."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 732.64,
+            "end": 734.64,
+            "text": " And here you will do"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 734.64,
+            "end": 736.64,
+            "text": " when you will put the filter and update."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 736.64,
+            "end": 738.64,
+            "text": " If I put it in the same way."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 738.64,
+            "end": 740.64,
+            "text": " This time it will not be a document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 740.64,
+            "end": 742.64,
+            "text": " It will price for all documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 742.64,
+            "end": 744.64,
+            "text": " I want to make the price 1000 for all."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 744.64,
+            "end": 746.64,
+            "text": " I will do yes."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 746.64,
+            "end": 748.64,
+            "text": " The price will be 100."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 748.64,
+            "end": 750.64,
+            "text": " Then it will be 1000."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 750.64,
+            "end": 752.64,
+            "text": " That means it should be 1000."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 752.64,
+            "end": 754.64,
+            "text": " And it is 1000."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 754.64,
+            "end": 756.64,
+            "text": " Like you did."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 756.64,
+            "end": 758.64,
+            "text": " I made a mistake."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 758.64,
+            "end": 760.64,
+            "text": " I did not update the courses."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 760.64,
+            "end": 762.64,
+            "text": " I selected price 0."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 762.64,
+            "end": 764.64,
+            "text": " And I made 1000 for them."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 764.64,
+            "end": 766.64,
+            "text": " What will happen?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 766.64,
+            "end": 768.64,
+            "text": " If I reload it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 768.64,
+            "end": 770.64,
+            "text": " Where the price was 0."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 770.64,
+            "end": 772.64,
+            "text": " It will be 1000."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 772.64,
+            "end": 774.64,
+            "text": " Where it was 100."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 774.64,
+            "end": 776.64,
+            "text": " It is 100."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 776.64,
+            "end": 778.64,
+            "text": " So this update has made multiple documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 778.64,
+            "end": 780.64,
+            "text": " Like this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 780.64,
+            "end": 782.64,
+            "text": " Delete."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 782.64,
+            "end": 784.64,
+            "text": " What can I do in delete documents?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 784.64,
+            "end": 786.64,
+            "text": " Delete."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 786.64,
+            "end": 788.64,
+            "text": " Delete 1 and delete many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 788.64,
+            "end": 790.64,
+            "text": " I want to delete one document."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 790.64,
+            "end": 792.64,
+            "text": " I want to say that the price where 100 is"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 792.64,
+            "end": 794.64,
+            "text": " I want to delete 100."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 794.64,
+            "end": 796.64,
+            "text": " I want to delete 100."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 796.64,
+            "end": 798.64,
+            "text": " And this time I will run it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 798.64,
+            "end": 800.64,
+            "text": " Te1 is not defined."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 800.64,
+            "end": 802.64,
+            "text": " What happened?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 802.64,
+            "end": 804.64,
+            "text": " Let me see."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 804.64,
+            "end": 806.64,
+            "text": " I will run it again."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 806.64,
+            "end": 808.64,
+            "text": " Look at this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 808.64,
+            "end": 810.64,
+            "text": " The 100 will be deleted."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 810.64,
+            "end": 812.64,
+            "text": " The price is not 100."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 812.64,
+            "end": 814.64,
+            "text": " What is going on?"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 814.64,
+            "end": 816.64,
+            "text": " Let me check."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 816.64,
+            "end": 818.64,
+            "text": " I have written the course."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 818.64,
+            "end": 820.64,
+            "text": " I don't know why I write the course."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 820.64,
+            "end": 822.64,
+            "text": " And this is deleted."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 822.64,
+            "end": 824.64,
+            "text": " If I show you here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 824.64,
+            "end": 826.64,
+            "text": " The document is deleted."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 826.64,
+            "end": 828.64,
+            "text": " If I run it again."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 828.64,
+            "end": 830.64,
+            "text": " And this time it will be deleted."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 830.64,
+            "end": 832.64,
+            "text": " If I run it again."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 832.64,
+            "end": 834.64,
+            "text": " It will not get anything."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 834.64,
+            "end": 836.64,
+            "text": " So how much I have deleted."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 836.64,
+            "end": 838.64,
+            "text": " So what we will do after doing this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 838.64,
+            "end": 840.64,
+            "text": " I know that 1000 people will delete."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 840.64,
+            "end": 842.64,
+            "text": " All."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 842.64,
+            "end": 844.64,
+            "text": " The more I will run."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 844.64,
+            "end": 846.64,
+            "text": " The more I will delete."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 846.64,
+            "end": 848.64,
+            "text": " But who will do this one by one."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 848.64,
+            "end": 850.64,
+            "text": " How about I delete all the documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 850.64,
+            "end": 852.64,
+            "text": " Select."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 852.64,
+            "end": 854.64,
+            "text": " I will use delete many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 854.64,
+            "end": 856.64,
+            "text": " And here you see how many documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 856.64,
+            "end": 858.64,
+            "text": " There are 26 documents."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 858.64,
+            "end": 860.64,
+            "text": " The price of all is 1000."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 860.64,
+            "end": 862.64,
+            "text": " And as soon as I run a query."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 862.64,
+            "end": 864.64,
+            "text": " It is completely clean."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 864.64,
+            "end": 866.64,
+            "text": " Look at this."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 866.64,
+            "end": 868.64,
+            "text": " Until and unless the price of someone else is not there."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 868.64,
+            "end": 870.64,
+            "text": " The document will not be here."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 870.64,
+            "end": 872.64,
+            "text": " The price of all documents is 1000."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 872.64,
+            "end": 874.64,
+            "text": " So this was delete one and delete many."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 874.64,
+            "end": 876.64,
+            "text": " In most of the cases."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 876.64,
+            "end": 878.64,
+            "text": " You must be using these operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 878.64,
+            "end": 880.64,
+            "text": " And sometimes you just have to use"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 880.64,
+            "end": 882.64,
+            "text": " some special operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 882.64,
+            "end": 884.64,
+            "text": " In MongoDB."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 884.64,
+            "end": 886.64,
+            "text": " What have I done."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 886.64,
+            "end": 888.64,
+            "text": " I have closed the browser."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 888.64,
+            "end": 890.64,
+            "text": " MongoDB operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 890.64,
+            "end": 892.64,
+            "text": " And why these operators are important."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 892.64,
+            "end": 894.64,
+            "text": " Because they are used."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 894.64,
+            "end": 896.64,
+            "text": " So here you see."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 896.64,
+            "end": 898.64,
+            "text": " Query and projection operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 898.64,
+            "end": 900.64,
+            "text": " So what are the query and projection operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 900.64,
+            "end": 902.64,
+            "text": " Which is dollar EQ."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 902.64,
+            "end": 904.64,
+            "text": " What does it do. It matches."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 904.64,
+            "end": 906.64,
+            "text": " Values that are equal to a specified value."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 906.64,
+            "end": 908.64,
+            "text": " How do we use it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 908.64,
+            "end": 910.64,
+            "text": " This is equal to greater than or greater than equal to."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 910.64,
+            "end": 912.64,
+            "text": " This means that if someone is in an area."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 912.64,
+            "end": 914.64,
+            "text": " Then what is less than."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 914.64,
+            "end": 916.64,
+            "text": " What is less than equal to."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 916.64,
+            "end": 918.64,
+            "text": " What is not equal to."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 918.64,
+            "end": 920.64,
+            "text": " Now look at dollar EQ."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 920.64,
+            "end": 922.64,
+            "text": " How will you use it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 922.64,
+            "end": 924.64,
+            "text": " Suppose you want to select the price."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 924.64,
+            "end": 926.64,
+            "text": " Where the price is not equal to."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 926.64,
+            "end": 928.64,
+            "text": " Let us say 5."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 928.64,
+            "end": 930.64,
+            "text": " So you will say the price."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 930.64,
+            "end": 932.64,
+            "text": " And you will say dollar N"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 932.64,
+            "end": 934.64,
+            "text": " E means not equal to."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 934.64,
+            "end": 936.64,
+            "text": " Matches all values that are not equal to a specified value."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 936.64,
+            "end": 938.64,
+            "text": " And whatever value you write."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 938.64,
+            "end": 940.64,
+            "text": " If you write 5."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 940.64,
+            "end": 942.64,
+            "text": " And here are many examples."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 942.64,
+            "end": 944.64,
+            "text": " I want you to run these examples."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 944.64,
+            "end": 946.64,
+            "text": " And look at it yourself."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 946.64,
+            "end": 948.64,
+            "text": " These are all the query and projection operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 948.64,
+            "end": 950.64,
+            "text": " You will do it yourself."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 950.64,
+            "end": 952.64,
+            "text": " I do not know."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 952.64,
+            "end": 954.64,
+            "text": " Because you will have to do it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 954.64,
+            "end": 956.64,
+            "text": " And you will do it yourself."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 956.64,
+            "end": 958.64,
+            "text": " So do not say that you have not told the query and projection operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 958.64,
+            "end": 960.64,
+            "text": " I want all of you to do it yourself."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 960.64,
+            "end": 962.64,
+            "text": " Because we will spend time on the projects."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 962.64,
+            "end": 964.64,
+            "text": " I do not want to tell you this by fitting a spoon."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 964.64,
+            "end": 966.64,
+            "text": " And here are logical operators."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 966.64,
+            "end": 968.64,
+            "text": " Element operator."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 968.64,
+            "end": 970.64,
+            "text": " Check it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 970.64,
+            "end": 972.64,
+            "text": " You do not have to remember."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 972.64,
+            "end": 974.64,
+            "text": " You should know that this happens."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 974.64,
+            "end": 976.64,
+            "text": " That's it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 976.64,
+            "end": 978.64,
+            "text": " And when the number of use in the project will come."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 978.64,
+            "end": 980.64,
+            "text": " You will do it yourself."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 980.64,
+            "end": 982.64,
+            "text": " This is my claim from you."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 982.64,
+            "end": 984.64,
+            "text": " So keep this in mind."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 984.64,
+            "end": 986.64,
+            "text": " And things will be great for you."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 986.64,
+            "end": 988.64,
+            "text": " I hope you enjoyed watching this video."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 988.64,
+            "end": 990.64,
+            "text": " I do not want this Sigma course to be"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 990.64,
+            "end": 992.64,
+            "text": " MongoDB extensive course."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 992.64,
+            "end": 994.64,
+            "text": " Because I want to build some good projects."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 994.64,
+            "end": 996.64,
+            "text": " And you will have at least"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 996.64,
+            "end": 998.64,
+            "text": " time to do it."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 998.64,
+            "end": 1000.64,
+            "text": " So I hope you enjoyed this video."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1000.64,
+            "end": 1002.64,
+            "text": " We will do a lot of things in MongoDB."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1002.64,
+            "end": 1004.64,
+            "text": " We will do things that will be used"
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1004.64,
+            "end": 1006.64,
+            "text": " by Express and MongoDB."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1006.64,
+            "end": 1008.64,
+            "text": " We will touch up on all of them."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1008.64,
+            "end": 1010.64,
+            "text": " So for the upcoming videos."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1010.64,
+            "end": 1012.64,
+            "text": " Stay tuned for this video."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1012.64,
+            "end": 1014.64,
+            "text": " That's it guys."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1014.64,
+            "end": 1016.64,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1016.64,
+            "end": 1018.64,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "95",
+            "title": "CRUD Operations in MongoDB",
+            "start": 1026.64,
+            "end": 1028.64,
+            "text": " Bye."
+        }
+    ],
+    "text": " In today's video, I am going to teach you how to do crud operations in MongoDB. Crud operations in MongoDB, i.e. it is very easy to create, read, update and delete. It is very easy to get it from Syntex documentation. Now, do like this video and do write a sigma patch in the comment section below. Let's go to the computer screen. Let's roll the intro. How to learn crud operations in MongoDB? Today, we are going to learn how to do crud operations in MongoDB. I am going to make a video 95. This was video number 94. In the last video, I have learnt the basics of MongoDB. Today, I am going to tell you how to do crud operations in code. You can learn crud operations in MongoDB. I will open it and code it. I have already told you about the extension. I have connected it to localhost colon 27017. I have a MongoDB instance of local computer. I will click on Create new playground. I can save it or create a new file. I can say crud.mongodb.js. If I create anything from .mongodb.js, it will start running as a MongoDB playground script. If I write use and I write cruddb, I have created a database called cruddb. If I run it and give it a confirmation, it will switch to cruddb. It has created a cruddb and switched it on. How to do crud operations? First of all, what I want to tell you is that you don't need to remember anything. How to create a database in MongoDB? You will get it in MongoDB documentation. How to create a collection in MongoDB? You will get it here. But let me tell you that I have remembered something. I have also created a cruddb. If I do console.log and I do db, and run the script, I want to show you that it comes in the output. You can see cruddb here. My db is also using cruddb. I can say db.db. What can I do to create a new collection? I can say create collection and I can say create a collection called courses. As soon as I run it, you can see that it is okay. The courses called collection are ready. You can see it from here. You can refresh it. There is no document in cruddb. To insert the document, we will move the script forward. We will say db. I will say courses. The db that we are using, which is our cruddb, there is a collection called courses. What we want to do is insert the document. I can insert one document here. I want to insert one document here. I want to say that the name is Harry's Web Dev. Free course. And the price of it is 0. Free course. Assignments. There are 12 assignments. Projects. Projects. 45. I have written a code to insert. I will run it. You can disable it. I don't want to disable it. It is always good when you are running the database. The document is inserted. You can see the document in cruddb. You can see the document. It is the ID of the document. Every document has a unique ID. A new ID is given. You will understand it. I can add more. If I run this script again, it will insert another document. Now the document will be 2. I will refresh it. You can see it. You can see the documents. You can create a collection. You can insert a document. You can insert a document insert from many. You can also say that db.courses.insertmany. You can give an array of objects. I will copy it. I will say with chatGBT that I will copy and paste the old problem. I will say that I will create more. I will say create 10 such dummy documents for me. I will enter. I will create 10 more dummy documents for me. It has started to be made. All the courses are being made. Assignments are randomly made. You can use chatGBT. Let me do one thing. Generate it once. I will copy it. I will give this array of objects. I will insert many. I will remove the array block. I will give it. I will run it. I will open MongoDB Compus. I will right click here. I will refresh it. I will refresh it. I have created a current db. I have created a current db. I have created two documents in the current db. You can refresh it. I will run the script. You will see that I will insert many. You will see that I will insert all the documents. You will see that I will insert all the documents. All the documents are inserted. The price is zero. Assignment is 15. The project is C. The price is zero. The price of chatGBT is zero. The course is zero. I don't know why I want to do this. But it's okay. I will close the list. I have seen the insert many. You can collapse it. You can see the power code. I have seen how to create the collection. I have seen the insertion. How to insert the document. I have created a new document. I have put the database. Read. Find. I will say that I will give the courses. What is it? The price is zero. I will write Let A is equal to the course. I will say console.log A. If I run it. You will see it. I will do it. You will see that all the documents are inserted. The price is zero. You will see that. Web Dev. Free course. After writing A. I will return the course. I will write console.log A. If I write A. I will write how many documents are there. I will write 46 documents. I have inserted many times. I have created 46 documents. There are many duplicates. If I want to give the full result. I can say .2 array. By the way. The insert menu is increasing. The documents are increasing. I will run it as many times. It will insert me. You can see it. It has given me all the documents. You can use .2 array to return all the documents. I am using this script. I will connect it with express. I will tell you. How to connect it with express. You will connect the MongoDB. This is our read. It also has find 1. I will tell you how to do find 1. I will copy it. I will tell you how to do find 1. I will call it B. We should not have a low variable name. If I call it find 1. The first search result will give me with price 0. There will be only one document. I will not have to give 2 array. I will have to give 2 array in cursor. When there will be multiple results. Here it will return me one document. How to do it? So this is how we read. So how we created it? How we read it? Now I will go to update and delete. Now how to update? So I will do one thing. I will write here. First of all I will write here credit operations. It is also good to organize. Because I want you to use it as notes. So I have written here create, create, delete, delete. Now I will tell you the update. Suppose I want to update a document. Or I want to update all those documents. whose price is 0. I have realized that if I am not earning from price 0. Then why should I update the price? So either I can update or I can't update. So I can say db.courses.update. And here if I write update. I will write update many. And I will write update 1. What happens in update? That an existing document or documents in a collection. Modifies this. You can read more about this. From documentation. If you think I don't know how it is happening. Now I want to tell you that the update method is deprecated. You can use update 1, update many. Now I will tell you this. If I say db.courses.update1 And I will say the first document of my first document is Selector. If I say update price 0. And if I go to its documentation. I never recommend you to know. So the first argument is the filter. The second is update. What can you do? I will search for its example. You can say I want to update this document. And what do you want to update? I will tell you. I am saying that if price 0 is updated. Then you can do it. If I run this then you will see that the output is coming here. I will comment it out. Otherwise it will insert when I run the script. By the way I made separate script. I don't want to make it. I am running it again. And it says update document requires atomic operators. There is another error. Because I have to use atomic operators. I will have to do something like this. Set price as I will make it an object. Set price as 100. If I run it now. It said we have acknowledged inserted id null, matched count 0, modified count 0. So modify it. Let me check. I did not run price 100. I said I have to do the courses. This was my mistake. And now it will tell me that one match is done. If I reload it. Then price 100 is done. You can change it. In a very similar fashion. You can do update many. If I do update many. What will happen? I will hover the update many command. I will get documentation of it. Or I will see the update many. I will see it from here. And it is always better to go to documentation. What is the benefit of that? You get updated syntax. Here is the filter and update. And here you will do when you will put the filter and update. If I put it in the same way. This time it will not be a document. It will price for all documents. I want to make the price 1000 for all. I will do yes. The price will be 100. Then it will be 1000. That means it should be 1000. And it is 1000. Like you did. I made a mistake. I did not update the courses. I selected price 0. And I made 1000 for them. What will happen? If I reload it. Where the price was 0. It will be 1000. Where it was 100. It is 100. So this update has made multiple documents. Like this. Delete. What can I do in delete documents? Delete. Delete 1 and delete many. I want to delete one document. I want to say that the price where 100 is I want to delete 100. I want to delete 100. And this time I will run it. Te1 is not defined. What happened? Let me see. I will run it again. Look at this. The 100 will be deleted. The price is not 100. What is going on? Let me check. I have written the course. I don't know why I write the course. And this is deleted. If I show you here. The document is deleted. If I run it again. And this time it will be deleted. If I run it again. It will not get anything. So how much I have deleted. So what we will do after doing this. I know that 1000 people will delete. All. The more I will run. The more I will delete. But who will do this one by one. How about I delete all the documents. Select. I will use delete many. And here you see how many documents. There are 26 documents. The price of all is 1000. And as soon as I run a query. It is completely clean. Look at this. Until and unless the price of someone else is not there. The document will not be here. The price of all documents is 1000. So this was delete one and delete many. In most of the cases. You must be using these operators. And sometimes you just have to use some special operators. In MongoDB. What have I done. I have closed the browser. MongoDB operators. And why these operators are important. Because they are used. So here you see. Query and projection operators. So what are the query and projection operators. Which is dollar EQ. What does it do. It matches. Values that are equal to a specified value. How do we use it. This is equal to greater than or greater than equal to. This means that if someone is in an area. Then what is less than. What is less than equal to. What is not equal to. Now look at dollar EQ. How will you use it. Suppose you want to select the price. Where the price is not equal to. Let us say 5. So you will say the price. And you will say dollar N E means not equal to. Matches all values that are not equal to a specified value. And whatever value you write. If you write 5. And here are many examples. I want you to run these examples. And look at it yourself. These are all the query and projection operators. You will do it yourself. I do not know. Because you will have to do it. And you will do it yourself. So do not say that you have not told the query and projection operators. I want all of you to do it yourself. Because we will spend time on the projects. I do not want to tell you this by fitting a spoon. And here are logical operators. Element operator. Check it. You do not have to remember. You should know that this happens. That's it. And when the number of use in the project will come. You will do it yourself. This is my claim from you. So keep this in mind. And things will be great for you. I hope you enjoyed watching this video. I do not want this Sigma course to be MongoDB extensive course. Because I want to build some good projects. And you will have at least time to do it. So I hope you enjoyed this video. We will do a lot of things in MongoDB. We will do things that will be used by Express and MongoDB. We will touch up on all of them. So for the upcoming videos. Stay tuned for this video. That's it guys. Thank you so much for watching this video. And I will see you next time. Bye."
+}

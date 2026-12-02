@@ -1,0 +1,2511 @@
+{
+    "chunks": [
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 0.0,
+            "end": 4.46,
+            "text": " Sometimes when you make templates, you want to keep some variables in mind."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 4.46,
+            "end": 7.92,
+            "text": " For example, you have made a website whose theme is a little blackish."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 7.92,
+            "end": 13.58,
+            "text": " Now you want to convert it to red color theme or to blue color theme."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 13.58,
+            "end": 14.74,
+            "text": " You can do this."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 14.74,
+            "end": 20.66,
+            "text": " By changing the value of one variable, it can be possible through CSS variables."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 20.66,
+            "end": 21.66,
+            "text": " What are the variables?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 21.66,
+            "end": 22.66,
+            "text": " Why do we use them?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 22.66,
+            "end": 23.900000000000002,
+            "text": " How do we use them?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 23.900000000000002,
+            "end": 25.66,
+            "text": " I will explain in this video."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 25.66,
+            "end": 30.6,
+            "text": " Like this video with high energy and write a sigma batch in the comment section."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 30.6,
+            "end": 32.26,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 32.26,
+            "end": 33.76,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 41.980000000000004,
+            "end": 46.14,
+            "text": " If you haven't access the playlists of Sigma Web Development yet, then do it."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 46.14,
+            "end": 49.46,
+            "text": " Because today we are going to learn about CSS variables."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 49.46,
+            "end": 54.18,
+            "text": " If you do programming, then in programming language, you must have heard a lot about variables."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 54.18,
+            "end": 58.1,
+            "text": " The role of variables is almost the same here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 58.1,
+            "end": 60.22,
+            "text": " Let's make a folder called video30."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 60.22,
+            "end": 66.98,
+            "text": " I will make a video 30 and open the vscode."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 66.98,
+            "end": 72.7,
+            "text": " The first thing I am going to do is to put a boilerplate template."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 72.7,
+            "end": 77.38,
+            "text": " I am going to write CSS variables here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 77.38,
+            "end": 79.58,
+            "text": " I will definitely put a style tag here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 79.58,
+            "end": 80.58,
+            "text": " I am writing inline CSS."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 80.58,
+            "end": 81.58,
+            "text": " Don't write inline CSS."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 81.58,
+            "end": 84.58,
+            "text": " Try not to write inline CSS."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 84.58,
+            "end": 87.58,
+            "text": " Make external sheets whenever you are making production websites."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 87.58,
+            "end": 88.58,
+            "text": " But don't worry."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 88.58,
+            "end": 90.58,
+            "text": " I will also make production websites here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 90.58,
+            "end": 93.58,
+            "text": " You will get a better idea of how to make websites from there."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 93.58,
+            "end": 98.58,
+            "text": " So here I have a div and let's say a nav bar."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 98.58,
+            "end": 103.58,
+            "text": " I have put a ul, an ally in it."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 103.58,
+            "end": 104.58,
+            "text": " I have written home here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 104.58,
+            "end": 106.58,
+            "text": " And here I have written about."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 106.58,
+            "end": 108.58,
+            "text": " I have written contact here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 109.58,
+            "end": 114.58,
+            "text": " And I won't waste time to make a beautiful website here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 114.58,
+            "end": 118.58,
+            "text": " Because I have come here to tell you something."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 118.58,
+            "end": 120.58,
+            "text": " And here I will write loram45."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 120.58,
+            "end": 123.58,
+            "text": " And you will tell me in the comment section why I wrote loram45."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 123.58,
+            "end": 124.58,
+            "text": " What was the logic?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 124.58,
+            "end": 128.57999999999998,
+            "text": " Did my Albert Einstein's answer was that I wrote loram45."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 128.57999999999998,
+            "end": 130.57999999999998,
+            "text": " So what am I going to do here?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 130.57999999999998,
+            "end": 132.57999999999998,
+            "text": " I will click here and open it."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 132.57999999999998,
+            "end": 136.57999999999998,
+            "text": " And you will not be shocked at all by seeing how it is coming."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 136.58,
+            "end": 138.58,
+            "text": " Let's put backgrounds here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 138.58,
+            "end": 144.58,
+            "text": " So I will say that our div is our first child."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 144.58,
+            "end": 145.58,
+            "text": " So what should I do?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 145.58,
+            "end": 147.58,
+            "text": " Make the background red."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 147.58,
+            "end": 150.58,
+            "text": " It looks very strange."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 150.58,
+            "end": 153.58,
+            "text": " If you want, you can choose something else."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 153.58,
+            "end": 155.58,
+            "text": " By the way, if I do nav class here,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 155.58,
+            "end": 159.58,
+            "text": " then I don't need to do this first child."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 159.58,
+            "end": 162.58,
+            "text": " I can navigate it directly by doing dot nav."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 162.58,
+            "end": 166.58,
+            "text": " And here I want to keep the color green."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 166.58,
+            "end": 168.58,
+            "text": " I want to keep the color green."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 168.58,
+            "end": 170.58,
+            "text": " And here I have kept the color green."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 170.58,
+            "end": 173.58,
+            "text": " I want the container to be green."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 173.58,
+            "end": 175.58,
+            "text": " So whatever color I have,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 175.58,
+            "end": 178.58,
+            "text": " I will keep the color of the container a little bit."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 178.58,
+            "end": 180.58,
+            "text": " I will keep it a little bit."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 180.58,
+            "end": 181.58,
+            "text": " It is not much different."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 181.58,
+            "end": 183.58,
+            "text": " I will keep it a little bit."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 183.58,
+            "end": 186.58,
+            "text": " If it is green, then it will be a little light green."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 186.58,
+            "end": 188.58,
+            "text": " So I will see something like this."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 188.58,
+            "end": 189.58,
+            "text": " Dark green is light green."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 189.58,
+            "end": 191.58,
+            "text": " So my website is basically green theme."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 191.58,
+            "end": 193.58,
+            "text": " So you can understand."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 193.58,
+            "end": 196.58,
+            "text": " Now let me do one more thing here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 196.58,
+            "end": 198.58,
+            "text": " I will write star here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 198.58,
+            "end": 201.58,
+            "text": " And I will write m0 here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 201.58,
+            "end": 204.58,
+            "text": " And p colon 0 here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 204.58,
+            "end": 206.58,
+            "text": " And here the padding will be 0."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 206.58,
+            "end": 207.58,
+            "text": " So it will look like this."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 207.58,
+            "end": 208.58,
+            "text": " And when I have done this much,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 208.58,
+            "end": 210.58,
+            "text": " I will do one more thing here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 210.58,
+            "end": 213.58,
+            "text": " I will say that the li in the ul,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 213.58,
+            "end": 215.58,
+            "text": " The list type of the list,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 215.58,
+            "end": 216.58,
+            "text": " NUN."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 216.58,
+            "end": 217.58,
+            "text": " NUN the list style."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 217.58,
+            "end": 219.58,
+            "text": " And along with that,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 219.58,
+            "end": 221.58,
+            "text": " make the ul."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 221.58,
+            "end": 223.58,
+            "text": " What to do?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 223.58,
+            "end": 225.58,
+            "text": " Make the ul here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 225.58,
+            "end": 226.58,
+            "text": " Display flex."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 226.58,
+            "end": 228.58,
+            "text": " Now I have not told you about the display flex."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 228.58,
+            "end": 229.58,
+            "text": " I know that."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 229.58,
+            "end": 231.58,
+            "text": " But I just want to make it horizontal like this."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 231.58,
+            "end": 233.58,
+            "text": " I can also align it."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 233.58,
+            "end": 235.58,
+            "text": " But that is not a good idea."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 235.58,
+            "end": 236.58,
+            "text": " So I am not doing it."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 236.58,
+            "end": 237.58,
+            "text": " But what happens with the display flex?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 237.58,
+            "end": 238.58,
+            "text": " We will see in the next video."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 238.58,
+            "end": 239.58,
+            "text": " But for now, you will understand that"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 239.58,
+            "end": 241.58,
+            "text": " where the lower items were falling,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 241.58,
+            "end": 243.58,
+            "text": " I have put the horizontal line."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 243.58,
+            "end": 246.58,
+            "text": " So I have done the ul display flex here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 246.58,
+            "end": 249.58,
+            "text": " And I will also add padding and margin in the li."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 249.58,
+            "end": 250.58,
+            "text": " And I know you must be thinking that"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 250.58,
+            "end": 252.58,
+            "text": " stop styling it."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 252.58,
+            "end": 253.58,
+            "text": " Tell me something pointy."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 253.58,
+            "end": 254.58,
+            "text": " So let me tell you something pointy."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 254.58,
+            "end": 257.58000000000004,
+            "text": " I can declare variables in CSS."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 257.58000000000004,
+            "end": 259.58000000000004,
+            "text": " And I can say that"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 259.58000000000004,
+            "end": 261.58000000000004,
+            "text": " there are some global variables in me."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 261.58000000000004,
+            "end": 262.58000000000004,
+            "text": " So you will not write global variables like"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 262.58000000000004,
+            "end": 265.58000000000004,
+            "text": " in JavaScript or in C language."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 265.58000000000004,
+            "end": 267.58000000000004,
+            "text": " That is equal to 2, is equal to 3."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 267.58000000000004,
+            "end": 268.58000000000004,
+            "text": " There is no programming language in CSS."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 268.58000000000004,
+            "end": 272.58000000000004,
+            "text": " You declare the root scope first."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 272.58000000000004,
+            "end": 274.58000000000004,
+            "text": " So you say in root,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 274.58,
+            "end": 276.58,
+            "text": " do minus minus color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 276.58,
+            "end": 277.58,
+            "text": " Say blue."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 277.58,
+            "end": 279.58,
+            "text": " I have done some color blue."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 279.58,
+            "end": 282.58,
+            "text": " And I have done minus minus color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 282.58,
+            "end": 284.58,
+            "text": " Let me do blue."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 284.58,
+            "end": 286.58,
+            "text": " But it has become a little light blue."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 286.58,
+            "end": 288.58,
+            "text": " It will be a little light blue."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 288.58,
+            "end": 289.58,
+            "text": " You can see it here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 289.58,
+            "end": 291.58,
+            "text": " So I have declared a variable here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 291.58,
+            "end": 293.58,
+            "text": " And after that, I have declared"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 293.58,
+            "end": 296.58,
+            "text": " a secondary color of that color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 296.58,
+            "end": 298.58,
+            "text": " The light version of that color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 298.58,
+            "end": 300.58,
+            "text": " Now I want to use it."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 300.58,
+            "end": 303.58,
+            "text": " I want the color theme to be here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 303.58,
+            "end": 305.58,
+            "text": " So I will use the var function here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 305.58,
+            "end": 307.58,
+            "text": " And I will say minus minus color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 307.58,
+            "end": 309.58,
+            "text": " And here I will use the var function."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 309.58,
+            "end": 311.58,
+            "text": " And I will say minus minus secondary color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 311.58,
+            "end": 313.58,
+            "text": " And here in the second color,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 313.58,
+            "end": 315.58,
+            "text": " you will see this variable will take it."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 315.58,
+            "end": 317.58,
+            "text": " And what can I do here?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 317.58,
+            "end": 319.58,
+            "text": " I can change the colors here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 319.58,
+            "end": 321.58,
+            "text": " Suppose I want primary color here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 321.58,
+            "end": 323.58,
+            "text": " And I want secondary color here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 323.58,
+            "end": 326.58,
+            "text": " And wherever my primary secondary color is used,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 326.58,
+            "end": 329.58,
+            "text": " it will change in the whole website."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 329.58,
+            "end": 331.58,
+            "text": " So just by changing two variables,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 331.58,
+            "end": 334.58,
+            "text": " I can change the color of my website."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 334.58,
+            "end": 337.58,
+            "text": " Now this color can be used 50 times in the whole website."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 337.58,
+            "end": 340.58,
+            "text": " This color can be used 2, 4, 5, 6, and other places."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 340.58,
+            "end": 342.58,
+            "text": " So the work I have to do individually"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 342.58,
+            "end": 344.58,
+            "text": " for different elements,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 344.58,
+            "end": 346.58,
+            "text": " I have done that work easily."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 346.58,
+            "end": 347.58,
+            "text": " How did I do it easily?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 347.58,
+            "end": 349.58,
+            "text": " I made a variable."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 349.58,
+            "end": 351.58,
+            "text": " I made a global variable."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 351.58,
+            "end": 353.58,
+            "text": " So we make a global variable in the root."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 353.58,
+            "end": 355.58,
+            "text": " Whatever happens in the root, it is a global variable."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 355.58,
+            "end": 357.58,
+            "text": " Now if I want,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 357.58,
+            "end": 359.58,
+            "text": " just for this UL."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 359.58,
+            "end": 361.58,
+            "text": " I want color for this UL."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 361.58,
+            "end": 363.58,
+            "text": " Or suppose UL is the first child."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 363.58,
+            "end": 365.58,
+            "text": " UL, Li is the first child."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 365.58,
+            "end": 367.58,
+            "text": " UL, Li is the first child."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 367.58,
+            "end": 369.58,
+            "text": " First child."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 369.58,
+            "end": 371.58,
+            "text": " So I want this color to be..."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 371.58,
+            "end": 373.58,
+            "text": " Let us say background color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 373.58,
+            "end": 375.58,
+            "text": " For some reason, I want a dark color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 375.58,
+            "end": 377.58,
+            "text": " For some reason, I want a dark color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 377.58,
+            "end": 379.58,
+            "text": " So I want to change the color variable."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 379.58,
+            "end": 381.58,
+            "text": " So I can change this color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 381.58,
+            "end": 383.58,
+            "text": " So I can change this color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 383.58,
+            "end": 385.58,
+            "text": " And I can make this a local variable."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 385.58,
+            "end": 387.58,
+            "text": " So when I make a local variable here,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 387.58,
+            "end": 389.58,
+            "text": " then this color will be used."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 389.58,
+            "end": 391.58,
+            "text": " Okay."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 391.58,
+            "end": 393.58,
+            "text": " And if I have made a global variable here,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 393.58,
+            "end": 395.58,
+            "text": " then wherever I will use this color variable,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 395.58,
+            "end": 397.58,
+            "text": " this global variable will be used."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 397.58,
+            "end": 399.58,
+            "text": " But because I have overrided"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 399.58,
+            "end": 401.58,
+            "text": " this block."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 401.58,
+            "end": 403.58,
+            "text": " For the color variable,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 403.58,
+            "end": 405.58,
+            "text": " you all see here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 405.58,
+            "end": 407.58,
+            "text": " I will make it green."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 407.58,
+            "end": 409.58,
+            "text": " Or let us go for orange."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 409.58,
+            "end": 411.58,
+            "text": " Okay. Orange."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 411.58,
+            "end": 413.58,
+            "text": " I will make it orange."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 413.58,
+            "end": 415.58,
+            "text": " So I have made it orange."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 415.58,
+            "end": 417.58,
+            "text": " Li is the first child."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 417.58,
+            "end": 419.58,
+            "text": " So I can do something like this."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 419.58,
+            "end": 421.58,
+            "text": " Li is the first child."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 421.58,
+            "end": 423.58,
+            "text": " And if I want"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 423.58,
+            "end": 425.58,
+            "text": " to change the color"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 425.58,
+            "end": 427.58,
+            "text": " or the secondary color,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 427.58,
+            "end": 429.58,
+            "text": " then I can do that too."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 429.58,
+            "end": 431.58,
+            "text": " Suppose I want my Li"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 431.58,
+            "end": 433.58,
+            "text": " to be equal to the secondary color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 433.58,
+            "end": 435.58,
+            "text": " So I can do that too."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 435.58,
+            "end": 437.58,
+            "text": " So wherever I will refer the color"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 437.58,
+            "end": 439.58,
+            "text": " in this block,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 439.58,
+            "end": 441.58,
+            "text": " whatever I have overrided and written,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 441.58,
+            "end": 443.58,
+            "text": " it will be used."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 443.58,
+            "end": 445.58,
+            "text": " This was our local variable."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 445.58,
+            "end": 447.58,
+            "text": " This is the thing in the CSS variable."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 447.58,
+            "end": 449.58,
+            "text": " Why do we use it?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 449.58,
+            "end": 451.58,
+            "text": " If your entire website is used 50 times,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 451.58,
+            "end": 453.58,
+            "text": " then will you change it one by one?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 453.58,
+            "end": 455.58,
+            "text": " No. You will change the color theme"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 455.58,
+            "end": 457.58,
+            "text": " by changing just one value."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 457.58,
+            "end": 459.58,
+            "text": " This is the concept of the variable in CSS."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 459.58,
+            "end": 461.58,
+            "text": " There is no big rocket science."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 461.58,
+            "end": 463.58,
+            "text": " Now one more question is, what will happen if the variable is not found?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 463.58,
+            "end": 465.58,
+            "text": " If the variable is not found,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 465.58,
+            "end": 467.58,
+            "text": " then for a fallback variable,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 467.58,
+            "end": 469.58,
+            "text": " you can live like this here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 469.58,
+            "end": 471.58,
+            "text": " Suppose there is no value in the name of color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 471.58,
+            "end": 473.58,
+            "text": " I will remove it here too."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 473.58,
+            "end": 475.58,
+            "text": " There is no value in the name of color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 475.58,
+            "end": 477.58,
+            "text": " So I am saying here that the variable is of the color name."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 477.58,
+            "end": 479.58,
+            "text": " If the color name does not get the variable,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 479.58,
+            "end": 481.58,
+            "text": " then use the blue color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 481.58,
+            "end": 483.58,
+            "text": " So you can see here that the blue color will be used in my website."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 483.58,
+            "end": 485.58,
+            "text": " Because the color name"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 485.58,
+            "end": 487.58,
+            "text": " of the variable is not available here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 487.58,
+            "end": 489.58,
+            "text": " I have commented it out."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 489.58,
+            "end": 491.58,
+            "text": " But as soon as I make it visible here,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 491.58,
+            "end": 493.58,
+            "text": " you can see that no work"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 493.58,
+            "end": 495.58,
+            "text": " has been done on this blue color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 495.58,
+            "end": 497.58,
+            "text": " Because the color property is defined."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 497.58,
+            "end": 499.58,
+            "text": " So these are the properties of CSS."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 499.58,
+            "end": 501.58,
+            "text": " Now if you want,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 501.58,
+            "end": 503.58,
+            "text": " you can use it in the border."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 503.58,
+            "end": 505.58,
+            "text": " Let's say I decide to"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 505.58,
+            "end": 507.58,
+            "text": " give border 2 pixel"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 507.58,
+            "end": 509.58,
+            "text": " solid"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 509.58,
+            "end": 511.58,
+            "text": " and suppose I want to give"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 511.58,
+            "end": 513.5799999999999,
+            "text": " in the name of minus color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 513.5799999999999,
+            "end": 515.5799999999999,
+            "text": " I want to give this border."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 515.5799999999999,
+            "end": 517.5799999999999,
+            "text": " So I can give the border here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 517.5799999999999,
+            "end": 519.5799999999999,
+            "text": " And because the background is the same as this one."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 519.5799999999999,
+            "end": 521.5799999999999,
+            "text": " So we have to see the color here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 521.5799999999999,
+            "end": 523.5799999999999,
+            "text": " 2 pixel solid."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 523.5799999999999,
+            "end": 525.5799999999999,
+            "text": " And here I have given the color to this one."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 525.5799999999999,
+            "end": 527.5799999999999,
+            "text": " So this should be in every line."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 527.58,
+            "end": 529.58,
+            "text": " Let me see what the problem is."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 529.58,
+            "end": 531.58,
+            "text": " Here"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 531.58,
+            "end": 533.58,
+            "text": " why the border is not applied."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 533.58,
+            "end": 535.58,
+            "text": " 2 pixel solid."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 535.58,
+            "end": 537.58,
+            "text": " Actually the border color is the same"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 537.58,
+            "end": 539.58,
+            "text": " as the color of this element."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 539.58,
+            "end": 541.58,
+            "text": " Because of which it is not visible."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 541.58,
+            "end": 543.58,
+            "text": " So if I want to see the border color,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 543.58,
+            "end": 545.58,
+            "text": " then maybe I will add"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 545.58,
+            "end": 547.58,
+            "text": " the background color of my L.I.E."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 547.58,
+            "end": 549.58,
+            "text": " or I will red the background color of the nav."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 549.58,
+            "end": 551.58,
+            "text": " Or I will"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 551.58,
+            "end": 553.58,
+            "text": " color-seq it here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 553.58,
+            "end": 555.58,
+            "text": " Or I will add the border secondary color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 555.58,
+            "end": 557.58,
+            "text": " So the border will be visible."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 557.58,
+            "end": 559.58,
+            "text": " So I will add the border secondary color here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 559.58,
+            "end": 561.58,
+            "text": " Minus color-seq."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 561.58,
+            "end": 563.58,
+            "text": " Seq color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 563.58,
+            "end": 565.58,
+            "text": " And now"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 565.58,
+            "end": 567.58,
+            "text": " the border of secondary color is here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 567.58,
+            "end": 569.58,
+            "text": " So what was my secondary color?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 569.58,
+            "end": 571.58,
+            "text": " My secondary color is this."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 571.58,
+            "end": 573.58,
+            "text": " And I have given a very big border of 12 pixel."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 573.58,
+            "end": 575.58,
+            "text": " So I will make it smaller."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 575.58,
+            "end": 577.58,
+            "text": " The variable"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 577.58,
+            "end": 579.58,
+            "text": " is like this."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 579.58,
+            "end": 581.58,
+            "text": " I hope you understood the concept of the variable."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 581.58,
+            "end": 583.58,
+            "text": " Now one more thing I want to tell you"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 583.58,
+            "end": 585.58,
+            "text": " is that there is no need to use CSS"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 585.58,
+            "end": 587.58,
+            "text": " variable to hold colors."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 587.58,
+            "end": 589.58,
+            "text": " CSS variables can hold your other properties."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 589.58,
+            "end": 591.58,
+            "text": " For example,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 591.58,
+            "end": 593.58,
+            "text": " if I show you the default"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 593.58,
+            "end": 595.58,
+            "text": " default padding"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 595.58,
+            "end": 597.58,
+            "text": " of Mallow minus minus"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 597.58,
+            "end": 599.58,
+            "text": " Def Pad."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 599.58,
+            "end": 601.58,
+            "text": " So instead of giving a padding,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 601.58,
+            "end": 603.58,
+            "text": " I can use the var"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 603.58,
+            "end": 605.58,
+            "text": " and I can use Def Pad."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 605.58,
+            "end": 607.58,
+            "text": " I said that I want"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 607.58,
+            "end": 609.58,
+            "text": " to use this variable."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 609.58,
+            "end": 611.58,
+            "text": " And if I show you"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 611.58,
+            "end": 613.58,
+            "text": " Def Pad,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 613.58,
+            "end": 615.58,
+            "text": " you can see how much padding"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 615.58,
+            "end": 617.58,
+            "text": " Def Pad is 23 pixel."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 617.58,
+            "end": 619.58,
+            "text": " So here"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 619.58,
+            "end": 621.58,
+            "text": " the length of the pixels are there."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 621.58,
+            "end": 623.58,
+            "text": " You can use them here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 623.58,
+            "end": 625.58,
+            "text": " And along with that"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 625.58,
+            "end": 627.58,
+            "text": " you can use other things here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 627.58,
+            "end": 629.58,
+            "text": " I want to do opacity."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 629.58,
+            "end": 631.58,
+            "text": " Let us say"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 631.58,
+            "end": 633.58,
+            "text": " I want to say"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 633.58,
+            "end": 635.58,
+            "text": " that its opacity"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 635.58,
+            "end": 637.58,
+            "text": " becomes 0.3."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 637.58,
+            "end": 639.58,
+            "text": " I want to say"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 639.58,
+            "end": 641.58,
+            "text": " that its opacity is 0.3."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 641.58,
+            "end": 643.58,
+            "text": " See how much it has faded."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 643.58,
+            "end": 645.58,
+            "text": " So I can save this opacity."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 645.58,
+            "end": 647.58,
+            "text": " And I can"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 647.58,
+            "end": 649.58,
+            "text": " make a variable"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 649.58,
+            "end": 651.58,
+            "text": " by the name of"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 651.58,
+            "end": 653.58,
+            "text": " Def Op."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 653.58,
+            "end": 655.58,
+            "text": " And here I will use"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 655.58,
+            "end": 657.58,
+            "text": " Def Op."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 657.58,
+            "end": 659.58,
+            "text": " I will say var"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 659.58,
+            "end": 661.58,
+            "text": " and Def Op."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 661.58,
+            "end": 663.58,
+            "text": " And you can see that its opacity"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 663.58,
+            "end": 665.58,
+            "text": " will become 0.2."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 665.58,
+            "end": 667.58,
+            "text": " How to know that it is 0.2?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 667.58,
+            "end": 669.58,
+            "text": " Def Op."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 669.58,
+            "end": 671.58,
+            "text": " You can see it here."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 671.58,
+            "end": 673.58,
+            "text": " I have put Def Op."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 673.58,
+            "end": 675.58,
+            "text": " Let me see. I have put it on Li."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 675.58,
+            "end": 677.58,
+            "text": " So I select Li."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 677.58,
+            "end": 679.58,
+            "text": " And here you see Def Op."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 679.58,
+            "end": 681.58,
+            "text": " It is 0.2."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 681.58,
+            "end": 683.58,
+            "text": " So Def Op."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 683.58,
+            "end": 685.58,
+            "text": " It is 0.2."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 685.58,
+            "end": 687.58,
+            "text": " I hope you understand this."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 687.58,
+            "end": 689.58,
+            "text": " If I want"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 689.58,
+            "end": 691.58,
+            "text": " the default opacity"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 691.58,
+            "end": 693.58,
+            "text": " to change everywhere,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 693.58,
+            "end": 695.58,
+            "text": " I will do 0.4."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 695.58,
+            "end": 697.58,
+            "text": " It is unclear to you."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 697.58,
+            "end": 699.58,
+            "text": " If you want to decode"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 699.58,
+            "end": 701.58,
+            "text": " the value of Def Op."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 701.58,
+            "end": 703.58,
+            "text": " Then you can use"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 703.58,
+            "end": 705.58,
+            "text": " CSS variables."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 705.58,
+            "end": 707.58,
+            "text": " That's pretty much about CSS variables."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 707.58,
+            "end": 709.58,
+            "text": " It is not necessary."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 709.58,
+            "end": 711.58,
+            "text": " It is asked in the interview that"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 711.58,
+            "end": 713.58,
+            "text": " can CSS variables hold colors?"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 713.58,
+            "end": 715.58,
+            "text": " You can say no."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 715.58,
+            "end": 717.58,
+            "text": " They can hold values."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 717.58,
+            "end": 719.58,
+            "text": " And you have to tell how they can hold."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 719.58,
+            "end": 721.58,
+            "text": " These background URLs,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 721.58,
+            "end": 723.58,
+            "text": " strings, numbers,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 723.58,
+            "end": 725.58,
+            "text": " things can hold."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 725.58,
+            "end": 727.58,
+            "text": " So basically,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 727.58,
+            "end": 729.58,
+            "text": " you can change"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 729.58,
+            "end": 731.58,
+            "text": " the things you want in your websites."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 731.58,
+            "end": 733.58,
+            "text": " 10 or 50 places."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 733.58,
+            "end": 735.58,
+            "text": " You can make it"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 735.58,
+            "end": 737.58,
+            "text": " one variable and change it."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 737.58,
+            "end": 739.58,
+            "text": " Whenever we make websites,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 739.58,
+            "end": 741.58,
+            "text": " we will use CSS variables very quickly."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 741.58,
+            "end": 743.58,
+            "text": " We will change it one place."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 743.58,
+            "end": 745.58,
+            "text": " We will make color with the theme."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 745.58,
+            "end": 747.58,
+            "text": " If you want the same website,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 747.58,
+            "end": 749.58,
+            "text": " you can choose your color"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 749.58,
+            "end": 751.58,
+            "text": " in the theme of any other color."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 751.58,
+            "end": 753.58,
+            "text": " It is clear to you."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 753.58,
+            "end": 755.58,
+            "text": " I hope you are enjoying this course."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 755.58,
+            "end": 757.58,
+            "text": " If you haven't accessed the playlist,"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 757.58,
+            "end": 759.58,
+            "text": " click here to save the bookmark."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 759.58,
+            "end": 761.58,
+            "text": " I hope you have accessed"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 761.58,
+            "end": 763.58,
+            "text": " the GitHub code"
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 763.58,
+            "end": 765.58,
+            "text": " which I have provided you."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 765.58,
+            "end": 767.58,
+            "text": " It will be fun."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 767.58,
+            "end": 769.58,
+            "text": " Let me know in the comment section."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 769.58,
+            "end": 771.58,
+            "text": " That's all for now."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 771.58,
+            "end": 773.58,
+            "text": " Do name your village and uncle's land."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 773.58,
+            "end": 775.58,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 775.58,
+            "end": 777.58,
+            "text": " I will see you next time."
+        },
+        {
+            "number": "30",
+            "title": "CSS Variables",
+            "start": 781.58,
+            "end": 783.58,
+            "text": " Bye."
+        }
+    ],
+    "text": " Sometimes when you make templates, you want to keep some variables in mind. For example, you have made a website whose theme is a little blackish. Now you want to convert it to red color theme or to blue color theme. You can do this. By changing the value of one variable, it can be possible through CSS variables. What are the variables? Why do we use them? How do we use them? I will explain in this video. Like this video with high energy and write a sigma batch in the comment section. Let's go to the computer screen. Let's roll the intro. If you haven't access the playlists of Sigma Web Development yet, then do it. Because today we are going to learn about CSS variables. If you do programming, then in programming language, you must have heard a lot about variables. The role of variables is almost the same here. Let's make a folder called video30. I will make a video 30 and open the vscode. The first thing I am going to do is to put a boilerplate template. I am going to write CSS variables here. I will definitely put a style tag here. I am writing inline CSS. Don't write inline CSS. Try not to write inline CSS. Make external sheets whenever you are making production websites. But don't worry. I will also make production websites here. You will get a better idea of how to make websites from there. So here I have a div and let's say a nav bar. I have put a ul, an ally in it. I have written home here. And here I have written about. I have written contact here. And I won't waste time to make a beautiful website here. Because I have come here to tell you something. And here I will write loram45. And you will tell me in the comment section why I wrote loram45. What was the logic? Did my Albert Einstein's answer was that I wrote loram45. So what am I going to do here? I will click here and open it. And you will not be shocked at all by seeing how it is coming. Let's put backgrounds here. So I will say that our div is our first child. So what should I do? Make the background red. It looks very strange. If you want, you can choose something else. By the way, if I do nav class here, then I don't need to do this first child. I can navigate it directly by doing dot nav. And here I want to keep the color green. I want to keep the color green. And here I have kept the color green. I want the container to be green. So whatever color I have, I will keep the color of the container a little bit. I will keep it a little bit. It is not much different. I will keep it a little bit. If it is green, then it will be a little light green. So I will see something like this. Dark green is light green. So my website is basically green theme. So you can understand. Now let me do one more thing here. I will write star here. And I will write m0 here. And p colon 0 here. And here the padding will be 0. So it will look like this. And when I have done this much, I will do one more thing here. I will say that the li in the ul, The list type of the list, NUN. NUN the list style. And along with that, make the ul. What to do? Make the ul here. Display flex. Now I have not told you about the display flex. I know that. But I just want to make it horizontal like this. I can also align it. But that is not a good idea. So I am not doing it. But what happens with the display flex? We will see in the next video. But for now, you will understand that where the lower items were falling, I have put the horizontal line. So I have done the ul display flex here. And I will also add padding and margin in the li. And I know you must be thinking that stop styling it. Tell me something pointy. So let me tell you something pointy. I can declare variables in CSS. And I can say that there are some global variables in me. So you will not write global variables like in JavaScript or in C language. That is equal to 2, is equal to 3. There is no programming language in CSS. You declare the root scope first. So you say in root, do minus minus color. Say blue. I have done some color blue. And I have done minus minus color. Let me do blue. But it has become a little light blue. It will be a little light blue. You can see it here. So I have declared a variable here. And after that, I have declared a secondary color of that color. The light version of that color. Now I want to use it. I want the color theme to be here. So I will use the var function here. And I will say minus minus color. And here I will use the var function. And I will say minus minus secondary color. And here in the second color, you will see this variable will take it. And what can I do here? I can change the colors here. Suppose I want primary color here. And I want secondary color here. And wherever my primary secondary color is used, it will change in the whole website. So just by changing two variables, I can change the color of my website. Now this color can be used 50 times in the whole website. This color can be used 2, 4, 5, 6, and other places. So the work I have to do individually for different elements, I have done that work easily. How did I do it easily? I made a variable. I made a global variable. So we make a global variable in the root. Whatever happens in the root, it is a global variable. Now if I want, just for this UL. I want color for this UL. Or suppose UL is the first child. UL, Li is the first child. UL, Li is the first child. First child. So I want this color to be... Let us say background color. For some reason, I want a dark color. For some reason, I want a dark color. So I want to change the color variable. So I can change this color. So I can change this color. And I can make this a local variable. So when I make a local variable here, then this color will be used. Okay. And if I have made a global variable here, then wherever I will use this color variable, this global variable will be used. But because I have overrided this block. For the color variable, you all see here. I will make it green. Or let us go for orange. Okay. Orange. I will make it orange. So I have made it orange. Li is the first child. So I can do something like this. Li is the first child. And if I want to change the color or the secondary color, then I can do that too. Suppose I want my Li to be equal to the secondary color. So I can do that too. So wherever I will refer the color in this block, whatever I have overrided and written, it will be used. This was our local variable. This is the thing in the CSS variable. Why do we use it? If your entire website is used 50 times, then will you change it one by one? No. You will change the color theme by changing just one value. This is the concept of the variable in CSS. There is no big rocket science. Now one more question is, what will happen if the variable is not found? If the variable is not found, then for a fallback variable, you can live like this here. Suppose there is no value in the name of color. I will remove it here too. There is no value in the name of color. So I am saying here that the variable is of the color name. If the color name does not get the variable, then use the blue color. So you can see here that the blue color will be used in my website. Because the color name of the variable is not available here. I have commented it out. But as soon as I make it visible here, you can see that no work has been done on this blue color. Because the color property is defined. So these are the properties of CSS. Now if you want, you can use it in the border. Let's say I decide to give border 2 pixel solid and suppose I want to give in the name of minus color. I want to give this border. So I can give the border here. And because the background is the same as this one. So we have to see the color here. 2 pixel solid. And here I have given the color to this one. So this should be in every line. Let me see what the problem is. Here why the border is not applied. 2 pixel solid. Actually the border color is the same as the color of this element. Because of which it is not visible. So if I want to see the border color, then maybe I will add the background color of my L.I.E. or I will red the background color of the nav. Or I will color-seq it here. Or I will add the border secondary color. So the border will be visible. So I will add the border secondary color here. Minus color-seq. Seq color. And now the border of secondary color is here. So what was my secondary color? My secondary color is this. And I have given a very big border of 12 pixel. So I will make it smaller. The variable is like this. I hope you understood the concept of the variable. Now one more thing I want to tell you is that there is no need to use CSS variable to hold colors. CSS variables can hold your other properties. For example, if I show you the default default padding of Mallow minus minus Def Pad. So instead of giving a padding, I can use the var and I can use Def Pad. I said that I want to use this variable. And if I show you Def Pad, you can see how much padding Def Pad is 23 pixel. So here the length of the pixels are there. You can use them here. And along with that you can use other things here. I want to do opacity. Let us say I want to say that its opacity becomes 0.3. I want to say that its opacity is 0.3. See how much it has faded. So I can save this opacity. And I can make a variable by the name of Def Op. And here I will use Def Op. I will say var and Def Op. And you can see that its opacity will become 0.2. How to know that it is 0.2? Def Op. You can see it here. I have put Def Op. Let me see. I have put it on Li. So I select Li. And here you see Def Op. It is 0.2. So Def Op. It is 0.2. I hope you understand this. If I want the default opacity to change everywhere, I will do 0.4. It is unclear to you. If you want to decode the value of Def Op. Then you can use CSS variables. That's pretty much about CSS variables. It is not necessary. It is asked in the interview that can CSS variables hold colors? You can say no. They can hold values. And you have to tell how they can hold. These background URLs, strings, numbers, things can hold. So basically, you can change the things you want in your websites. 10 or 50 places. You can make it one variable and change it. Whenever we make websites, we will use CSS variables very quickly. We will change it one place. We will make color with the theme. If you want the same website, you can choose your color in the theme of any other color. It is clear to you. I hope you are enjoying this course. If you haven't accessed the playlist, click here to save the bookmark. I hope you have accessed the GitHub code which I have provided you. It will be fun. Let me know in the comment section. That's all for now. Do name your village and uncle's land. Thank you so much for watching this video. I will see you next time. Bye."
+}

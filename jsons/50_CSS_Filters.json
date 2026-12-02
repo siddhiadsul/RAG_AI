@@ -1,0 +1,1650 @@
+{
+    "chunks": [
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 0.0,
+            "end": 3.2,
+            "text": " In today's video, we will see what filters are in CSS."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 3.2,
+            "end": 5.08,
+            "text": " CSS has a filter-ramp property,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 5.08,
+            "end": 10.0,
+            "text": " so that you can invert brightness, contrast, etc."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 10.0,
+            "end": 11.8,
+            "text": " By using this filter property,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 11.8,
+            "end": 16.52,
+            "text": " please like this video and write a sigma badge in the comment section below."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 16.52,
+            "end": 18.12,
+            "text": " We will take a look at the computer screen."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 18.12,
+            "end": 19.68,
+            "text": " Let's load the intro."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 19.68,
+            "end": 32.08,
+            "text": " This is a special video because this is video 50."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 32.08,
+            "end": 35.08,
+            "text": " We have installed half century in this course,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 35.08,
+            "end": 37.480000000000004,
+            "text": " so first of all, let's write congratulations."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 37.480000000000004,
+            "end": 40.08,
+            "text": " Because congratulations will be better than hearts."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 40.08,
+            "end": 42.08,
+            "text": " We are moving forward in this course."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 42.08,
+            "end": 43.480000000000004,
+            "text": " When we started this course,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 43.480000000000004,
+            "end": 46.879999999999995,
+            "text": " we thought that something will be possible or not."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 46.88,
+            "end": 48.88,
+            "text": " And things are working better."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 48.88,
+            "end": 52.88,
+            "text": " I will move forward with this energy and make an index.html."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 52.88,
+            "end": 55.480000000000004,
+            "text": " Today's topic is CSS filters."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 55.480000000000004,
+            "end": 61.080000000000005,
+            "text": " I won't take too much time because CSS filters are a very basic concept."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 61.080000000000005,
+            "end": 62.28,
+            "text": " Yes, you heard that right."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 62.28,
+            "end": 63.480000000000004,
+            "text": " It's a basic concept."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 63.480000000000004,
+            "end": 66.28,
+            "text": " It's a very simple and inbuilt thing."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 66.28,
+            "end": 68.88,
+            "text": " If I say CSS filters MDN,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 68.88,
+            "end": 73.88,
+            "text": " I will take an image from MDN."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 73.88,
+            "end": 75.88,
+            "text": " We take this image here."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 75.88,
+            "end": 77.88,
+            "text": " You can download this image too."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 77.88,
+            "end": 80.88,
+            "text": " But I will simply write Dev.container here."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 80.88,
+            "end": 82.88,
+            "text": " And I will put this image in this container."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 82.88,
+            "end": 85.88,
+            "text": " I will control V and paste here."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 85.88,
+            "end": 88.88,
+            "text": " And no surprises that this image will come here."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 88.88,
+            "end": 90.88,
+            "text": " If I show you, then this image will go."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 90.88,
+            "end": 92.88,
+            "text": " I haven't done anything yet."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 92.88,
+            "end": 98.88,
+            "text": " But I will show you how I can change this image in different ways."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 98.88,
+            "end": 100.88,
+            "text": " If I say that my image is here,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 100.88,
+            "end": 103.88,
+            "text": " I will write style here, I will write img here,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 103.88,
+            "end": 105.88,
+            "text": " I will write filter here."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 105.88,
+            "end": 107.88,
+            "text": " And I will put blur here in the filter."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 107.88,
+            "end": 109.88,
+            "text": " And I will say 10 pixels."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 109.88,
+            "end": 111.88,
+            "text": " If I put blur 10 pixels here,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 111.88,
+            "end": 112.88,
+            "text": " then look at this,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 112.88,
+            "end": 114.88,
+            "text": " a blur will be introduced in this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 114.88,
+            "end": 116.88,
+            "text": " And I can reduce this value too."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 116.88,
+            "end": 119.88,
+            "text": " If I reduce this value, then the blurriness will be reduced."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 119.88,
+            "end": 123.88,
+            "text": " So the filter can be put like this in CSS."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 123.88,
+            "end": 125.88,
+            "text": " So the blur filter works like this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 125.88,
+            "end": 127.88,
+            "text": " The more you keep the value, the more blur will be."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 127.88,
+            "end": 129.88,
+            "text": " Now if I come to MDN page,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 129.88,
+            "end": 131.88,
+            "text": " then many filters will be seen here."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 131.88,
+            "end": 133.88,
+            "text": " Like I will get blur,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 133.88,
+            "end": 135.88,
+            "text": " I will get contrast."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 135.88,
+            "end": 137.88,
+            "text": " I can increase the contrast,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 137.88,
+            "end": 139.88,
+            "text": " I can increase the brightness."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 139.88,
+            "end": 141.88,
+            "text": " But for that, I will do one thing."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 141.88,
+            "end": 143.88,
+            "text": " Suppose I will take the image of SRK."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 143.88,
+            "end": 145.88,
+            "text": " Because I want a human image."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 145.88,
+            "end": 147.88,
+            "text": " So let's take an image of SRK."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 147.88,
+            "end": 149.88,
+            "text": " And I can take any image here."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 149.88,
+            "end": 151.88,
+            "text": " I will take the image of SRK."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 151.88,
+            "end": 153.88,
+            "text": " And I will tap the open image."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 153.88,
+            "end": 155.88,
+            "text": " And I will take this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 155.88,
+            "end": 157.88,
+            "text": " And I will take another image."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 157.88,
+            "end": 159.88,
+            "text": " So I will do one thing."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 159.88,
+            "end": 161.88,
+            "text": " I will take the image of SRK."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 161.88,
+            "end": 163.88,
+            "text": " And along with that,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 163.88,
+            "end": 165.88,
+            "text": " I will take the image of Akshay Kumar."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 165.88,
+            "end": 167.88,
+            "text": " So I am taking this image."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 167.88,
+            "end": 171.88,
+            "text": " Oops, actually I will go to the pages."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 171.88,
+            "end": 173.88,
+            "text": " I will tap the open image."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 173.88,
+            "end": 176.88,
+            "text": " And I will use the link of this image."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 176.88,
+            "end": 179.88,
+            "text": " I will write the image and I will do something like this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 179.88,
+            "end": 183.88,
+            "text": " And I will simply give these images one by one."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 183.88,
+            "end": 185.88,
+            "text": " I will write it as s4,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 185.88,
+            "end": 187.88,
+            "text": " definitions condition."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 187.88,
+            "end": 189.88,
+            "text": " I will select it."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 189.88,
+            "end": 191.88,
+            "text": " So, I will print these images."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 191.88,
+            "end": 193.88,
+            "text": " Okay, the images are ready."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 193.88,
+            "end": 195.88,
+            "text": " Now I will do the better ones."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 195.88,
+            "end": 197.88,
+            "text": " Until we finish this video,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 197.88,
+            "end": 199.88,
+            "text": " Please, don't forget to subscribe,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 199.88,
+            "end": 201.88,
+            "text": " Hold ALT or CLICK,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 201.88,
+            "end": 203.88,
+            "text": " Now, just watch it."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 203.88,
+            "end": 205.88,
+            "text": " Our videos have ended,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 205.88,
+            "end": 207.88,
+            "text": " Thank you for watching my video,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 207.88,
+            "end": 209.88,
+            "text": " See you in the next video,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 209.88,
+            "end": 211.88,
+            "text": " See you else."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 211.88,
+            "end": 216.88,
+            "text": " and it will become bright."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 216.88,
+            "end": 219.88,
+            "text": " so if i show you, here is the brightness."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 219.88,
+            "end": 222.88,
+            "text": " in fact, i have to remove this filter,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 222.88,
+            "end": 224.88,
+            "text": " that i don't want to blur the image,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 224.88,
+            "end": 226.88,
+            "text": " because i am targeting IMG."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 226.88,
+            "end": 227.88,
+            "text": " so it is blurring."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 227.88,
+            "end": 230.88,
+            "text": " so you can see here, i have increased the brightness."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 230.88,
+            "end": 232.88,
+            "text": " and if i come to this image,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 232.88,
+            "end": 234.88,
+            "text": " and increase the value,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 234.88,
+            "end": 236.88,
+            "text": " then you can see that the image will change."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 236.88,
+            "end": 238.88,
+            "text": " now the filter brightness is on this image,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 238.88,
+            "end": 240.88,
+            "text": " so you can see here, when i am changing this value."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 240.88,
+            "end": 243.88,
+            "text": " so if i increase it, then it will become bright."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 243.88,
+            "end": 245.88,
+            "text": " and i can make it brighter,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 245.88,
+            "end": 247.88,
+            "text": " and i can make it brighter."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 247.88,
+            "end": 249.88,
+            "text": " so you can do all this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 249.88,
+            "end": 251.88,
+            "text": " you can add another filter here,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 251.88,
+            "end": 252.88,
+            "text": " by giving space."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 252.88,
+            "end": 254.88,
+            "text": " so as we saw, animations are multiple,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 254.88,
+            "end": 256.88,
+            "text": " transforms are multiple,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 256.88,
+            "end": 258.88,
+            "text": " even classes are multiple,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 258.88,
+            "end": 260.88,
+            "text": " so we add space."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 260.88,
+            "end": 263.88,
+            "text": " here we can add contrast model as well."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 263.88,
+            "end": 265.88,
+            "text": " and if i want to increase the contrast,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 265.88,
+            "end": 267.88,
+            "text": " then i can give 0 to 1 value."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 267.88,
+            "end": 269.88,
+            "text": " and i can give bigger value than that,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 269.88,
+            "end": 271.88,
+            "text": " so i can do 200% of contrast,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 271.88,
+            "end": 273.88,
+            "text": " and i can give it to the contrast."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 273.88,
+            "end": 275.88,
+            "text": " and i can adjust the contrast."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 275.88,
+            "end": 277.88,
+            "text": " if i reduce the contrast,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 277.88,
+            "end": 279.88,
+            "text": " then the contrast is decreasing."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 279.88,
+            "end": 283.88,
+            "text": " so you can change the value of contrast here."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 283.88,
+            "end": 285.88,
+            "text": " then after this, we can add a gray scale filter."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 285.88,
+            "end": 287.88,
+            "text": " which converts one image to gray scale."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 287.88,
+            "end": 290.88,
+            "text": " which i will put on the image of Aki bhai."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 290.88,
+            "end": 292.88,
+            "text": " so if i write filter here,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 292.88,
+            "end": 294.88,
+            "text": " and i write gray scale here,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 294.88,
+            "end": 296.88,
+            "text": " and i say 20%,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 296.88,
+            "end": 298.88,
+            "text": " then this 20% gray scale will be the image."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 298.88,
+            "end": 301.88,
+            "text": " meaning 20% will be converted to gray scale."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 301.88,
+            "end": 303.88,
+            "text": " if i say gray scale filter,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 303.88,
+            "end": 305.88,
+            "text": " 100% gray scale,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 305.88,
+            "end": 307.88,
+            "text": " then this image will be black and white."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 307.88,
+            "end": 308.88,
+            "text": " as you can see,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 308.88,
+            "end": 310.88,
+            "text": " the value will reach 100%,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 310.88,
+            "end": 312.88,
+            "text": " and this 100% will be black and white image."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 312.88,
+            "end": 314.88,
+            "text": " then after this, there is a cpia filter."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 314.88,
+            "end": 316.88,
+            "text": " so if i add cpia filter,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 316.88,
+            "end": 318.88,
+            "text": " i say cpia,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 318.88,
+            "end": 320.88,
+            "text": " then this will be like this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 320.88,
+            "end": 322.88,
+            "text": " you must have seen this type of images."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 322.88,
+            "end": 324.88,
+            "text": " some cameras used to generate images like this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 324.88,
+            "end": 326.88,
+            "text": " so by adding cpia filter,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 326.88,
+            "end": 328.88,
+            "text": " this will be like this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 328.88,
+            "end": 330.88,
+            "text": " then after this,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 330.88,
+            "end": 332.88,
+            "text": " another one is the drop shadow."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 332.88,
+            "end": 334.88,
+            "text": " then what is with the rotate,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 334.88,
+            "end": 336.88,
+            "text": " that the value of hue changes."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 336.88,
+            "end": 338.88,
+            "text": " and by dropping shadow,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 338.88,
+            "end": 340.88,
+            "text": " shadow drops."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 340.88,
+            "end": 342.88,
+            "text": " so you can do this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 342.88,
+            "end": 344.88,
+            "text": " these are the main filters."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 344.88,
+            "end": 346.88,
+            "text": " an important filter is the invert filter."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 346.88,
+            "end": 348.88,
+            "text": " which converts one image to another."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 348.88,
+            "end": 350.88,
+            "text": " so if i put this on the image,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 350.88,
+            "end": 352.88,
+            "text": " and i say filter, invert,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 352.88,
+            "end": 354.88,
+            "text": " and if i put one here,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 354.88,
+            "end": 356.88,
+            "text": " then it will convert to negative image."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 356.88,
+            "end": 358.88,
+            "text": " if you have seen the old images,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 358.88,
+            "end": 360.88,
+            "text": " then you won't be able to see these things."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 360.88,
+            "end": 362.88,
+            "text": " and if i reduce this value,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 362.88,
+            "end": 364.88,
+            "text": " like i put 0.1,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 364.88,
+            "end": 366.88,
+            "text": " or i put 0.61,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 366.88,
+            "end": 368.88,
+            "text": " then this will be inverted to the end."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 368.88,
+            "end": 370.88,
+            "text": " so you can invert this a little bit."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 370.88,
+            "end": 372.88,
+            "text": " you can add opacity filter."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 372.88,
+            "end": 374.88,
+            "text": " so the opacity filter"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 374.88,
+            "end": 376.88,
+            "text": " reduces opacity."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 376.88,
+            "end": 378.88,
+            "text": " so if i say opacity,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 378.88,
+            "end": 380.88,
+            "text": " that is, this image is so transparent."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 380.88,
+            "end": 382.88,
+            "text": " so i say,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 382.88,
+            "end": 384.88,
+            "text": " if it is 0, then the image will disappear."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 384.88,
+            "end": 386.88,
+            "text": " if it is 1, then it will look like this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 386.88,
+            "end": 388.88,
+            "text": " it will become transparent in 0."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 388.88,
+            "end": 390.88,
+            "text": " so as i increase this value,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 390.88,
+            "end": 392.88,
+            "text": " i say 0.1,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 392.88,
+            "end": 394.88,
+            "text": " and as i increase this value,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 394.88,
+            "end": 396.88,
+            "text": " from 0.1, i say 0.2,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 396.88,
+            "end": 398.88,
+            "text": " then i say 0.3, this image will be"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 398.88,
+            "end": 400.88,
+            "text": " so much thicker. and if there is something else below,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 400.88,
+            "end": 402.88,
+            "text": " then it will also look like this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 402.88,
+            "end": 404.88,
+            "text": " so if you use the grid"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 404.88,
+            "end": 406.88,
+            "text": " and overlap, one of the most"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 406.88,
+            "end": 408.88,
+            "text": " important use cases of grid is"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 408.88,
+            "end": 410.88,
+            "text": " that you do the grid,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 410.88,
+            "end": 412.88,
+            "text": " and you can get all the things in one cell,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 412.88,
+            "end": 414.88,
+            "text": " and stack them on one."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 414.88,
+            "end": 416.88,
+            "text": " that i told you in the grade video."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 416.88,
+            "end": 418.88,
+            "text": " so if you want to do something like that,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 418.88,
+            "end": 420.88,
+            "text": " then you can use opacity,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 420.88,
+            "end": 422.88,
+            "text": " so that you can see the back."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 422.88,
+            "end": 424.88,
+            "text": " there is no need to write here."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 424.88,
+            "end": 426.88,
+            "text": " advanced, i will say this concept is"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 426.88,
+            "end": 428.88,
+            "text": " the easiest to use."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 428.88,
+            "end": 430.88,
+            "text": " but its usage is a little advanced."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 430.88,
+            "end": 432.88,
+            "text": " i don't get to use"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 432.88,
+            "end": 434.88,
+            "text": " much filters."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 434.88,
+            "end": 436.88,
+            "text": " i am telling you"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 436.88,
+            "end": 438.88,
+            "text": " my experience,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 438.88,
+            "end": 440.88,
+            "text": " i am telling you from my experience,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 440.88,
+            "end": 442.88,
+            "text": " but many clients say"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 442.88,
+            "end": 444.88,
+            "text": " that if you want"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 444.88,
+            "end": 446.88,
+            "text": " to go to photoshop,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 446.88,
+            "end": 448.88,
+            "text": " or any kind of editing software,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 448.88,
+            "end": 450.88,
+            "text": " then you built in in css,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 450.88,
+            "end": 452.88,
+            "text": " and rendering is also very good."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 452.88,
+            "end": 454.88,
+            "text": " so i hope you understood this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 454.88,
+            "end": 456.88,
+            "text": " if you want to use Gaussian blur,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 456.88,
+            "end": 458.88,
+            "text": " then use it. brightness, contrast,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 458.88,
+            "end": 460.88,
+            "text": " drop shadow, grayscale, heurotate, invert, opacity,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 460.88,
+            "end": 462.88,
+            "text": " saturate, sepia, i have told you all this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 462.88,
+            "end": 464.88,
+            "text": " and you don't need to write any of these."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 464.88,
+            "end": 466.88,
+            "text": " now to apply multiple filters,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 466.88,
+            "end": 468.88,
+            "text": " you can give space,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 468.88,
+            "end": 470.88,
+            "text": " and you can combine filters."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 470.88,
+            "end": 472.88,
+            "text": " so that was all about filters."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 472.88,
+            "end": 474.88,
+            "text": " and you don't need more filters."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 474.88,
+            "end": 476.88,
+            "text": " you can use filters on instagram,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 476.88,
+            "end": 478.88,
+            "text": " or css."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 478.88,
+            "end": 480.88,
+            "text": " so kids use"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 480.88,
+            "end": 482.88,
+            "text": " mobile filters."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 482.88,
+            "end": 484.88,
+            "text": " men use"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 484.88,
+            "end": 486.88,
+            "text": " mobile filters."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 486.88,
+            "end": 488.88,
+            "text": " men use"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 488.88,
+            "end": 490.88,
+            "text": " instagram filters."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 490.88,
+            "end": 492.88,
+            "text": " and legend uses css filter."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 492.88,
+            "end": 494.88,
+            "text": " we use css filter."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 494.88,
+            "end": 496.88,
+            "text": " and then use screenshot to upload on instagram."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 496.88,
+            "end": 498.88,
+            "text": " and then write in the comment"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 498.88,
+            "end": 500.88,
+            "text": " that i have done css,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 500.88,
+            "end": 502.88,
+            "text": " i am ultra legend."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 502.88,
+            "end": 504.88,
+            "text": " so you can do this."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 504.88,
+            "end": 506.88,
+            "text": " i hope you enjoyed."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 506.88,
+            "end": 508.88,
+            "text": " and to get this kind of fun,"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 508.88,
+            "end": 510.88,
+            "text": " you can access this playlist."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 510.88,
+            "end": 512.88,
+            "text": " and i will try to"
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 512.88,
+            "end": 514.88,
+            "text": " keep your soul in this form."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 514.88,
+            "end": 516.88,
+            "text": " click here to save this bookmark."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 516.88,
+            "end": 518.88,
+            "text": " thank you so much guys for watching this video."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 518.88,
+            "end": 520.88,
+            "text": " and i will see you next time."
+        },
+        {
+            "number": "50",
+            "title": "CSS Filters",
+            "start": 524.88,
+            "end": 526.88,
+            "text": " subscribe to our channel."
+        }
+    ],
+    "text": " In today's video, we will see what filters are in CSS. CSS has a filter-ramp property, so that you can invert brightness, contrast, etc. By using this filter property, please like this video and write a sigma badge in the comment section below. We will take a look at the computer screen. Let's load the intro. This is a special video because this is video 50. We have installed half century in this course, so first of all, let's write congratulations. Because congratulations will be better than hearts. We are moving forward in this course. When we started this course, we thought that something will be possible or not. And things are working better. I will move forward with this energy and make an index.html. Today's topic is CSS filters. I won't take too much time because CSS filters are a very basic concept. Yes, you heard that right. It's a basic concept. It's a very simple and inbuilt thing. If I say CSS filters MDN, I will take an image from MDN. We take this image here. You can download this image too. But I will simply write Dev.container here. And I will put this image in this container. I will control V and paste here. And no surprises that this image will come here. If I show you, then this image will go. I haven't done anything yet. But I will show you how I can change this image in different ways. If I say that my image is here, I will write style here, I will write img here, I will write filter here. And I will put blur here in the filter. And I will say 10 pixels. If I put blur 10 pixels here, then look at this, a blur will be introduced in this. And I can reduce this value too. If I reduce this value, then the blurriness will be reduced. So the filter can be put like this in CSS. So the blur filter works like this. The more you keep the value, the more blur will be. Now if I come to MDN page, then many filters will be seen here. Like I will get blur, I will get contrast. I can increase the contrast, I can increase the brightness. But for that, I will do one thing. Suppose I will take the image of SRK. Because I want a human image. So let's take an image of SRK. And I can take any image here. I will take the image of SRK. And I will tap the open image. And I will take this. And I will take another image. So I will do one thing. I will take the image of SRK. And along with that, I will take the image of Akshay Kumar. So I am taking this image. Oops, actually I will go to the pages. I will tap the open image. And I will use the link of this image. I will write the image and I will do something like this. And I will simply give these images one by one. I will write it as s4, definitions condition. I will select it. So, I will print these images. Okay, the images are ready. Now I will do the better ones. Until we finish this video, Please, don't forget to subscribe, Hold ALT or CLICK, Now, just watch it. Our videos have ended, Thank you for watching my video, See you in the next video, See you else. and it will become bright. so if i show you, here is the brightness. in fact, i have to remove this filter, that i don't want to blur the image, because i am targeting IMG. so it is blurring. so you can see here, i have increased the brightness. and if i come to this image, and increase the value, then you can see that the image will change. now the filter brightness is on this image, so you can see here, when i am changing this value. so if i increase it, then it will become bright. and i can make it brighter, and i can make it brighter. so you can do all this. you can add another filter here, by giving space. so as we saw, animations are multiple, transforms are multiple, even classes are multiple, so we add space. here we can add contrast model as well. and if i want to increase the contrast, then i can give 0 to 1 value. and i can give bigger value than that, so i can do 200% of contrast, and i can give it to the contrast. and i can adjust the contrast. if i reduce the contrast, then the contrast is decreasing. so you can change the value of contrast here. then after this, we can add a gray scale filter. which converts one image to gray scale. which i will put on the image of Aki bhai. so if i write filter here, and i write gray scale here, and i say 20%, then this 20% gray scale will be the image. meaning 20% will be converted to gray scale. if i say gray scale filter, 100% gray scale, then this image will be black and white. as you can see, the value will reach 100%, and this 100% will be black and white image. then after this, there is a cpia filter. so if i add cpia filter, i say cpia, then this will be like this. you must have seen this type of images. some cameras used to generate images like this. so by adding cpia filter, this will be like this. then after this, another one is the drop shadow. then what is with the rotate, that the value of hue changes. and by dropping shadow, shadow drops. so you can do this. these are the main filters. an important filter is the invert filter. which converts one image to another. so if i put this on the image, and i say filter, invert, and if i put one here, then it will convert to negative image. if you have seen the old images, then you won't be able to see these things. and if i reduce this value, like i put 0.1, or i put 0.61, then this will be inverted to the end. so you can invert this a little bit. you can add opacity filter. so the opacity filter reduces opacity. so if i say opacity, that is, this image is so transparent. so i say, if it is 0, then the image will disappear. if it is 1, then it will look like this. it will become transparent in 0. so as i increase this value, i say 0.1, and as i increase this value, from 0.1, i say 0.2, then i say 0.3, this image will be so much thicker. and if there is something else below, then it will also look like this. so if you use the grid and overlap, one of the most important use cases of grid is that you do the grid, and you can get all the things in one cell, and stack them on one. that i told you in the grade video. so if you want to do something like that, then you can use opacity, so that you can see the back. there is no need to write here. advanced, i will say this concept is the easiest to use. but its usage is a little advanced. i don't get to use much filters. i am telling you my experience, i am telling you from my experience, but many clients say that if you want to go to photoshop, or any kind of editing software, then you built in in css, and rendering is also very good. so i hope you understood this. if you want to use Gaussian blur, then use it. brightness, contrast, drop shadow, grayscale, heurotate, invert, opacity, saturate, sepia, i have told you all this. and you don't need to write any of these. now to apply multiple filters, you can give space, and you can combine filters. so that was all about filters. and you don't need more filters. you can use filters on instagram, or css. so kids use mobile filters. men use mobile filters. men use instagram filters. and legend uses css filter. we use css filter. and then use screenshot to upload on instagram. and then write in the comment that i have done css, i am ultra legend. so you can do this. i hope you enjoyed. and to get this kind of fun, you can access this playlist. and i will try to keep your soul in this form. click here to save this bookmark. thank you so much guys for watching this video. and i will see you next time. subscribe to our channel."
+}

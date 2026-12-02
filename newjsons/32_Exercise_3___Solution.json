@@ -1,0 +1,894 @@
+{
+    "chunks": [
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 0.0,
+            "end": 13.44,
+            "text": " In the exercise 3, you guys did a great job.  Many people have solved the exercise 3.  And I'm really very proud of you guys for learning so much.  In today's video, we'll get a shout out.  And I'm going to react to your solutions to this video."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 13.44,
+            "end": 34.0,
+            "text": " So that you guys can improve your understanding of CSS.  Like the video with high energy and write a sigma badge in the comments section below.  Let's go to the computer screen.  Let's roll the internet.  Alright guys, so I'm back in my computer screen."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 34.0,
+            "end": 51.0,
+            "text": " I'm going to go back to the computer screen.  And you guys have done a great job of solving this exercise.  And I'm really very proud of you guys for using this exercise.  Now what I'm going to do is, I've made an index.html here.  And in this index.html, I'm going to design my card."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 51.0,
+            "end": 70.0,
+            "text": " And here in the body, I'm going to put a card and a style.  After that, I'm going to give some styles to this card.  And here in the body, I'm going to give a grey background color.  I've given grey background color.  Here in the card, I'm going to give a white background color."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 70.0,
+            "end": 78.0,
+            "text": " So that it looks different.  And along with that, I'm going to give a width and height.  I'm going to give width to this.  Let's say I give width to this.  344 pixels."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 78.0,
+            "end": 85.0,
+            "text": " And I'm going to give height to this.  444 pixels.  This is my card.  It looks like this.  I've written in pixels."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 85.0,
+            "end": 93.0,
+            "text": " It looks like this.  I'm going to give it 144 pixels.  I'm going to give it 344 pixels.  Or 244 also looks good.  I just have to design my card."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 93.0,
+            "end": 106.0,
+            "text": " And you can reach the width and height of an ideal card with trial and error.  But it's not important now that how it looks.  I have to achieve this kind of card.  So what I'm going to do in the first step is,  I'm going to give it a border radius."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 106.0,
+            "end": 119.0,
+            "text": " And I'm going to give it a border radius of 3 pixels.  I can increase it to 7 pixels.  Until I achieve a desired curve here.  I'm going to put the one I'm going to give here.  I'm going to put it in a card named dev.image."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 119.0,
+            "end": 129.0,
+            "text": " Where I'm going to put an image.  And I'm going to put an image here.  And I'm going to bring this image.  Image of a boat.  Man with boat."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 129.0,
+            "end": 137.0,
+            "text": " Okay, let's do this.  Any image.  You can take any image.  If you download a stock image.  Or if you take a URL of it."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 137.0,
+            "end": 144.0,
+            "text": " It's not a big deal.  I'm going to take a URL of this from pixels.  And I'm going to put it here.  It will overflow.  It's overflowing."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 144.0,
+            "end": 154.0,
+            "text": " So for this, you can use WIDT-HITE.  I'll give WIDT-HITE.  188 pixels.  Okay.  And the dot image."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 154.0,
+            "end": 163.0,
+            "text": " I'll give it padding.  I'll give it how much padding?  Look, 198.  This was 194.  I said 198."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 163.0,
+            "end": 173.0,
+            "text": " I have 10 pixels left.  I'll give it 5-5 pixels from 4.  And look, it came out like this.  And the border radius.  I'll give the border radius."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 173.0,
+            "end": 181.0,
+            "text": " Which was here.  You can see.  I'll give the image of the dot image.  I'll give the image of the dot image.  I'll give the image of the IMG."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 181.0,
+            "end": 189.0,
+            "text": " So I gave the border radius.  Look, it came out like this.  Okay, look.  There are 50 ways to design this card.  Many people have used the flexbox."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 189.0,
+            "end": 198.0,
+            "text": " I'm giving the challenge.  I won't use the flexbox.  I'll make a capsules div here.  I'll write div.capsules.  div.capsules."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 198.0,
+            "end": 211.0,
+            "text": " My capsules will come here.  And here I'll put div.content.  And here I'll write my H1.  And then I'll write the letter Harry.  And after that, I'll write a paragraph."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 211.0,
+            "end": 224.0,
+            "text": " In which I'll write my Lorem 23.  Or I'll write Lorem 23.  Now my dot content.  Dot content.  I'll say, look, the P of dot content."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 224.0,
+            "end": 232.0,
+            "text": " The font size is less.  Okay.  What should I do?  I'll write 13 pixels.  I'll have to increase my card."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 232.0,
+            "end": 238.0,
+            "text": " I'll have to increase the card a little.  It won't work like this.  Let's increase it.  What's the card going to be?  I have to change the height of it."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 238.0,
+            "end": 246.0,
+            "text": " I've done 300.  Yes, okay.  Now, okay.  So I've done this card.  Now, there's dot content here."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 246.0,
+            "end": 252.0,
+            "text": " So let's give a padding in this.  How many padding?  Give me 3 pixels.  Give me 30 pixels.  Give me 30."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 252.0,
+            "end": 259.0,
+            "text": " Okay.  I gave 30 pixels.  Give me padding.  Now, you can see that it looks like this.  I definitely have to download the font."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 259.0,
+            "end": 268.0,
+            "text": " Go to Google Fonts.  But I'll put two capsules here.  First, I'll write a span here.  And I'll write nature in the capsule.  Okay."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 268.0,
+            "end": 277.0,
+            "text": " I'll write nature here.  And I'll do capital N.  And the other capsule is my lake.  Okay.  I'll write lake here."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 277.0,
+            "end": 289.0,
+            "text": " I've written lake here.  Simple.  And nature and lake.  Now the dot capsules.  We have to style the span in the dot capsules."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 289.0,
+            "end": 298.0,
+            "text": " How to style it?  We have to style it like this.  We'll give it a border.  Two pixels, solid black.  And we'll see that we can give it a bigger day."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 298.0,
+            "end": 310.0,
+            "text": " We'll give it padding.  Let us say four pixels.  And we'll keep on increasing it if we need it.  And the dot capsules, that is this element,  will target the dot capsules."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 310.0,
+            "end": 321.0,
+            "text": " What will we do?  We'll give padding in the dot capsules.  And that will be padding top bottom 0  and left right 34 pixels.  And I'm not referring to any sheet."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 321.0,
+            "end": 328.0,
+            "text": " I'm writing it by looking.  It's all coming from here.  Okay.  Padding four pixels.  Now I can do two pixels and one pixel."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 328.0,
+            "end": 336.0,
+            "text": " Or if I feel that it's a little dark,  I can gray it.  Okay.  I can add it with border radius.  I can add it with border radius."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 336.0,
+            "end": 346.0,
+            "text": " But I'm adding it like this.  If I increase it, it will be a goal.  Okay.  If I add one pixel to the padding, it will be like this.  And you can see that I can also reduce the font."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 346.0,
+            "end": 355.0,
+            "text": " I can say that the font size was 12 pixels.  So the capsules can be a little smaller.  But again, I'll leave it on you.  If you want one pixel from top bottom,  three pixels from left right,"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 355.0,
+            "end": 361.0,
+            "text": " you can do this too.  A little capsule will be your chaudi.  Oops.  Okay.  Chaudi will be your little capsule."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 361.0,
+            "end": 369.0,
+            "text": " So yes, you can see here what it looks good.  Now look at this at the beginning.  I've added a little more.  What happens in padding?  You can do different values."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 369.0,
+            "end": 378.0,
+            "text": " Like I do this.  Okay.  So I can control this individually here.  What is the padding?  Okay."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 378.0,
+            "end": 388.0,
+            "text": " So if I show this to you,  open it and browse it.  And I'll inspect it right away.  So you'll see that this is a span.  Look at me carefully."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 388.0,
+            "end": 398.0,
+            "text": " This is a span.  I'll close it.  There is a span in the capsules.  I've given the border in this.  And I've given the padding in capsules."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 398.0,
+            "end": 405.0,
+            "text": " So look at this.  What is the zero padding?  What is the 34 padding?  Look, I'll reduce 34.  So which one is less?"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 405.0,
+            "end": 410.0,
+            "text": " You can see this padding.  Okay.  Then if I'm reducing this padding,  then which one is more?  You can see this."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 410.0,
+            "end": 418.0,
+            "text": " So this is of left right.  And these two are of zero.  The ones that are given are of top bottom.  These are of top bottom.  So we can give different padding from four directions."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 418.0,
+            "end": 423.0,
+            "text": " If you want.  Okay.  But I'm not giving it now.  Then with that,  look at the content."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 423.0,
+            "end": 435.0,
+            "text": " I've given some padding in the content.  There is some padding in content and in h1.  So let's do one thing.  The top bottom padding of h1.  Let's do the stark and margin zero."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 435.0,
+            "end": 441.0,
+            "text": " Okay.  And let's give a padding zero.  Okay.  So margin zero, padding zero.  Look, it's up here."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 441.0,
+            "end": 451.0,
+            "text": " I have to reduce the font size of content of h1.  Okay.  So I'll reduce the font size of dot content h1.  In fact, I should use h2.  I shouldn't use h1."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 451.0,
+            "end": 458.0,
+            "text": " The font size will be reduced.  Because h1 is the main heading.  This is the card.  So I'll write h2 in it.  I'll put the secondary heading."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 458.0,
+            "end": 467.0,
+            "text": " So you can see here.  I've made this card very closely.  If I want to shift this card completely,  I can do that too.  I'll simply give it on the body."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 467.0,
+            "end": 474.0,
+            "text": " Whatever I want to give.  I'll give a padding.  Say 45 pixels to the body.  It will shift a little.  You'll see where the card is."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 474.0,
+            "end": 481.0,
+            "text": " Okay.  So the card came out a little.  There is some spacing from the top.  So I've made it very close.  Now if any designer is in touch with me,"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 481.0,
+            "end": 488.0,
+            "text": " I'll ask him,  which font you've used.  Whoever has made this design,  I'll ask him,  which font you've used."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 488.0,
+            "end": 494.0,
+            "text": " He'll tell me.  He'll say,  this is his color is gray.  So let's make it gray.  So my content,"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 494.0,
+            "end": 503.0,
+            "text": " his P,  his color,  I've grayed it.  And the content,  we can use the font of it."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 503.0,
+            "end": 514.0,
+            "text": " In fact, it's an extension of a word font.  It's called word font.  Which tells you which font is being used somewhere.  But I'll go to Google font  and I'll use the pop-ins."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 514.0,
+            "end": 523.0,
+            "text": " And I'm not referring to any paper.  I won't download it.  Family, if you want, you can download it like this.  And then you can install it on your PC.  So this will be installed on your PC."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 523.0,
+            "end": 531.0,
+            "text": " But then it will be on your PC.  You won't want that.  You'll want that when you want, you can use it.  So let us say I want to add this one.  The bold one."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 531.0,
+            "end": 539.0,
+            "text": " And I'll copy it.  The import one.  I like it a little more.  So I'll copy it.  I'll copy it and paste it in my code."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 539.0,
+            "end": 551.0,
+            "text": " And I'll write it here at the top.  And by importing it, I'll write this thing here.  My pop-ins will be used.  So look here, when I'll write it like this.  I have to use pop-ins."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 551.0,
+            "end": 560.0,
+            "text": " Although I have imported it.  How does it look?  It doesn't look bad, by the way.  So I can do this.  And definitely I can change the font size."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 560.0,
+            "end": 570.0,
+            "text": " Like I did here.  And if I do three-fixes, it will be a little more.  So I'll do it.  I'll do nine-fixes.  And this is fine."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 570.0,
+            "end": 584.0,
+            "text": " Then I'll use it on work.  I'll use it on nature and lake.  So I'll put this in my capsule span.  So this is my nature and lake.  I know it looks quite different."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 584.0,
+            "end": 593.0,
+            "text": " But again, you can do it.  I should increase this too.  The border radius.  And I've taken one-fixel here.  I should do two."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 593.0,
+            "end": 605.0,
+            "text": " The font size should be smaller.  I guess six-pixel is a little less.  But again, when you make a website,  your designer will tell you how to do things.  So I've done seven here."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 605.0,
+            "end": 618.0,
+            "text": " Nature, lake, whatever the difference is here.  You can see it here.  Now I don't like the capsule here.  So I'll increase the padding to zero.  And I'll increase it a little more."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 618.0,
+            "end": 626.0,
+            "text": " The two-pixels.  Yes, six-pixels looks quite good.  I've done zero six-pixels.  I'll see more spacing here.  I think I'm doing the same here."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 626.0,
+            "end": 638.0,
+            "text": " Maybe, maybe, in capsules.  First of all, I'll do zero six-pixels of its span.  I've done zero six-pixels of it.  And the padding of my capsule,  which I've given 34,"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 638.0,
+            "end": 645.0,
+            "text": " maybe I'll reduce it a little.  Should I do 30?  I'll do 28.  Yes, it looks good.  The capsule is here."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 645.0,
+            "end": 655.0,
+            "text": " And the Harry written on the top-bottom  looks very bad to me.  Look, it's padding on the content.  I want to remove the padding of the content.  I want to remove the padding of the content."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 655.0,
+            "end": 663.0,
+            "text": " Where is the padding of the content?  I'll remove it.  I'll do three-pixels of it.  Or maybe I'll do three-pixels of it.  I'll do 12-pixels of it."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 663.0,
+            "end": 669.0,
+            "text": " Or 13-pixels of it.  Okay, from the left-right, 13-pixels of it.  From the top-bottom, 13-pixels of it is not good.  Okay, 5-13.  Yes, it looks good."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 669.0,
+            "end": 675.0,
+            "text": " Maybe I'll increase it a little more.  Should I do it with it?  Yes, okay.  So when you like the card,  then you should stop."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 675.0,
+            "end": 682.0,
+            "text": " You like the font sizes?  Change it.  You don't like the font size of H2?  Change it.  Okay, so it's not like that."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 682.0,
+            "end": 692.0,
+            "text": " You can't change it.  You can definitely change it.  Now, let me show you one thing.  The card you have here is that we gave the height.  If you don't give it height, then it will be auto-adjusted."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 692.0,
+            "end": 705.0,
+            "text": " And maybe I can give it padding in this card.  And I'll say that I want only the top-bottom padding.  So I'll do 34-pixels of it.  Or I want only the bottom padding.  So I'll do it 00."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 705.0,
+            "end": 714.0,
+            "text": " And the lower the padding,  let me do 34-pixels of it.  So I'll do it like this.  I've already designed my card.  Now, yes, I know I have to make a button."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 714.0,
+            "end": 724.0,
+            "text": " Let's quickly make this button.  I forgot that I'll submit the div.button  and the button here.  And I'll write the text-align in it.  I'll center the text-align in this button."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 724.0,
+            "end": 736.0,
+            "text": " First, the dot-button text-align  Center.  It's on the center.  Then I'll style the button after this.  You can do it in the dot-button."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 736.0,
+            "end": 746.0,
+            "text": " First, you give it padding.  Then you give it 3-pixels.  Then you give it border radius.  3-pixels.  Let me say 3-pixels."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 746.0,
+            "end": 757.0,
+            "text": " Or 9-pixels.  Okay, I gave border radius.  What can you do?  You can give background color.  Blue."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 757.0,
+            "end": 765.0,
+            "text": " And I know this is not blue.  This is the color.  And when you make websites,  you'll get the exact color.  Don't worry."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 765.0,
+            "end": 772.0,
+            "text": " And I guess it's white.  It's white.  It's blue.  Actually, this is light blue.  This is dark blue."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 772.0,
+            "end": 781.0,
+            "text": " This is light blue.  And this is dark blue.  Okay.  This is dark blue.  Okay."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 781.0,
+            "end": 792.0,
+            "text": " There's a little bit of a scene.  And it can be increased to padding.  Maybe.  So, I'll do 0-pixels, 13-pixels.  And I'll write read more in it."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 792.0,
+            "end": 799.0,
+            "text": " I'll write read more in the button.  Don't worry.  I'll write read more.  I'll write font font.  I'll make font font smaller."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 799.0,
+            "end": 811.0,
+            "text": " So, I'll make font size 12 pixels.  And maybe I should give it to the top.  Or I'll give it to the top.  4.  And if we make font size smaller,"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 811.0,
+            "end": 819.0,
+            "text": " then how will it be?  If I make it 8 pixels, then how will it be?  Yes.  Read more.  Now, the outline here is coming with border."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 819.0,
+            "end": 829.0,
+            "text": " You'll have to see where it's coming from.  So, I'll make the border smaller so that it goes to the border.  And you'll know the exact color.  It's a little bigger.  Maybe I'll make it 7 pixels from here."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 829.0,
+            "end": 839.0,
+            "text": " And maybe I'll make it 9 pixels from here.  Maybe I'll increase the font size.  And I'll give margin in it.  By the way, you can also give margin top.  Margin top."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 839.0,
+            "end": 847.0,
+            "text": " And I can give 3 pixels.  I can do something like this.  And if you want to give more, then you can give more.  See, my card is exactly made.  It's almost made."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 847.0,
+            "end": 855.0,
+            "text": " If not exactly, then the border radius will have to be a little bigger.  To make it more,  Yes, now it's okay.  15 pixels is okay.  Now, see, we're quite close."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 855.0,
+            "end": 863.0,
+            "text": " But this card is a little light.  Okay, let's make it lighter.  No problem.  So, I've made it lighter.  And this read more is also blue."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 863.0,
+            "end": 870.0,
+            "text": " So, I'll make it right.  This is also light blue.  So, this is from this color.  Okay.  See, you'll get the exact color."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 870.0,
+            "end": 882.0,
+            "text": " You can also do font width bold.  See, you make a website for any freelancing line.  So, never will it say that this is it.  This is it.  If you want it exact, then you have to give it."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 882.0,
+            "end": 893.0,
+            "text": " But if your site looks good, then it will not have any problem.  I'm telling you my experience.  Okay.  It will never say that I want it exactly.  And if it says so, then you take it on the call, share it on screen,"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 893.0,
+            "end": 901.0,
+            "text": " tell it to the inspector.  Tell him, how do you feel?  He said, it doesn't look good.  So, you take it directly on the call.  Tell him, how do you feel now?"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 901.0,
+            "end": 908.0,
+            "text": " If it doesn't look good now,  Now, it looks good.  How is this?  You can change it from here.  If he says, this is also a little bigger."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 908.0,
+            "end": 913.0,
+            "text": " Do it.  Okay.  Sometimes, things don't look good.  That's his website.  Do it."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 913.0,
+            "end": 918.0,
+            "text": " Okay.  Never say it.  I'll give you a warning once.  See, it doesn't look good.  It looks good."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 918.0,
+            "end": 924.0,
+            "text": " But if I get it after that, then it's okay.  We should look good.  Okay.  I'll do it.  Okay."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 924.0,
+            "end": 929.0,
+            "text": " So, this is my card.  Okay.  I didn't make it exact.  I'll tell you again.  I want to make it exactly."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 929.0,
+            "end": 934.0,
+            "text": " I want to make it exactly.  I want to make it exactly.  I want to make it exactly.  I want to make it exactly.  I don't use the Flexbox."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 934.0,
+            "end": 939.0,
+            "text": " I use it ideally.  I'll do a grade.  I'll use it now.  I use the Flexbox a lot.  I use it a lot."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 939.0,
+            "end": 944.0,
+            "text": " But we can make it exactly.  We didn't use the exact font.  Now, you can duplicate this card.  You may have some kind of card.  So, I'll put it here."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 944.0,
+            "end": 952.0,
+            "text": " So, now, see, I made another card here.  And I'll give the margin top in the card.  Where's my card?  I'll give the margin of 4 pixels.  So, you see, I have another card."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 952.0,
+            "end": 961.0,
+            "text": " So, I'll get the card card here.  Okay.  And if I want to make it exactly, I'll make it exactly.  Okay.  I'll give the margin of 4 pixels."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 961.0,
+            "end": 966.0,
+            "text": " Okay.  I'll give the margin of 4 pixels.  Okay.  I'll give the margin of 4 pixels.  Okay."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 966.0,
+            "end": 981.0,
+            "text": " And if I want all these cards, all of them, they are,  I'll put the display flex like this.  Although, I'll tell you about the display flex.  Just want to tell you how amazing the Flexbox is.  Because we are going to read it."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 981.0,
+            "end": 988.0,
+            "text": " You will get an idea from it.  That I am using it again and again.  I mean, I am not able to stay without it.  I am using it.  I am doing it."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 988.0,
+            "end": 995.0,
+            "text": " Now, see, it came like this.  You can see it.  So, you can make these cards.  You can make different things here.  This is your website."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 995.0,
+            "end": 1000.0,
+            "text": " Okay.  Now, let's do one more thing on the button.  Cursor pointer.  What do we do?  Cursor pointer."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1000.0,
+            "end": 1019.0,
+            "text": " So, here, cursor pointer is done like this.  Okay.  Now, if you want the button to be hovered, then its background color.  That is a little bit, let us say, color and background color may change.  Okay."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1019.0,
+            "end": 1034.0,
+            "text": " If you want something like this, then you can do that too.  I mean, I want it to be a little dark on the hover.  If it is a little light, then you can do that too.  See, now, I will take it and go like this.  Maybe, I will white it."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1034.0,
+            "end": 1044.0,
+            "text": " I will white it completely.  So, see, it will look like this.  I am not feeling good to white it completely.  I will do one thing.  I will do it a little lighter."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1044.0,
+            "end": 1055.0,
+            "text": " If it looks a little less, then the button is on the right side.  So, you can see it is going like this.  Okay.  So, something is happening when you are taking the pair.  So, you can see it is working."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1055.0,
+            "end": 1066.0,
+            "text": " Okay.  So, I hope you liked this card.  You can do many things in it.  But, now, we will go to give shout out to those who designed this card.  So, I have solved this."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1066.0,
+            "end": 1075.0,
+            "text": " I took a lot of time.  First of all, shout out to Aditya, Irfan Ali.  Shout out to Program in Word.  Shout out to Mohammed Tanveer Alam.  Shout out to Rule Breaker."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1075.0,
+            "end": 1083.0,
+            "text": " Shout out to Alok Chaudhary.  Shout out to RRCM.  Shout out to Darla Foundation.  Shout out to F\u00e9lix for the solution.  They have accepted the challenge."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1083.0,
+            "end": 1093.0,
+            "text": " They are the winners of RRC Gaming.  Finally, you should work on the code.  I want to give shout out to F\u00e9lix,  to Grand Navit Khan,  to Great Navit Khan,"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1093.0,
+            "end": 1103.0,
+            "text": " to Subhash Trikaz,  to Nitin Saxena,  to Saif Ansari,  to Kumal Tariq,  to Sabah Seher,"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1103.0,
+            "end": 1113.0,
+            "text": " to sports talk,  to Dilip Gujar,  to Shiv Mahapur,  to Zain Ali,  to Kaur Zairu,"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1113.0,
+            "end": 1123.0,
+            "text": " to Shakil Ahmed,  to Zubair Khan,  to Kod Vidrohit,  to Priyanshu,  to Idhsevo,"
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1123.0,
+            "end": 1133.0,
+            "text": " to Fun Gamer,  to Uzair Nasir,  to Idhsmi Dilip,  to Rishabh Shakya,  and to Abhishek Katiaan."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1133.0,
+            "end": 1143.0,
+            "text": " So, with this,  we will meet in the solution of this series,  and the next exercise will be more exciting.  So, please download the fun,  and the next exercise will be posted soon."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1143.0,
+            "end": 1153.0,
+            "text": " I will tell you.  If you haven't yet,  and haven't done the code access,  then do it now.  Now, do it now."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1153.0,
+            "end": 1163.0,
+            "text": " Everyone should do the bookmark,  on everyone's laptop.  If you have met me and haven't found a bookmark in your laptop,  then do it.  Click here and save it."
+        },
+        {
+            "number": "32",
+            "title": "Exercise 3 & Solution",
+            "start": 1163.0,
+            "end": 1165.0,
+            "text": " I will see you next time."
+        }
+    ],
+    "text": " In the exercise 3, you guys did a great job. Many people have solved the exercise 3. And I'm really very proud of you guys for learning so much. In today's video, we'll get a shout out. And I'm going to react to your solutions to this video. So that you guys can improve your understanding of CSS. Like the video with high energy and write a sigma badge in the comments section below. Let's go to the computer screen. Let's roll the internet. Alright guys, so I'm back in my computer screen. I'm going to go back to the computer screen. And you guys have done a great job of solving this exercise. And I'm really very proud of you guys for using this exercise. Now what I'm going to do is, I've made an index.html here. And in this index.html, I'm going to design my card. And here in the body, I'm going to put a card and a style. After that, I'm going to give some styles to this card. And here in the body, I'm going to give a grey background color. I've given grey background color. Here in the card, I'm going to give a white background color. So that it looks different. And along with that, I'm going to give a width and height. I'm going to give width to this. Let's say I give width to this. 344 pixels. And I'm going to give height to this. 444 pixels. This is my card. It looks like this. I've written in pixels. It looks like this. I'm going to give it 144 pixels. I'm going to give it 344 pixels. Or 244 also looks good. I just have to design my card. And you can reach the width and height of an ideal card with trial and error. But it's not important now that how it looks. I have to achieve this kind of card. So what I'm going to do in the first step is, I'm going to give it a border radius. And I'm going to give it a border radius of 3 pixels. I can increase it to 7 pixels. Until I achieve a desired curve here. I'm going to put the one I'm going to give here. I'm going to put it in a card named dev.image. Where I'm going to put an image. And I'm going to put an image here. And I'm going to bring this image. Image of a boat. Man with boat. Okay, let's do this. Any image. You can take any image. If you download a stock image. Or if you take a URL of it. It's not a big deal. I'm going to take a URL of this from pixels. And I'm going to put it here. It will overflow. It's overflowing. So for this, you can use WIDT-HITE. I'll give WIDT-HITE. 188 pixels. Okay. And the dot image. I'll give it padding. I'll give it how much padding? Look, 198. This was 194. I said 198. I have 10 pixels left. I'll give it 5-5 pixels from 4. And look, it came out like this. And the border radius. I'll give the border radius. Which was here. You can see. I'll give the image of the dot image. I'll give the image of the dot image. I'll give the image of the IMG. So I gave the border radius. Look, it came out like this. Okay, look. There are 50 ways to design this card. Many people have used the flexbox. I'm giving the challenge. I won't use the flexbox. I'll make a capsules div here. I'll write div.capsules. div.capsules. My capsules will come here. And here I'll put div.content. And here I'll write my H1. And then I'll write the letter Harry. And after that, I'll write a paragraph. In which I'll write my Lorem 23. Or I'll write Lorem 23. Now my dot content. Dot content. I'll say, look, the P of dot content. The font size is less. Okay. What should I do? I'll write 13 pixels. I'll have to increase my card. I'll have to increase the card a little. It won't work like this. Let's increase it. What's the card going to be? I have to change the height of it. I've done 300. Yes, okay. Now, okay. So I've done this card. Now, there's dot content here. So let's give a padding in this. How many padding? Give me 3 pixels. Give me 30 pixels. Give me 30. Okay. I gave 30 pixels. Give me padding. Now, you can see that it looks like this. I definitely have to download the font. Go to Google Fonts. But I'll put two capsules here. First, I'll write a span here. And I'll write nature in the capsule. Okay. I'll write nature here. And I'll do capital N. And the other capsule is my lake. Okay. I'll write lake here. I've written lake here. Simple. And nature and lake. Now the dot capsules. We have to style the span in the dot capsules. How to style it? We have to style it like this. We'll give it a border. Two pixels, solid black. And we'll see that we can give it a bigger day. We'll give it padding. Let us say four pixels. And we'll keep on increasing it if we need it. And the dot capsules, that is this element, will target the dot capsules. What will we do? We'll give padding in the dot capsules. And that will be padding top bottom 0 and left right 34 pixels. And I'm not referring to any sheet. I'm writing it by looking. It's all coming from here. Okay. Padding four pixels. Now I can do two pixels and one pixel. Or if I feel that it's a little dark, I can gray it. Okay. I can add it with border radius. I can add it with border radius. But I'm adding it like this. If I increase it, it will be a goal. Okay. If I add one pixel to the padding, it will be like this. And you can see that I can also reduce the font. I can say that the font size was 12 pixels. So the capsules can be a little smaller. But again, I'll leave it on you. If you want one pixel from top bottom, three pixels from left right, you can do this too. A little capsule will be your chaudi. Oops. Okay. Chaudi will be your little capsule. So yes, you can see here what it looks good. Now look at this at the beginning. I've added a little more. What happens in padding? You can do different values. Like I do this. Okay. So I can control this individually here. What is the padding? Okay. So if I show this to you, open it and browse it. And I'll inspect it right away. So you'll see that this is a span. Look at me carefully. This is a span. I'll close it. There is a span in the capsules. I've given the border in this. And I've given the padding in capsules. So look at this. What is the zero padding? What is the 34 padding? Look, I'll reduce 34. So which one is less? You can see this padding. Okay. Then if I'm reducing this padding, then which one is more? You can see this. So this is of left right. And these two are of zero. The ones that are given are of top bottom. These are of top bottom. So we can give different padding from four directions. If you want. Okay. But I'm not giving it now. Then with that, look at the content. I've given some padding in the content. There is some padding in content and in h1. So let's do one thing. The top bottom padding of h1. Let's do the stark and margin zero. Okay. And let's give a padding zero. Okay. So margin zero, padding zero. Look, it's up here. I have to reduce the font size of content of h1. Okay. So I'll reduce the font size of dot content h1. In fact, I should use h2. I shouldn't use h1. The font size will be reduced. Because h1 is the main heading. This is the card. So I'll write h2 in it. I'll put the secondary heading. So you can see here. I've made this card very closely. If I want to shift this card completely, I can do that too. I'll simply give it on the body. Whatever I want to give. I'll give a padding. Say 45 pixels to the body. It will shift a little. You'll see where the card is. Okay. So the card came out a little. There is some spacing from the top. So I've made it very close. Now if any designer is in touch with me, I'll ask him, which font you've used. Whoever has made this design, I'll ask him, which font you've used. He'll tell me. He'll say, this is his color is gray. So let's make it gray. So my content, his P, his color, I've grayed it. And the content, we can use the font of it. In fact, it's an extension of a word font. It's called word font. Which tells you which font is being used somewhere. But I'll go to Google font and I'll use the pop-ins. And I'm not referring to any paper. I won't download it. Family, if you want, you can download it like this. And then you can install it on your PC. So this will be installed on your PC. But then it will be on your PC. You won't want that. You'll want that when you want, you can use it. So let us say I want to add this one. The bold one. And I'll copy it. The import one. I like it a little more. So I'll copy it. I'll copy it and paste it in my code. And I'll write it here at the top. And by importing it, I'll write this thing here. My pop-ins will be used. So look here, when I'll write it like this. I have to use pop-ins. Although I have imported it. How does it look? It doesn't look bad, by the way. So I can do this. And definitely I can change the font size. Like I did here. And if I do three-fixes, it will be a little more. So I'll do it. I'll do nine-fixes. And this is fine. Then I'll use it on work. I'll use it on nature and lake. So I'll put this in my capsule span. So this is my nature and lake. I know it looks quite different. But again, you can do it. I should increase this too. The border radius. And I've taken one-fixel here. I should do two. The font size should be smaller. I guess six-pixel is a little less. But again, when you make a website, your designer will tell you how to do things. So I've done seven here. Nature, lake, whatever the difference is here. You can see it here. Now I don't like the capsule here. So I'll increase the padding to zero. And I'll increase it a little more. The two-pixels. Yes, six-pixels looks quite good. I've done zero six-pixels. I'll see more spacing here. I think I'm doing the same here. Maybe, maybe, in capsules. First of all, I'll do zero six-pixels of its span. I've done zero six-pixels of it. And the padding of my capsule, which I've given 34, maybe I'll reduce it a little. Should I do 30? I'll do 28. Yes, it looks good. The capsule is here. And the Harry written on the top-bottom looks very bad to me. Look, it's padding on the content. I want to remove the padding of the content. I want to remove the padding of the content. Where is the padding of the content? I'll remove it. I'll do three-pixels of it. Or maybe I'll do three-pixels of it. I'll do 12-pixels of it. Or 13-pixels of it. Okay, from the left-right, 13-pixels of it. From the top-bottom, 13-pixels of it is not good. Okay, 5-13. Yes, it looks good. Maybe I'll increase it a little more. Should I do it with it? Yes, okay. So when you like the card, then you should stop. You like the font sizes? Change it. You don't like the font size of H2? Change it. Okay, so it's not like that. You can't change it. You can definitely change it. Now, let me show you one thing. The card you have here is that we gave the height. If you don't give it height, then it will be auto-adjusted. And maybe I can give it padding in this card. And I'll say that I want only the top-bottom padding. So I'll do 34-pixels of it. Or I want only the bottom padding. So I'll do it 00. And the lower the padding, let me do 34-pixels of it. So I'll do it like this. I've already designed my card. Now, yes, I know I have to make a button. Let's quickly make this button. I forgot that I'll submit the div.button and the button here. And I'll write the text-align in it. I'll center the text-align in this button. First, the dot-button text-align Center. It's on the center. Then I'll style the button after this. You can do it in the dot-button. First, you give it padding. Then you give it 3-pixels. Then you give it border radius. 3-pixels. Let me say 3-pixels. Or 9-pixels. Okay, I gave border radius. What can you do? You can give background color. Blue. And I know this is not blue. This is the color. And when you make websites, you'll get the exact color. Don't worry. And I guess it's white. It's white. It's blue. Actually, this is light blue. This is dark blue. This is light blue. And this is dark blue. Okay. This is dark blue. Okay. There's a little bit of a scene. And it can be increased to padding. Maybe. So, I'll do 0-pixels, 13-pixels. And I'll write read more in it. I'll write read more in the button. Don't worry. I'll write read more. I'll write font font. I'll make font font smaller. So, I'll make font size 12 pixels. And maybe I should give it to the top. Or I'll give it to the top. 4. And if we make font size smaller, then how will it be? If I make it 8 pixels, then how will it be? Yes. Read more. Now, the outline here is coming with border. You'll have to see where it's coming from. So, I'll make the border smaller so that it goes to the border. And you'll know the exact color. It's a little bigger. Maybe I'll make it 7 pixels from here. And maybe I'll make it 9 pixels from here. Maybe I'll increase the font size. And I'll give margin in it. By the way, you can also give margin top. Margin top. And I can give 3 pixels. I can do something like this. And if you want to give more, then you can give more. See, my card is exactly made. It's almost made. If not exactly, then the border radius will have to be a little bigger. To make it more, Yes, now it's okay. 15 pixels is okay. Now, see, we're quite close. But this card is a little light. Okay, let's make it lighter. No problem. So, I've made it lighter. And this read more is also blue. So, I'll make it right. This is also light blue. So, this is from this color. Okay. See, you'll get the exact color. You can also do font width bold. See, you make a website for any freelancing line. So, never will it say that this is it. This is it. If you want it exact, then you have to give it. But if your site looks good, then it will not have any problem. I'm telling you my experience. Okay. It will never say that I want it exactly. And if it says so, then you take it on the call, share it on screen, tell it to the inspector. Tell him, how do you feel? He said, it doesn't look good. So, you take it directly on the call. Tell him, how do you feel now? If it doesn't look good now, Now, it looks good. How is this? You can change it from here. If he says, this is also a little bigger. Do it. Okay. Sometimes, things don't look good. That's his website. Do it. Okay. Never say it. I'll give you a warning once. See, it doesn't look good. It looks good. But if I get it after that, then it's okay. We should look good. Okay. I'll do it. Okay. So, this is my card. Okay. I didn't make it exact. I'll tell you again. I want to make it exactly. I want to make it exactly. I want to make it exactly. I want to make it exactly. I want to make it exactly. I don't use the Flexbox. I use it ideally. I'll do a grade. I'll use it now. I use the Flexbox a lot. I use it a lot. But we can make it exactly. We didn't use the exact font. Now, you can duplicate this card. You may have some kind of card. So, I'll put it here. So, now, see, I made another card here. And I'll give the margin top in the card. Where's my card? I'll give the margin of 4 pixels. So, you see, I have another card. So, I'll get the card card here. Okay. And if I want to make it exactly, I'll make it exactly. Okay. I'll give the margin of 4 pixels. Okay. I'll give the margin of 4 pixels. Okay. I'll give the margin of 4 pixels. Okay. And if I want all these cards, all of them, they are, I'll put the display flex like this. Although, I'll tell you about the display flex. Just want to tell you how amazing the Flexbox is. Because we are going to read it. You will get an idea from it. That I am using it again and again. I mean, I am not able to stay without it. I am using it. I am doing it. Now, see, it came like this. You can see it. So, you can make these cards. You can make different things here. This is your website. Okay. Now, let's do one more thing on the button. Cursor pointer. What do we do? Cursor pointer. So, here, cursor pointer is done like this. Okay. Now, if you want the button to be hovered, then its background color. That is a little bit, let us say, color and background color may change. Okay. If you want something like this, then you can do that too. I mean, I want it to be a little dark on the hover. If it is a little light, then you can do that too. See, now, I will take it and go like this. Maybe, I will white it. I will white it completely. So, see, it will look like this. I am not feeling good to white it completely. I will do one thing. I will do it a little lighter. If it looks a little less, then the button is on the right side. So, you can see it is going like this. Okay. So, something is happening when you are taking the pair. So, you can see it is working. Okay. So, I hope you liked this card. You can do many things in it. But, now, we will go to give shout out to those who designed this card. So, I have solved this. I took a lot of time. First of all, shout out to Aditya, Irfan Ali. Shout out to Program in Word. Shout out to Mohammed Tanveer Alam. Shout out to Rule Breaker. Shout out to Alok Chaudhary. Shout out to RRCM. Shout out to Darla Foundation. Shout out to F\u00e9lix for the solution. They have accepted the challenge. They are the winners of RRC Gaming. Finally, you should work on the code. I want to give shout out to F\u00e9lix, to Grand Navit Khan, to Great Navit Khan, to Subhash Trikaz, to Nitin Saxena, to Saif Ansari, to Kumal Tariq, to Sabah Seher, to sports talk, to Dilip Gujar, to Shiv Mahapur, to Zain Ali, to Kaur Zairu, to Shakil Ahmed, to Zubair Khan, to Kod Vidrohit, to Priyanshu, to Idhsevo, to Fun Gamer, to Uzair Nasir, to Idhsmi Dilip, to Rishabh Shakya, and to Abhishek Katiaan. So, with this, we will meet in the solution of this series, and the next exercise will be more exciting. So, please download the fun, and the next exercise will be posted soon. I will tell you. If you haven't yet, and haven't done the code access, then do it now. Now, do it now. Everyone should do the bookmark, on everyone's laptop. If you have met me and haven't found a bookmark in your laptop, then do it. Click here and save it. I will see you next time."
+}

@@ -1,0 +1,1237 @@
+{
+    "chunks": [
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 0.0,
+            "end": 17.6,
+            "text": " In today's video, we will see how to handle Post Request, Post Request, Delete Request, and Put Request.  We will see the concept of Chaining.  And then we will see how to serve static files in Express.  Like this video and share it in the comments section.  Do give us your Java Slipped Up."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 17.6,
+            "end": 39.7,
+            "text": " Let's go to the Internet.  Let's go to the Internet.  So guys, in today's video, we will see Post and Other Request.  First of all, I will make Main.js.  As I have already told you how to make Main.js."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 39.7,
+            "end": 61.7,
+            "text": " To take the Express app, we go to Express.js documentation.  To take a minimal application.  We go to the Getting Started and put the basic application of Hello World.  I have told you that if you want to take the Get request, you can go to the Get and write the app.get.  And what you have to do after writing the Node, is to write the Node.js."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 61.7,
+            "end": 70.7,
+            "text": " And what happened?  It is not because I have not written the Node.js.  Because I have not written the NPM Minutes minus sign.  Hey, initialize the NPM Project.  NPM Minutes minus Y."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 70.7,
+            "end": 80.7,
+            "text": " What is the hurry?  This is basically what I am saying.  And I am saying that NPM I express at the rate 4.  So that the version 4 is installed.  How will the work of Express work?"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 80.7,
+            "end": 93.7,
+            "text": " Let the Node modules be a folder.  And the first thing I have put in today's agenda is Post request.  And the other requests we will handle.  So getting requests is very easy.  You start your Express app."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 93.7,
+            "end": 107.7,
+            "text": " In fact, let's do it with Nodemon.  When Nodemon has installed.  Why do we have Nodemon?  And if we do localhost colon 3000, Hello World has come here.  The benefit of Nodemon is that if we do Hello World 2,"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 107.7,
+            "end": 120.7,
+            "text": " It will automatically restart the server.  And this is a very good thing that the server starts.  Now I want to tell you that if I want to hit the post request.  What is this post request?  I have already told you that these requests are of many types."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 120.7,
+            "end": 134.7,
+            "text": " Get take, post take, put take, delete.  And the work of this type of request is that the get request is  To hit the basic request.  When you write in the browser, google.com or I have written this too.  On the website of Express.js."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 134.7,
+            "end": 143.7,
+            "text": " So whenever I write and I enter.  So this is a basic get request.  This is called get request.  The browser uses the default request.  That is a get request."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 143.7,
+            "end": 153.7,
+            "text": " Now the thing is that sometimes we have to send passwords.  We have to send sensitive information.  Like I have to log in on Facebook.  The email is password.  These two things will go to the server."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 153.7,
+            "end": 165.7,
+            "text": " And when these two things will go to the server,  Then it will not log in.  So because these two things will log in on the server.  I have to send sensitive information.  I cannot afford to put it in the URL."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 165.7,
+            "end": 174.7,
+            "text": " So if you say that,  Put the question mark, user name is equal to this.  And password is equal to this.  No.  It will log in on the server."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 174.7,
+            "end": 184.7,
+            "text": " And because it will log in on the server.  I don't want anyone to see the server logs.  Why would I want anyone to see the server logs?  I don't want this at all.  So that's why we use the post request."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 184.7,
+            "end": 196.7,
+            "text": " There is a limit in get request.  If I search here google.  Get request limit.  So here the character limit is 8 or 9 bytes.  I guess limit is the limit of get request."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 196.7,
+            "end": 206.7,
+            "text": " And that limit can be passed very quickly.  If you have put a lot of data in the URL.  So that's why get request is very less.  The queries that we have,  To send to the server."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 206.7,
+            "end": 217.7,
+            "text": " The small character queries are used to send to the server.  Rest, there is sensitive information.  There are files.  Or any kind of data which is very much.  Like the content page."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 217.7,
+            "end": 229.7,
+            "text": " Like the blog of the entire HTML.  The content of it.  You have to send it to the server.  So you will send it to the post request.  So can this server handle the post request?"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 229.7,
+            "end": 235.7,
+            "text": " We saw get.  Yes.  It can do it very easily.  And we just have to do it.  That I will come here."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 235.7,
+            "end": 245.7,
+            "text": " And I will write here app.post.  Something like this.  And here I will write hello word.post.  And I will put a console log.  Look, the difference between res.send and console log."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 245.7,
+            "end": 259.7,
+            "text": " The difference is that when we write console log.  Then what happens?  I write hey it's a get request.  And when we send res.send here.  So basically what is here is that you get the output."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 259.7,
+            "end": 265.7,
+            "text": " That comes here hello word 2.  But in my server console.  Which is in my server.  I do one thing.  I take it here."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 265.7,
+            "end": 273.7,
+            "text": " As a new tab.  By the way, you can do this if you don't know.  You can open a server as a new tab.  Now look here.  First console.log."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 273.7,
+            "end": 282.7,
+            "text": " Hey it's a get request.  And here I will do console.log.  Hey it's a post request.  And if I do a format document.  Then the spacing gets better."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 282.7,
+            "end": 290.7,
+            "text": " And nothing more happens.  The code looks a little beautiful.  So I will put the get request here.  Refresh it again.  So look here."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 290.7,
+            "end": 298.7,
+            "text": " Hey it's a get request.  I want to hit post request on the server.  And I want to test it.  Is it working or not?  It's not working."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 298.7,
+            "end": 310.7,
+            "text": " By hitting post request.  To hit post request.  I will write app.use.express.static.  And I will put it in public.  So we saw in the last video."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 310.7,
+            "end": 320.7,
+            "text": " If you want to serve a public folder.  Something like this.  You know in public.  I will make my page.html.  And what should I do here?"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 320.7,
+            "end": 331.7,
+            "text": " Write a post request.  I am just testing the post request.  I have made an API.  And I want to see if its post request is working or not.  I want to check."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 331.7,
+            "end": 337.7,
+            "text": " Get request can be checked with browser.  How to do post?  How to do post?  So what will we do?  We will put a script here."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 337.7,
+            "end": 346.7,
+            "text": " And we will write in the script.  A async function.  Async function.  Test post.  And what will this function do?"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 346.7,
+            "end": 359.7,
+            "text": " We will call it first.  Test post.  And in this function.  We will simply write let A is equal to fetch.  And here we will write."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 359.7,
+            "end": 367.7,
+            "text": " What will we write?  Slash.  After slash we will write.  My page.html.  And what will we do in this?"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 367.7,
+            "end": 375.7,
+            "text": " We will give a post request.  And here we will write.  Method is equal to.  Method colon.  In double quotes."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 375.7,
+            "end": 383.7,
+            "text": " In double quotes.  P-O-S-T post.  So I am basically saying.  Hit post request.  And after this I will write."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 383.7,
+            "end": 390.7,
+            "text": " Let B is equal to await.  B is equal to await.  And I will write.  A.txt.  Because if the data is not coming."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 390.7,
+            "end": 396.7,
+            "text": " I will not write A.txt.  And this await will also come here.  And if you are looking for this alien.  If you are looking for this.  What are you doing?"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 396.7,
+            "end": 403.7,
+            "text": " Where will I get this from?  So brother.  Access the sigma's playlist.  And see from the beginning.  If it doesn't come."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 403.7,
+            "end": 409.7,
+            "text": " If it comes.  Then it's very good.  Move ahead.  Now see what I will do here.  That my page.html."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 409.7,
+            "end": 415.7,
+            "text": " To see.  I will go here.  Slash.  My page.html.  And what is my page.html."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 415.7,
+            "end": 426.7,
+            "text": " Test post request.  And if you see the console.  If you see the console.  Then it says.  Server responded with a status of 4.0.4."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 426.7,
+            "end": 437.7,
+            "text": " Actually I will hit slash.  Because we are handling the slash on the post request.  Slash endpoint.  And I will reload the page.  And I just want you to see."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 437.7,
+            "end": 447.7,
+            "text": " I hope you can see my console.  Yes you can see my console.  And see hello word post is on the console.  So.  Post request is on the server."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 447.7,
+            "end": 453.7,
+            "text": " And it responded.  Hello word post.  Will this console come.  Yes it should.  See."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 453.7,
+            "end": 459.7,
+            "text": " And this came.  See it's a post request.  So.  We made a HTML page here.  Why did we make it."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 459.7,
+            "end": 467.7,
+            "text": " Because I wanted to test the post request on the slash endpoint.  And I passed it.  And showed the data.  But brother.  Tell me something."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 467.7,
+            "end": 480.7,
+            "text": " To test the post request.  I will have to make a whole HTML page.  Is there any easy way to test the post request.  I mean you should understand something.  I want to give my client API's."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 480.7,
+            "end": 485.7,
+            "text": " My client said.  Make API's.  I don't know.  Make API's.  I am saying."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 485.7,
+            "end": 494.7,
+            "text": " Make API's.  I will test it.  How will I test it.  And if I am testing it.  This doesn't look like the best way."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 494.7,
+            "end": 504.7,
+            "text": " This is definitely not the best way.  So what will I do.  I will make my life easier.  I will test all the APIs easily.  Because I won't make one or two."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 504.7,
+            "end": 512.7,
+            "text": " So I won't make any function for all the APIs.  And I will test it in this browser.  No.  We will install the postman.  But wait."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 512.7,
+            "end": 519.7,
+            "text": " Be patient.  Be patient.  We will see other things first.  After that we will install the postman.  Okay."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 519.7,
+            "end": 527.7,
+            "text": " So whatever I wanted to tell you.  You didn't understand.  We can handle the post request here.  Can we handle the put request.  Yes."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 527.7,
+            "end": 535.7,
+            "text": " So what is put request.  It is used to update the put request.  At one end point we can make a put request.  I will put it here.  Put."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 535.7,
+            "end": 546.7,
+            "text": " And similarly you can also post the deleted request.  You can also test the deleted request.  So if I write the p.o.d. put here.  What should be here.  Hello word put should come."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 546.7,
+            "end": 552.7,
+            "text": " Okay.  So let's test it.  Let's see it by hitting it.  Hello word put came.  It means put request is also working."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 552.7,
+            "end": 559.7,
+            "text": " Here also put should come.  It is a put request.  Okay.  So the function of put request is also working.  And it will also work for delete."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 559.7,
+            "end": 565.7,
+            "text": " You can do the test if you want.  Okay.  So do the test.  Don't trust me.  Do the test."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 565.7,
+            "end": 573.7,
+            "text": " Okay.  So you made different methods.  You said that you will handle the post request.  You will handle the put request.  You can also make the delete request."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 573.7,
+            "end": 583.7,
+            "text": " Okay.  Now what happens.  You can chain it in Express.  Chaining means you can do all the functions of one end point.  You can do it on one side."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 583.7,
+            "end": 590.7,
+            "text": " You can do it on the other side.  And it looks a little better.  Okay.  Some people may know some people who don't know.  They don't want to know."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 590.7,
+            "end": 597.7,
+            "text": " But they do syntactic.  It will work.  No error will be thrown.  Okay.  So basically we are saying app.get and slash."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 597.7,
+            "end": 606.7,
+            "text": " We are doing this kind of get request.  Then we are saying dot post.  We have written app once.  So this syntax also works.  I want to tell you this by combining it."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 606.7,
+            "end": 614.7,
+            "text": " And the one I just wrote.  App.get slash.  And after that I wrote for get,  For post, for put.  For example if I just separate it from app.put."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 614.7,
+            "end": 620.7,
+            "text": " It will work.  Okay.  This is not that big thing.  But you should know.  If you see the syntax."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 620.7,
+            "end": 627.7,
+            "text": " At least this should be.  I know what is going on.  Okay.  So you can test it like this.  Now."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 627.7,
+            "end": 633.7,
+            "text": " Chaining of request.  I told you this.  Chaining of request.  You can chain it one by one.  Now what will happen."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 633.7,
+            "end": 643.7,
+            "text": " You will have to serve HTML files in your projects.  Because whatever project you make.  Whatever happens.  You will make a real-world project.  If someone will give you work."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 643.7,
+            "end": 648.7,
+            "text": " Then he will not say.  Make an API.  And then test it.  No.  He will say."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 648.7,
+            "end": 653.7,
+            "text": " I want a website.  I want a blog.  I want a blog.  So you have to serve HTML.  So how will you serve HTML."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 653.7,
+            "end": 661.7,
+            "text": " So to serve HTML.  There is a way.  You make a folder in front of a template.  Just to organize things.  And I will put it in there."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 661.7,
+            "end": 667.7,
+            "text": " Index.html.  Or any about.html.  And I will write it with a boilerplate.  This is index.html.  Okay."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 667.7,
+            "end": 676.7,
+            "text": " Save.  Document.  And I will give it a capital.  I can send this index.html.  And I can say."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 676.7,
+            "end": 683.7,
+            "text": " App.get.  And I will write it here.  Slash.  And I will say.  Index."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 683.7,
+            "end": 690.7,
+            "text": " Okay.  And I will write slash index.  I want to make an endpoint.  And I will just paste it here.  I will paste it like this."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 690.7,
+            "end": 699.7,
+            "text": " Because who will write.  And the whole thing is so big.  So I have pasted it here.  So I will paste it here.  And I will go to slash index."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 699.7,
+            "end": 708.7,
+            "text": " So I should write it as.  It's index.  If I write it's index here.  So that is common sense.  So if I write hello word index here."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 708.7,
+            "end": 717.7,
+            "text": " So I should see it here.  So hello word index I have written here.  I will write slash index here.  So index.html.  Not index.html."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 717.7,
+            "end": 724.7,
+            "text": " Not index.html.  Not index.html.  I want this index.  I will give space.  Hello word index."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 724.7,
+            "end": 733.7,
+            "text": " Okay.  So you can see.  This is slash index endpoint.  But here hello word index doesn't go here.  I don't want hello word index."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 733.7,
+            "end": 740.7,
+            "text": " I want this HTML page to be rendered.  Okay.  I will do one thing.  I will use a bolt tag here.  Hey I am bolt."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 740.7,
+            "end": 752.7,
+            "text": " Okay.  I want to render a proper HTML page.  So if I want to render a proper HTML page.  So I will use a function called send file.  In which I will give the name of the template."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 752.7,
+            "end": 762.7,
+            "text": " So I will say templates.  Okay.  So I will write slash or template slash index.html.  Okay.  So res.send file template slash index.html."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 762.7,
+            "end": 770.7,
+            "text": " And you will see what will happen to me now.  As soon as I reload it.  I will get an error.  You will get an error.  Why did you get an error?"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 770.7,
+            "end": 779.7,
+            "text": " You said send file function works.  Yes it works.  But you have to give an absolute path to people.  You are giving relative path.  Look."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 779.7,
+            "end": 787.7,
+            "text": " You are telling it.  There is an index.html file in the templates folder.  Where is the template folder?  You don't know where it is.  You don't know where the computer is."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 787.7,
+            "end": 796.7,
+            "text": " You don't know where the express is.  Now tell me where it is.  What do you have to do here?  You have to specify here.  Where is it?"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 796.7,
+            "end": 803.7,
+            "text": " Okay.  So look.  If you read carefully.  It says you specify root or give absolute path.  So I am going to specify root."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 803.7,
+            "end": 812.7,
+            "text": " So what will I write here?  I will say root.  And what will I write here?  Underscore underscore done name.  Which returns the directory of this project."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 812.7,
+            "end": 822.7,
+            "text": " When I will do this.  Now here it says no such file or directory.  I wrote templates.  I wrote templates.  I made a spelling mistake by mistake."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 822.7,
+            "end": 832.7,
+            "text": " So I will reload it.  See this HTML file is serving me.  Okay.  So like this you serve HTML files with res.send file.  If you want to give text, write res.send."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 832.7,
+            "end": 842.7,
+            "text": " What are the other methods like this?  How will I know?  So I have seen all the methods from documentation.  But what I did to make it easier for you.  Like I took a screenshot from documentation."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 842.7,
+            "end": 848.7,
+            "text": " And now you download res.send.  And res.send.  Res.send.  Res.send.  Res.send."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 848.7,
+            "end": 855.7,
+            "text": " Res.send.  You can use all these.  Isn't it amazing?  I have put it here for you.  You will get the source code on GitHub."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 855.7,
+            "end": 862.7,
+            "text": " You will see this too.  So it is easy for you.  It is one thing to talk 100 things.  Okay.  So what will be res.redirect from res.redirect?"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 862.7,
+            "end": 869.7,
+            "text": " Try these.  Res.send is important.  Sometimes we want to make an API.  Like I say.  I will copy this app.get."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 869.7,
+            "end": 878.7,
+            "text": " And I will copy this app.  And paste it here.  And I want to say that the slash API.  The slash API.  Returns the JSON."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 878.7,
+            "end": 886.7,
+            "text": " So I can say res.json.  And here.  A1, B2, C3, D4.  We can do it like this.  Okay."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 886.7,
+            "end": 896.7,
+            "text": " And I will document this.  And I will go to slashapi.  And I will go to slashapi.  And I will go to slashapi.  And I will go to slashapi."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 896.7,
+            "end": 904.7,
+            "text": " And I will go to slashapi.  And this JSON is returning.  Okay.  Now I will show you something.  I have installed an extension."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 904.7,
+            "end": 913.7,
+            "text": " It is called JSON for Matter.  So what is it that it is showing me like this?  So what is it that it beautifies.  What does it beautify.  It is showing you four items."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 913.7,
+            "end": 922.7,
+            "text": " If you have complicated JSON.  Suppose I write JSON like this.  Suppose I say here.  Name Harry.  Suppose I write name."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 922.7,
+            "end": 931.7,
+            "text": " And here I write Harry.  And I write Jerry.  So this JSON will look like this.  So formatting gets better.  You can do this."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 931.7,
+            "end": 938.7,
+            "text": " You can do this.  So this extension passes JSON.  And if you want to see raw JSON.  You can see that too.  That is your wish."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 938.7,
+            "end": 950.7,
+            "text": " So you can send JSON like this.  And in the same way you can download the file in Express.  You can do other things like that.  Which is in responsemethods.png.  Like you can redirect it."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 950.7,
+            "end": 961.7,
+            "text": " You can end the response process here.  So your response process will not go ahead.  When I tell you middleware.  You will know what happens.  When we write app.use."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 961.7,
+            "end": 967.7,
+            "text": " We are using middleware.  When we write express.static.  We are using middleware.  I will tell you everything.  What is middleware."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 967.7,
+            "end": 974.7,
+            "text": " This is the topic of the next video.  And I will tell you how to use middleware.  What happens.  I will explain the whole basics.  You will never have doubts about middleware."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 974.7,
+            "end": 982.7,
+            "text": " This is my guarantee.  So if I come back to the agenda.  We have seen this.  We have seen this.  Installing postman."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 982.7,
+            "end": 989.7,
+            "text": " What is this.  Look.  Postman is a software.  Now what to do.  Just write postman on Google."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 989.7,
+            "end": 1000.7,
+            "text": " There are many extensions.  People say postman is alternative.  Even I used to use a extension called.thunder client.  But actually postman is.  What happens."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1000.7,
+            "end": 1011.7,
+            "text": " If you like another extension.  Postman is an industry grade thing.  You will go anywhere.  Postman will be caught.  And you have to work on postman."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1011.7,
+            "end": 1020.7,
+            "text": " If you are using their entire company.  You will not be able to do anything.  So you have to use postman.  So go here and sign up.  Free."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1020.7,
+            "end": 1026.7,
+            "text": " Sign up.  Sign in.  Login the account.  Come back here.  And click on download desktop app."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1026.7,
+            "end": 1034.7,
+            "text": " This desktop app will download.  Download 64 bit.  I have done it in Windows.  It is in Mac.  If Linux is in Linux."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1034.7,
+            "end": 1043.7,
+            "text": " Then install it.  You can see that.  Now after doing this.  Install it like a game.  I have already downloaded it."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1043.7,
+            "end": 1052.7,
+            "text": " Install it.  They do not install games like GTA.  People never say that GTA game is not installed.  People say that postman is not working.  And authorize it."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1052.7,
+            "end": 1058.7,
+            "text": " Authorize it.  This is installed.  My PC is installed.  You can also install it.  And what can you do after this."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1058.7,
+            "end": 1068.7,
+            "text": " You can make a new workspace.  And you can make a new request for new.  You can make a new request for new.  What will I do here.  I already have a new workspace."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1068.7,
+            "end": 1082.7,
+            "text": " You can make a new workspace.  You can say here.  I am making a workspace in the name of Sigma Web Development Express.  So I am making a blank workspace.  Now it is saying to explore the template."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1082.7,
+            "end": 1089.7,
+            "text": " What do you want to do.  You want to develop API.  You want to demo API.  What do you want.  I will say make my blank workspace."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1089.7,
+            "end": 1096.7,
+            "text": " Thank you so much.  I will do it myself.  So it is saying to make a workspace.  Tell me the name.  I have made the name."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1096.7,
+            "end": 1114.7,
+            "text": " Sigma Web Development Express.  I will write here.  This extension is for Sigma.  Now who can access.  You can access in the media team."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1114.7,
+            "end": 1125.7,
+            "text": " Why do I give public.  Click on create.  And your workspace will be made.  Which means you can click on go to workspace.  And your workspace will be made here."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1125.7,
+            "end": 1137.7,
+            "text": " Now its UI will change.  All these gifts will be useful.  You will be useful.  Now click on new workspace.  And here when you click on localhost."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1137.7,
+            "end": 1150.7,
+            "text": " Http.double slash localhost.  And when you click on get request.  Then hello word 2 came.  Why hello word 2.  Because I have handled the get request."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1150.7,
+            "end": 1162.7,
+            "text": " That hello word 2 will be sent in text.  If I send it again.  Then it will give me 21.  So what is the use of doing this.  You will say I can check in browser."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1162.7,
+            "end": 1170.7,
+            "text": " Can you get request.  Can't post.  Can't directly go to browser.  Can't put in URL bar.  Now what to do here."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1170.7,
+            "end": 1179.7,
+            "text": " You want to save it.  Click on save.  Make a collection here.  Now what happens in workspace.  I have made a collection here."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1179.7,
+            "end": 1187.7,
+            "text": " Home.  I will put the home APIs here.  I will put the slash endpoints here.  And what will I do.  Click on create."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1187.7,
+            "end": 1196.7,
+            "text": " And save it in this request.  Now I can change the name of this request.  I am saying get home.  That is slash.  That is my home."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1196.7,
+            "end": 1205.7,
+            "text": " After that I can duplicate it.  Click on duplicate.  And I can rename it.  And I can say post home.  That is post request on home."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1205.7,
+            "end": 1211.7,
+            "text": " What will happen.  And I will file a send file here.  I have filed a send file.  Hello word post came.  So what can I do."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1211.7,
+            "end": 1220.7,
+            "text": " I can save it.  I have closed the postman.  I have not played postman.  I have not played postman.  I have started postman again."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1220.7,
+            "end": 1230.7,
+            "text": " I have started postman again.  I can resume my work here.  I can test APIs here.  Now I have made a request here.  I will duplicate it."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1230.7,
+            "end": 1241.7,
+            "text": " And you can press control.  And you can say API home.  I will do slash API here.  I will put postman here.  If I try post request on API,"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1241.7,
+            "end": 1250.7,
+            "text": " Nothing will happen.  See here it is saying cannot post.  But if I get request on API home,  Then you see I got a JSON.  I can click on pretty here."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1250.7,
+            "end": 1256.7,
+            "text": " And I can specify.  Raw is coming like this.  So I will click on pretty.  This is by default.  I am giving pretty."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1256.7,
+            "end": 1266.7,
+            "text": " And the work that I was doing  with JSON for Metra extension.  I can do it directly here.  So we get this very good benefit.  So the benefit of working in postman"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1266.7,
+            "end": 1274.7,
+            "text": " is that it is an industry standard.  Now what happens?  Suppose you have written all the APIs for home.  You have written for about.  You have written for everything."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1274.7,
+            "end": 1283.7,
+            "text": " Now you want to give it to a friend.  So what will you do now?  You will export your collection.  You will click here.  I will tell you in a moment."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1283.7,
+            "end": 1290.7,
+            "text": " Where do you have to click on?  To export the collection.  We will go to collections.  And we will click here.  And we will export this collection."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1290.7,
+            "end": 1298.7,
+            "text": " So this will export this collection.  So what will happen?  You can give this to your friend.  You can give the whole collection.  And when you give the postman collection to a friend."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1298.7,
+            "end": 1307.7,
+            "text": " Then you will get all the requests.  Now what is here?  You can make a folder.  Suppose you have to make a folder in home.  You can make a folder."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1307.7,
+            "end": 1318.7,
+            "text": " So you can make a lot of your collections.  And you can share your friends.  So this is the benefit of using postman.  There are many other features in postman.  You can see."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1318.7,
+            "end": 1328.7,
+            "text": " And I just want to tell you that  At least we have our APIs.  We have tested them.  So I fill the same API again and again.  Here I fill the data."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1328.7,
+            "end": 1338.7,
+            "text": " I fill the authorization.  So I don't have to fill all the data.  I get the benefit.  So this is very important.  When you are making a big project."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1338.7,
+            "end": 1348.7,
+            "text": " So I hope you understood the use of postman.  We have seen this too.  Now I will tell you about Express Router.  What is Express Router?  Express Router is that"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1348.7,
+            "end": 1362.7,
+            "text": " It helps you organize things.  What are you talking about?  How does it help you organize?  This is not organized.  Now I will show you something."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1362.7,
+            "end": 1374.7,
+            "text": " This file is already congested.  You have to believe that this is a 30-line file.  It is already congested.  Now you want to add a block in existing website.  You say that I want to add a block too."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1374.7,
+            "end": 1387.7,
+            "text": " Now because you want to add a block too.  You have to make a slash block endpoint.  Slash block slash block post endpoint.  Slash block slash about.  If you add all the endpoints here."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1387.7,
+            "end": 1397.7,
+            "text": " Your file will get cluttered.  Your file will become cluttered.  What will you do?  You can use Routes.  You will make a folder called Routes."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1397.7,
+            "end": 1415.7,
+            "text": " And you will say block.js.  I will handle all the routes of block.  The example of this is given in documentation.  Documentation says that you make a route file.  And export the file like this."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1415.7,
+            "end": 1425.7,
+            "text": " What will you do?  By the way, I am removing this middleware.  I will tell you in the next video about middleware.  But here you see that I made a home route.  And made an about route."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1425.7,
+            "end": 1438.7,
+            "text": " And I want to make another route.  And that will be block post.  Block post slash slug.  And I will write here.  Fetch the block post for."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1438.7,
+            "end": 1453.7,
+            "text": " And I will write here dollar.  And I will write request.params.slug.  And after doing this, I will write about block.  And I will write here my main.js.  I forgot the syntax of mallu."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1453.7,
+            "end": 1472.7,
+            "text": " So I will copy and paste these lines.  And here they have made birds.  But I will block.  So I will say that my block.  Is being handled by block."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1472.7,
+            "end": 1486.7,
+            "text": " What does this mean?  I will tell you.  Dot slash route slash block.  So I am saying that any endpoint starting from slash block.  Will handle this file."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1486.7,
+            "end": 1499.7,
+            "text": " Similarly, I can say that any route related to slash shop.  Will handle any other file.  So I can do all this.  If I go to slash block.  Then this route will handle."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1499.7,
+            "end": 1509.7,
+            "text": " This handler will handle.  If I go to slash block slash about.  Then this will handle.  Why?  Because I said that the endpoints starting from slash block."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1509.7,
+            "end": 1516.7,
+            "text": " Is handling this.  Okay.  Let's test it.  Let's see that it will work.  It's air-conditioned."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1516.7,
+            "end": 1526.7,
+            "text": " So here I am writing slash block.  I am writing birds on home.  I think I changed it to blocks.  I will block it.  And I will refresh it."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1526.7,
+            "end": 1539.7,
+            "text": " I will refresh this.  So it will go to block home.  If I write slash blocks slash intro to the neighbor.  I think I made the block post as the endpoint.  Block post."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1539.7,
+            "end": 1552.7,
+            "text": " Block P O S T is the spelling of the post.  And I will have to write slash block.  Because slash blocks slash block post.  Fetch the block post for intro to the neighbor.  So the endpoints starting from slash blocks."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1552.7,
+            "end": 1559.7,
+            "text": " Who has handled it.  Has handled this file.  And how to separate files like this.  What is the benefit of this.  Organization."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1559.7,
+            "end": 1566.7,
+            "text": " We got organization.  That is,  Block.js can work independently.  Or,  I mean, there is no one spread."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1566.7,
+            "end": 1573.7,
+            "text": " There is no way.  There is no way.  There should be no way in the code.  So there is no way.  So we will organize it."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1573.7,
+            "end": 1581.7,
+            "text": " We have a blog.  Suppose a shop.js.  I want to make another route.  I want to make a set of routes.  Shop.js."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1581.7,
+            "end": 1591.7,
+            "text": " And I say that the shop.  That handle it.  I will write slash shop.  And here I will write shop.  Oops."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1591.7,
+            "end": 1599.7,
+            "text": " I will write shop.  And here I will do the same.  I will do it a little early.  It is a little boring.  I will do it early."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1599.7,
+            "end": 1608.7,
+            "text": " And in the shop.js,  I copy the content from the blog.js.  And I make only one route this time.  Slash shop.  Slash about."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1608.7,
+            "end": 1617.7,
+            "text": " About shop.  And here I will write shop.  Home page.  So what will happen is that,  If I go to the slash shop here."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1617.7,
+            "end": 1626.7,
+            "text": " So what will happen is that you will get the shop.  Home page.  And you can handle different routes from here.  So here I hope you understood.  Things."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1626.7,
+            "end": 1634.7,
+            "text": " How it happens.  So I will put all the source code on the GitHub.  You will get it on time.  And along with that,  If you are not accessing the playlist."
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1634.7,
+            "end": 1644.7,
+            "text": " Do access it.  If you want to know when the video is uploaded.  If not, then do check the bookmark.  Did I put it in the video?  Because if I put it in the video,"
+        },
+        {
+            "number": "89",
+            "title": "Response, Request and Routers in Express",
+            "start": 1644.7,
+            "end": 1658.7,
+            "text": " You will get it in the playlist.  That's all for now.  Thank you so much guys for watching this video.  And I will see you next time.  Bye."
+        }
+    ],
+    "text": " In today's video, we will see how to handle Post Request, Post Request, Delete Request, and Put Request. We will see the concept of Chaining. And then we will see how to serve static files in Express. Like this video and share it in the comments section. Do give us your Java Slipped Up. Let's go to the Internet. Let's go to the Internet. So guys, in today's video, we will see Post and Other Request. First of all, I will make Main.js. As I have already told you how to make Main.js. To take the Express app, we go to Express.js documentation. To take a minimal application. We go to the Getting Started and put the basic application of Hello World. I have told you that if you want to take the Get request, you can go to the Get and write the app.get. And what you have to do after writing the Node, is to write the Node.js. And what happened? It is not because I have not written the Node.js. Because I have not written the NPM Minutes minus sign. Hey, initialize the NPM Project. NPM Minutes minus Y. What is the hurry? This is basically what I am saying. And I am saying that NPM I express at the rate 4. So that the version 4 is installed. How will the work of Express work? Let the Node modules be a folder. And the first thing I have put in today's agenda is Post request. And the other requests we will handle. So getting requests is very easy. You start your Express app. In fact, let's do it with Nodemon. When Nodemon has installed. Why do we have Nodemon? And if we do localhost colon 3000, Hello World has come here. The benefit of Nodemon is that if we do Hello World 2, It will automatically restart the server. And this is a very good thing that the server starts. Now I want to tell you that if I want to hit the post request. What is this post request? I have already told you that these requests are of many types. Get take, post take, put take, delete. And the work of this type of request is that the get request is To hit the basic request. When you write in the browser, google.com or I have written this too. On the website of Express.js. So whenever I write and I enter. So this is a basic get request. This is called get request. The browser uses the default request. That is a get request. Now the thing is that sometimes we have to send passwords. We have to send sensitive information. Like I have to log in on Facebook. The email is password. These two things will go to the server. And when these two things will go to the server, Then it will not log in. So because these two things will log in on the server. I have to send sensitive information. I cannot afford to put it in the URL. So if you say that, Put the question mark, user name is equal to this. And password is equal to this. No. It will log in on the server. And because it will log in on the server. I don't want anyone to see the server logs. Why would I want anyone to see the server logs? I don't want this at all. So that's why we use the post request. There is a limit in get request. If I search here google. Get request limit. So here the character limit is 8 or 9 bytes. I guess limit is the limit of get request. And that limit can be passed very quickly. If you have put a lot of data in the URL. So that's why get request is very less. The queries that we have, To send to the server. The small character queries are used to send to the server. Rest, there is sensitive information. There are files. Or any kind of data which is very much. Like the content page. Like the blog of the entire HTML. The content of it. You have to send it to the server. So you will send it to the post request. So can this server handle the post request? We saw get. Yes. It can do it very easily. And we just have to do it. That I will come here. And I will write here app.post. Something like this. And here I will write hello word.post. And I will put a console log. Look, the difference between res.send and console log. The difference is that when we write console log. Then what happens? I write hey it's a get request. And when we send res.send here. So basically what is here is that you get the output. That comes here hello word 2. But in my server console. Which is in my server. I do one thing. I take it here. As a new tab. By the way, you can do this if you don't know. You can open a server as a new tab. Now look here. First console.log. Hey it's a get request. And here I will do console.log. Hey it's a post request. And if I do a format document. Then the spacing gets better. And nothing more happens. The code looks a little beautiful. So I will put the get request here. Refresh it again. So look here. Hey it's a get request. I want to hit post request on the server. And I want to test it. Is it working or not? It's not working. By hitting post request. To hit post request. I will write app.use.express.static. And I will put it in public. So we saw in the last video. If you want to serve a public folder. Something like this. You know in public. I will make my page.html. And what should I do here? Write a post request. I am just testing the post request. I have made an API. And I want to see if its post request is working or not. I want to check. Get request can be checked with browser. How to do post? How to do post? So what will we do? We will put a script here. And we will write in the script. A async function. Async function. Test post. And what will this function do? We will call it first. Test post. And in this function. We will simply write let A is equal to fetch. And here we will write. What will we write? Slash. After slash we will write. My page.html. And what will we do in this? We will give a post request. And here we will write. Method is equal to. Method colon. In double quotes. In double quotes. P-O-S-T post. So I am basically saying. Hit post request. And after this I will write. Let B is equal to await. B is equal to await. And I will write. A.txt. Because if the data is not coming. I will not write A.txt. And this await will also come here. And if you are looking for this alien. If you are looking for this. What are you doing? Where will I get this from? So brother. Access the sigma's playlist. And see from the beginning. If it doesn't come. If it comes. Then it's very good. Move ahead. Now see what I will do here. That my page.html. To see. I will go here. Slash. My page.html. And what is my page.html. Test post request. And if you see the console. If you see the console. Then it says. Server responded with a status of 4.0.4. Actually I will hit slash. Because we are handling the slash on the post request. Slash endpoint. And I will reload the page. And I just want you to see. I hope you can see my console. Yes you can see my console. And see hello word post is on the console. So. Post request is on the server. And it responded. Hello word post. Will this console come. Yes it should. See. And this came. See it's a post request. So. We made a HTML page here. Why did we make it. Because I wanted to test the post request on the slash endpoint. And I passed it. And showed the data. But brother. Tell me something. To test the post request. I will have to make a whole HTML page. Is there any easy way to test the post request. I mean you should understand something. I want to give my client API's. My client said. Make API's. I don't know. Make API's. I am saying. Make API's. I will test it. How will I test it. And if I am testing it. This doesn't look like the best way. This is definitely not the best way. So what will I do. I will make my life easier. I will test all the APIs easily. Because I won't make one or two. So I won't make any function for all the APIs. And I will test it in this browser. No. We will install the postman. But wait. Be patient. Be patient. We will see other things first. After that we will install the postman. Okay. So whatever I wanted to tell you. You didn't understand. We can handle the post request here. Can we handle the put request. Yes. So what is put request. It is used to update the put request. At one end point we can make a put request. I will put it here. Put. And similarly you can also post the deleted request. You can also test the deleted request. So if I write the p.o.d. put here. What should be here. Hello word put should come. Okay. So let's test it. Let's see it by hitting it. Hello word put came. It means put request is also working. Here also put should come. It is a put request. Okay. So the function of put request is also working. And it will also work for delete. You can do the test if you want. Okay. So do the test. Don't trust me. Do the test. Okay. So you made different methods. You said that you will handle the post request. You will handle the put request. You can also make the delete request. Okay. Now what happens. You can chain it in Express. Chaining means you can do all the functions of one end point. You can do it on one side. You can do it on the other side. And it looks a little better. Okay. Some people may know some people who don't know. They don't want to know. But they do syntactic. It will work. No error will be thrown. Okay. So basically we are saying app.get and slash. We are doing this kind of get request. Then we are saying dot post. We have written app once. So this syntax also works. I want to tell you this by combining it. And the one I just wrote. App.get slash. And after that I wrote for get, For post, for put. For example if I just separate it from app.put. It will work. Okay. This is not that big thing. But you should know. If you see the syntax. At least this should be. I know what is going on. Okay. So you can test it like this. Now. Chaining of request. I told you this. Chaining of request. You can chain it one by one. Now what will happen. You will have to serve HTML files in your projects. Because whatever project you make. Whatever happens. You will make a real-world project. If someone will give you work. Then he will not say. Make an API. And then test it. No. He will say. I want a website. I want a blog. I want a blog. So you have to serve HTML. So how will you serve HTML. So to serve HTML. There is a way. You make a folder in front of a template. Just to organize things. And I will put it in there. Index.html. Or any about.html. And I will write it with a boilerplate. This is index.html. Okay. Save. Document. And I will give it a capital. I can send this index.html. And I can say. App.get. And I will write it here. Slash. And I will say. Index. Okay. And I will write slash index. I want to make an endpoint. And I will just paste it here. I will paste it like this. Because who will write. And the whole thing is so big. So I have pasted it here. So I will paste it here. And I will go to slash index. So I should write it as. It's index. If I write it's index here. So that is common sense. So if I write hello word index here. So I should see it here. So hello word index I have written here. I will write slash index here. So index.html. Not index.html. Not index.html. Not index.html. I want this index. I will give space. Hello word index. Okay. So you can see. This is slash index endpoint. But here hello word index doesn't go here. I don't want hello word index. I want this HTML page to be rendered. Okay. I will do one thing. I will use a bolt tag here. Hey I am bolt. Okay. I want to render a proper HTML page. So if I want to render a proper HTML page. So I will use a function called send file. In which I will give the name of the template. So I will say templates. Okay. So I will write slash or template slash index.html. Okay. So res.send file template slash index.html. And you will see what will happen to me now. As soon as I reload it. I will get an error. You will get an error. Why did you get an error? You said send file function works. Yes it works. But you have to give an absolute path to people. You are giving relative path. Look. You are telling it. There is an index.html file in the templates folder. Where is the template folder? You don't know where it is. You don't know where the computer is. You don't know where the express is. Now tell me where it is. What do you have to do here? You have to specify here. Where is it? Okay. So look. If you read carefully. It says you specify root or give absolute path. So I am going to specify root. So what will I write here? I will say root. And what will I write here? Underscore underscore done name. Which returns the directory of this project. When I will do this. Now here it says no such file or directory. I wrote templates. I wrote templates. I made a spelling mistake by mistake. So I will reload it. See this HTML file is serving me. Okay. So like this you serve HTML files with res.send file. If you want to give text, write res.send. What are the other methods like this? How will I know? So I have seen all the methods from documentation. But what I did to make it easier for you. Like I took a screenshot from documentation. And now you download res.send. And res.send. Res.send. Res.send. Res.send. Res.send. You can use all these. Isn't it amazing? I have put it here for you. You will get the source code on GitHub. You will see this too. So it is easy for you. It is one thing to talk 100 things. Okay. So what will be res.redirect from res.redirect? Try these. Res.send is important. Sometimes we want to make an API. Like I say. I will copy this app.get. And I will copy this app. And paste it here. And I want to say that the slash API. The slash API. Returns the JSON. So I can say res.json. And here. A1, B2, C3, D4. We can do it like this. Okay. And I will document this. And I will go to slashapi. And I will go to slashapi. And I will go to slashapi. And I will go to slashapi. And I will go to slashapi. And this JSON is returning. Okay. Now I will show you something. I have installed an extension. It is called JSON for Matter. So what is it that it is showing me like this? So what is it that it beautifies. What does it beautify. It is showing you four items. If you have complicated JSON. Suppose I write JSON like this. Suppose I say here. Name Harry. Suppose I write name. And here I write Harry. And I write Jerry. So this JSON will look like this. So formatting gets better. You can do this. You can do this. So this extension passes JSON. And if you want to see raw JSON. You can see that too. That is your wish. So you can send JSON like this. And in the same way you can download the file in Express. You can do other things like that. Which is in responsemethods.png. Like you can redirect it. You can end the response process here. So your response process will not go ahead. When I tell you middleware. You will know what happens. When we write app.use. We are using middleware. When we write express.static. We are using middleware. I will tell you everything. What is middleware. This is the topic of the next video. And I will tell you how to use middleware. What happens. I will explain the whole basics. You will never have doubts about middleware. This is my guarantee. So if I come back to the agenda. We have seen this. We have seen this. Installing postman. What is this. Look. Postman is a software. Now what to do. Just write postman on Google. There are many extensions. People say postman is alternative. Even I used to use a extension called.thunder client. But actually postman is. What happens. If you like another extension. Postman is an industry grade thing. You will go anywhere. Postman will be caught. And you have to work on postman. If you are using their entire company. You will not be able to do anything. So you have to use postman. So go here and sign up. Free. Sign up. Sign in. Login the account. Come back here. And click on download desktop app. This desktop app will download. Download 64 bit. I have done it in Windows. It is in Mac. If Linux is in Linux. Then install it. You can see that. Now after doing this. Install it like a game. I have already downloaded it. Install it. They do not install games like GTA. People never say that GTA game is not installed. People say that postman is not working. And authorize it. Authorize it. This is installed. My PC is installed. You can also install it. And what can you do after this. You can make a new workspace. And you can make a new request for new. You can make a new request for new. What will I do here. I already have a new workspace. You can make a new workspace. You can say here. I am making a workspace in the name of Sigma Web Development Express. So I am making a blank workspace. Now it is saying to explore the template. What do you want to do. You want to develop API. You want to demo API. What do you want. I will say make my blank workspace. Thank you so much. I will do it myself. So it is saying to make a workspace. Tell me the name. I have made the name. Sigma Web Development Express. I will write here. This extension is for Sigma. Now who can access. You can access in the media team. Why do I give public. Click on create. And your workspace will be made. Which means you can click on go to workspace. And your workspace will be made here. Now its UI will change. All these gifts will be useful. You will be useful. Now click on new workspace. And here when you click on localhost. Http.double slash localhost. And when you click on get request. Then hello word 2 came. Why hello word 2. Because I have handled the get request. That hello word 2 will be sent in text. If I send it again. Then it will give me 21. So what is the use of doing this. You will say I can check in browser. Can you get request. Can't post. Can't directly go to browser. Can't put in URL bar. Now what to do here. You want to save it. Click on save. Make a collection here. Now what happens in workspace. I have made a collection here. Home. I will put the home APIs here. I will put the slash endpoints here. And what will I do. Click on create. And save it in this request. Now I can change the name of this request. I am saying get home. That is slash. That is my home. After that I can duplicate it. Click on duplicate. And I can rename it. And I can say post home. That is post request on home. What will happen. And I will file a send file here. I have filed a send file. Hello word post came. So what can I do. I can save it. I have closed the postman. I have not played postman. I have not played postman. I have started postman again. I have started postman again. I can resume my work here. I can test APIs here. Now I have made a request here. I will duplicate it. And you can press control. And you can say API home. I will do slash API here. I will put postman here. If I try post request on API, Nothing will happen. See here it is saying cannot post. But if I get request on API home, Then you see I got a JSON. I can click on pretty here. And I can specify. Raw is coming like this. So I will click on pretty. This is by default. I am giving pretty. And the work that I was doing with JSON for Metra extension. I can do it directly here. So we get this very good benefit. So the benefit of working in postman is that it is an industry standard. Now what happens? Suppose you have written all the APIs for home. You have written for about. You have written for everything. Now you want to give it to a friend. So what will you do now? You will export your collection. You will click here. I will tell you in a moment. Where do you have to click on? To export the collection. We will go to collections. And we will click here. And we will export this collection. So this will export this collection. So what will happen? You can give this to your friend. You can give the whole collection. And when you give the postman collection to a friend. Then you will get all the requests. Now what is here? You can make a folder. Suppose you have to make a folder in home. You can make a folder. So you can make a lot of your collections. And you can share your friends. So this is the benefit of using postman. There are many other features in postman. You can see. And I just want to tell you that At least we have our APIs. We have tested them. So I fill the same API again and again. Here I fill the data. I fill the authorization. So I don't have to fill all the data. I get the benefit. So this is very important. When you are making a big project. So I hope you understood the use of postman. We have seen this too. Now I will tell you about Express Router. What is Express Router? Express Router is that It helps you organize things. What are you talking about? How does it help you organize? This is not organized. Now I will show you something. This file is already congested. You have to believe that this is a 30-line file. It is already congested. Now you want to add a block in existing website. You say that I want to add a block too. Now because you want to add a block too. You have to make a slash block endpoint. Slash block slash block post endpoint. Slash block slash about. If you add all the endpoints here. Your file will get cluttered. Your file will become cluttered. What will you do? You can use Routes. You will make a folder called Routes. And you will say block.js. I will handle all the routes of block. The example of this is given in documentation. Documentation says that you make a route file. And export the file like this. What will you do? By the way, I am removing this middleware. I will tell you in the next video about middleware. But here you see that I made a home route. And made an about route. And I want to make another route. And that will be block post. Block post slash slug. And I will write here. Fetch the block post for. And I will write here dollar. And I will write request.params.slug. And after doing this, I will write about block. And I will write here my main.js. I forgot the syntax of mallu. So I will copy and paste these lines. And here they have made birds. But I will block. So I will say that my block. Is being handled by block. What does this mean? I will tell you. Dot slash route slash block. So I am saying that any endpoint starting from slash block. Will handle this file. Similarly, I can say that any route related to slash shop. Will handle any other file. So I can do all this. If I go to slash block. Then this route will handle. This handler will handle. If I go to slash block slash about. Then this will handle. Why? Because I said that the endpoints starting from slash block. Is handling this. Okay. Let's test it. Let's see that it will work. It's air-conditioned. So here I am writing slash block. I am writing birds on home. I think I changed it to blocks. I will block it. And I will refresh it. I will refresh this. So it will go to block home. If I write slash blocks slash intro to the neighbor. I think I made the block post as the endpoint. Block post. Block P O S T is the spelling of the post. And I will have to write slash block. Because slash blocks slash block post. Fetch the block post for intro to the neighbor. So the endpoints starting from slash blocks. Who has handled it. Has handled this file. And how to separate files like this. What is the benefit of this. Organization. We got organization. That is, Block.js can work independently. Or, I mean, there is no one spread. There is no way. There is no way. There should be no way in the code. So there is no way. So we will organize it. We have a blog. Suppose a shop.js. I want to make another route. I want to make a set of routes. Shop.js. And I say that the shop. That handle it. I will write slash shop. And here I will write shop. Oops. I will write shop. And here I will do the same. I will do it a little early. It is a little boring. I will do it early. And in the shop.js, I copy the content from the blog.js. And I make only one route this time. Slash shop. Slash about. About shop. And here I will write shop. Home page. So what will happen is that, If I go to the slash shop here. So what will happen is that you will get the shop. Home page. And you can handle different routes from here. So here I hope you understood. Things. How it happens. So I will put all the source code on the GitHub. You will get it on time. And along with that, If you are not accessing the playlist. Do access it. If you want to know when the video is uploaded. If not, then do check the bookmark. Did I put it in the video? Because if I put it in the video, You will get it in the playlist. That's all for now. Thank you so much guys for watching this video. And I will see you next time. Bye."
+}

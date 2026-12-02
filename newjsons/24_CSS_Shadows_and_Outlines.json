@@ -1,0 +1,586 @@
+{
+    "chunks": [
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 0.0,
+            "end": 14.4,
+            "text": " Guys, we saw about the margin, we saw about the padding  In today's video, I will tell you about the outline  And along with that, how you can add shadows in CSS  I will tell you about this  We understood everything from the CSS box model"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 14.4,
+            "end": 25.68,
+            "text": " That the border is of the margin, the padding  And the actual content is the copper  In this video, we will explore the shadows and outlines  It's quite fun throughout the course  You guys keep writing in the comment section"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 25.68,
+            "end": 40.4,
+            "text": " Let's go in the video screen  Let's roll the intro  Music  So guys, I am here in my computer screen  As you can see"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 40.4,
+            "end": 50.16,
+            "text": " Here, I will do the same  What I am doing  From the last 23 videos  I will make a folder in the name of Video24  And open the things to organize in the VS Code"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 50.16,
+            "end": 64.88000000000001,
+            "text": " And the topic of today's video is Shadows  How do you give shadows?  You can give shadows to any element  I will quickly make an index.html here  And along with that, you can also give outlines"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 64.88000000000001,
+            "end": 76.08000000000001,
+            "text": " What you will have to do to give outlines  That you will have to use the outline property  Now, how is this outline border different  Why we will use the outline  So let's start with the box shadows"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 76.08000000000001,
+            "end": 86.88,
+            "text": " First of all, we will talk about the shadows  What happens in CSS  In CSS, shadows are used  To visually give shadows to any element  So here, if I show you its example"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 86.96,
+            "end": 95.11999999999999,
+            "text": " It will look like this  I will just put a div here  I will put div.box  And I will write in it  I am a box"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 95.11999999999999,
+            "end": 107.36,
+            "text": " And here I will simply put style text  And here I will write .box  And I will write simply here  Border 2px  Solid black letter"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 107.36,
+            "end": 116.8,
+            "text": " And that's about it  Yeah, that's about it  I will give a little padding  34px  And here you can see that it will look like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 116.8,
+            "end": 124.88,
+            "text": " Where is my preview button  I will open it and browse it  And see, it will look like this  No surprises whatsoever  That's all we did"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 124.88,
+            "end": 135.12,
+            "text": " And you all know about it  Now if I want to give shadow in this box  So I will use box shadow  And the syntax of box shadow is like this  Here you put horizontal offset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 135.12,
+            "end": 143.76,
+            "text": " Here you put vertical offset  Here you put blur  Here you put spread  Then you put color  Then you put inset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 143.76,
+            "end": 150.0,
+            "text": " Now what is this  Horizontal and vertical offset  Means how far shadow will be  After that there is blur  What does blur do"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 150.0,
+            "end": 159.12,
+            "text": " The more value you give here  The more blur will be  Then here you see  Expand and Strength shadow size  If you increase the spread"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 159.12,
+            "end": 170.24,
+            "text": " Then the size of your shadow will be big and small  Then you can define the color of shadow here  And after that you want to put inside shadow  That defines your inset  So if I copy it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 170.24,
+            "end": 183.04,
+            "text": " And put it here  I will put it here and show it to shadow  So you can see here box shadow  Box shadow  You can see here 5 pixels"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 183.04,
+            "end": 189.76,
+            "text": " 15 pixels  5 pixels  And I gave this color here to shadow  If I turn this color red  Or let us say I make it green"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 189.76,
+            "end": 195.76,
+            "text": " Then it will become green box shadow  Okay  If I show you here  This box shadow looks like this  Now what I will do here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 195.76,
+            "end": 203.68,
+            "text": " And I will request you  If you ever want to preview changes in CSS  Then what should be done  That you should inspect  And directly here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 203.68,
+            "end": 215.76000000000002,
+            "text": " I will remove my face from here  So that you can see this  And focus here  Now you can see in this particular element  That my box shadow I have given here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 215.76000000000002,
+            "end": 224.16,
+            "text": " I am handling it from someone  See here you will click  So you can see this  Outset, inset, you can change all these values  And see they can change your shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 224.16,
+            "end": 233.04000000000002,
+            "text": " You can see here  And here I have done  That its Y offset and X offset  You see I will do it like this  Then it will go here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 233.12,
+            "end": 242.0,
+            "text": " I will do it like this  Now your wish is where you want to put your shadow  Now when shadow is made  You tell me, when shadow is made  When our light is in one direction"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 242.0,
+            "end": 248.64,
+            "text": " It is read  That means if the source of light is here  And this is my object  Then shadow will be made here  Okay"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 248.64,
+            "end": 260.71999999999997,
+            "text": " So if you want something like that  Then you have to adjust these values to see shadow here  You don't confuse shadow  You are from the border  You will say I don't want it on all four sides"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 260.71999999999997,
+            "end": 269.12,
+            "text": " You keep it like this  You want to make it like shadow  Shadow means shadow  I hope you are getting clear  Now if you come here on inset value"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 269.12,
+            "end": 279.28,
+            "text": " You can change the inset value too  If you want inside shadow  You can do it like this  Now you will see how you will do it  The syntax will change"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 279.28,
+            "end": 289.6,
+            "text": " You wrote inset  10px, 8px, 5px  And this color will be shadow  So usually you can increase or decrease the blur here  And this syntax will change"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 289.6,
+            "end": 301.44,
+            "text": " And what will happen if you increase the spread  The more you spread  Ideally you will want to decrease the spread  Because the shadow doesn't look natural  If you have made this spread unnatural"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 301.44,
+            "end": 310.0,
+            "text": " You don't need to write this syntax here  You can see here  That our syntax  Horizontal offset, vertical offset  Then blur, spread, color and inset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 310.0,
+            "end": 318.56,
+            "text": " So this was about box shadow  You can write this syntax like this  Okay, this is the way to write the syntax  Now along with box shadow  You can also give text shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 318.56,
+            "end": 330.40000000000003,
+            "text": " The way you have given box shadow  You can also give text shadow  And here if I copy text shadow in any text element  And in fact I will copy this whole CSS  And here I will show you"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 330.40000000000003,
+            "end": 341.2,
+            "text": " Suppose I have a paragraph  And I say text shadow  Okay, I will write loram34  And I will write this CSS here  So what will happen here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 341.2,
+            "end": 348.08,
+            "text": " Text shadow will come here  So text-shadow  I have made a class  I had to make a class with the name text element  I made it with the name text shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 348.08,
+            "end": 357.36,
+            "text": " No problem, I will fix it  And here look, text shadow has come  I will red this color  So that you know what happens with text shadow  Look, our text shadow has come"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 357.36,
+            "end": 369.6,
+            "text": " Sometimes visually we want our shadow to come in text  And definitely if you want to change it  Then you can change it from here  And then you can put it back in your syntax  For example, if I want my text shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 369.6,
+            "end": 381.04,
+            "text": " That is a little purple type  Hit purple shade  And with that I want to assume  That along with hitting purple shade  My text shadow has come a little down"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 381.04,
+            "end": 390.72,
+            "text": " Like this  You can see it looks exactly like shadow  And I want to increase its blur  Or I want to keep the blur so much  That it doesn't look too much"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 390.72,
+            "end": 399.76,
+            "text": " So I can set it from here  And I will take back whatever syntax  Will generate here  By copying  Look, I am not focusing on the root"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 399.76,
+            "end": 408.40000000000003,
+            "text": " Nor have I ever done it myself  I want to say this to you  There are Google Chrome tools  In the coming time  Whatever tools you use"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 408.40000000000003,
+            "end": 420.0,
+            "text": " Will be a good web developer  Whether it is chat, gbdo, github, co-pilot  Or any A.I of the rap plate  You should know when to use which tool  And how to do it in the least amount of time"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 420.0,
+            "end": 427.92,
+            "text": " It will define your value  A.I will never replace it  Many people ask if A.I will replace it  Will not do it  A.I will replace it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 427.92,
+            "end": 438.79999999999995,
+            "text": " Which doesn't know tools  Use it and indirectly replace A.I  I want to end this debate  A.I will not directly replace  Will indirectly do it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 438.79999999999995,
+            "end": 449.28,
+            "text": " Through smart people  A.I will help smart people  That who are not smart  Their work will be done  I am just telling you the reality"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 449.28,
+            "end": 455.91999999999996,
+            "text": " Who is, so is  A.I will not replace anyone  A.I is not human  A.I will roam around  This has not happened yet"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 455.91999999999996,
+            "end": 460.15999999999997,
+            "text": " It will happen  You will see  Look here  Lorem Epsom Dollar Sit  Amat"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 460.15999999999997,
+            "end": 468.96,
+            "text": " It has taxed in this  If I want to generate the text shadow  Because I did it with purple color  If it comes  I can do it like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 468.96,
+            "end": 477.76,
+            "text": " That's it  And here the syntax generated  I can use it  Here if I want to increase it  And increase the blur"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 477.76,
+            "end": 482.64,
+            "text": " I can do it  Text shadow  To be very honest  It is not used that much  Yes, I have seen"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 482.64,
+            "end": 487.84,
+            "text": " Sometimes people use  Visually looks a little good  Modern looks  The website is a little bit  But yes"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 487.84,
+            "end": 494.40000000000003,
+            "text": " I have not seen so much of usage  In simple website  To be very honest  But you should know about this property  Now after this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 494.40000000000003,
+            "end": 499.12,
+            "text": " Last but not the least  Outline  Outline means  You add width  You add style"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 499.12,
+            "end": 505.52000000000004,
+            "text": " You add color  Just like we say  To make border  Two pixels solid red  You give outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 505.52000000000004,
+            "end": 514.24,
+            "text": " Now what is the difference between outline and border  Suppose this is my element  I give outline  I say outline  Two pixels solid black"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 514.24,
+            "end": 521.12,
+            "text": " So it came like a border  What is this  What is going on  I put the border  Two pixels solid green"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 521.12,
+            "end": 532.24,
+            "text": " So look  The border will be outside the outline  There is a lot of basic difference between border and outline  What is that  Outline does not take your space"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 532.24,
+            "end": 541.44,
+            "text": " That is, it does not have the box model  But the border here is  After this  You can use the outline offset property  Outline offset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 541.44,
+            "end": 551.1999999999999,
+            "text": " Okay, what can you do like this  You can increase the offset of the outline  Like this  The distance of the outline  Will increase"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 551.1999999999999,
+            "end": 559.3599999999999,
+            "text": " But you cannot directly increase the distance of the border  Yes, there is margin  There is padding  That will put an effect on the box model of the element  But like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 559.3599999999999,
+            "end": 567.52,
+            "text": " With the outline  Like I am playing  You cannot play with the border  You cannot do it like this  You cannot go out"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 567.52,
+            "end": 579.04,
+            "text": " You can go out from the outline here  Okay, so this is  Sometimes you have to use the outline to cover an element  So these are the basic differences  Outline is given as an extra"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 579.04,
+            "end": 591.76,
+            "text": " If you have put the border, your set is everything  Now after that, you need an outline  So you can use the outline  Then here the borders can have varying widths on different sizes  Outlines have uniform width"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 591.76,
+            "end": 601.1999999999999,
+            "text": " You cannot change the width of the outline  Then with this  You can put border radius in the border  Like if I use the border radius property in this  Which is a property"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 602.16,
+            "end": 609.6800000000001,
+            "text": " Border radius  I know  If I do 34 pixels  You can see here the border radius as I put it  This is the curve"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 609.6800000000001,
+            "end": 619.6,
+            "text": " You can see the borders are curved  You cannot directly curve the outlines  The outline will follow the border  Like if you put border radius  The outline will also take the curve"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 619.6,
+            "end": 628.8000000000001,
+            "text": " Okay  So I hope you understood this  It was a very basic concept  The outline of the box, text and outline  I hope you understood"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 628.8000000000001,
+            "end": 642.24,
+            "text": " If you have not yet accessed the Sigma web development playlist  Then you should definitely access it  And if you do not access the source code with it  I will recommend you  That if you are coding together with the class"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 642.24,
+            "end": 652.0,
+            "text": " Nothing can be better than that  But if you need code or anything  Then definitely you can visit this repository  And it will be very helpful for you  You know, since I started this course"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 652.0,
+            "end": 659.5200000000001,
+            "text": " Since then, many people from the industry  Which is  What should I say  They have felt bad  Many people approached me"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 659.5200000000001,
+            "end": 666.8,
+            "text": " That I should pay it from the middle  But I'm never going to do that  If Sigma course is free  Then there is no tension  Don't worry"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 666.8,
+            "end": 677.92,
+            "text": " But yes, one thing I want to tell you  That we are going to raise the bar like anything  And once we started the project  You will enjoy it  And I can proudly say"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 677.92,
+            "end": 684.8,
+            "text": " Based off your feedback  And the people from the industry  Have also contacted me  That what have they made  Our victory was closing"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 684.8,
+            "end": 693.36,
+            "text": " That's it  Look, I am not against paid courses  If I am able to free this course  Then this is my 100%  And I will say that if anyone in the industry"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 693.36,
+            "end": 703.76,
+            "text": " Is paying 99% and is giving 1% free  Then respect them  I want to shout out to all of them  Whoever is a little bit of a quality education  If they are free or are available at affordable prices"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 703.76,
+            "end": 711.12,
+            "text": " You should actually be supportive  You should support them  Instead of saying that they are giving free  Then you also free them  Everything can't be free"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 711.12,
+            "end": 719.6,
+            "text": " We all will not understand this  But Sigma Web Development course is still free  And we are going to raise the bar like anything  Dangerous projects are going to be made  And it will be completely free"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 719.6,
+            "end": 726.16,
+            "text": " This is my promise  I will not break my promise  Because I had promised from the first video  That this course is free  That is my promise"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 726.16,
+            "end": 734.56,
+            "text": " I can't break that promise  I will break that, it's wrong  But I am telling you again  If anyone is giving paid courses  Then nothing wrong in that"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 734.56,
+            "end": 742.56,
+            "text": " In my opinion  I hope you also think the same  So for now in this video  In the upcoming videos  We are going to see many more things"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 742.56,
+            "end": 751.36,
+            "text": " And the best is yet to come  We haven't raised our bar yet  We will make good projects  No, no, I will tell you the new things  Because I have learnt it from years of experience"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 751.36,
+            "end": 759.76,
+            "text": " I wish someone would tell me  I had to waste so many years  To learn it like this  I will tell you the same  How much time and effort will be left in this course"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 759.76,
+            "end": 767.76,
+            "text": " You can apply this as a proof  So that's all for now  Thank you so much for watching this video  And I will see you next time"
+        }
+    ],
+    "text": " Guys, we saw about the margin, we saw about the padding In today's video, I will tell you about the outline And along with that, how you can add shadows in CSS I will tell you about this We understood everything from the CSS box model That the border is of the margin, the padding And the actual content is the copper In this video, we will explore the shadows and outlines It's quite fun throughout the course You guys keep writing in the comment section Let's go in the video screen Let's roll the intro Music So guys, I am here in my computer screen As you can see Here, I will do the same What I am doing From the last 23 videos I will make a folder in the name of Video24 And open the things to organize in the VS Code And the topic of today's video is Shadows How do you give shadows? You can give shadows to any element I will quickly make an index.html here And along with that, you can also give outlines What you will have to do to give outlines That you will have to use the outline property Now, how is this outline border different Why we will use the outline So let's start with the box shadows First of all, we will talk about the shadows What happens in CSS In CSS, shadows are used To visually give shadows to any element So here, if I show you its example It will look like this I will just put a div here I will put div.box And I will write in it I am a box And here I will simply put style text And here I will write .box And I will write simply here Border 2px Solid black letter And that's about it Yeah, that's about it I will give a little padding 34px And here you can see that it will look like this Where is my preview button I will open it and browse it And see, it will look like this No surprises whatsoever That's all we did And you all know about it Now if I want to give shadow in this box So I will use box shadow And the syntax of box shadow is like this Here you put horizontal offset Here you put vertical offset Here you put blur Here you put spread Then you put color Then you put inset Now what is this Horizontal and vertical offset Means how far shadow will be After that there is blur What does blur do The more value you give here The more blur will be Then here you see Expand and Strength shadow size If you increase the spread Then the size of your shadow will be big and small Then you can define the color of shadow here And after that you want to put inside shadow That defines your inset So if I copy it And put it here I will put it here and show it to shadow So you can see here box shadow Box shadow You can see here 5 pixels 15 pixels 5 pixels And I gave this color here to shadow If I turn this color red Or let us say I make it green Then it will become green box shadow Okay If I show you here This box shadow looks like this Now what I will do here And I will request you If you ever want to preview changes in CSS Then what should be done That you should inspect And directly here I will remove my face from here So that you can see this And focus here Now you can see in this particular element That my box shadow I have given here I am handling it from someone See here you will click So you can see this Outset, inset, you can change all these values And see they can change your shadow You can see here And here I have done That its Y offset and X offset You see I will do it like this Then it will go here I will do it like this Now your wish is where you want to put your shadow Now when shadow is made You tell me, when shadow is made When our light is in one direction It is read That means if the source of light is here And this is my object Then shadow will be made here Okay So if you want something like that Then you have to adjust these values to see shadow here You don't confuse shadow You are from the border You will say I don't want it on all four sides You keep it like this You want to make it like shadow Shadow means shadow I hope you are getting clear Now if you come here on inset value You can change the inset value too If you want inside shadow You can do it like this Now you will see how you will do it The syntax will change You wrote inset 10px, 8px, 5px And this color will be shadow So usually you can increase or decrease the blur here And this syntax will change And what will happen if you increase the spread The more you spread Ideally you will want to decrease the spread Because the shadow doesn't look natural If you have made this spread unnatural You don't need to write this syntax here You can see here That our syntax Horizontal offset, vertical offset Then blur, spread, color and inset So this was about box shadow You can write this syntax like this Okay, this is the way to write the syntax Now along with box shadow You can also give text shadow The way you have given box shadow You can also give text shadow And here if I copy text shadow in any text element And in fact I will copy this whole CSS And here I will show you Suppose I have a paragraph And I say text shadow Okay, I will write loram34 And I will write this CSS here So what will happen here Text shadow will come here So text-shadow I have made a class I had to make a class with the name text element I made it with the name text shadow No problem, I will fix it And here look, text shadow has come I will red this color So that you know what happens with text shadow Look, our text shadow has come Sometimes visually we want our shadow to come in text And definitely if you want to change it Then you can change it from here And then you can put it back in your syntax For example, if I want my text shadow That is a little purple type Hit purple shade And with that I want to assume That along with hitting purple shade My text shadow has come a little down Like this You can see it looks exactly like shadow And I want to increase its blur Or I want to keep the blur so much That it doesn't look too much So I can set it from here And I will take back whatever syntax Will generate here By copying Look, I am not focusing on the root Nor have I ever done it myself I want to say this to you There are Google Chrome tools In the coming time Whatever tools you use Will be a good web developer Whether it is chat, gbdo, github, co-pilot Or any A.I of the rap plate You should know when to use which tool And how to do it in the least amount of time It will define your value A.I will never replace it Many people ask if A.I will replace it Will not do it A.I will replace it Which doesn't know tools Use it and indirectly replace A.I I want to end this debate A.I will not directly replace Will indirectly do it Through smart people A.I will help smart people That who are not smart Their work will be done I am just telling you the reality Who is, so is A.I will not replace anyone A.I is not human A.I will roam around This has not happened yet It will happen You will see Look here Lorem Epsom Dollar Sit Amat It has taxed in this If I want to generate the text shadow Because I did it with purple color If it comes I can do it like this That's it And here the syntax generated I can use it Here if I want to increase it And increase the blur I can do it Text shadow To be very honest It is not used that much Yes, I have seen Sometimes people use Visually looks a little good Modern looks The website is a little bit But yes I have not seen so much of usage In simple website To be very honest But you should know about this property Now after this Last but not the least Outline Outline means You add width You add style You add color Just like we say To make border Two pixels solid red You give outline Now what is the difference between outline and border Suppose this is my element I give outline I say outline Two pixels solid black So it came like a border What is this What is going on I put the border Two pixels solid green So look The border will be outside the outline There is a lot of basic difference between border and outline What is that Outline does not take your space That is, it does not have the box model But the border here is After this You can use the outline offset property Outline offset Okay, what can you do like this You can increase the offset of the outline Like this The distance of the outline Will increase But you cannot directly increase the distance of the border Yes, there is margin There is padding That will put an effect on the box model of the element But like this With the outline Like I am playing You cannot play with the border You cannot do it like this You cannot go out You can go out from the outline here Okay, so this is Sometimes you have to use the outline to cover an element So these are the basic differences Outline is given as an extra If you have put the border, your set is everything Now after that, you need an outline So you can use the outline Then here the borders can have varying widths on different sizes Outlines have uniform width You cannot change the width of the outline Then with this You can put border radius in the border Like if I use the border radius property in this Which is a property Border radius I know If I do 34 pixels You can see here the border radius as I put it This is the curve You can see the borders are curved You cannot directly curve the outlines The outline will follow the border Like if you put border radius The outline will also take the curve Okay So I hope you understood this It was a very basic concept The outline of the box, text and outline I hope you understood If you have not yet accessed the Sigma web development playlist Then you should definitely access it And if you do not access the source code with it I will recommend you That if you are coding together with the class Nothing can be better than that But if you need code or anything Then definitely you can visit this repository And it will be very helpful for you You know, since I started this course Since then, many people from the industry Which is What should I say They have felt bad Many people approached me That I should pay it from the middle But I'm never going to do that If Sigma course is free Then there is no tension Don't worry But yes, one thing I want to tell you That we are going to raise the bar like anything And once we started the project You will enjoy it And I can proudly say Based off your feedback And the people from the industry Have also contacted me That what have they made Our victory was closing That's it Look, I am not against paid courses If I am able to free this course Then this is my 100% And I will say that if anyone in the industry Is paying 99% and is giving 1% free Then respect them I want to shout out to all of them Whoever is a little bit of a quality education If they are free or are available at affordable prices You should actually be supportive You should support them Instead of saying that they are giving free Then you also free them Everything can't be free We all will not understand this But Sigma Web Development course is still free And we are going to raise the bar like anything Dangerous projects are going to be made And it will be completely free This is my promise I will not break my promise Because I had promised from the first video That this course is free That is my promise I can't break that promise I will break that, it's wrong But I am telling you again If anyone is giving paid courses Then nothing wrong in that In my opinion I hope you also think the same So for now in this video In the upcoming videos We are going to see many more things And the best is yet to come We haven't raised our bar yet We will make good projects No, no, I will tell you the new things Because I have learnt it from years of experience I wish someone would tell me I had to waste so many years To learn it like this I will tell you the same How much time and effort will be left in this course You can apply this as a proof So that's all for now Thank you so much for watching this video And I will see you next time"
+}

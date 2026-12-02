@@ -1,0 +1,3050 @@
+{
+    "chunks": [
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 0.0,
+            "end": 4.0,
+            "text": " Today we will talk about Object Fit and Object Position properties"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 4.0,
+            "end": 7.0,
+            "text": " Sometimes we have to keep the image in this way in the container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 7.0,
+            "end": 10.0,
+            "text": " so that it covers the whole width"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 10.0,
+            "end": 12.0,
+            "text": " or it comes in the whole box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 12.0,
+            "end": 14.0,
+            "text": " maintaining its aspect ratio"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 14.0,
+            "end": 18.0,
+            "text": " We use Object Fit property to do this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 18.0,
+            "end": 21.0,
+            "text": " I will also cover Object Cover property in detail"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 21.0,
+            "end": 25.0,
+            "text": " Do like this video and write a sigma patch in the comment section"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 25.0,
+            "end": 28.0,
+            "text": " Let's roll the intro"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 30.0,
+            "end": 32.0,
+            "text": " Let's start"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 36.0,
+            "end": 40.0,
+            "text": " Object Fit property and Object Position property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 40.0,
+            "end": 43.0,
+            "text": " solve a big problem in CSS"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 43.0,
+            "end": 45.0,
+            "text": " and in web development"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 45.0,
+            "end": 47.0,
+            "text": " Let me show you what happens"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 47.0,
+            "end": 50.0,
+            "text": " First of all, I have made index.html in video 49"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 50.0,
+            "end": 52.0,
+            "text": " I will add boilerplate template"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 52.0,
+            "end": 55.0,
+            "text": " and I will tell you about CSS"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 55.0,
+            "end": 57.0,
+            "text": " Object Fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 57.0,
+            "end": 59.0,
+            "text": " and position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 59.0,
+            "end": 62.0,
+            "text": " and then we will talk about background position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 62.0,
+            "end": 65.0,
+            "text": " I will make a container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 65.0,
+            "end": 67.0,
+            "text": " I have made a container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 67.0,
+            "end": 69.0,
+            "text": " I will write some styles"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 69.0,
+            "end": 71.0,
+            "text": " and I will write in style"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 71.0,
+            "end": 76.0,
+            "text": " that the height of the container is 34 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 76.0,
+            "end": 79.0,
+            "text": " and the width is 88 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 79.0,
+            "end": 82.0,
+            "text": " and here I will add a border"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 82.0,
+            "end": 85.0,
+            "text": " I will add a solid black border to it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 85.0,
+            "end": 87.0,
+            "text": " and I will add a background color"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 87.0,
+            "end": 89.0,
+            "text": " and this time I will add color"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 89.0,
+            "end": 91.0,
+            "text": " so this is a container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 91.0,
+            "end": 93.0,
+            "text": " I have made a container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 93.0,
+            "end": 95.0,
+            "text": " after making this container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 95.0,
+            "end": 97.0,
+            "text": " I will add an image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 97.0,
+            "end": 99.0,
+            "text": " and I will write image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 99.0,
+            "end": 101.0,
+            "text": " and I will get an image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 101.0,
+            "end": 103.0,
+            "text": " I will tap Open Image New"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 103.0,
+            "end": 105.0,
+            "text": " and here I have got an image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 105.0,
+            "end": 107.0,
+            "text": " I will copy it and after copying"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 107.0,
+            "end": 110.0,
+            "text": " I will add it here using IMG tech"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 110.0,
+            "end": 113.0,
+            "text": " and I will quickly add word wrap"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 113.0,
+            "end": 116.0,
+            "text": " and also I will do toggle screen cast mode"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 116.0,
+            "end": 118.0,
+            "text": " so you can see what I am doing"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 118.0,
+            "end": 120.0,
+            "text": " I will show you its preview"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 120.0,
+            "end": 122.0,
+            "text": " so you can see how it looks"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 122.0,
+            "end": 124.0,
+            "text": " so this image is coming out"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 124.0,
+            "end": 126.0,
+            "text": " from this container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 126.0,
+            "end": 128.0,
+            "text": " because the image is big and the container is small"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 128.0,
+            "end": 130.0,
+            "text": " as simple as that"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 130.0,
+            "end": 132.0,
+            "text": " there is no rocket science in it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 132.0,
+            "end": 134.0,
+            "text": " so what can I do?"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 134.0,
+            "end": 136.0,
+            "text": " I can give width to this image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 136.0,
+            "end": 138.0,
+            "text": " let's do one thing"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 138.0,
+            "end": 140.0,
+            "text": " it is simple"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 140.0,
+            "end": 142.0,
+            "text": " let's give width"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 142.0,
+            "end": 144.0,
+            "text": " I will give width 66 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 144.0,
+            "end": 146.0,
+            "text": " I have given width of height of height"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 146.0,
+            "end": 148.0,
+            "text": " of my mind"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 148.0,
+            "end": 150.0,
+            "text": " but you know what?"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 150.0,
+            "end": 152.0,
+            "text": " this image is broken"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 152.0,
+            "end": 154.0,
+            "text": " so I have searched for its aspect ratio"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 154.0,
+            "end": 156.0,
+            "text": " and I am worried"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 156.0,
+            "end": 158.0,
+            "text": " what can I do?"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 158.0,
+            "end": 160.0,
+            "text": " I have done 466 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 160.0,
+            "end": 162.0,
+            "text": " and 488 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 162.0,
+            "end": 164.0,
+            "text": " this image is a little bit scratched"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 164.0,
+            "end": 166.0,
+            "text": " its aspect ratio is not maintained"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 166.0,
+            "end": 168.0,
+            "text": " listen carefully"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 168.0,
+            "end": 170.0,
+            "text": " what can I do to fix it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 170.0,
+            "end": 172.0,
+            "text": " either I will search for its aspect ratio"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 172.0,
+            "end": 174.0,
+            "text": " and I will calculate its height"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 174.0,
+            "end": 176.0,
+            "text": " its width"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 176.0,
+            "end": 178.0,
+            "text": " so I will calculate its width"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 178.0,
+            "end": 180.0,
+            "text": " so I don't want to read all that"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 180.0,
+            "end": 182.0,
+            "text": " I will use only one property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 182.0,
+            "end": 184.0,
+            "text": " which CSS has provided me"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 184.0,
+            "end": 186.0,
+            "text": " and I respect that property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 186.0,
+            "end": 188.0,
+            "text": " and that is object fit property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 188.0,
+            "end": 190.0,
+            "text": " I will put object fit in it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 190.0,
+            "end": 192.0,
+            "text": " and listen carefully"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 192.0,
+            "end": 194.0,
+            "text": " I am showing you by my finger"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 194.0,
+            "end": 196.0,
+            "text": " because you won't understand"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 196.0,
+            "end": 198.0,
+            "text": " if I write object fit here"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 198.0,
+            "end": 200.0,
+            "text": " I will say cover"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 200.0,
+            "end": 202.0,
+            "text": " this box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 202.0,
+            "end": 204.0,
+            "text": " not this box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 204.0,
+            "end": 206.0,
+            "text": " I am talking about this width and height"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 206.0,
+            "end": 208.0,
+            "text": " I have written width and height in this image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 208.0,
+            "end": 210.0,
+            "text": " cover this position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 210.0,
+            "end": 212.0,
+            "text": " that is 466 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 212.0,
+            "end": 214.0,
+            "text": " and 488 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 214.0,
+            "end": 216.0,
+            "text": " because you won't be able to fit the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 216.0,
+            "end": 218.0,
+            "text": " so I am saying this from the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 218.0,
+            "end": 220.0,
+            "text": " look at the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 220.0,
+            "end": 222.0,
+            "text": " this box is not fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 222.0,
+            "end": 224.0,
+            "text": " because your aspect ratio is also getting damaged"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 224.0,
+            "end": 226.0,
+            "text": " so why don't you cover this box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 226.0,
+            "end": 228.0,
+            "text": " because your aspect ratio is maintained"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 228.0,
+            "end": 230.0,
+            "text": " so I have covered this box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 230.0,
+            "end": 232.0,
+            "text": " and height was 466 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 232.0,
+            "end": 234.0,
+            "text": " so here you will see"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 234.0,
+            "end": 236.0,
+            "text": " that this portion has been covered"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 236.0,
+            "end": 238.0,
+            "text": " by maintaining the aspect ratio"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 238.0,
+            "end": 240.0,
+            "text": " now how will I know"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 240.0,
+            "end": 242.0,
+            "text": " that it has covered this aspect ratio"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 242.0,
+            "end": 244.0,
+            "text": " so I will do one thing"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 244.0,
+            "end": 246.0,
+            "text": " I will do the same with the parent"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 246.0,
+            "end": 248.0,
+            "text": " look at the parent"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 248.0,
+            "end": 250.0,
+            "text": " there is no point in this container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 250.0,
+            "end": 252.0,
+            "text": " the height I have given"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 252.0,
+            "end": 254.0,
+            "text": " will be covered"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 254.0,
+            "end": 256.0,
+            "text": " so if you cover object fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 256.0,
+            "end": 258.0,
+            "text": " then I will do the same"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 258.0,
+            "end": 260.0,
+            "text": " with the parent"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 260.0,
+            "end": 262.0,
+            "text": " and height 488"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 262.0,
+            "end": 264.0,
+            "text": " so 488"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 264.0,
+            "end": 266.0,
+            "text": " and now you will see"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 266.0,
+            "end": 268.0,
+            "text": " what is the cover"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 268.0,
+            "end": 270.0,
+            "text": " it has covered this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 270.0,
+            "end": 272.0,
+            "text": " if I show you by inspecting"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 272.0,
+            "end": 274.0,
+            "text": " then you will see"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 274.0,
+            "end": 276.0,
+            "text": " that this container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " it has covered this container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 278.0,
+            "end": 280.0,
+            "text": " and this image has kept this image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 280.0,
+            "end": 282.0,
+            "text": " covered"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 282.0,
+            "end": 284.0,
+            "text": " if I show this image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 284.0,
+            "end": 286.0,
+            "text": " but it has only"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 286.0,
+            "end": 288.0,
+            "text": " shown this portion"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 288.0,
+            "end": 290.0,
+            "text": " now I want you to cut this image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 290.0,
+            "end": 292.0,
+            "text": " this portion has been cut"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 292.0,
+            "end": 294.0,
+            "text": " this portion has been cut"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 294.0,
+            "end": 296.0,
+            "text": " so the CSS will say"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 296.0,
+            "end": 298.0,
+            "text": " or the browser will say"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 298.0,
+            "end": 300.0,
+            "text": " you said you should cover this box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 300.0,
+            "end": 302.0,
+            "text": " I had to cover this box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 302.0,
+            "end": 304.0,
+            "text": " I will have to cut it from somewhere"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 304.0,
+            "end": 306.0,
+            "text": " yes I will have to cut it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 306.0,
+            "end": 308.0,
+            "text": " only then you can cover this box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 308.0,
+            "end": 310.0,
+            "text": " ok no problem"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 310.0,
+            "end": 312.0,
+            "text": " I will say do one thing"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 312.0,
+            "end": 314.0,
+            "text": " and let the space be left"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 314.0,
+            "end": 316.0,
+            "text": " so we will use object fit container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 316.0,
+            "end": 318.0,
+            "text": " so if I will contain this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 318.0,
+            "end": 320.0,
+            "text": " then this object will contain"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 320.0,
+            "end": 322.0,
+            "text": " this image will contain"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 322.0,
+            "end": 324.0,
+            "text": " I will see it fully"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 324.0,
+            "end": 326.0,
+            "text": " but when I will see it fully"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 326.0,
+            "end": 328.0,
+            "text": " and I have to maintain the aspect ratio"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 328.0,
+            "end": 330.0,
+            "text": " then from here"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 330.0,
+            "end": 332.0,
+            "text": " there will be space left"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 332.0,
+            "end": 334.0,
+            "text": " ok good"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 334.0,
+            "end": 336.0,
+            "text": " so I will say I don't like this place"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 336.0,
+            "end": 338.0,
+            "text": " let's revert back to"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 338.0,
+            "end": 340.0,
+            "text": " object fit cover"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 340.0,
+            "end": 342.0,
+            "text": " ok good"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 342.0,
+            "end": 344.0,
+            "text": " but I will say"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 344.0,
+            "end": 346.0,
+            "text": " I like this space"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 346.0,
+            "end": 348.0,
+            "text": " even if this portion was cut"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " but this one should not be cut"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " so you can tell"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 352.0,
+            "end": 354.0,
+            "text": " which portion you have to show"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " you have to show"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " top right"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 358.0,
+            "end": 360.0,
+            "text": " you have to show bottom right"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 360.0,
+            "end": 362.0,
+            "text": " you have to show"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 362.0,
+            "end": 364.0,
+            "text": " left or bottom left"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 364.0,
+            "end": 366.0,
+            "text": " or you can decide"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " so for that"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 368.0,
+            "end": 370.0,
+            "text": " property is"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 370.0,
+            "end": 372.0,
+            "text": " object position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 372.0,
+            "end": 374.0,
+            "text": " so I will say object position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 374.0,
+            "end": 376.0,
+            "text": " you do top right"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 376.0,
+            "end": 378.0,
+            "text": " so I will do top right"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 378.0,
+            "end": 380.0,
+            "text": " you see it showed me the top right portion"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " and it cut here"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " if I say bottom right"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 384.0,
+            "end": 386.0,
+            "text": " then I will see bottom right"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 386.0,
+            "end": 388.0,
+            "text": " this is very simple"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 388.0,
+            "end": 390.0,
+            "text": " bottom is showing, right is showing"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 390.0,
+            "end": 392.0,
+            "text": " and the rest you have to cut the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 392.0,
+            "end": 394.0,
+            "text": " only then you can show the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 394.0,
+            "end": 396.0,
+            "text": " it is very simple"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 396.0,
+            "end": 398.0,
+            "text": " simple property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 398.0,
+            "end": 400.0,
+            "text": " no problem"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 400.0,
+            "end": 402.0,
+            "text": " and if you learn"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 402.0,
+            "end": 404.0,
+            "text": " about object fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 404.0,
+            "end": 406.0,
+            "text": " sorry object position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 406.0,
+            "end": 408.0,
+            "text": " and object fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 408.0,
+            "end": 410.0,
+            "text": " your life will be so easy"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 410.0,
+            "end": 412.0,
+            "text": " when you see how much we will use"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 412.0,
+            "end": 414.0,
+            "text": " when we make projects"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 414.0,
+            "end": 416.0,
+            "text": " your life will be so easy"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 416.0,
+            "end": 418.0,
+            "text": " if you learn this much"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " now I will move ahead and tell you more"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 420.0,
+            "end": 422.0,
+            "text": " so the object fit by default property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 422.0,
+            "end": 424.0,
+            "text": " if I fill it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 424.0,
+            "end": 426.0,
+            "text": " okay"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 426.0,
+            "end": 428.0,
+            "text": " fill it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 428.0,
+            "end": 430.0,
+            "text": " so it will look like this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 430.0,
+            "end": 432.0,
+            "text": " because the width and height"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 432.0,
+            "end": 434.0,
+            "text": " will be on the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 434.0,
+            "end": 436.0,
+            "text": " so it will look like this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 436.0,
+            "end": 438.0,
+            "text": " but it will look distorted"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 438.0,
+            "end": 440.0,
+            "text": " after this one property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 440.0,
+            "end": 442.0,
+            "text": " one value of object fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 442.0,
+            "end": 444.0,
+            "text": " I will show you"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 444.0,
+            "end": 446.0,
+            "text": " scale down, so if I scale down"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 446.0,
+            "end": 448.0,
+            "text": " it will be small, okay scale down"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 448.0,
+            "end": 450.0,
+            "text": " our image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " so we use our object fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 452.0,
+            "end": 454.0,
+            "text": " contain and cover"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 454.0,
+            "end": 456.0,
+            "text": " if you want to reset"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 456.0,
+            "end": 458.0,
+            "text": " you can do none, so it will be reset"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 458.0,
+            "end": 460.0,
+            "text": " I have put object position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 460.0,
+            "end": 462.0,
+            "text": " because of that it looks like this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 462.0,
+            "end": 464.0,
+            "text": " but if I scale down"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 464.0,
+            "end": 466.0,
+            "text": " I will remove it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 466.0,
+            "end": 468.0,
+            "text": " see this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 468.0,
+            "end": 470.0,
+            "text": " it will look like this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 470.0,
+            "end": 472.0,
+            "text": " I hope you understood this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 472.0,
+            "end": 474.0,
+            "text": " and you understood object fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 474.0,
+            "end": 476.0,
+            "text": " and object position property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 476.0,
+            "end": 478.0,
+            "text": " you can specify in object fit property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 478.0,
+            "end": 480.0,
+            "text": " if you want to see the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " so if I don't write object position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 482.0,
+            "end": 484.0,
+            "text": " like this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 484.0,
+            "end": 486.0,
+            "text": " I want 10 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 486.0,
+            "end": 488.0,
+            "text": " and from here"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 488.0,
+            "end": 490.0,
+            "text": " say 20 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 490.0,
+            "end": 492.0,
+            "text": " so it will be open"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 492.0,
+            "end": 494.0,
+            "text": " okay I will show you, I will cover it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 494.0,
+            "end": 496.0,
+            "text": " so I will cover it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 496.0,
+            "end": 498.0,
+            "text": " so see this is the distance"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 498.0,
+            "end": 500.0,
+            "text": " after covering it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 500.0,
+            "end": 502.0,
+            "text": " I will say"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 502.0,
+            "end": 504.0,
+            "text": " if I say contain"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 504.0,
+            "end": 506.0,
+            "text": " if I say contain"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 506.0,
+            "end": 508.0,
+            "text": " then I will shift the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 508.0,
+            "end": 510.0,
+            "text": " so you can change"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 510.0,
+            "end": 512.0,
+            "text": " the object position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 512.0,
+            "end": 514.0,
+            "text": " by using it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 514.0,
+            "end": 516.0,
+            "text": " you can easily bring it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 516.0,
+            "end": 518.0,
+            "text": " to the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 518.0,
+            "end": 520.0,
+            "text": " so see this you can do this way"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 520.0,
+            "end": 522.0,
+            "text": " as you want you can use"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 522.0,
+            "end": 524.0,
+            "text": " the object position and percentage value"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 524.0,
+            "end": 526.0,
+            "text": " if I do 50%"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 526.0,
+            "end": 528.0,
+            "text": " and do 50%"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 528.0,
+            "end": 530.0,
+            "text": " then it will look like this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 530.0,
+            "end": 532.0,
+            "text": " and if I do"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 532.0,
+            "end": 534.0,
+            "text": " object fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 534.0,
+            "end": 536.0,
+            "text": " then see this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 536.0,
+            "end": 538.0,
+            "text": " 50% means this is the center portion"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 538.0,
+            "end": 540.0,
+            "text": " okay I hope it is clear"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 540.0,
+            "end": 542.0,
+            "text": " and we will use it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 542.0,
+            "end": 544.0,
+            "text": " in future videos"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 544.0,
+            "end": 546.0,
+            "text": " now I want to tell you about background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 546.0,
+            "end": 548.0,
+            "text": " one way is to"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 548.0,
+            "end": 550.0,
+            "text": " keep an image element"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 550.0,
+            "end": 552.0,
+            "text": " but another way is"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 552.0,
+            "end": 554.0,
+            "text": " by using this image in URL"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 554.0,
+            "end": 556.0,
+            "text": " you can give background to this container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 556.0,
+            "end": 558.0,
+            "text": " so I commented this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 558.0,
+            "end": 560.0,
+            "text": " and I didn't even exist"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 560.0,
+            "end": 562.0,
+            "text": " I commented this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 562.0,
+            "end": 564.0,
+            "text": " so what I will do on this container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 564.0,
+            "end": 566.0,
+            "text": " instead of giving background color"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 566.0,
+            "end": 568.0,
+            "text": " I will say"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 568.0,
+            "end": 570.0,
+            "text": " I want to give a background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 570.0,
+            "end": 572.0,
+            "text": " and I will give background image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 572.0,
+            "end": 574.0,
+            "text": " and I will use"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 574.0,
+            "end": 576.0,
+            "text": " URL and I will put this URL in double quotes"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 576.0,
+            "end": 578.0,
+            "text": " so I will say"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 578.0,
+            "end": 580.0,
+            "text": " set this background in this container"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 580.0,
+            "end": 582.0,
+            "text": " now here this is all is equal to"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 582.0,
+            "end": 584.0,
+            "text": " I guess I have done something wrong"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 584.0,
+            "end": 586.0,
+            "text": " I have done it wrong in the time of commenting"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 586.0,
+            "end": 588.0,
+            "text": " which is fine"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 588.0,
+            "end": 590.0,
+            "text": " now here it looks right"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 590.0,
+            "end": 592.0,
+            "text": " I will do this and put it here"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 592.0,
+            "end": 594.0,
+            "text": " now okay"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 594.0,
+            "end": 596.0,
+            "text": " so you see here"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 596.0,
+            "end": 598.0,
+            "text": " when I will do background image in URL"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 598.0,
+            "end": 600.0,
+            "text": " then this is not an element but a background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 600.0,
+            "end": 602.0,
+            "text": " now I want to see the center portion"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 602.0,
+            "end": 604.0,
+            "text": " of this image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 604.0,
+            "end": 606.0,
+            "text": " so I want this container to have background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 606.0,
+            "end": 608.0,
+            "text": " such that I see the center part of the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 608.0,
+            "end": 610.0,
+            "text": " or let us say top right part of the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 610.0,
+            "end": 612.0,
+            "text": " so what can I do"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 612.0,
+            "end": 614.0,
+            "text": " I can use background position property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 614.0,
+            "end": 616.0,
+            "text": " so I called it top right"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 616.0,
+            "end": 618.0,
+            "text": " so I will see the top right portion"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 618.0,
+            "end": 620.0,
+            "text": " I have done 50%"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 620.0,
+            "end": 622.0,
+            "text": " or I can call it center"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 622.0,
+            "end": 624.0,
+            "text": " center center"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 624.0,
+            "end": 626.0,
+            "text": " so you see the center portion"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 626.0,
+            "end": 628.0,
+            "text": " change the aspect ratio of the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 628.0,
+            "end": 630.0,
+            "text": " okay now this is not an image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 630.0,
+            "end": 632.0,
+            "text": " this is a background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 632.0,
+            "end": 634.0,
+            "text": " sometimes many people want"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 634.0,
+            "end": 636.0,
+            "text": " that their images cannot be downloaded"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 636.0,
+            "end": 638.0,
+            "text": " by inspecting and noobs can download their images"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 638.0,
+            "end": 640.0,
+            "text": " so they put background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 640.0,
+            "end": 642.0,
+            "text": " but they also download from here"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 642.0,
+            "end": 644.0,
+            "text": " so everyone can do it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 644.0,
+            "end": 646.0,
+            "text": " but I am just telling you"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 646.0,
+            "end": 648.0,
+            "text": " that they put background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 648.0,
+            "end": 650.0,
+            "text": " so that the image is not downloaded"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 650.0,
+            "end": 652.0,
+            "text": " so I hope that even if you do it right"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 652.0,
+            "end": 654.0,
+            "text": " open image does not come in new tab"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 654.0,
+            "end": 656.0,
+            "text": " when you put background then there is no option"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 656.0,
+            "end": 658.0,
+            "text": " of open image in new tab"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 658.0,
+            "end": 660.0,
+            "text": " so you have to save the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 660.0,
+            "end": 662.0,
+            "text": " from noobs"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 662.0,
+            "end": 664.0,
+            "text": " you can save it from script kids"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 664.0,
+            "end": 666.0,
+            "text": " so you can save it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 666.0,
+            "end": 668.0,
+            "text": " so this was about background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 668.0,
+            "end": 670.0,
+            "text": " now here you have background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 670.0,
+            "end": 672.0,
+            "text": " position I told you"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 672.0,
+            "end": 674.0,
+            "text": " background image I told you"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 674.0,
+            "end": 676.0,
+            "text": " once you put a small image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 676.0,
+            "end": 678.0,
+            "text": " in background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 678.0,
+            "end": 680.0,
+            "text": " I did not put background position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 680.0,
+            "end": 682.0,
+            "text": " and I put a small image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 682.0,
+            "end": 684.0,
+            "text": " so let me give you an example"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 684.0,
+            "end": 686.0,
+            "text": " of a small image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 686.0,
+            "end": 688.0,
+            "text": " I just want a small image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 688.0,
+            "end": 690.0,
+            "text": " I will open it on the website"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 690.0,
+            "end": 692.0,
+            "text": " I don't know which website is opening"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 692.0,
+            "end": 694.0,
+            "text": " I will open this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 694.0,
+            "end": 696.0,
+            "text": " and I just want a small image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 696.0,
+            "end": 698.0,
+            "text": " open image in new tab"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 698.0,
+            "end": 700.0,
+            "text": " now see they have put background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 700.0,
+            "end": 702.0,
+            "text": " here is their image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 702.0,
+            "end": 704.0,
+            "text": " let's copy this and paste it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 704.0,
+            "end": 706.0,
+            "text": " here you see"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 706.0,
+            "end": 708.0,
+            "text": " after pasting"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 708.0,
+            "end": 710.0,
+            "text": " I just want to show you that"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 710.0,
+            "end": 712.0,
+            "text": " this is a repeat image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 712.0,
+            "end": 714.0,
+            "text": " if this is small in X"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 714.0,
+            "end": 716.0,
+            "text": " then it is a repeat image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 716.0,
+            "end": 718.0,
+            "text": " so if you put background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 718.0,
+            "end": 720.0,
+            "text": " then it is a wide world repeat"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 720.0,
+            "end": 722.0,
+            "text": " to remove this repeat property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 722.0,
+            "end": 724.0,
+            "text": " you use background repeat"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 724.0,
+            "end": 726.0,
+            "text": " if you write no repeat then it will be in X"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 726.0,
+            "end": 728.0,
+            "text": " if you write repeat X"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 728.0,
+            "end": 730.0,
+            "text": " then if it is small"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 730.0,
+            "end": 732.0,
+            "text": " if the width of background image is small"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 732.0,
+            "end": 734.0,
+            "text": " then"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 734.0,
+            "end": 736.0,
+            "text": " it will be in X"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 736.0,
+            "end": 738.0,
+            "text": " it will not be in Y"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 738.0,
+            "end": 740.0,
+            "text": " so it will be in X"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 740.0,
+            "end": 742.0,
+            "text": " it will not be in Y"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 742.0,
+            "end": 744.0,
+            "text": " it doesn't need to be in X"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 744.0,
+            "end": 746.0,
+            "text": " it is being repeated"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 746.0,
+            "end": 748.0,
+            "text": " let me zoom it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 748.0,
+            "end": 750.0,
+            "text": " it is almost covered"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 750.0,
+            "end": 752.0,
+            "text": " so if you want"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 752.0,
+            "end": 754.0,
+            "text": " you can write no repeat"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 754.0,
+            "end": 756.0,
+            "text": " in most of the cases you will use no repeat"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 756.0,
+            "end": 758.0,
+            "text": " and if you do no repeat then it will look like this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 758.0,
+            "end": 760.0,
+            "text": " so if it is in X"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 760.0,
+            "end": 762.0,
+            "text": " then you can use background position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 762.0,
+            "end": 764.0,
+            "text": " so this is the background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 764.0,
+            "end": 766.0,
+            "text": " you will get in X"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 766.0,
+            "end": 768.0,
+            "text": " sometimes it happens that"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 768.0,
+            "end": 770.0,
+            "text": " our background image is quite big"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 770.0,
+            "end": 772.0,
+            "text": " and if you want to show only the center part"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 772.0,
+            "end": 774.0,
+            "text": " or top right part or top left part"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 774.0,
+            "end": 776.0,
+            "text": " then you can use these properties"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 776.0,
+            "end": 778.0,
+            "text": " so these were some background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 778.0,
+            "end": 780.0,
+            "text": " related properties"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 780.0,
+            "end": 782.0,
+            "text": " I hope you have understood"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 782.0,
+            "end": 784.0,
+            "text": " then we have here"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 784.0,
+            "end": 786.0,
+            "text": " background repeat"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 786.0,
+            "end": 788.0,
+            "text": " you can write border box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 788.0,
+            "end": 790.0,
+            "text": " or padding box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 790.0,
+            "end": 792.0,
+            "text": " I will show you the meaning of this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 792.0,
+            "end": 794.0,
+            "text": " by going to MDN reference"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 794.0,
+            "end": 796.0,
+            "text": " you will understand it clearly"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 796.0,
+            "end": 798.0,
+            "text": " so when you say that"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 798.0,
+            "end": 800.0,
+            "text": " background clip is border box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 800.0,
+            "end": 802.0,
+            "text": " then this is your content"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 802.0,
+            "end": 804.0,
+            "text": " if you do padding box then you can remove padding"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 804.0,
+            "end": 806.0,
+            "text": " if you do content box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 806.0,
+            "end": 808.0,
+            "text": " then your content is inside"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 808.0,
+            "end": 810.0,
+            "text": " and padding is not in the count"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 810.0,
+            "end": 812.0,
+            "text": " it is quite few use to be very honest"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 812.0,
+            "end": 814.0,
+            "text": " background clip property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 814.0,
+            "end": 816.0,
+            "text": " so I will show you many properties in this video"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 816.0,
+            "end": 818.0,
+            "text": " which you will explore"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 818.0,
+            "end": 820.0,
+            "text": " but what I am teaching in this course"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 820.0,
+            "end": 822.0,
+            "text": " 99.9%"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 822.0,
+            "end": 824.0,
+            "text": " I have told you everything"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 824.0,
+            "end": 826.0,
+            "text": " and through projects it will be covered"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 826.0,
+            "end": 828.0,
+            "text": " so you don't need to take tension"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 828.0,
+            "end": 830.0,
+            "text": " so these are all the properties"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 830.0,
+            "end": 832.0,
+            "text": " I hope you liked it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 832.0,
+            "end": 834.0,
+            "text": " I will put the code on the github"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 834.0,
+            "end": 836.0,
+            "text": " it is getting updated"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 836.0,
+            "end": 838.0,
+            "text": " if you haven't done playlist access"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 838.0,
+            "end": 840.0,
+            "text": " then click here and save"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 840.0,
+            "end": 842.0,
+            "text": " and a request to you in this video"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 842.0,
+            "end": 844.0,
+            "text": " go to the first video and review this course"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 844.0,
+            "end": 846.0,
+            "text": " how many of you want to give this free course"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 846.0,
+            "end": 848.0,
+            "text": " from 5 of you"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 848.0,
+            "end": 850.0,
+            "text": " please tell me in the comment"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 850.0,
+            "end": 852.0,
+            "text": " so that those who are understanding"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 852.0,
+            "end": 854.0,
+            "text": " this course is getting very light"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 854.0,
+            "end": 856.0,
+            "text": " and I will tell you"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 856.0,
+            "end": 858.0,
+            "text": " that I have put all the things in this course"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 858.0,
+            "end": 860.0,
+            "text": " I will say"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 860.0,
+            "end": 862.0,
+            "text": " that no one gives any kind of paid course"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 862.0,
+            "end": 864.0,
+            "text": " I will not say that I can't give"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 864.0,
+            "end": 866.0,
+            "text": " I don't talk like this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 866.0,
+            "end": 868.0,
+            "text": " look everyone can do everything"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 868.0,
+            "end": 870.0,
+            "text": " and any of you can make a good course"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 870.0,
+            "end": 872.0,
+            "text": " so I don't talk about capabilities"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 872.0,
+            "end": 874.0,
+            "text": " and no one can do this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 874.0,
+            "end": 876.0,
+            "text": " but till now"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 876.0,
+            "end": 878.0,
+            "text": " this is the best course of web development"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 878.0,
+            "end": 880.0,
+            "text": " I want you to access this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 880.0,
+            "end": 882.0,
+            "text": " I want you to access it more"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 882.0,
+            "end": 884.0,
+            "text": " because I have put so much effort"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 884.0,
+            "end": 886.0,
+            "text": " go to the first video and tell"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 886.0,
+            "end": 888.0,
+            "text": " how much knowledge is there in this course"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 888.0,
+            "end": 890.0,
+            "text": " what kind of teachings and learnings"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 890.0,
+            "end": 892.0,
+            "text": " and now the best is yet to come"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 892.0,
+            "end": 894.0,
+            "text": " we are going to make very good projects"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 894.0,
+            "end": 896.0,
+            "text": " so my request to you is"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 896.0,
+            "end": 898.0,
+            "text": " that you go to the first video"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 898.0,
+            "end": 900.0,
+            "text": " thank you so much guys for watching this video"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 900.0,
+            "end": 902.0,
+            "text": " and I will see you next time"
+        }
+    ],
+    "text": " Today we will talk about Object Fit and Object Position properties Sometimes we have to keep the image in this way in the container so that it covers the whole width or it comes in the whole box maintaining its aspect ratio We use Object Fit property to do this I will also cover Object Cover property in detail Do like this video and write a sigma patch in the comment section Let's roll the intro Let's start Object Fit property and Object Position property solve a big problem in CSS and in web development Let me show you what happens First of all, I have made index.html in video 49 I will add boilerplate template and I will tell you about CSS Object Fit and position and then we will talk about background position I will make a container I have made a container I will write some styles and I will write in style that the height of the container is 34 pixels and the width is 88 pixels and here I will add a border I will add a solid black border to it and I will add a background color and this time I will add color so this is a container I have made a container after making this container I will add an image and I will write image and I will get an image I will tap Open Image New and here I have got an image I will copy it and after copying I will add it here using IMG tech and I will quickly add word wrap and also I will do toggle screen cast mode so you can see what I am doing I will show you its preview so you can see how it looks so this image is coming out from this container because the image is big and the container is small as simple as that there is no rocket science in it so what can I do? I can give width to this image let's do one thing it is simple let's give width I will give width 66 pixels I have given width of height of height of my mind but you know what? this image is broken so I have searched for its aspect ratio and I am worried what can I do? I have done 466 pixels and 488 pixels this image is a little bit scratched its aspect ratio is not maintained listen carefully what can I do to fix it either I will search for its aspect ratio and I will calculate its height its width so I will calculate its width so I don't want to read all that I will use only one property which CSS has provided me and I respect that property and that is object fit property I will put object fit in it and listen carefully I am showing you by my finger because you won't understand if I write object fit here I will say cover this box not this box I am talking about this width and height I have written width and height in this image cover this position that is 466 pixels and 488 pixels because you won't be able to fit the image so I am saying this from the image look at the image this box is not fit because your aspect ratio is also getting damaged so why don't you cover this box because your aspect ratio is maintained so I have covered this box and height was 466 pixels so here you will see that this portion has been covered by maintaining the aspect ratio now how will I know that it has covered this aspect ratio so I will do one thing I will do the same with the parent look at the parent there is no point in this container the height I have given will be covered so if you cover object fit then I will do the same with the parent and height 488 so 488 and now you will see what is the cover it has covered this if I show you by inspecting then you will see that this container it has covered this container and this image has kept this image covered if I show this image but it has only shown this portion now I want you to cut this image this portion has been cut this portion has been cut so the CSS will say or the browser will say you said you should cover this box I had to cover this box I will have to cut it from somewhere yes I will have to cut it only then you can cover this box ok no problem I will say do one thing and let the space be left so we will use object fit container so if I will contain this then this object will contain this image will contain I will see it fully but when I will see it fully and I have to maintain the aspect ratio then from here there will be space left ok good so I will say I don't like this place let's revert back to object fit cover ok good but I will say I like this space even if this portion was cut but this one should not be cut so you can tell which portion you have to show you have to show top right you have to show bottom right you have to show left or bottom left or you can decide so for that property is object position so I will say object position you do top right so I will do top right you see it showed me the top right portion and it cut here if I say bottom right then I will see bottom right this is very simple bottom is showing, right is showing and the rest you have to cut the image only then you can show the image it is very simple simple property no problem and if you learn about object fit sorry object position and object fit your life will be so easy when you see how much we will use when we make projects your life will be so easy if you learn this much now I will move ahead and tell you more so the object fit by default property if I fill it okay fill it so it will look like this because the width and height will be on the image so it will look like this but it will look distorted after this one property one value of object fit I will show you scale down, so if I scale down it will be small, okay scale down our image so we use our object fit contain and cover if you want to reset you can do none, so it will be reset I have put object position because of that it looks like this but if I scale down I will remove it see this it will look like this I hope you understood this and you understood object fit and object position property you can specify in object fit property if you want to see the image so if I don't write object position like this I want 10 pixels and from here say 20 pixels so it will be open okay I will show you, I will cover it so I will cover it so see this is the distance after covering it I will say if I say contain if I say contain then I will shift the image so you can change the object position by using it you can easily bring it to the image so see this you can do this way as you want you can use the object position and percentage value if I do 50% and do 50% then it will look like this and if I do object fit then see this 50% means this is the center portion okay I hope it is clear and we will use it in future videos now I want to tell you about background one way is to keep an image element but another way is by using this image in URL you can give background to this container so I commented this and I didn't even exist I commented this so what I will do on this container instead of giving background color I will say I want to give a background and I will give background image and I will use URL and I will put this URL in double quotes so I will say set this background in this container now here this is all is equal to I guess I have done something wrong I have done it wrong in the time of commenting which is fine now here it looks right I will do this and put it here now okay so you see here when I will do background image in URL then this is not an element but a background now I want to see the center portion of this image so I want this container to have background such that I see the center part of the image or let us say top right part of the image so what can I do I can use background position property so I called it top right so I will see the top right portion I have done 50% or I can call it center center center so you see the center portion change the aspect ratio of the image okay now this is not an image this is a background sometimes many people want that their images cannot be downloaded by inspecting and noobs can download their images so they put background but they also download from here so everyone can do it but I am just telling you that they put background so that the image is not downloaded so I hope that even if you do it right open image does not come in new tab when you put background then there is no option of open image in new tab so you have to save the image from noobs you can save it from script kids so you can save it so this was about background now here you have background position I told you background image I told you once you put a small image in background I did not put background position and I put a small image so let me give you an example of a small image I just want a small image I will open it on the website I don't know which website is opening I will open this and I just want a small image open image in new tab now see they have put background here is their image let's copy this and paste it here you see after pasting I just want to show you that this is a repeat image if this is small in X then it is a repeat image so if you put background then it is a wide world repeat to remove this repeat property you use background repeat if you write no repeat then it will be in X if you write repeat X then if it is small if the width of background image is small then it will be in X it will not be in Y so it will be in X it will not be in Y it doesn't need to be in X it is being repeated let me zoom it it is almost covered so if you want you can write no repeat in most of the cases you will use no repeat and if you do no repeat then it will look like this so if it is in X then you can use background position so this is the background you will get in X sometimes it happens that our background image is quite big and if you want to show only the center part or top right part or top left part then you can use these properties so these were some background related properties I hope you have understood then we have here background repeat you can write border box or padding box I will show you the meaning of this by going to MDN reference you will understand it clearly so when you say that background clip is border box then this is your content if you do padding box then you can remove padding if you do content box then your content is inside and padding is not in the count it is quite few use to be very honest background clip property so I will show you many properties in this video which you will explore but what I am teaching in this course 99.9% I have told you everything and through projects it will be covered so you don't need to take tension so these are all the properties I hope you liked it I will put the code on the github it is getting updated if you haven't done playlist access then click here and save and a request to you in this video go to the first video and review this course how many of you want to give this free course from 5 of you please tell me in the comment so that those who are understanding this course is getting very light and I will tell you that I have put all the things in this course I will say that no one gives any kind of paid course I will not say that I can't give I don't talk like this look everyone can do everything and any of you can make a good course so I don't talk about capabilities and no one can do this but till now this is the best course of web development I want you to access this I want you to access it more because I have put so much effort go to the first video and tell how much knowledge is there in this course what kind of teachings and learnings and now the best is yet to come we are going to make very good projects so my request to you is that you go to the first video thank you so much guys for watching this video and I will see you next time"
+}

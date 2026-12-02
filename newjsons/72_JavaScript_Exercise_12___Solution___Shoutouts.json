@@ -1,0 +1,481 @@
+{
+    "chunks": [
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 14.26,
+            "text": " I gave you guys a domes and related exercise  Many of you guys solved it  I will give you the solution in this video  After that we will give you a shoutout to those who solved it  Like this video and write down in the comment section"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 14.26,
+            "end": 38.260000000000005,
+            "text": " Let's roll the intro  Alright guys, the question I gave you guys  It's time to give you guys a question  Some people wrote that this question was difficult  But I am saying that everyone has their own level"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 38.260000000000005,
+            "end": 53.260000000000005,
+            "text": " And you guys will take some time to build your own level  Not a problem at all  So the exercise 12, I said  That you guys have to do color boxes  So here you guys see that we have to generate random colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 53.260000000000005,
+            "end": 68.25999999999999,
+            "text": " So this question was given 5 boxes  And a random color and a random background to each box  Using domes concepts  I will show you guys how you can generate random numbers  And how you can generate random colors"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 68.25999999999999,
+            "end": 83.25999999999999,
+            "text": " There are many ways to generate random colors  But what will happen if you take a layman method  What will happen if you take a layman method  I will show you how many boxes there are  In fact it would be better if I take a video number"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 83.26,
+            "end": 98.26,
+            "text": " 70, I will take a video number of 70  If I copy this index.html  By the way you can also open it by dragging and dropping  If you don't know, it would be better if you take this file  So I did this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 98.26,
+            "end": 113.26,
+            "text": " Now what I am doing here is  I am saying that I have to assign these boxes to random colors  So I will write a function  First I will put a script here  Because we will not be able to create small projects"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 113.26,
+            "end": 128.26,
+            "text": " We will create big projects  When we create big projects, we will have to  make a lot of files like script.js  Or else things will go wrong  We have a problem, we don't want that"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 128.26,
+            "end": 143.26,
+            "text": " So it is very important to organize things  And I always write my script here  When you are a beginner, then write it less  What will happen to that?  You will get to know that your script is working"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 143.26,
+            "end": 158.26,
+            "text": " I will first take all the boxes  Or I will take all the elements of the container  Or I will target this class  I will target this class  Or I will tell you the counter intuitive method"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 158.26,
+            "end": 174.26,
+            "text": " Document.getElementsByClassName  I will say let boxes is equal to document.getElementByCn  And enter  And after entering the control, I will write  console.logBoxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 174.26,
+            "end": 189.26,
+            "text": " And if you run it  and run index.html  Then you will see that when you will do the inspect element  Then you will get the 5.5 boxes  You can iterate it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 189.26,
+            "end": 204.26,
+            "text": " You can say that by array.from  box is an array  Because by array is an HTML collection  And HTML collection does not have a for each method  You have to understand this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 204.26,
+            "end": 219.26,
+            "text": " And I will write console.log  I am printing this in E  And this is another way  You have to tell me  So I will tell you all the ways"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 219.26,
+            "end": 234.26,
+            "text": " I will write document.getElementBy  Or querySelector  So I have taken the container  Then I will write dot  And I will write children"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 234.26,
+            "end": 249.26,
+            "text": " Children will be same  You will get 5 boxes  Why? Because all the children of the container  Or all the child elements  Are the same as the box elements"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 249.26,
+            "end": 264.26,
+            "text": " If class is not in the box  Then this method would be useful  You should know this  So I will write console.log  And I will write a function"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 264.26,
+            "end": 279.26,
+            "text": " And what will be that function  I will write a function  Or I can write an arrow function  And it would be better if I say getRandomColor  So getRandomColor is a function"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 279.26,
+            "end": 295.26,
+            "text": " Which generates a random color for me  If I put a css in the box  ColorRed, suppose I have put color red  So what can I do?  If I want to convert it to number"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 295.26,
+            "end": 310.26,
+            "text": " Then I can take the values of RGB  So this is a color  From 0 to 255  So these are the values  So let's do this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 310.26,
+            "end": 325.26,
+            "text": " So what I will do here  That value is  What is the first value?  Suppose it is 244  So what is value 2?"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 325.26,
+            "end": 340.26,
+            "text": " So value 2 is  24  And suppose my value is 1  So I can say return  Return this value"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 340.26,
+            "end": 355.26,
+            "text": " But don't return this value  Put value 1 and value 2  I told you the template later  Otherwise I will show you the video again  In the playlist"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 355.26,
+            "end": 370.26,
+            "text": " I will show you the video again  In the playlist  And you can see the random color will return  So I will do a simple work  I will say e.style."
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 370.26,
+            "end": 385.26,
+            "text": " And I will say backgroundColor  Is equal to a random color  So how will I get random color?  I will call the function  And I will remove the color red"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 385.26,
+            "end": 400.26,
+            "text": " I just applied it like this  So I generated a random color  And the color I have is the same value  I didn't generate a random color  But this is my function"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 400.26,
+            "end": 415.26,
+            "text": " And I will do the same for the color  And this function will return a random color  So what will I do here?  I will do the math.random  And I want to show you what does math.random"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 415.26,
+            "end": 430.26,
+            "text": " Now I don't want to be mathematical  And I don't want to bore you  But I will tell you a simple concept  If you want to generate random numbers between a and b  Then you write a plus"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 430.26,
+            "end": 445.26,
+            "text": " And I will say r  And do it in to b minus  So here r is a random number between 0 and 1  If r is 0, you will get a  If r is 1, you will get b"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 445.26,
+            "end": 460.26,
+            "text": " And if r is 0 and 1, you will get a random number  Which will lie between a and b  Including a and b  So with that said  We will use this formula"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 460.26,
+            "end": 475.26,
+            "text": " And in this formula  And here a is 0 and b is 255  So 255 minus 0 will be 255  So this will always generate random numbers  From 0 to 255"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 475.26,
+            "end": 490.26,
+            "text": " But I want to give this to me  An integer  So I will say math.seal  And this will give me an integer  Now the math.seal is what does it mean"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 490.26,
+            "end": 505.26,
+            "text": " It will give me a big integer  So I am doing the same  So this is my random color  Is it equal or not? Tell me in the comment  Everyone write it is equal"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 505.26,
+            "end": 520.26,
+            "text": " And if it is too much for someone, then try to learn it  It takes so much math in programming  And I told it too soon  Let's see what someone has told on Google  We need to know the numbers"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 520.26,
+            "end": 535.26,
+            "text": " Someone has explained this  In Stack Overflow  They have used it too  So these formulas are  As I told you"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 535.26,
+            "end": 550.26,
+            "text": " You can watch the video once more  They have used min plus max minus min into math.ren  So all these things should come  And if you don't know  And I will say it is not simple"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 550.26,
+            "end": 565.26,
+            "text": " I had to do the same thing  So you will get different colors  If I reload it will change colors  So every time it will be reloaded  This color will change"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 565.26,
+            "end": 580.26,
+            "text": " So this is it  So I hope you liked this method  You can generate hexadecimal numbers  With the help of hex color generator  But I want to see what you have done"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 580.26,
+            "end": 595.26,
+            "text": " And how you have solved it  I want to see this  First shout out to Amish Iqbal  Then shout out to Esprinz  Shout out to Mr. Kaladoo"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 595.26,
+            "end": 610.26,
+            "text": " Shout out to NINJA  Shout out to Kudwara  Shout out to Patel  Shout out to Amne  Shout out to RKS Bhatt"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 610.26,
+            "end": 625.26,
+            "text": " Shout out to virusbaba  Shout out to Amun  Shout out to Laksharaj Das  Shout out to Yvonne Yadav  Shout out to Ashish"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 625.26,
+            "end": 640.26,
+            "text": " Shout out to Shivam  Shout out to Rishabh  And the first solution is to Rohan Das  I am listening to this but I want to see the solution  And I will see if this solution can be solved"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 640.26,
+            "end": 655.26,
+            "text": " I will comment on this solution  And I will check it  I will see if it is working  So this is not working  So this is not working"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 655.26,
+            "end": 670.26,
+            "text": " So boxes are equal to  So I have written it as boxes  And they are working and they are getting the same color  They have created a problem on a different level  So I will tell you the background of this solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 670.26,
+            "end": 685.26,
+            "text": " That the value is from 0 to 0  If you generate a value  And then you convert it to hexadecimal  If you take your mouse  You will know that you can give an argument in the two string method"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 685.26,
+            "end": 699.26,
+            "text": " Which is 16  And you can generate random colors  So this is a good way to generate random colors  And 16777215 is white  And it has different colors from 0 to 0"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 699.26,
+            "end": 714.26,
+            "text": " And you can convert them to hexadecimal  Which is great  And it has different colors  And they have shown the color code here  Great, awesome"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 714.26,
+            "end": 729.26,
+            "text": " Now I will check the next solution  I will show you the shotout of William, Deva Jyoti,  LearnCb, Coding, and Jadu  And this is Navin Gupta  I can only give JavaScript"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 729.26,
+            "end": 744.26,
+            "text": " But this is not good  When I see a lot of code  I am not unhappy  Because there is no point in writing a lot of code  What are you doing?"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 744.26,
+            "end": 759.26,
+            "text": " You generate numbers from 0 to 20  And divide it into 5 states  No, this is not a good solution  I have seen what you did there  But you have used red, blue, green, yellow, aqua"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 759.26,
+            "end": 773.26,
+            "text": " You have to generate random colors  So, nice try  By the way, nice try  And it is working  I really appreciate your solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 773.26,
+            "end": 788.26,
+            "text": " But still, you see my solution  Maybe you did not understand the question correctly  Navin Gupta, I have read a big shoutout to you  Because you solved it, wrote so much code  And accepted the challenge, also wrote Sigma patch op"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 788.26,
+            "end": 802.26,
+            "text": " Big shoutout  And Pratik Sharma, Kasim Ali official  We will also see the solution of itsmeher  So, what is happening in itsmeher solution  What Rohan has done"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 802.26,
+            "end": 817.26,
+            "text": " And why I see this line by line  But, maybe the two thoughts are matching  That exactly solved  Great, awesome, I love your solution  Same solution, I will run this solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 817.26,
+            "end": 832.26,
+            "text": " And this is very similar to Rohan's solution  But, nice  Great, you did it  I will keep bringing such unique questions  And I will keep giving you fun"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 832.26,
+            "end": 847.26,
+            "text": " And here is one more, Abdu Shamath Khan  Abu Shad Khan  So, what did he do here, Vandu Trivand  And he did ABCDE  I want to understand this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 847.26,
+            "end": 862.26,
+            "text": " Maybe I don't understand this  And you will also tell me what he did  First let's see, is he doing this or not  Because he is not doing anything  And he is doing it in three boxes"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 862.26,
+            "end": 877.26,
+            "text": " So, he made a function from the name dump  And he gave letters from one to F  And he tried to make a random color from these letters  And you know what is the problem  The problem is that"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 877.26,
+            "end": 892.26,
+            "text": " You have given some boxes  Why not sub boxes  Why not sub boxes  You have given i is equal to 0  And color is equal to this"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 892.26,
+            "end": 907.26,
+            "text": " A1, A0, A9, A0  You have given c, small  You have given capital  And A1, A2, A3  But the colors you are generating"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 907.26,
+            "end": 922.26,
+            "text": " Are not valid colors  Because of which your colors are not valid  And they are not set  So, it is not a good solution  But it is nice try"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 922.26,
+            "end": 937.26,
+            "text": " You don't have to understand  And you will be great big shout out to  Abu Shat Khan  Then Anuja, Kunal, Mishri  Kodvidru, Harjad, Abhi, Ram, Cs"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 937.26,
+            "end": 951.26,
+            "text": " Keerthan, Rathol, Professor  Barkat, Arthrik, developer  Yaddish, Jay, Laksh  Android, KINGDOM, Webdev  UTOBI, Devil, Raj"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 951.26,
+            "end": 966.26,
+            "text": " Shout out to  Kodi, Anderson  Razha, Ranjesh, Aftab  Solve it  Let's see the solution"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 966.26,
+            "end": 981.26,
+            "text": " Currently, this guy has 50 lakh plus  I think many people  Are not calculating  But they are not calculating  The corporates"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 981.26,
+            "end": 996.26,
+            "text": " They say if you sell it  You will get so much money  Initially I planned to pay it  But many DMs came and said  I will not learn from web development"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 996.26,
+            "end": 1011.26,
+            "text": " So, I have kept it free  Hope everyone is enjoying it  And all the people have accessed it  So, I hope you will be able to  Complete it"
+        },
+        {
+            "number": "72",
+            "title": "JavaScript Exercise 12 & Solution & Shoutouts",
+            "start": 1011.26,
+            "end": 1023.26,
+            "text": " I hope you are enjoying it  That's all for now  Thank you so much for watching  I will see you next time"
+        }
+    ],
+    "text": " I gave you guys a domes and related exercise Many of you guys solved it I will give you the solution in this video After that we will give you a shoutout to those who solved it Like this video and write down in the comment section Let's roll the intro Alright guys, the question I gave you guys It's time to give you guys a question Some people wrote that this question was difficult But I am saying that everyone has their own level And you guys will take some time to build your own level Not a problem at all So the exercise 12, I said That you guys have to do color boxes So here you guys see that we have to generate random colors So this question was given 5 boxes And a random color and a random background to each box Using domes concepts I will show you guys how you can generate random numbers And how you can generate random colors There are many ways to generate random colors But what will happen if you take a layman method What will happen if you take a layman method I will show you how many boxes there are In fact it would be better if I take a video number 70, I will take a video number of 70 If I copy this index.html By the way you can also open it by dragging and dropping If you don't know, it would be better if you take this file So I did this Now what I am doing here is I am saying that I have to assign these boxes to random colors So I will write a function First I will put a script here Because we will not be able to create small projects We will create big projects When we create big projects, we will have to make a lot of files like script.js Or else things will go wrong We have a problem, we don't want that So it is very important to organize things And I always write my script here When you are a beginner, then write it less What will happen to that? You will get to know that your script is working I will first take all the boxes Or I will take all the elements of the container Or I will target this class I will target this class Or I will tell you the counter intuitive method Document.getElementsByClassName I will say let boxes is equal to document.getElementByCn And enter And after entering the control, I will write console.logBoxes And if you run it and run index.html Then you will see that when you will do the inspect element Then you will get the 5.5 boxes You can iterate it You can say that by array.from box is an array Because by array is an HTML collection And HTML collection does not have a for each method You have to understand this And I will write console.log I am printing this in E And this is another way You have to tell me So I will tell you all the ways I will write document.getElementBy Or querySelector So I have taken the container Then I will write dot And I will write children Children will be same You will get 5 boxes Why? Because all the children of the container Or all the child elements Are the same as the box elements If class is not in the box Then this method would be useful You should know this So I will write console.log And I will write a function And what will be that function I will write a function Or I can write an arrow function And it would be better if I say getRandomColor So getRandomColor is a function Which generates a random color for me If I put a css in the box ColorRed, suppose I have put color red So what can I do? If I want to convert it to number Then I can take the values of RGB So this is a color From 0 to 255 So these are the values So let's do this So what I will do here That value is What is the first value? Suppose it is 244 So what is value 2? So value 2 is 24 And suppose my value is 1 So I can say return Return this value But don't return this value Put value 1 and value 2 I told you the template later Otherwise I will show you the video again In the playlist I will show you the video again In the playlist And you can see the random color will return So I will do a simple work I will say e.style. And I will say backgroundColor Is equal to a random color So how will I get random color? I will call the function And I will remove the color red I just applied it like this So I generated a random color And the color I have is the same value I didn't generate a random color But this is my function And I will do the same for the color And this function will return a random color So what will I do here? I will do the math.random And I want to show you what does math.random Now I don't want to be mathematical And I don't want to bore you But I will tell you a simple concept If you want to generate random numbers between a and b Then you write a plus And I will say r And do it in to b minus So here r is a random number between 0 and 1 If r is 0, you will get a If r is 1, you will get b And if r is 0 and 1, you will get a random number Which will lie between a and b Including a and b So with that said We will use this formula And in this formula And here a is 0 and b is 255 So 255 minus 0 will be 255 So this will always generate random numbers From 0 to 255 But I want to give this to me An integer So I will say math.seal And this will give me an integer Now the math.seal is what does it mean It will give me a big integer So I am doing the same So this is my random color Is it equal or not? Tell me in the comment Everyone write it is equal And if it is too much for someone, then try to learn it It takes so much math in programming And I told it too soon Let's see what someone has told on Google We need to know the numbers Someone has explained this In Stack Overflow They have used it too So these formulas are As I told you You can watch the video once more They have used min plus max minus min into math.ren So all these things should come And if you don't know And I will say it is not simple I had to do the same thing So you will get different colors If I reload it will change colors So every time it will be reloaded This color will change So this is it So I hope you liked this method You can generate hexadecimal numbers With the help of hex color generator But I want to see what you have done And how you have solved it I want to see this First shout out to Amish Iqbal Then shout out to Esprinz Shout out to Mr. Kaladoo Shout out to NINJA Shout out to Kudwara Shout out to Patel Shout out to Amne Shout out to RKS Bhatt Shout out to virusbaba Shout out to Amun Shout out to Laksharaj Das Shout out to Yvonne Yadav Shout out to Ashish Shout out to Shivam Shout out to Rishabh And the first solution is to Rohan Das I am listening to this but I want to see the solution And I will see if this solution can be solved I will comment on this solution And I will check it I will see if it is working So this is not working So this is not working So boxes are equal to So I have written it as boxes And they are working and they are getting the same color They have created a problem on a different level So I will tell you the background of this solution That the value is from 0 to 0 If you generate a value And then you convert it to hexadecimal If you take your mouse You will know that you can give an argument in the two string method Which is 16 And you can generate random colors So this is a good way to generate random colors And 16777215 is white And it has different colors from 0 to 0 And you can convert them to hexadecimal Which is great And it has different colors And they have shown the color code here Great, awesome Now I will check the next solution I will show you the shotout of William, Deva Jyoti, LearnCb, Coding, and Jadu And this is Navin Gupta I can only give JavaScript But this is not good When I see a lot of code I am not unhappy Because there is no point in writing a lot of code What are you doing? You generate numbers from 0 to 20 And divide it into 5 states No, this is not a good solution I have seen what you did there But you have used red, blue, green, yellow, aqua You have to generate random colors So, nice try By the way, nice try And it is working I really appreciate your solution But still, you see my solution Maybe you did not understand the question correctly Navin Gupta, I have read a big shoutout to you Because you solved it, wrote so much code And accepted the challenge, also wrote Sigma patch op Big shoutout And Pratik Sharma, Kasim Ali official We will also see the solution of itsmeher So, what is happening in itsmeher solution What Rohan has done And why I see this line by line But, maybe the two thoughts are matching That exactly solved Great, awesome, I love your solution Same solution, I will run this solution And this is very similar to Rohan's solution But, nice Great, you did it I will keep bringing such unique questions And I will keep giving you fun And here is one more, Abdu Shamath Khan Abu Shad Khan So, what did he do here, Vandu Trivand And he did ABCDE I want to understand this Maybe I don't understand this And you will also tell me what he did First let's see, is he doing this or not Because he is not doing anything And he is doing it in three boxes So, he made a function from the name dump And he gave letters from one to F And he tried to make a random color from these letters And you know what is the problem The problem is that You have given some boxes Why not sub boxes Why not sub boxes You have given i is equal to 0 And color is equal to this A1, A0, A9, A0 You have given c, small You have given capital And A1, A2, A3 But the colors you are generating Are not valid colors Because of which your colors are not valid And they are not set So, it is not a good solution But it is nice try You don't have to understand And you will be great big shout out to Abu Shat Khan Then Anuja, Kunal, Mishri Kodvidru, Harjad, Abhi, Ram, Cs Keerthan, Rathol, Professor Barkat, Arthrik, developer Yaddish, Jay, Laksh Android, KINGDOM, Webdev UTOBI, Devil, Raj Shout out to Kodi, Anderson Razha, Ranjesh, Aftab Solve it Let's see the solution Currently, this guy has 50 lakh plus I think many people Are not calculating But they are not calculating The corporates They say if you sell it You will get so much money Initially I planned to pay it But many DMs came and said I will not learn from web development So, I have kept it free Hope everyone is enjoying it And all the people have accessed it So, I hope you will be able to Complete it I hope you are enjoying it That's all for now Thank you so much for watching I will see you next time"
+}

@@ -1,0 +1,138 @@
+{
+    "chunks": [
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 0.0,
+            "end": 17.0,
+            "text": " In today's video, I am going to make you a faulty calculator.  I am going to give you an exercise in which I will explain you a faulty calculator.  How to get the input and output of your calculator.  And you have to make a faulty calculator accordingly.  What is the exact question? I will tell you in a few days."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 17.0,
+            "end": 41.0,
+            "text": " But if you like this video and write a challenge except for it in the comment section,  If you plan to solve it, let's go to the computer screen.  Let's remain true.  So, today's exercise is very simple.  What you have to do is to make a faulty calculator."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 41.0,
+            "end": 54.0,
+            "text": " I will make a folder named video59.  I have made it in the name of video50.  I want to make it in the name of video59.  Video59.  And here I will open it."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 54.0,
+            "end": 71.0,
+            "text": " With my VS code.  And you have to make a faulty calculator with the help of Node.  You can make it with index.html, index.js and index.js.  Problem statement is to create a faulty calculator.  I will comment it out."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 71.0,
+            "end": 95.0,
+            "text": " And I am going to use the multi-line comment here so that you don't have any problem.  You can see it clearly.  The problem statement is to create a faulty calculator using JavaScript.  This faulty calculator does following.  It takes two numbers as input from the user."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 95.0,
+            "end": 116.0,
+            "text": " So, two numbers from the user will be taken as an input.  This is number one.  This is the first thing that the faulty calculator will do.  The second thing that the faulty calculator will do is that it will do it in the place of addition.  It performs wrong operations as follows."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 116.0,
+            "end": 137.0,
+            "text": " So, what will the plus do in the place of addition?  It will perform minus on the place of addition.  It will perform plus on the place of multiply.  Then, what will the minus do in the place of addition?  It will perform divide and it will perform the exponentiation in the place of divide."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 137.0,
+            "end": 166.0,
+            "text": " So, you have to make a faulty calculator like this.  It will do the wrong thing.  And this will do only 10% of the times.  So, the 10% of the times here is a catch.  It performs wrong operations 10% of the times."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 166.0,
+            "end": 177.0,
+            "text": " Now, what does this mean?  This calculator is used by any person.  Consider that it is an exam.  Now, you have not allowed the calculator in the exam.  Let us assume that."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 177.0,
+            "end": 192.0,
+            "text": " Now, it is said that the calculator is not to be used in the exam.  But, if anyone wants to use it, they can use this calculator.  Now, it is not known that this is a faulty calculator.  If we do this, then obviously it will be visible.  If it does 1 plus 1, then it will be visible."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 192.0,
+            "end": 205.0,
+            "text": " That it is 1 minus 1.  Which will be zero.  It will say that this is a correct calculator.  But, we have to do it confused.  So, we have to perform the correct calculation with the probability of 10% of the times."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 205.0,
+            "end": 224.0,
+            "text": " How will this happen?  This will generate a random number.  You generate a random number between 1 to 100.  And by generating that random number,  you have to find out that it is smaller than 10."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 224.0,
+            "end": 236.0,
+            "text": " So, generate a random number between 1 to 100.  Let me give you some context.  If you did not access these notes, then you will be in trouble.  But, I want to give you just that.  I am going to open the rappel of the note."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 236.0,
+            "end": 250.0,
+            "text": " So, I will write the note here first.  Let me zoom it out to show you.  Now, I will write A is equal to and I will write mad dot random.  So, you see that a random number is generated.  Which is between 0 and 1."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 250.0,
+            "end": 265.0,
+            "text": " So, you do not have to generate between 1 to 100.  Let me see if this number is less than 0.1 or not.  So, I will see if it is smaller than 0.1 or not.  It is not.  Most of the cases, this is not possible."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 265.0,
+            "end": 278.0,
+            "text": " Because, the probability of 10% is very low.  And here, you see, if you had done the wrong calculation,  if anyone would have used it, then it is fine.  So, we have to do this.  We have to make a faulty calculator."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 278.0,
+            "end": 294.0,
+            "text": " So, you use this function and use the fls.  I am waiting for you.  I have already told you a lot of things.  Now, I want to test the practical information of you.  So, write the challenge accepted."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 294.0,
+            "end": 304.0,
+            "text": " And post your solution.  Because, I am going to give the solution to solve whatever you do.  If you have not done the playlist yet,  then click here and save it.  And click here and open it."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 304.0,
+            "end": 313.0,
+            "text": " If you are not doing it, then do it.  Thank you so much guys for watching this video.  And I will see you next time.  Bye."
+        }
+    ],
+    "text": " In today's video, I am going to make you a faulty calculator. I am going to give you an exercise in which I will explain you a faulty calculator. How to get the input and output of your calculator. And you have to make a faulty calculator accordingly. What is the exact question? I will tell you in a few days. But if you like this video and write a challenge except for it in the comment section, If you plan to solve it, let's go to the computer screen. Let's remain true. So, today's exercise is very simple. What you have to do is to make a faulty calculator. I will make a folder named video59. I have made it in the name of video50. I want to make it in the name of video59. Video59. And here I will open it. With my VS code. And you have to make a faulty calculator with the help of Node. You can make it with index.html, index.js and index.js. Problem statement is to create a faulty calculator. I will comment it out. And I am going to use the multi-line comment here so that you don't have any problem. You can see it clearly. The problem statement is to create a faulty calculator using JavaScript. This faulty calculator does following. It takes two numbers as input from the user. So, two numbers from the user will be taken as an input. This is number one. This is the first thing that the faulty calculator will do. The second thing that the faulty calculator will do is that it will do it in the place of addition. It performs wrong operations as follows. So, what will the plus do in the place of addition? It will perform minus on the place of addition. It will perform plus on the place of multiply. Then, what will the minus do in the place of addition? It will perform divide and it will perform the exponentiation in the place of divide. So, you have to make a faulty calculator like this. It will do the wrong thing. And this will do only 10% of the times. So, the 10% of the times here is a catch. It performs wrong operations 10% of the times. Now, what does this mean? This calculator is used by any person. Consider that it is an exam. Now, you have not allowed the calculator in the exam. Let us assume that. Now, it is said that the calculator is not to be used in the exam. But, if anyone wants to use it, they can use this calculator. Now, it is not known that this is a faulty calculator. If we do this, then obviously it will be visible. If it does 1 plus 1, then it will be visible. That it is 1 minus 1. Which will be zero. It will say that this is a correct calculator. But, we have to do it confused. So, we have to perform the correct calculation with the probability of 10% of the times. How will this happen? This will generate a random number. You generate a random number between 1 to 100. And by generating that random number, you have to find out that it is smaller than 10. So, generate a random number between 1 to 100. Let me give you some context. If you did not access these notes, then you will be in trouble. But, I want to give you just that. I am going to open the rappel of the note. So, I will write the note here first. Let me zoom it out to show you. Now, I will write A is equal to and I will write mad dot random. So, you see that a random number is generated. Which is between 0 and 1. So, you do not have to generate between 1 to 100. Let me see if this number is less than 0.1 or not. So, I will see if it is smaller than 0.1 or not. It is not. Most of the cases, this is not possible. Because, the probability of 10% is very low. And here, you see, if you had done the wrong calculation, if anyone would have used it, then it is fine. So, we have to do this. We have to make a faulty calculator. So, you use this function and use the fls. I am waiting for you. I have already told you a lot of things. Now, I want to test the practical information of you. So, write the challenge accepted. And post your solution. Because, I am going to give the solution to solve whatever you do. If you have not done the playlist yet, then click here and save it. And click here and open it. If you are not doing it, then do it. Thank you so much guys for watching this video. And I will see you next time. Bye."
+}

@@ -1,0 +1,1811 @@
+{
+    "chunks": [
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 0.0,
+            "end": 3.16,
+            "text": " In this video, I will tell you what are the IDN classes."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 3.16,
+            "end": 7.44,
+            "text": " The concept of IDN classes is one of the concepts that are very confusing."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 7.44,
+            "end": 12.4,
+            "text": " In fact, when I was learning HTML in my early days, I was very confused in the IDN classes."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 12.4,
+            "end": 14.24,
+            "text": " ID means unique identifier."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 14.24,
+            "end": 18.88,
+            "text": " If you give an ID to an element, you will not give it to another element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 18.88,
+            "end": 24.080000000000002,
+            "text": " But the meaning of the class is that if you want to give a multiple element,"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 24.080000000000002,
+            "end": 25.68,
+            "text": " you will give it multiple classes."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 25.68,
+            "end": 29.88,
+            "text": " For example, you can give a class called red, a div, and a form."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 29.88,
+            "end": 35.36,
+            "text": " Similarly, you can give an article and a header tag of bg red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 35.36,
+            "end": 41.84,
+            "text": " Do like this video because we will go into the computer screen and we will see these things very closely."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 41.84,
+            "end": 43.2,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 52.72,
+            "end": 54.56,
+            "text": " Alright guys, I am back."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 54.56,
+            "end": 59.040000000000006,
+            "text": " If you have not accessed the Sigma Web Development course, then access the playlist."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 59.040000000000006,
+            "end": 64.0,
+            "text": " Click here to save the file and the source code is also being uploaded."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 64.0,
+            "end": 68.52000000000001,
+            "text": " Now I will come here quickly in the folder and make a folder of video number 9."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 68.52000000000001,
+            "end": 70.72,
+            "text": " I will make a folder of video 9."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 70.72,
+            "end": 77.32000000000001,
+            "text": " I will write video 9 and after making the folder of video 9, I will try to click shift and open with code."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 77.32000000000001,
+            "end": 79.92,
+            "text": " You can see that this is open in BS code."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 79.92,
+            "end": 84.24000000000001,
+            "text": " I will write index.html here, I will put exclamation mark and enter."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 84.24,
+            "end": 89.11999999999999,
+            "text": " Now I will tell you what are the ID and classes."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 89.11999999999999,
+            "end": 91.19999999999999,
+            "text": " You will have a basic card or not."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 91.19999999999999,
+            "end": 93.03999999999999,
+            "text": " If you do not have any ID, then you will have no ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 93.03999999999999,
+            "end": 95.08,
+            "text": " Do not write in the comments that I do not have ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 95.08,
+            "end": 101.72,
+            "text": " Whenever you go to any place, you have to show ID to prove your identity."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 101.72,
+            "end": 109.64,
+            "text": " Now if you want to understand ID and classes in the restaurant, then the ID is your identity."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 109.64,
+            "end": 111.88,
+            "text": " Okay, what is your identity?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 111.88,
+            "end": 113.91999999999999,
+            "text": " So listen to the story here."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 114.0,
+            "end": 117.0,
+            "text": " This is John and this is Harry."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 117.0,
+            "end": 118.6,
+            "text": " They are very good friends."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 118.6,
+            "end": 120.32000000000001,
+            "text": " They are very good friends."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 120.32000000000001,
+            "end": 125.0,
+            "text": " They do not share their lunch and the rest are good friends."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 125.0,
+            "end": 129.52,
+            "text": " They are not in the matter of food and they are friends in other matters."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 129.52,
+            "end": 134.48,
+            "text": " Now you can see that John and Harry have their own basic ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 134.48,
+            "end": 141.08,
+            "text": " So this is my basic number and John's basic number looks like this."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 141.08,
+            "end": 144.72,
+            "text": " So this is John's basic number and this is my basic number."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 144.72,
+            "end": 147.20000000000002,
+            "text": " Both of us can not have the same basic number."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 147.20000000000002,
+            "end": 156.4,
+            "text": " Or if you think that our friendship is like this, then you can start with Tania and John."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 156.4,
+            "end": 158.8,
+            "text": " So their basic number will also be different."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 158.8,
+            "end": 161.44,
+            "text": " And this is Tania's basic number."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 161.44,
+            "end": 163.12,
+            "text": " This is Tania's basic number."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 163.12,
+            "end": 166.44,
+            "text": " Now, each person will have different basic numbers."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 166.44,
+            "end": 169.56,
+            "text": " So John and Harry were friends and John became friends."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 169.56,
+            "end": 171.44,
+            "text": " This is Tania's basic number."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 171.44,
+            "end": 173.56,
+            "text": " None of these four numbers are the same."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 173.56,
+            "end": 180.76,
+            "text": " If you know any of these four basic numbers, then you will understand that I have 35, 34, 5."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 180.76,
+            "end": 186.48000000000002,
+            "text": " And if I say that John and Harry will understand that I am starting with the same number."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 186.48000000000002,
+            "end": 194.0,
+            "text": " And if I say that John and Harry are together, then you will understand that Tania is talking."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 194.0,
+            "end": 200.44,
+            "text": " So this basic number uniquely identifies Tania, Harry, Shruti and John."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 200.44,
+            "end": 201.64,
+            "text": " So what is this?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 201.64,
+            "end": 204.84,
+            "text": " This is their basic number, that is their ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 204.84,
+            "end": 206.84,
+            "text": " This is the basic number that no one else will get."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 206.84,
+            "end": 213.4,
+            "text": " Along with that, John and Harry were childhood friends and they were in the same class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 213.4,
+            "end": 217.0,
+            "text": " And the name of that class was class 10th."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 217.0,
+            "end": 219.0,
+            "text": " Both of them are in the 10th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 219.0,
+            "end": 222.0,
+            "text": " So, let's say that they are in the 9th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 222.0,
+            "end": 225.0,
+            "text": " And Shruti is in the 9th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 225.0,
+            "end": 227.0,
+            "text": " And Tania is in the 9th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 227.0,
+            "end": 229.0,
+            "text": " So, both are in the 9th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 229.0,
+            "end": 232.0,
+            "text": " Tania is in the 9th class and Shruti is in the 9th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 232.0,
+            "end": 234.0,
+            "text": " So, what is the class of Shruti?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 234.0,
+            "end": 236.0,
+            "text": " It can't be 9th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 236.0,
+            "end": 238.0,
+            "text": " In this class, Shruti will have to study alone."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 238.0,
+            "end": 240.0,
+            "text": " Or Harry will have to study alone in the 10th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 240.0,
+            "end": 242.0,
+            "text": " And children also study in the class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 242.0,
+            "end": 247.0,
+            "text": " So, the class means that in one class, Harry and John are."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 247.0,
+            "end": 249.0,
+            "text": " So, can a class be a multiple of one person?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 249.0,
+            "end": 251.0,
+            "text": " A class can be a multiple of one person."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 251.0,
+            "end": 254.0,
+            "text": " For example, Manlo, Harry is in the 10th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 254.0,
+            "end": 257.0,
+            "text": " And this goes into a tuition where this class is in the 10th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 257.0,
+            "end": 259.0,
+            "text": " Manlo is also in the 10th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 259.0,
+            "end": 261.0,
+            "text": " So, there can be more than one class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 261.0,
+            "end": 263.0,
+            "text": " One is in the 10th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 263.0,
+            "end": 265.0,
+            "text": " And this is in the 10th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 265.0,
+            "end": 267.0,
+            "text": " And along with that, Manlo is wearing a red T-shirt."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 267.0,
+            "end": 269.0,
+            "text": " So, his class is red too."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 269.0,
+            "end": 271.0,
+            "text": " So, the class doesn't mean that he is going to study."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 271.0,
+            "end": 274.0,
+            "text": " The class means that he is classified in this class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 274.0,
+            "end": 276.0,
+            "text": " Now, come here."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " Let's leave John, Harry and Shruti."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 278.0,
+            "end": 280.0,
+            "text": " Delete this."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 280.0,
+            "end": 282.0,
+            "text": " I'll zoom out and delete it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 282.0,
+            "end": 284.0,
+            "text": " It doesn't mean anything here."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 284.0,
+            "end": 286.0,
+            "text": " Now, come to index.htm and understand this."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 286.0,
+            "end": 288.0,
+            "text": " Manlo, I made a div here."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 288.0,
+            "end": 290.0,
+            "text": " And I gave it a class of red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 290.0,
+            "end": 292.0,
+            "text": " And I made a span."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 292.0,
+            "end": 294.0,
+            "text": " And I gave it a class of red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 294.0,
+            "end": 296.0,
+            "text": " I can give different elements to different classes."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 296.0,
+            "end": 298.0,
+            "text": " Or I can give the same class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 298.0,
+            "end": 300.0,
+            "text": " But if I want to add an ID in any element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 300.0,
+            "end": 302.0,
+            "text": " Manlo, I added an ID in the first div."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 302.0,
+            "end": 304.0,
+            "text": " I can add anything in the ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 304.0,
+            "end": 306.0,
+            "text": " So, this is not an ID for any other element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 306.0,
+            "end": 308.0,
+            "text": " Because this is the basis of this element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 308.0,
+            "end": 310.0,
+            "text": " If the second div is also there, then I can't add it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 310.0,
+            "end": 312.0,
+            "text": " Then I have to add something else."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 312.0,
+            "end": 314.0,
+            "text": " I added the second div."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 314.0,
+            "end": 316.0,
+            "text": " And I write the second and write the first."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 316.0,
+            "end": 318.0,
+            "text": " So, this is the concept of ID and classes."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 318.0,
+            "end": 320.0,
+            "text": " Personally, I understood this very late."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 320.0,
+            "end": 322.0,
+            "text": " When I was learning Manlo,"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 322.0,
+            "end": 324.0,
+            "text": " I didn't know that ID"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 324.0,
+            "end": 326.0,
+            "text": " unilindicated the element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 326.0,
+            "end": 328.0,
+            "text": " And the class"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 328.0,
+            "end": 330.0,
+            "text": " can also add multiple classes in one element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 330.0,
+            "end": 332.0,
+            "text": " So, I can add multiple classes in one element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 332.0,
+            "end": 334.0,
+            "text": " And I can add multiple classes in one element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 334.0,
+            "end": 336.0,
+            "text": " And I can add one class in multiple elements."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 336.0,
+            "end": 338.0,
+            "text": " You understand?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 338.0,
+            "end": 340.0,
+            "text": " If I give it a red class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 340.0,
+            "end": 342.0,
+            "text": " I can give it a BGLO class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 342.0,
+            "end": 344.0,
+            "text": " Okay, BGLO."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 344.0,
+            "end": 346.0,
+            "text": " I can give it a class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 346.0,
+            "end": 348.0,
+            "text": " And if we give a class multiple elements."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " Then we add space."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " If I want to add multiple classes in this element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 352.0,
+            "end": 354.0,
+            "text": " Then what I will do?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " I will write red here."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " Then I will write space and write BGLO."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 358.0,
+            "end": 360.0,
+            "text": " So, I can give multiple classes in the same element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 360.0,
+            "end": 362.0,
+            "text": " Can I give multiple ID in the same element?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 362.0,
+            "end": 364.0,
+            "text": " Can you ever listen to someone's 2-Adhar cards?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 364.0,
+            "end": 366.0,
+            "text": " I don't know if anyone is making this or that."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " But, it's not like that."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 368.0,
+            "end": 370.0,
+            "text": " It's not like that."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 370.0,
+            "end": 372.0,
+            "text": " One person has one Aadhar number."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 372.0,
+            "end": 374.0,
+            "text": " And one Aadhar number."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 374.0,
+            "end": 376.0,
+            "text": " It can't be the same as a different person."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 376.0,
+            "end": 378.0,
+            "text": " Okay? One person can't have multiple."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 378.0,
+            "end": 380.0,
+            "text": " It can't be the same as a different person."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " But, the class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " If I say, which color t-shirt you wear."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 384.0,
+            "end": 386.0,
+            "text": " Or, you can wear a red t-shirt."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 386.0,
+            "end": 388.0,
+            "text": " It's not a problem."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 388.0,
+            "end": 390.0,
+            "text": " If you go on the road."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 390.0,
+            "end": 392.0,
+            "text": " And if you like the arm,"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 392.0,
+            "end": 394.0,
+            "text": " or the shoulder,"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 394.0,
+            "end": 396.0,
+            "text": " or the shoulder,"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 396.0,
+            "end": 398.0,
+            "text": " then consider it as banana class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 398.0,
+            "end": 400.0,
+            "text": " Or, it's in the grapes class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 400.0,
+            "end": 402.0,
+            "text": " In the mango class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 402.0,
+            "end": 404.0,
+            "text": " So, we can classify in one class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 404.0,
+            "end": 406.0,
+            "text": " And we can give one class to different elements."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 406.0,
+            "end": 408.0,
+            "text": " So, I hope you understood this."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 408.0,
+            "end": 410.0,
+            "text": " Now, I will write CSS here."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 410.0,
+            "end": 412.0,
+            "text": " And don't say that you are not studying CSS."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 412.0,
+            "end": 414.0,
+            "text": " What I am writing in CSS right now."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 414.0,
+            "end": 416.0,
+            "text": " I mean, you should understand it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 416.0,
+            "end": 418.0,
+            "text": " In the style.css."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " But, I am trying to make a point."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 420.0,
+            "end": 422.0,
+            "text": " I will click here."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 422.0,
+            "end": 424.0,
+            "text": " And here, the preview of this is seen in this way."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 424.0,
+            "end": 426.0,
+            "text": " First and second."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 426.0,
+            "end": 428.0,
+            "text": " I will show you one thing."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 428.0,
+            "end": 430.0,
+            "text": " The class is in CSS. How do we target it?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 430.0,
+            "end": 432.0,
+            "text": " We will dot it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 432.0,
+            "end": 434.0,
+            "text": " And hash first div."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 434.0,
+            "end": 436.0,
+            "text": " Hash means ID. Dot means class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 436.0,
+            "end": 438.0,
+            "text": " Okay?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 438.0,
+            "end": 440.0,
+            "text": " If I say, the first div."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 440.0,
+            "end": 442.0,
+            "text": " Color the background of it red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 442.0,
+            "end": 444.0,
+            "text": " Okay? So, if you color the background red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 444.0,
+            "end": 446.0,
+            "text": " Then, it will be the background color red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 446.0,
+            "end": 448.0,
+            "text": " Okay? These are the selectors in CSS."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 448.0,
+            "end": 450.0,
+            "text": " And now, I don't want to confuse you."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " And I can comment in CSS like this."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 452.0,
+            "end": 454.0,
+            "text": " Okay? But, we will study all these things."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 454.0,
+            "end": 456.0,
+            "text": " Now, what I will do after dot red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 456.0,
+            "end": 458.0,
+            "text": " I will write background color red here."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 458.0,
+            "end": 460.0,
+            "text": " And along with that, what I will do in dot bglo."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 460.0,
+            "end": 462.0,
+            "text": " Dot bglo is my."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 462.0,
+            "end": 464.0,
+            "text": " I have to dot."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 464.0,
+            "end": 466.0,
+            "text": " Dot means class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 466.0,
+            "end": 468.0,
+            "text": " It means class bglo."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 468.0,
+            "end": 470.0,
+            "text": " And I will yellow the background color."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 470.0,
+            "end": 472.0,
+            "text": " So, I will color it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 472.0,
+            "end": 474.0,
+            "text": " Dot red means color red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 474.0,
+            "end": 476.0,
+            "text": " Look, its color red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 476.0,
+            "end": 478.0,
+            "text": " And the background color yellow."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 478.0,
+            "end": 480.0,
+            "text": " So, you can use it like this."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " In CSS."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 482.0,
+            "end": 484.0,
+            "text": " I hope you understood it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 484.0,
+            "end": 486.0,
+            "text": " Now, one thing that you have to note here."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 486.0,
+            "end": 488.0,
+            "text": " The important thing is that the class is an attribute of the element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 488.0,
+            "end": 490.0,
+            "text": " This is an attribute of the class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 490.0,
+            "end": 492.0,
+            "text": " And this is a attribute of the class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 492.0,
+            "end": 494.0,
+            "text": " So, what are the class elements?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 494.0,
+            "end": 496.0,
+            "text": " No, the attributes of the elements."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 496.0,
+            "end": 498.0,
+            "text": " Now, one more use of the ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 498.0,
+            "end": 500.0,
+            "text": " I will tell you what is the use of the ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 500.0,
+            "end": 502.0,
+            "text": " If I write the coding on Wikipedia."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 502.0,
+            "end": 504.0,
+            "text": " So, this page of Wikipedia."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 504.0,
+            "end": 506.0,
+            "text": " I will go to some other page."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 506.0,
+            "end": 508.0,
+            "text": " On some other page."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 508.0,
+            "end": 510.0,
+            "text": " So, when you go to any page on Wikipedia."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 510.0,
+            "end": 512.0,
+            "text": " What can you do?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 512.0,
+            "end": 514.0,
+            "text": " You can take the link of that particular place."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 514.0,
+            "end": 516.0,
+            "text": " I will show you how it happens."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 516.0,
+            "end": 518.0,
+            "text": " I go to any other page."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 518.0,
+            "end": 520.0,
+            "text": " I scroll down."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 520.0,
+            "end": 522.0,
+            "text": " And here I will inspect the ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 522.0,
+            "end": 524.0,
+            "text": " This is the ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 524.0,
+            "end": 526.0,
+            "text": " So, I will copy the ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 526.0,
+            "end": 528.0,
+            "text": " And if I put here the hashtag."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 528.0,
+            "end": 530.0,
+            "text": " And this is the ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 530.0,
+            "end": 532.0,
+            "text": " Now, I will enter."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 532.0,
+            "end": 534.0,
+            "text": " I will take it here."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 534.0,
+            "end": 536.0,
+            "text": " You see, if I put it in the incognito."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 536.0,
+            "end": 538.0,
+            "text": " You can scroll me and show that particular ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 538.0,
+            "end": 540.0,
+            "text": " You see, by scrolling."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 540.0,
+            "end": 542.0,
+            "text": " Instead of showing me this."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 542.0,
+            "end": 544.0,
+            "text": " It has scrolled me."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 544.0,
+            "end": 546.0,
+            "text": " Because it wants to bring me to this ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 546.0,
+            "end": 548.0,
+            "text": " So, it works in linking."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 548.0,
+            "end": 550.0,
+            "text": " So, it is an ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 550.0,
+            "end": 552.0,
+            "text": " You have to remember this."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 552.0,
+            "end": 554.0,
+            "text": " You will know that you can generate links."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 554.0,
+            "end": 556.0,
+            "text": " You can write any link."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 556.0,
+            "end": 558.0,
+            "text": " Like this."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 558.0,
+            "end": 560.0,
+            "text": " You can see that as soon as I enter."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 560.0,
+            "end": 562.0,
+            "text": " I might have wronged the ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 562.0,
+            "end": 564.0,
+            "text": " But you got the point."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 564.0,
+            "end": 566.0,
+            "text": " 29.29"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 566.0,
+            "end": 568.0,
+            "text": " And I will enter it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 568.0,
+            "end": 570.0,
+            "text": " You see, I have come down."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 570.0,
+            "end": 572.0,
+            "text": " I will open incognito."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 572.0,
+            "end": 574.0,
+            "text": " If I reload it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 574.0,
+            "end": 576.0,
+            "text": " I will scroll it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 576.0,
+            "end": 578.0,
+            "text": " And after that, I will open the new tab."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 578.0,
+            "end": 580.0,
+            "text": " And I will scroll it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 580.0,
+            "end": 582.0,
+            "text": " And it will bring me to the same page."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 582.0,
+            "end": 584.0,
+            "text": " This is the ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 584.0,
+            "end": 586.0,
+            "text": " The ID is like a half card."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 586.0,
+            "end": 588.0,
+            "text": " Class means that one person's property."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 588.0,
+            "end": 590.0,
+            "text": " Like he likes red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 590.0,
+            "end": 592.0,
+            "text": " Or which class he is in."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 592.0,
+            "end": 594.0,
+            "text": " One element can be given with multiple classes."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 594.0,
+            "end": 596.0,
+            "text": " One element can be of red color."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 596.0,
+            "end": 598.0,
+            "text": " And the other element can be of red and background yellow."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 598.0,
+            "end": 600.0,
+            "text": " So, red class can be put on multiple elements."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 600.0,
+            "end": 602.0,
+            "text": " You can put red class on fake element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 602.0,
+            "end": 604.0,
+            "text": " And in one element you can put red class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 604.0,
+            "end": 606.0,
+            "text": " And you can put BG yellow class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 606.0,
+            "end": 608.0,
+            "text": " So, I hope you understood."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 608.0,
+            "end": 610.0,
+            "text": " So, for now, this is the end of this video."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 610.0,
+            "end": 612.0,
+            "text": " I was reading captions."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 612.0,
+            "end": 614.0,
+            "text": " I was laughing."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 614.0,
+            "end": 616.0,
+            "text": " I said that I will do the same."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 616.0,
+            "end": 618.0,
+            "text": " And I laughed 5-10 times."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 618.0,
+            "end": 620.0,
+            "text": " It was very tasty."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 620.0,
+            "end": 622.0,
+            "text": " I said, access name your village."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 622.0,
+            "end": 624.0,
+            "text": " So, on this, access the playlist."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 624.0,
+            "end": 626.0,
+            "text": " Access the GitHub."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 626.0,
+            "end": 628.0,
+            "text": " Like the video."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 628.0,
+            "end": 630.0,
+            "text": " Write the hashtag sigma batch op in the comment section."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 630.0,
+            "end": 632.0,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 632.0,
+            "end": 634.0,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 642.0,
+            "end": 644.0,
+            "text": " Bye."
+        }
+    ],
+    "text": " In this video, I will tell you what are the IDN classes. The concept of IDN classes is one of the concepts that are very confusing. In fact, when I was learning HTML in my early days, I was very confused in the IDN classes. ID means unique identifier. If you give an ID to an element, you will not give it to another element. But the meaning of the class is that if you want to give a multiple element, you will give it multiple classes. For example, you can give a class called red, a div, and a form. Similarly, you can give an article and a header tag of bg red. Do like this video because we will go into the computer screen and we will see these things very closely. Let's roll the intro. Alright guys, I am back. If you have not accessed the Sigma Web Development course, then access the playlist. Click here to save the file and the source code is also being uploaded. Now I will come here quickly in the folder and make a folder of video number 9. I will make a folder of video 9. I will write video 9 and after making the folder of video 9, I will try to click shift and open with code. You can see that this is open in BS code. I will write index.html here, I will put exclamation mark and enter. Now I will tell you what are the ID and classes. You will have a basic card or not. If you do not have any ID, then you will have no ID. Do not write in the comments that I do not have ID. Whenever you go to any place, you have to show ID to prove your identity. Now if you want to understand ID and classes in the restaurant, then the ID is your identity. Okay, what is your identity? So listen to the story here. This is John and this is Harry. They are very good friends. They are very good friends. They do not share their lunch and the rest are good friends. They are not in the matter of food and they are friends in other matters. Now you can see that John and Harry have their own basic ID. So this is my basic number and John's basic number looks like this. So this is John's basic number and this is my basic number. Both of us can not have the same basic number. Or if you think that our friendship is like this, then you can start with Tania and John. So their basic number will also be different. And this is Tania's basic number. This is Tania's basic number. Now, each person will have different basic numbers. So John and Harry were friends and John became friends. This is Tania's basic number. None of these four numbers are the same. If you know any of these four basic numbers, then you will understand that I have 35, 34, 5. And if I say that John and Harry will understand that I am starting with the same number. And if I say that John and Harry are together, then you will understand that Tania is talking. So this basic number uniquely identifies Tania, Harry, Shruti and John. So what is this? This is their basic number, that is their ID. This is the basic number that no one else will get. Along with that, John and Harry were childhood friends and they were in the same class. And the name of that class was class 10th. Both of them are in the 10th class. So, let's say that they are in the 9th class. And Shruti is in the 9th class. And Tania is in the 9th class. So, both are in the 9th class. Tania is in the 9th class and Shruti is in the 9th class. So, what is the class of Shruti? It can't be 9th class. In this class, Shruti will have to study alone. Or Harry will have to study alone in the 10th class. And children also study in the class. So, the class means that in one class, Harry and John are. So, can a class be a multiple of one person? A class can be a multiple of one person. For example, Manlo, Harry is in the 10th class. And this goes into a tuition where this class is in the 10th class. Manlo is also in the 10th class. So, there can be more than one class. One is in the 10th class. And this is in the 10th class. And along with that, Manlo is wearing a red T-shirt. So, his class is red too. So, the class doesn't mean that he is going to study. The class means that he is classified in this class. Now, come here. Let's leave John, Harry and Shruti. Delete this. I'll zoom out and delete it. It doesn't mean anything here. Now, come to index.htm and understand this. Manlo, I made a div here. And I gave it a class of red. And I made a span. And I gave it a class of red. I can give different elements to different classes. Or I can give the same class. But if I want to add an ID in any element. Manlo, I added an ID in the first div. I can add anything in the ID. So, this is not an ID for any other element. Because this is the basis of this element. If the second div is also there, then I can't add it. Then I have to add something else. I added the second div. And I write the second and write the first. So, this is the concept of ID and classes. Personally, I understood this very late. When I was learning Manlo, I didn't know that ID unilindicated the element. And the class can also add multiple classes in one element. So, I can add multiple classes in one element. And I can add multiple classes in one element. And I can add one class in multiple elements. You understand? If I give it a red class. I can give it a BGLO class. Okay, BGLO. I can give it a class. And if we give a class multiple elements. Then we add space. If I want to add multiple classes in this element. Then what I will do? I will write red here. Then I will write space and write BGLO. So, I can give multiple classes in the same element. Can I give multiple ID in the same element? Can you ever listen to someone's 2-Adhar cards? I don't know if anyone is making this or that. But, it's not like that. It's not like that. One person has one Aadhar number. And one Aadhar number. It can't be the same as a different person. Okay? One person can't have multiple. It can't be the same as a different person. But, the class. If I say, which color t-shirt you wear. Or, you can wear a red t-shirt. It's not a problem. If you go on the road. And if you like the arm, or the shoulder, or the shoulder, then consider it as banana class. Or, it's in the grapes class. In the mango class. So, we can classify in one class. And we can give one class to different elements. So, I hope you understood this. Now, I will write CSS here. And don't say that you are not studying CSS. What I am writing in CSS right now. I mean, you should understand it. In the style.css. But, I am trying to make a point. I will click here. And here, the preview of this is seen in this way. First and second. I will show you one thing. The class is in CSS. How do we target it? We will dot it. And hash first div. Hash means ID. Dot means class. Okay? If I say, the first div. Color the background of it red. Okay? So, if you color the background red. Then, it will be the background color red. Okay? These are the selectors in CSS. And now, I don't want to confuse you. And I can comment in CSS like this. Okay? But, we will study all these things. Now, what I will do after dot red. I will write background color red here. And along with that, what I will do in dot bglo. Dot bglo is my. I have to dot. Dot means class. It means class bglo. And I will yellow the background color. So, I will color it. Dot red means color red. Look, its color red. And the background color yellow. So, you can use it like this. In CSS. I hope you understood it. Now, one thing that you have to note here. The important thing is that the class is an attribute of the element. This is an attribute of the class. And this is a attribute of the class. So, what are the class elements? No, the attributes of the elements. Now, one more use of the ID. I will tell you what is the use of the ID. If I write the coding on Wikipedia. So, this page of Wikipedia. I will go to some other page. On some other page. So, when you go to any page on Wikipedia. What can you do? You can take the link of that particular place. I will show you how it happens. I go to any other page. I scroll down. And here I will inspect the ID. This is the ID. So, I will copy the ID. And if I put here the hashtag. And this is the ID. Now, I will enter. I will take it here. You see, if I put it in the incognito. You can scroll me and show that particular ID. You see, by scrolling. Instead of showing me this. It has scrolled me. Because it wants to bring me to this ID. So, it works in linking. So, it is an ID. You have to remember this. You will know that you can generate links. You can write any link. Like this. You can see that as soon as I enter. I might have wronged the ID. But you got the point. 29.29 And I will enter it. You see, I have come down. I will open incognito. If I reload it. I will scroll it. And after that, I will open the new tab. And I will scroll it. And it will bring me to the same page. This is the ID. The ID is like a half card. Class means that one person's property. Like he likes red. Or which class he is in. One element can be given with multiple classes. One element can be of red color. And the other element can be of red and background yellow. So, red class can be put on multiple elements. You can put red class on fake element. And in one element you can put red class. And you can put BG yellow class. So, I hope you understood. So, for now, this is the end of this video. I was reading captions. I was laughing. I said that I will do the same. And I laughed 5-10 times. It was very tasty. I said, access name your village. So, on this, access the playlist. Access the GitHub. Like the video. Write the hashtag sigma batch op in the comment section. Thank you so much for watching this video. And I will see you next time. Bye."
+}

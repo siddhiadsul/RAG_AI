@@ -1,0 +1,1244 @@
+{
+    "chunks": [
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 0.0,
+            "end": 22.32,
+            "text": " In today's video, I will tell you about callback functions.  Callback functions are used whenever you want to call a function once a function executes.  We will see how it works in a while and after that we will see the promise.  The promise is a very important concept in the Async JavaScript  because it is a very confusing concept in the middle of JavaScript enthusiast."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 22.32,
+            "end": 47.36,
+            "text": " But in this video, I will make it very obvious for you, the promises.  Like this video and write JavaScript in the comment section.  Let's go to the computer screen.  Let's roll the intro.  So guys, I am in the computer screen and I am going to make a video number 75 folder here."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 47.36,
+            "end": 73.08,
+            "text": " By clicking on the shift right, you will know what callback and promises are.  If we talk about callback functions, they are a function that runs in a function.  What does this mean? I will tell you quickly.  We just saw a function that runs whenever we see an argument and run it.  But here we can pass a callback function to a function."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 73.08,
+            "end": 92.75999999999999,
+            "text": " I will take you on the notes and give you an example of it.  I will show you by doing it so that you can understand it very clearly.  After that, we will go to the promises and see what the promises are.  Before I tell you about callback and promise, I want to tell you about asynchronous nature of JavaScript.  Now what is asynchronous nature of JavaScript?"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 92.75999999999999,
+            "end": 114.76,
+            "text": " Look, if I preview this website here and you can see that I have taken a lot of this.  If I write here console.log and I write here, what should I write?  Harry is a hacker.  If I show you the console, then Harry is a hacker.  No surprises there."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 114.76,
+            "end": 129.56,
+            "text": " If I write here, Rohan is a hacker and the spelling E here.  So here Rohan is a hacker.  E is a hacker.  These two are different hackers.  This person hacks and this person makes a lot of noise."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 129.56,
+            "end": 148.76000000000002,
+            "text": " I will show you that this line will come first.  This line will come first because it is above and below.  If I go above it, then Rohan will come first and then Harry will come later.  If the above will be executed first, then the lower one will be executed.  I say that this is not always the case."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 148.76000000000002,
+            "end": 164.44,
+            "text": " The asynchronous nature of JavaScript.  Whenever JavaScript gets a function that is asynchronous in nature, it puts JavaScript for the later.  Suppose I write setTimeout.  I will put timeout here.  I will tell you about setTimeout."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 164.52,
+            "end": 187.32,
+            "text": " First I will write console.log.  I am inside setTimeout.  If I do timeout for 2 seconds, then you will think that this will work first, then this will work.  Then after this, this will work and then after this, here at the end this will work.  So you will think that first this will be printed, then this will be printed, then after 2 seconds this will be printed."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 187.32,
+            "end": 197.4,
+            "text": " And after that this will be printed.  But this will not happen.  First these two will be printed.  After that this will be given.  Its execution will be given for 2 seconds."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 197.4,
+            "end": 212.68,
+            "text": " And the script will increase.  The script will not stop for 2 seconds.  This setTimeout function is simply saying that run it after 2 seconds.  But the reason for the asynchronous nature of JavaScript is that this will run.  And this will be deferred for later."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 212.68,
+            "end": 220.28,
+            "text": " So you will see this.  This will be good.  So I have to run after 2 seconds.  Okay, it will be done.  The end will be printed and after 2 seconds it will be printed."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 220.28,
+            "end": 244.28,
+            "text": " So this, this, this and this will be the order as you can see.  So the end is done and this setTimeout function is done later.  If I say that I have to run with 0 delay, if I do 0 then you will see that to your surprise this is running at the end.  So whenever we use setTimeout, it says that I have to run after 0 seconds.  Yes, it will be done but let me run the whole script first."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 244.28,
+            "end": 261.08,
+            "text": " And after that it runs.  So I hope you have understood this.  We will read more about event look in detail.  But I want to make this the simplest way so that you can start making your programs.  And if I do Iaminsights setTimeout2 then this will be printed first."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 261.08,
+            "end": 271.08,
+            "text": " Then this will be printed.  This will be printed.  Yes, the script will run first.  Then let's see.  The end will be printed."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 271.08,
+            "end": 287.47999999999996,
+            "text": " Then this will be the first one.  So you see this is the order of the exact execution.  With that said, we have just seen asynchronous programming.  So in JavaScript, synchronous and asynchronous are both actions.  Some asynchronous actions like which log is this, will be printed first, then this will be printed."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 287.47999999999996,
+            "end": 305.47999999999996,
+            "text": " This asynchronous function will be added later.  Now let's see the callback function here.  Callback function is a function passed into another function as an argument which is then invoked inside the outer function to complete an action.  What does that mean?  A very simple example I have given you here."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 305.88,
+            "end": 317.88,
+            "text": " Here is a load script name which is taking the URL of the script and callback function.  This function will be executed as the script loads.  So you can see here that the script is equal to the document.create element.  This element is created of the script.  And the SRC we have added here in the URL."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 317.88,
+            "end": 327.88,
+            "text": " We said that as the script is onloaded, this is an event.  We said that as the script loads, you call this callback function.  With this, you can create a script.  This is the script.  This is the script."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 327.88,
+            "end": 338.28,
+            "text": " This is the script.  This is the script.  This is the script.  Now let's call this callback function with this script as an argument.  This callback function is our function."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 338.28,
+            "end": 348.28,
+            "text": " We can give anything.  We can alert the script or simply console lock the script or do both things.  The callback function we will give the name of the function.  We will write the load script here again and understand it.  So what I have made script.js."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 348.28,
+            "end": 358.28,
+            "text": " What I will do below this.  I will make a function quickly.  I will write here.  Const load script.  And this is the script."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 358.28,
+            "end": 368.67999999999995,
+            "text": " This is the script.  This is the script.  I will make a load script and call this as a command.  This is equal to an arrow function.  An arrow function."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 368.67999999999995,
+            "end": 378.67999999999995,
+            "text": " I want to tell you something.  You can react redux  ES7  I will be installed.  I will be installed in the extension."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 378.67999999999995,
+            "end": 388.67999999999995,
+            "text": " This is the extension.  This is the extension.  You can see.  This is also installed.  This is dsznajr"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 388.67999999999995,
+            "end": 399.08,
+            "text": " This is the same name.  This is the same name of the extension.  You can install it.  I want to make an arrow function.  I will write an a and fn."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 399.08,
+            "end": 409.08,
+            "text": " I will get an anonymous function.  What is the load script.  src  callback  You can see."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 409.08,
+            "end": 419.08,
+            "text": " I used the callback.  You can click on the callback.  You can see.  You can write it.  Document.create"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 419.47999999999996,
+            "end": 429.47999999999996,
+            "text": " Element  Create a script.  Let sc is equal to this.  Let sc is equal to this.  After that, I will say."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 429.47999999999996,
+            "end": 439.47999999999996,
+            "text": " sc.onload  sc.src  is equal to  sc.onload  is equal to anfn"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 439.47999999999996,
+            "end": 449.88,
+            "text": " What is anfn?  Anfn becomes an arrow function.  Like we have given an arrow function.  We can do anything in this arrow function.  Let sc set the callback."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 449.88,
+            "end": 459.88,
+            "text": " Let call this function.  With arguments.  I have given a simple callback.  I have not made it.  I will make it."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 459.88,
+            "end": 469.88,
+            "text": " Callback is equal to  a simple function.  Which locks the console.  Which gives the argument.  And alerts me."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 469.88,
+            "end": 480.28,
+            "text": " But I will just lock the console.  I did this.  I said. Make an onload.  I will append it on the head.  Document.head.append"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 480.28,
+            "end": 490.28,
+            "text": " What is sc?  What is sc?  Very good.  I will make it format document.  I will make it format document."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 490.28,
+            "end": 500.28,
+            "text": " I will do load script.  I will do load script.  With sc.  I will also give sc.  What is the script we want to load."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 500.28,
+            "end": 510.67999999999995,
+            "text": " I will do a prism.jscdn  I will write.  And I will get the code of prism.jscdn.js.  I will load this script.  I will copy the src.min.js."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 510.67999999999995,
+            "end": 520.68,
+            "text": " I will copy the src.min.js.  I will copy the src.min.js.  I will copy the src.min.js.  And here I will paste it.  And I will give a function."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 520.68,
+            "end": 530.68,
+            "text": " Which is called callback.  I will do toggle word wrap.  And as soon as I will run it.  As soon as I reloaded it.  And you see I am reloading it."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 530.68,
+            "end": 541.0799999999999,
+            "text": " And you see I am reloading it.  I have not done anything yet.  So let me see what is the problem here.  Did this load script work or not.  So I am loading it."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 541.0799999999999,
+            "end": 551.0799999999999,
+            "text": " I said sc.src.onload is equal to this.  This function.  Callback should have been running.  And it should have been running.  Let me see what is wrong."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 551.0799999999999,
+            "end": 561.0799999999999,
+            "text": " It is a Harry print.  As soon as this script is loaded.  You can see it.  If I slow down my network.  Which I can do by clicking here."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 561.48,
+            "end": 571.48,
+            "text": " I will slow it down.  And reload it.  As soon as I will reload it.  And here I have a Harry print.  It was pretty fast."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 571.48,
+            "end": 581.48,
+            "text": " If I make it custom.  I will give it a very slow network speed.  So maybe I will get to see something.  But now we do no throttling.  And we think we can call it."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 581.48,
+            "end": 591.88,
+            "text": " What is the benefit of doing this.  Why am I giving callback.  You want to run the function on demand.  I mean I want it on my own.  I will say this function."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 591.88,
+            "end": 601.88,
+            "text": " The callback function.  Give it to it.  And it will call it on its own.  So we can pass it.  We can pass the function as a variable."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 601.88,
+            "end": 611.88,
+            "text": " Just understand it.  Sometimes we need a callback.  Callback, callback, callback.  We need it.  Now consider this is a callback."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 611.88,
+            "end": 622.28,
+            "text": " We take another function.  Consider its name is fn.  And then we have made fn.  Consider this is console.log.  Nothing."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 622.28,
+            "end": 632.28,
+            "text": " It prints like this.  And  We are calling fn.  Something like this.  So what we are doing here."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 632.28,
+            "end": 642.28,
+            "text": " We wrote a callback.  We gave another callback.  And we are making many functions.  Our whole function is filled.  Or if we don't write it like this."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 642.28,
+            "end": 652.68,
+            "text": " I will make a new file.  Consider this.  If I say give a callback instead of a callback.  Now consider this is not making.  I will put it here."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 652.68,
+            "end": 662.68,
+            "text": " I will put it directly.  Consider fn is taking a callback.  And consider this is something like this.  Which is taking a callback.  So we will get more callback functions in the callback."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 662.68,
+            "end": 672.68,
+            "text": " We will get more callback functions.  We are also doing fn.  That is taking the first argument.  And then another callback.  Now consider this is something like this."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 672.68,
+            "end": 683.0799999999999,
+            "text": " Consider this is a function called ddg.  And what happens here.  Whatever I wrote here.  Second arg.  And after this it takes another callback function."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 683.0799999999999,
+            "end": 693.0799999999999,
+            "text": " So what will happen.  Consider here I wrote code.  I will write code on code.  So this code will be complicated at some time.  What to say."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 693.0799999999999,
+            "end": 703.0799999999999,
+            "text": " This will look like this.  Which we call callback hell.  Which will look like this.  It will become pyramid of doom.  This inside this."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 703.48,
+            "end": 713.48,
+            "text": " And it will become like this.  And it becomes difficult to manage.  It is easy to manage here.  But I will tell you that this code is very difficult to manage.  And that is why we use promises."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 713.48,
+            "end": 723.48,
+            "text": " This is the concept of callback.  Which is also used in set timeout.  There is no problem in giving callback function.  We have passed this callback function to set timeout.  We passed set timeout to a function."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 723.48,
+            "end": 733.88,
+            "text": " And we have passed the second time.  So we could have passed this callback function.  We have written it directly here.  But if we want the code to be very good.  So we use promises."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 733.88,
+            "end": 743.88,
+            "text": " Let me tell you what are promises.  You must read the notes.  And understand what I have said.  You must also read the notes.  And if I have not told you."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 743.88,
+            "end": 753.88,
+            "text": " FN is not defined here.  Let me see what is the problem.  FN is not defined here.  I have given callback.  SRC has given it."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 753.88,
+            "end": 764.28,
+            "text": " FN has given it.  Which FN is equal to this.  I am not sure why this is coming.  This is script.js line number 21.  This error is coming."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 764.28,
+            "end": 774.28,
+            "text": " FN is not defined here.  FN is not defined here.  Because I want to define FN in it.  I have not passed the callback function.  I have to pass it."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 774.28,
+            "end": 784.28,
+            "text": " I will pass it like this.  Then it will go.  Now it will go.  I want to show you.  This script is in the head."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 784.28,
+            "end": 794.68,
+            "text": " Prism.js.  It has gone.  This is a syntax highlighter.  I use it on codevisary.com.  This is a syntax highlighter."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 794.68,
+            "end": 804.68,
+            "text": " But I left this for another video.  We will come back to JavaScript.  This is a pyramid of doom.  And it becomes very difficult.  Script is to be handled."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 804.68,
+            "end": 814.68,
+            "text": " So we use promise.  What is promise?  Solution to the callback.  Hell is promises.  Promise is a promise of code execution."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 814.68,
+            "end": 825.0799999999999,
+            "text": " Now what is the promise?  What do we do?  If we want to wait for our code.  Why are we giving the callback?  If this happens then we can do this."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 825.0799999999999,
+            "end": 835.0799999999999,
+            "text": " If this happens then we can do this.  If our code is waiting then it is not a problem.  That is why we use promise.  I will make a new file with promise.js.  I will detach this script from here."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 835.0799999999999,
+            "end": 845.0799999999999,
+            "text": " I will write promise.js.  This script will not work.  I will write promise.js.  I will write promise.js.  I will write promise.js."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 845.48,
+            "end": 855.48,
+            "text": " This script will not work.  I will show you one more thing.  You can make snippets in vscode.  If you go to user snippets.  You will write your language."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 855.48,
+            "end": 865.48,
+            "text": " This is something that may be common to many people.  But it is not common.  But I want you to do it.  This is written here.  Print to console."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 865.48,
+            "end": 875.88,
+            "text": " Prefix a log.  I will do it.  Console.log will come like this.  And then your cursor will come here.  Console.log."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 875.88,
+            "end": 886.84,
+            "text": " This is your snippet.  There are many snippets like this.  I will name it as alert.  This is a snippet.  I want to name this alert."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 886.84,
+            "end": 900.84,
+            "text": " Its prefix.  F roll.  I want to say that its prefix is alt.  It is alt.  I want to write an entry in the line of body."
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 900.84,
+            "end": 910.84,
+            "text": " I will write alert.  and i will write dollar 1  so the cursor will be here  i will show you this  and after that"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 910.84,
+            "end": 920.84,
+            "text": " i will put comma  and i will put semicolon  and after that  after comma  in fact i am writing it correctly"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 920.84,
+            "end": 930.84,
+            "text": " and after comma  i will write dollar 2  so my cursor will be here  and i will close it like this  i am not sure"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 930.84,
+            "end": 940.84,
+            "text": " i am not sure why i am not writing it correctly  so i am writing it correctly  so i have made 2 snippets  now if i write alt  i am not sure why i am not writing it correctly"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 940.84,
+            "end": 950.84,
+            "text": " i have written alt  so in javascript.json  i have added  all these things  i will add description too"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 950.84,
+            "end": 962.84,
+            "text": " and i have made  print to console  i have made alert  so i have not put colon  i have made this mistake"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 962.84,
+            "end": 972.84,
+            "text": " alert  if i press alt  and enter  here i have written  if i press harry and tap"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 972.84,
+            "end": 982.84,
+            "text": " my cursor will be here  so you see i have written dollar 2  so my cursor will be here  and if i want i can make many snippets  if i write clog"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 982.84,
+            "end": 992.84,
+            "text": " i will write harry is good  if i write this is promise  and if i tap  my cursor will be here  because i have written my second line"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 992.84,
+            "end": 1002.84,
+            "text": " if i want to write something  cursor will be here  so where i will write  there will be cursor in next line  so i have made a new line"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1002.84,
+            "end": 1012.84,
+            "text": " in body there are lines  line number 1 and line number 2  cursor will be on line number 1 and 2  if i write dollar 1 here  and dollar 2 here"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1012.84,
+            "end": 1022.84,
+            "text": " i have saved it  i have made it 21  i have to make it 1  i will lock it  so my cursor will be here"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1022.84,
+            "end": 1032.8400000000001,
+            "text": " so i will revert this  dollar 2 here  you should know this  making snippets is very important  you should know this"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1032.8400000000001,
+            "end": 1042.84,
+            "text": " i have written this is promise  and now i will tell you about promise  promise means  promise of code execution  if i write dot then or dot catch"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1042.84,
+            "end": 1052.84,
+            "text": " or if i want  after this  i will want  or it will be resolved or reject  what i mean by this"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1052.84,
+            "end": 1062.84,
+            "text": " so i have written  promise is equal to new promise  and i will write  now i will write 2 functions  1 will be resolved and 1 will be reject"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1062.84,
+            "end": 1072.84,
+            "text": " i have written  new promise and i have written  resolved reject and i have given  something like this  now what i can do"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1072.84,
+            "end": 1084.84,
+            "text": " after doing this  as i said  set time out  and i want  3000"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1084.84,
+            "end": 1094.84,
+            "text": " and i will write  console dot log  yes i am done  and after this i can write  resolve"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1094.84,
+            "end": 1104.84,
+            "text": " so i will write yes i am done  now i have written  and i will get  the value of this  now what i can do"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1104.84,
+            "end": 1116.84,
+            "text": " and what i can do  something like this  console  dot log A  what i mean by this"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1116.84,
+            "end": 1126.84,
+            "text": " so here what happens  new promise is the new promise constructor  you give it 2 things  first is resolve and then reject  when will it be done"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1126.84,
+            "end": 1136.84,
+            "text": " so you will solve it  when you have to resolve it  when you have to reject it  like i said when this set time out  then this promise will be resolved"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1136.84,
+            "end": 1146.84,
+            "text": " and this promise will be reduced  so this promise is done  then what i will do  promise 1.10  so as soon as promise 1 is resolved"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1146.84,
+            "end": 1156.84,
+            "text": " then what you do  console dot log the value  which is resolved  i don't know why  this is promise"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1156.84,
+            "end": 1166.84,
+            "text": " console log  yes i am done and Harry print  because i said resolve it with  Harry value  so you can see here"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1166.84,
+            "end": 1176.84,
+            "text": " promise dot then  then what you do  do this  most of the cases when we  do network request"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1176.84,
+            "end": 1186.84,
+            "text": " we wait for network request  as soon as network request  is done  we will print  which we will print"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1186.84,
+            "end": 1196.84,
+            "text": " the data in network  so this is used for that  so i have made a dummy promise  just to tell you  you can make your own promise"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1196.84,
+            "end": 1206.84,
+            "text": " whenever you can resolve it  most of the cases you don't need  to make your own promise  you will run the promise  you will get the promises"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1206.84,
+            "end": 1216.84,
+            "text": " you will use dot then  i am on low for some reason  for some reason  i will say  generate a random number"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1216.84,
+            "end": 1226.84,
+            "text": " generate a random number  let A is equal to  mad dot random  and i will say if A  if A is less than 0.5"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1226.84,
+            "end": 1236.84,
+            "text": " so what you do  reject the promise  and say no random  number was not  supporting you"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1236.84,
+            "end": 1246.84,
+            "text": " okay  when you get the support  if i show you  if i show you  after 2 seconds"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1246.84,
+            "end": 1256.84,
+            "text": " this promise is rejected  and see  no the random number was not supporting  and after that  yes i am done"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1256.84,
+            "end": 1266.84,
+            "text": " but i want  if this is rejected  then i will do else  and i will put this code  many people will not understand"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1266.84,
+            "end": 1276.84,
+            "text": " they will say this is complicated  you download the notes  read the notes  and do it with me  many people just watch it"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1276.84,
+            "end": 1286.84,
+            "text": " and comment  the font is small  zoom it and make the video  and many people say  zoom it and make the video"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1286.84,
+            "end": 1296.84,
+            "text": " see it in the laptop  see it in the phone only  when you don't have the laptop  you don't have the code  you don't need the computer"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1296.84,
+            "end": 1306.84,
+            "text": " you don't have the whole coding  you can talk a little  but in a limit  so if you are working on the phone  plan to buy the laptop"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1306.84,
+            "end": 1316.84,
+            "text": " then you will be able to do something  see here  yes i am done  i have printed it  now how will i know"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1316.84,
+            "end": 1326.84,
+            "text": " the promise is giving this error  see i have reloaded it  see the error is coming  i will get 50% of the time  see the error"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1326.84,
+            "end": 1336.84,
+            "text": " i will go to this error  and it will be caught  so what will i do  i will say  and i will say"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1336.84,
+            "end": 1346.84,
+            "text": " and i will say  and i will say  if the error is coming  then what should i do  then lock the error"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1346.84,
+            "end": 1356.84,
+            "text": " so here you will see  the error will not be seen in your console  your try should be  that you should not get the error in your console  see here"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1356.84,
+            "end": 1366.84,
+            "text": " no promise was not  trend number was not supporting you  see here i got it  but if i run it  see after 2 or 3 seconds"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1366.84,
+            "end": 1376.84,
+            "text": " all the delays i have put  yes i am done  here there is a network request  it can be rejected  or it can be successful"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1376.84,
+            "end": 1386.84,
+            "text": " so here i will tell you  to handle the error  many people say  i will not get the error in my code  i will write it correctly"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1386.84,
+            "end": 1396.84,
+            "text": " so i will not get the error  no  unexpected scenarios  if your user is doing something  then you will get the error"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1396.84,
+            "end": 1406.84,
+            "text": " you will not be able to connect with the server  or your server is down  this is also a possibility  if my backend is down  then my user will say"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1406.84,
+            "end": 1416.84,
+            "text": " yes it is ok  or if my site is under maintenance  then the user will be cool  yes it is ok  so this is the promise"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1416.84,
+            "end": 1426.84,
+            "text": " what is the work of this  you will not know till you  make a project  i am saying very raw  i am not giving it with false heart"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1426.84,
+            "end": 1436.84,
+            "text": " you will understand it when you make  projects but now  you understand this theory  it is going to be useful  i have told you about consumers"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1436.84,
+            "end": 1446.84,
+            "text": " dot then and dot catch  dot then  you will get a function  first of all  when everything works"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1446.84,
+            "end": 1456.84,
+            "text": " and second function  you can handle the error by dot catching  i have taught you  that promise is resolved  by dot then"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1456.84,
+            "end": 1466.84,
+            "text": " so you will understand this  clearly  promise dot finally  is used to do general cleanups  that you want"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1466.84,
+            "end": 1476.84,
+            "text": " to close all your files  which you have opened  then you can use promise dot finally  ok now we will talk about promise chaining  we can change the promises"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1476.84,
+            "end": 1486.84,
+            "text": " and the resolved values  can pass them in one another  for example  i am using a promise named p  dot then and i say"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1486.84,
+            "end": 1496.84,
+            "text": " that this function should work  and i am doing this  and if i am  returning another promise to dot then  i can do dot then"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1496.84,
+            "end": 1506.84,
+            "text": " and finally when that promise is resolved  i can see what i have to do  and this kind of chaining will continue  here i am returning a value  but this can be a promise instead of 2"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1506.84,
+            "end": 1516.84,
+            "text": " so if p2 is a promise  then it will be resolved  and so on  you can resolve it  so here the idea"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1516.84,
+            "end": 1526.84,
+            "text": " is to pass the result through the chain of  dot then handlers  so it is very simple  so here i hope you have understood  if i am using dot then"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1526.84,
+            "end": 1536.84,
+            "text": " and i am using one promise  then all of these will run independently  this handler 1 and this handler 2  doesn't matter  so we can do multiple handlers"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1536.84,
+            "end": 1546.84,
+            "text": " with promise  now after this i want to show you  some methods of promise api  so here you can see promise dot all  and you can see that all promises"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1546.84,
+            "end": 1556.84,
+            "text": " will be resolved  and return  with the results  i will show you an example  here i have made a prompt 1"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1556.84,
+            "end": 1566.84,
+            "text": " and i will make a prompt 2  i will make a prompt 2  and i can make prompt 3 and 4  i will reduce the time  let me do it for a second"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1566.84,
+            "end": 1576.84,
+            "text": " and i will resolve it on harry2  and i will do assignment2  no random number was not supported  and you can see here  when i am doing promise1.then"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1576.84,
+            "end": 1586.84,
+            "text": " i will remove this and i will  do promise dot all  and i will give you one array  prompt1 and prompt2  and this will be a new promise"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1586.84,
+            "end": 1598.84,
+            "text": " p3  and i will put then on p3  i will say p3.then  and i will put a function here  and i will say console.loga"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1598.84,
+            "end": 1608.84,
+            "text": " console.loga  i have already used  dot then function  but it is okay  i will write it again"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1608.84,
+            "end": 1618.84,
+            "text": " and i can say  console.logerr  so whatever is going on  here you can see  so i will show you"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1618.84,
+            "end": 1628.84,
+            "text": " that if i reload it  it says err is not defined  let me see  okay so here i have to reload  so you can see here"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1628.84,
+            "end": 1638.84,
+            "text": " here assignment2 is here  and when both promises are resolved  then their values are here  because i have resolved  both of them"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1638.84,
+            "end": 1648.84,
+            "text": " and one of them was harry2  so when both promises are resolved  then it will come. suppose i have reloaded it  and this promise is not resolved  so it will stop here"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1648.84,
+            "end": 1658.84,
+            "text": " and this assignment is done  but it will not return the value  so this promise was not resolved  so i will try to see if both promises are resolved  yes both are resolved"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1658.84,
+            "end": 1668.84,
+            "text": " so it will give me both values  so the condition here is  both promises should be resolved  what does it mean to settle the promise  means it will be resolved or reject"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1668.84,
+            "end": 1678.84,
+            "text": " it will be the same  it means that one value should be given without error  so it is the difference between resolved and settled  i have to listen to this again  what is the difference between resolved and settled"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1678.84,
+            "end": 1688.84,
+            "text": " because  both are different and this is very important  so listen again  so the promise.all settled  means that any result will come"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1688.84,
+            "end": 1698.84,
+            "text": " now it will resolve, it will reject  we don't know anything  but both promises are still there  so what you have to use  all settled"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1698.84,
+            "end": 1708.84,
+            "text": " all settled  what you will use is  whether it is resolved or reject  you will get both the status and reason  or status and value"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1708.84,
+            "end": 1718.84,
+            "text": " so you will get status and value  so you will get both the value  so here i have reloaded  and finally you will get both the status and value  of both the promises"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1718.84,
+            "end": 1728.84,
+            "text": " so if status and value are met  and if it is rejected then you will get reason  so here it is rejected  no random number  or supporting you too"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1728.84,
+            "end": 1738.84,
+            "text": " this was the reason, this error was thrown  so we have seen  promise.all  all settled, what is promise.race  what is this, we are putting the race"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1738.84,
+            "end": 1748.84,
+            "text": " so whatever the promise.resolve settled  the result error  will become outcome  so we are putting the race  so if i say promise.race"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1748.84,
+            "end": 1758.84,
+            "text": " so you will see which one will resolve first  simple thing is promise to resolve  so here promise to you will get  yes i am done 2  so these two will raise the promise"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1758.84,
+            "end": 1768.84,
+            "text": " so now i don't know  like if i am hitting two network calls  google.com, one is hitting another API  which is the speed  so any of these two can be"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1768.84,
+            "end": 1778.84,
+            "text": " download one image from me  and i want to get  the network that is running  so i will use promise.race  and i will show the image"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1778.84,
+            "end": 1788.84,
+            "text": " of the promise that is resolved  so promise.any  wait for the first promise to fulfill  and its result will become the outcome  so it should not be rejected"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1788.84,
+            "end": 1798.84,
+            "text": " it should be fulfilled  so if it is resolved  so what will happen  so promise to you will get the value  which will be resolved first"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1798.84,
+            "end": 1808.84,
+            "text": " if it is rejected  so try it yourself  then promise.resolve  and try with multiple values  i have done with prom1, prom2"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1808.84,
+            "end": 1818.84,
+            "text": " prom1, prom2, prom3, prom4, prom5  at least try it  promise.resolve  what is promise  makes a resolve promise with a given value"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1818.84,
+            "end": 1828.84,
+            "text": " so you want a resolve promise  so it will give  a value that  will make a promise  which is a resolve promise"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1828.84,
+            "end": 1838.84,
+            "text": " so it will return  a resolve promise  which was a promise and resolved  will make a promise  same for promise.rejected"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1838.84,
+            "end": 1848.84,
+            "text": " it will make a promise  with this error  so if you want to make  a result promise  you can use it"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1848.84,
+            "end": 1858.84,
+            "text": " try it with your own custom promises  and we will see the acing await in the next video  so this is the concept of the promise  callback  if you are new to this channel"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1858.84,
+            "end": 1868.84,
+            "text": " i will read the notes  if you don't understand after watching the video  then i will say read the notes  and watch the video again  and when i am saying things"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1868.84,
+            "end": 1878.84,
+            "text": " then don't do it  if you are not writing the code  i am guaranteeing you that you won't understand  if you are reading it for the first time  and if you don't write the code"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1878.84,
+            "end": 1888.84,
+            "text": " and if you have written the code  and you understand  then yes that is something  that i will believe you if you tell me  because without writing the code you won't understand"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1888.84,
+            "end": 1898.84,
+            "text": " write it yourself and download the notes  pay a little on PDF  and save some money  and if you are eating junk food  or if you are eating pizza"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1898.84,
+            "end": 1908.84,
+            "text": " then print out the notes  and do something  and access the sigma web development playlist  and start here  click here and start"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1908.84,
+            "end": 1918.84,
+            "text": " and do the bookmark  and do one thing for me too  go to the first video and review this course  that how is this course  you will like it"
+        },
+        {
+            "number": "75",
+            "title": "JavaScript Callbacks & Promises",
+            "start": 1918.84,
+            "end": 1938.84,
+            "text": " that's all for now guys  thank you so much for watching this video  and i will see you next time  subscribe to our channel"
+        }
+    ],
+    "text": " In today's video, I will tell you about callback functions. Callback functions are used whenever you want to call a function once a function executes. We will see how it works in a while and after that we will see the promise. The promise is a very important concept in the Async JavaScript because it is a very confusing concept in the middle of JavaScript enthusiast. But in this video, I will make it very obvious for you, the promises. Like this video and write JavaScript in the comment section. Let's go to the computer screen. Let's roll the intro. So guys, I am in the computer screen and I am going to make a video number 75 folder here. By clicking on the shift right, you will know what callback and promises are. If we talk about callback functions, they are a function that runs in a function. What does this mean? I will tell you quickly. We just saw a function that runs whenever we see an argument and run it. But here we can pass a callback function to a function. I will take you on the notes and give you an example of it. I will show you by doing it so that you can understand it very clearly. After that, we will go to the promises and see what the promises are. Before I tell you about callback and promise, I want to tell you about asynchronous nature of JavaScript. Now what is asynchronous nature of JavaScript? Look, if I preview this website here and you can see that I have taken a lot of this. If I write here console.log and I write here, what should I write? Harry is a hacker. If I show you the console, then Harry is a hacker. No surprises there. If I write here, Rohan is a hacker and the spelling E here. So here Rohan is a hacker. E is a hacker. These two are different hackers. This person hacks and this person makes a lot of noise. I will show you that this line will come first. This line will come first because it is above and below. If I go above it, then Rohan will come first and then Harry will come later. If the above will be executed first, then the lower one will be executed. I say that this is not always the case. The asynchronous nature of JavaScript. Whenever JavaScript gets a function that is asynchronous in nature, it puts JavaScript for the later. Suppose I write setTimeout. I will put timeout here. I will tell you about setTimeout. First I will write console.log. I am inside setTimeout. If I do timeout for 2 seconds, then you will think that this will work first, then this will work. Then after this, this will work and then after this, here at the end this will work. So you will think that first this will be printed, then this will be printed, then after 2 seconds this will be printed. And after that this will be printed. But this will not happen. First these two will be printed. After that this will be given. Its execution will be given for 2 seconds. And the script will increase. The script will not stop for 2 seconds. This setTimeout function is simply saying that run it after 2 seconds. But the reason for the asynchronous nature of JavaScript is that this will run. And this will be deferred for later. So you will see this. This will be good. So I have to run after 2 seconds. Okay, it will be done. The end will be printed and after 2 seconds it will be printed. So this, this, this and this will be the order as you can see. So the end is done and this setTimeout function is done later. If I say that I have to run with 0 delay, if I do 0 then you will see that to your surprise this is running at the end. So whenever we use setTimeout, it says that I have to run after 0 seconds. Yes, it will be done but let me run the whole script first. And after that it runs. So I hope you have understood this. We will read more about event look in detail. But I want to make this the simplest way so that you can start making your programs. And if I do Iaminsights setTimeout2 then this will be printed first. Then this will be printed. This will be printed. Yes, the script will run first. Then let's see. The end will be printed. Then this will be the first one. So you see this is the order of the exact execution. With that said, we have just seen asynchronous programming. So in JavaScript, synchronous and asynchronous are both actions. Some asynchronous actions like which log is this, will be printed first, then this will be printed. This asynchronous function will be added later. Now let's see the callback function here. Callback function is a function passed into another function as an argument which is then invoked inside the outer function to complete an action. What does that mean? A very simple example I have given you here. Here is a load script name which is taking the URL of the script and callback function. This function will be executed as the script loads. So you can see here that the script is equal to the document.create element. This element is created of the script. And the SRC we have added here in the URL. We said that as the script is onloaded, this is an event. We said that as the script loads, you call this callback function. With this, you can create a script. This is the script. This is the script. This is the script. This is the script. This is the script. Now let's call this callback function with this script as an argument. This callback function is our function. We can give anything. We can alert the script or simply console lock the script or do both things. The callback function we will give the name of the function. We will write the load script here again and understand it. So what I have made script.js. What I will do below this. I will make a function quickly. I will write here. Const load script. And this is the script. This is the script. This is the script. I will make a load script and call this as a command. This is equal to an arrow function. An arrow function. I want to tell you something. You can react redux ES7 I will be installed. I will be installed in the extension. This is the extension. This is the extension. You can see. This is also installed. This is dsznajr This is the same name. This is the same name of the extension. You can install it. I want to make an arrow function. I will write an a and fn. I will get an anonymous function. What is the load script. src callback You can see. I used the callback. You can click on the callback. You can see. You can write it. Document.create Element Create a script. Let sc is equal to this. Let sc is equal to this. After that, I will say. sc.onload sc.src is equal to sc.onload is equal to anfn What is anfn? Anfn becomes an arrow function. Like we have given an arrow function. We can do anything in this arrow function. Let sc set the callback. Let call this function. With arguments. I have given a simple callback. I have not made it. I will make it. Callback is equal to a simple function. Which locks the console. Which gives the argument. And alerts me. But I will just lock the console. I did this. I said. Make an onload. I will append it on the head. Document.head.append What is sc? What is sc? Very good. I will make it format document. I will make it format document. I will do load script. I will do load script. With sc. I will also give sc. What is the script we want to load. I will do a prism.jscdn I will write. And I will get the code of prism.jscdn.js. I will load this script. I will copy the src.min.js. I will copy the src.min.js. I will copy the src.min.js. I will copy the src.min.js. And here I will paste it. And I will give a function. Which is called callback. I will do toggle word wrap. And as soon as I will run it. As soon as I reloaded it. And you see I am reloading it. And you see I am reloading it. I have not done anything yet. So let me see what is the problem here. Did this load script work or not. So I am loading it. I said sc.src.onload is equal to this. This function. Callback should have been running. And it should have been running. Let me see what is wrong. It is a Harry print. As soon as this script is loaded. You can see it. If I slow down my network. Which I can do by clicking here. I will slow it down. And reload it. As soon as I will reload it. And here I have a Harry print. It was pretty fast. If I make it custom. I will give it a very slow network speed. So maybe I will get to see something. But now we do no throttling. And we think we can call it. What is the benefit of doing this. Why am I giving callback. You want to run the function on demand. I mean I want it on my own. I will say this function. The callback function. Give it to it. And it will call it on its own. So we can pass it. We can pass the function as a variable. Just understand it. Sometimes we need a callback. Callback, callback, callback. We need it. Now consider this is a callback. We take another function. Consider its name is fn. And then we have made fn. Consider this is console.log. Nothing. It prints like this. And We are calling fn. Something like this. So what we are doing here. We wrote a callback. We gave another callback. And we are making many functions. Our whole function is filled. Or if we don't write it like this. I will make a new file. Consider this. If I say give a callback instead of a callback. Now consider this is not making. I will put it here. I will put it directly. Consider fn is taking a callback. And consider this is something like this. Which is taking a callback. So we will get more callback functions in the callback. We will get more callback functions. We are also doing fn. That is taking the first argument. And then another callback. Now consider this is something like this. Consider this is a function called ddg. And what happens here. Whatever I wrote here. Second arg. And after this it takes another callback function. So what will happen. Consider here I wrote code. I will write code on code. So this code will be complicated at some time. What to say. This will look like this. Which we call callback hell. Which will look like this. It will become pyramid of doom. This inside this. And it will become like this. And it becomes difficult to manage. It is easy to manage here. But I will tell you that this code is very difficult to manage. And that is why we use promises. This is the concept of callback. Which is also used in set timeout. There is no problem in giving callback function. We have passed this callback function to set timeout. We passed set timeout to a function. And we have passed the second time. So we could have passed this callback function. We have written it directly here. But if we want the code to be very good. So we use promises. Let me tell you what are promises. You must read the notes. And understand what I have said. You must also read the notes. And if I have not told you. FN is not defined here. Let me see what is the problem. FN is not defined here. I have given callback. SRC has given it. FN has given it. Which FN is equal to this. I am not sure why this is coming. This is script.js line number 21. This error is coming. FN is not defined here. FN is not defined here. Because I want to define FN in it. I have not passed the callback function. I have to pass it. I will pass it like this. Then it will go. Now it will go. I want to show you. This script is in the head. Prism.js. It has gone. This is a syntax highlighter. I use it on codevisary.com. This is a syntax highlighter. But I left this for another video. We will come back to JavaScript. This is a pyramid of doom. And it becomes very difficult. Script is to be handled. So we use promise. What is promise? Solution to the callback. Hell is promises. Promise is a promise of code execution. Now what is the promise? What do we do? If we want to wait for our code. Why are we giving the callback? If this happens then we can do this. If this happens then we can do this. If our code is waiting then it is not a problem. That is why we use promise. I will make a new file with promise.js. I will detach this script from here. I will write promise.js. This script will not work. I will write promise.js. I will write promise.js. I will write promise.js. This script will not work. I will show you one more thing. You can make snippets in vscode. If you go to user snippets. You will write your language. This is something that may be common to many people. But it is not common. But I want you to do it. This is written here. Print to console. Prefix a log. I will do it. Console.log will come like this. And then your cursor will come here. Console.log. This is your snippet. There are many snippets like this. I will name it as alert. This is a snippet. I want to name this alert. Its prefix. F roll. I want to say that its prefix is alt. It is alt. I want to write an entry in the line of body. I will write alert. and i will write dollar 1 so the cursor will be here i will show you this and after that i will put comma and i will put semicolon and after that after comma in fact i am writing it correctly and after comma i will write dollar 2 so my cursor will be here and i will close it like this i am not sure i am not sure why i am not writing it correctly so i am writing it correctly so i have made 2 snippets now if i write alt i am not sure why i am not writing it correctly i have written alt so in javascript.json i have added all these things i will add description too and i have made print to console i have made alert so i have not put colon i have made this mistake alert if i press alt and enter here i have written if i press harry and tap my cursor will be here so you see i have written dollar 2 so my cursor will be here and if i want i can make many snippets if i write clog i will write harry is good if i write this is promise and if i tap my cursor will be here because i have written my second line if i want to write something cursor will be here so where i will write there will be cursor in next line so i have made a new line in body there are lines line number 1 and line number 2 cursor will be on line number 1 and 2 if i write dollar 1 here and dollar 2 here i have saved it i have made it 21 i have to make it 1 i will lock it so my cursor will be here so i will revert this dollar 2 here you should know this making snippets is very important you should know this i have written this is promise and now i will tell you about promise promise means promise of code execution if i write dot then or dot catch or if i want after this i will want or it will be resolved or reject what i mean by this so i have written promise is equal to new promise and i will write now i will write 2 functions 1 will be resolved and 1 will be reject i have written new promise and i have written resolved reject and i have given something like this now what i can do after doing this as i said set time out and i want 3000 and i will write console dot log yes i am done and after this i can write resolve so i will write yes i am done now i have written and i will get the value of this now what i can do and what i can do something like this console dot log A what i mean by this so here what happens new promise is the new promise constructor you give it 2 things first is resolve and then reject when will it be done so you will solve it when you have to resolve it when you have to reject it like i said when this set time out then this promise will be resolved and this promise will be reduced so this promise is done then what i will do promise 1.10 so as soon as promise 1 is resolved then what you do console dot log the value which is resolved i don't know why this is promise console log yes i am done and Harry print because i said resolve it with Harry value so you can see here promise dot then then what you do do this most of the cases when we do network request we wait for network request as soon as network request is done we will print which we will print the data in network so this is used for that so i have made a dummy promise just to tell you you can make your own promise whenever you can resolve it most of the cases you don't need to make your own promise you will run the promise you will get the promises you will use dot then i am on low for some reason for some reason i will say generate a random number generate a random number let A is equal to mad dot random and i will say if A if A is less than 0.5 so what you do reject the promise and say no random number was not supporting you okay when you get the support if i show you if i show you after 2 seconds this promise is rejected and see no the random number was not supporting and after that yes i am done but i want if this is rejected then i will do else and i will put this code many people will not understand they will say this is complicated you download the notes read the notes and do it with me many people just watch it and comment the font is small zoom it and make the video and many people say zoom it and make the video see it in the laptop see it in the phone only when you don't have the laptop you don't have the code you don't need the computer you don't have the whole coding you can talk a little but in a limit so if you are working on the phone plan to buy the laptop then you will be able to do something see here yes i am done i have printed it now how will i know the promise is giving this error see i have reloaded it see the error is coming i will get 50% of the time see the error i will go to this error and it will be caught so what will i do i will say and i will say and i will say and i will say if the error is coming then what should i do then lock the error so here you will see the error will not be seen in your console your try should be that you should not get the error in your console see here no promise was not trend number was not supporting you see here i got it but if i run it see after 2 or 3 seconds all the delays i have put yes i am done here there is a network request it can be rejected or it can be successful so here i will tell you to handle the error many people say i will not get the error in my code i will write it correctly so i will not get the error no unexpected scenarios if your user is doing something then you will get the error you will not be able to connect with the server or your server is down this is also a possibility if my backend is down then my user will say yes it is ok or if my site is under maintenance then the user will be cool yes it is ok so this is the promise what is the work of this you will not know till you make a project i am saying very raw i am not giving it with false heart you will understand it when you make projects but now you understand this theory it is going to be useful i have told you about consumers dot then and dot catch dot then you will get a function first of all when everything works and second function you can handle the error by dot catching i have taught you that promise is resolved by dot then so you will understand this clearly promise dot finally is used to do general cleanups that you want to close all your files which you have opened then you can use promise dot finally ok now we will talk about promise chaining we can change the promises and the resolved values can pass them in one another for example i am using a promise named p dot then and i say that this function should work and i am doing this and if i am returning another promise to dot then i can do dot then and finally when that promise is resolved i can see what i have to do and this kind of chaining will continue here i am returning a value but this can be a promise instead of 2 so if p2 is a promise then it will be resolved and so on you can resolve it so here the idea is to pass the result through the chain of dot then handlers so it is very simple so here i hope you have understood if i am using dot then and i am using one promise then all of these will run independently this handler 1 and this handler 2 doesn't matter so we can do multiple handlers with promise now after this i want to show you some methods of promise api so here you can see promise dot all and you can see that all promises will be resolved and return with the results i will show you an example here i have made a prompt 1 and i will make a prompt 2 i will make a prompt 2 and i can make prompt 3 and 4 i will reduce the time let me do it for a second and i will resolve it on harry2 and i will do assignment2 no random number was not supported and you can see here when i am doing promise1.then i will remove this and i will do promise dot all and i will give you one array prompt1 and prompt2 and this will be a new promise p3 and i will put then on p3 i will say p3.then and i will put a function here and i will say console.loga console.loga i have already used dot then function but it is okay i will write it again and i can say console.logerr so whatever is going on here you can see so i will show you that if i reload it it says err is not defined let me see okay so here i have to reload so you can see here here assignment2 is here and when both promises are resolved then their values are here because i have resolved both of them and one of them was harry2 so when both promises are resolved then it will come. suppose i have reloaded it and this promise is not resolved so it will stop here and this assignment is done but it will not return the value so this promise was not resolved so i will try to see if both promises are resolved yes both are resolved so it will give me both values so the condition here is both promises should be resolved what does it mean to settle the promise means it will be resolved or reject it will be the same it means that one value should be given without error so it is the difference between resolved and settled i have to listen to this again what is the difference between resolved and settled because both are different and this is very important so listen again so the promise.all settled means that any result will come now it will resolve, it will reject we don't know anything but both promises are still there so what you have to use all settled all settled what you will use is whether it is resolved or reject you will get both the status and reason or status and value so you will get status and value so you will get both the value so here i have reloaded and finally you will get both the status and value of both the promises so if status and value are met and if it is rejected then you will get reason so here it is rejected no random number or supporting you too this was the reason, this error was thrown so we have seen promise.all all settled, what is promise.race what is this, we are putting the race so whatever the promise.resolve settled the result error will become outcome so we are putting the race so if i say promise.race so you will see which one will resolve first simple thing is promise to resolve so here promise to you will get yes i am done 2 so these two will raise the promise so now i don't know like if i am hitting two network calls google.com, one is hitting another API which is the speed so any of these two can be download one image from me and i want to get the network that is running so i will use promise.race and i will show the image of the promise that is resolved so promise.any wait for the first promise to fulfill and its result will become the outcome so it should not be rejected it should be fulfilled so if it is resolved so what will happen so promise to you will get the value which will be resolved first if it is rejected so try it yourself then promise.resolve and try with multiple values i have done with prom1, prom2 prom1, prom2, prom3, prom4, prom5 at least try it promise.resolve what is promise makes a resolve promise with a given value so you want a resolve promise so it will give a value that will make a promise which is a resolve promise so it will return a resolve promise which was a promise and resolved will make a promise same for promise.rejected it will make a promise with this error so if you want to make a result promise you can use it try it with your own custom promises and we will see the acing await in the next video so this is the concept of the promise callback if you are new to this channel i will read the notes if you don't understand after watching the video then i will say read the notes and watch the video again and when i am saying things then don't do it if you are not writing the code i am guaranteeing you that you won't understand if you are reading it for the first time and if you don't write the code and if you have written the code and you understand then yes that is something that i will believe you if you tell me because without writing the code you won't understand write it yourself and download the notes pay a little on PDF and save some money and if you are eating junk food or if you are eating pizza then print out the notes and do something and access the sigma web development playlist and start here click here and start and do the bookmark and do one thing for me too go to the first video and review this course that how is this course you will like it that's all for now guys thank you so much for watching this video and i will see you next time subscribe to our channel"
+}

@@ -1,0 +1,1300 @@
+{
+    "chunks": [
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 0.0,
+            "end": 7.8,
+            "text": " Sometimes our code gets repetitive and when it gets repetitive we have to package a particular code to a function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 7.8,
+            "end": 13.5,
+            "text": " The advantage of making functions in JavaScript is that you can pass arguments and do a particular work."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 13.5,
+            "end": 18.1,
+            "text": " For example, print some statements, sum up numbers, take out the average of numbers."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 18.1,
+            "end": 23.2,
+            "text": " There are many other functions that can be made in JavaScript. What are these functions? What is the syntax?"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 23.2,
+            "end": 30.1,
+            "text": " Let's see why we should use this function. Let's write a sigma batch in the comment section."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 30.1,
+            "end": 33.6,
+            "text": " Let's go to the computer screen. Let's roll the intro."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 41.6,
+            "end": 44.6,
+            "text": " So, what is the function of a function in JavaScript?"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 44.6,
+            "end": 47.3,
+            "text": " In JavaScript, a function is a block of code."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 47.3,
+            "end": 51.4,
+            "text": " If we want to use it again and again, we use it."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 51.5,
+            "end": 58.6,
+            "text": " Let me explain what it is. I will make a folder named video number 58 and I will quickly open it in my VS code."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 58.6,
+            "end": 61.6,
+            "text": " I will show you directly by making a function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 61.6,
+            "end": 64.9,
+            "text": " I will show you by making a function and I will say index.js."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 64.9,
+            "end": 70.3,
+            "text": " Now, I will tell you to print, hey, Harry, you are nice."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 70.3,
+            "end": 75.2,
+            "text": " Suppose you have to do this. Then you have to do this for other people."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 75.2,
+            "end": 79.4,
+            "text": " Or let's do one thing, you are nice. You have to write, hey, Harry, you are good."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 79.4,
+            "end": 87.4,
+            "text": " And hey, Harry, your t-shirt is nice."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 87.4,
+            "end": 92.4,
+            "text": " Then I will write hey, Harry, your course is good too."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 92.4,
+            "end": 96.4,
+            "text": " Suppose I have written this. Now what will I do?"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 96.4,
+            "end": 99.4,
+            "text": " I will run it here. I have run it."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 99.4,
+            "end": 102.4,
+            "text": " So, you see what will happen here? That this will be my output."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 102.4,
+            "end": 105.4,
+            "text": " That hey, Harry, you are nice. Hey, Harry, you are good."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 105.4,
+            "end": 110.4,
+            "text": " Now, suppose I have to change this."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 110.4,
+            "end": 113.4,
+            "text": " And I have to do Rohan instead of Harry."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 113.4,
+            "end": 118.4,
+            "text": " So, what will I have to do? That I have to change all these instances."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 118.4,
+            "end": 122.4,
+            "text": " If this was 4000, I would have to change it 4000 times."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 122.4,
+            "end": 126.4,
+            "text": " So, what will be convenient for me? That I make a function of this."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 126.4,
+            "end": 132.4,
+            "text": " And I will variable this thing here. So that if I have to run it for someone else, then I can run it."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 132.4,
+            "end": 135.4,
+            "text": " So, to make a function, we use the function keyword."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 135.4,
+            "end": 140.4,
+            "text": " And here you will see a snippet that will take your function's name and parameters."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 140.4,
+            "end": 145.4,
+            "text": " So, if I name this here, that this function is nice."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 145.4,
+            "end": 148.4,
+            "text": " And I will tap and write the name in the place of the parameters."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 148.4,
+            "end": 153.4,
+            "text": " And I will say that what will it do? That first, it will print hey."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 153.4,
+            "end": 158.4,
+            "text": " And then whatever name will be here, it will print. So, I will make a string here and concatenate the string."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 158.4,
+            "end": 161.4,
+            "text": " And you can do concatenate on the string."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 161.4,
+            "end": 165.4,
+            "text": " So, what will happen here? Hey will come, space will come, then whatever name will come, it will come."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 165.4,
+            "end": 167.4,
+            "text": " And here you will get nice."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 167.4,
+            "end": 170.4,
+            "text": " Or whatever I will give, it will come. And all these things will come."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 170.4,
+            "end": 175.4,
+            "text": " So, what will I do basically? That whatever I did like this, I will do it like this."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 175.4,
+            "end": 179.4,
+            "text": " So, we did it like this. You are nice. Then we did it like this. You are good."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 179.4,
+            "end": 182.4,
+            "text": " And after that we did it like this. Your t-shirt is nice."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 182.4,
+            "end": 187.4,
+            "text": " And what we did was, your course is nice. Your course is good too."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 187.4,
+            "end": 192.4,
+            "text": " Okay, oops, I will copy it. And here your course is good too. I will put it here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 192.4,
+            "end": 195.4,
+            "text": " So, now if I have to change the name too, then what will I do?"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 195.4,
+            "end": 200.4,
+            "text": " If I run a nice Heady here, then I will get to see all these things for Heady."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 200.4,
+            "end": 205.4,
+            "text": " And if I do a nice Rohan here, then you will see that I will get to see all these things for Rohan."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 205.4,
+            "end": 209.4,
+            "text": " So, I will have to change all the lines again and again."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 209.4,
+            "end": 215.4,
+            "text": " I have made a block of code here which runs according to certain parameters."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 215.4,
+            "end": 218.4,
+            "text": " So, I hope you understood why you people use the function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 218.4,
+            "end": 221.4,
+            "text": " That is why it is used because we don't want that we are repetitive."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 221.4,
+            "end": 225.4,
+            "text": " We want that we do one thing over and over again through a function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 225.4,
+            "end": 230.4,
+            "text": " Now, suppose I have to do this thing for Rohan too. And suppose I have to do this thing for Shivam too."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 230.4,
+            "end": 234.4,
+            "text": " And when I do this thing for Shivam, then you see that you are nice."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 234.4,
+            "end": 238.4,
+            "text": " You are nice. I did it twice actually. And you are good."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 238.4,
+            "end": 241.4,
+            "text": " And after that all these things are done for Shivam too."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 241.4,
+            "end": 245.4,
+            "text": " So, we can reuse a function. Plus, we have to change it in the function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 245.4,
+            "end": 252.4,
+            "text": " So, we can also get that change. So, we are basically packaging a block of code like this."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 252.4,
+            "end": 258.4,
+            "text": " In a particular name which is nice. Nice means that whatever name is given, it will print four lines here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 258.4,
+            "end": 261.4,
+            "text": " Now, let's talk about another basic function which is very simple."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 261.4,
+            "end": 266.4,
+            "text": " Its name is sum. Okay. S-U-M-Sum. And after doing this, what will I do?"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 266.4,
+            "end": 271.4,
+            "text": " I will give A and B. And what will I do here? I will say that the sum function"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 271.4,
+            "end": 276.4,
+            "text": " locks A plus B. Okay. It locks A plus B."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 276.4,
+            "end": 281.4,
+            "text": " And I will have to call a function. I will have to write a nice Rohan like this."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 281.4,
+            "end": 284.4,
+            "text": " Otherwise, it won't automatically run. I will tell you this too."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 284.4,
+            "end": 289.4,
+            "text": " So, if I write sum 1, 2 here. If I write sum here. Or if I write 3, 5 here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 289.4,
+            "end": 292.4,
+            "text": " Then I will get 8 here. So, I will run. So, I got 8 here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 292.4,
+            "end": 297.4,
+            "text": " Because when I say sum 3, 5. So, 3 and 5 will go here. 3 will go in A."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 297.4,
+            "end": 302.4,
+            "text": " 5 will go in B. And when I do A plus B. So, the 8 will be printed."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 302.4,
+            "end": 307.4,
+            "text": " So, it is a very simple thing. When I wrote the function sum here and gave 3 and 5."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 307.4,
+            "end": 311.4,
+            "text": " So, 3 plus 5 will be printed by a console lock here. Okay."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 311.4,
+            "end": 319.4,
+            "text": " Now, suppose that I want to lock a console here. And I want to say the sum of these numbers is."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 319.4,
+            "end": 323.4,
+            "text": " And I want to write sum here. Whatever is sum. Okay."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 323.4,
+            "end": 328.4,
+            "text": " Suppose that I want to put it in result. So, if I say something like this."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 328.4,
+            "end": 332.4,
+            "text": " Result is equal to. So, in result, the sum of 5 and 3 won't come."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 332.4,
+            "end": 335.4,
+            "text": " Because the JavaScript program doesn't know what value to put."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 335.4,
+            "end": 340.4,
+            "text": " So, to put the value, we use the return keyword. And we say A plus B."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 340.4,
+            "end": 343.4,
+            "text": " So, when I write sum A B and return A plus B here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 343.4,
+            "end": 347.4,
+            "text": " So, the value of A plus B will come in result."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 347.4,
+            "end": 351.4,
+            "text": " And the return keyword is given as a value. And when we call sum 3 5."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 351.4,
+            "end": 356.4,
+            "text": " So, 3 will go as A. 5 will go as B. And 3 plus 5 will be our 8."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 356.4,
+            "end": 359.4,
+            "text": " Which will come in our result. And now, I will run this program."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 359.4,
+            "end": 365.4,
+            "text": " So, you will get to see the sum of these numbers as 8. Because 8 has come in the result."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 365.4,
+            "end": 369.4,
+            "text": " So, it is a very simple thing. I hope you have understood."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 369.4,
+            "end": 373.4,
+            "text": " The function is used for this. Now, if I want to do this thing again and again."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 373.4,
+            "end": 376.4,
+            "text": " I can do it again and again. I can do it again."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 376.4,
+            "end": 379.4,
+            "text": " Result 1, result 2. Suppose I want to do it again. Result 1."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 379.4,
+            "end": 384.4,
+            "text": " Oops! I want to call it result 1. I want to call it result 2."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 384.4,
+            "end": 391.4,
+            "text": " And I want to call it result 3. And I change these numbers here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 391.4,
+            "end": 395.4,
+            "text": " Suppose I make this 13. Result 1, result 2, result 3."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 395.4,
+            "end": 400.4,
+            "text": " And I will do the same thing here. I will do 1, 2, and 3."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 400.4,
+            "end": 405.4,
+            "text": " And you see, I added more numbers using the function of the same sum."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 405.4,
+            "end": 408.4,
+            "text": " So, this sum function is reusable. So, why is the function used?"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 408.4,
+            "end": 414.4,
+            "text": " Because it is reusable in your code. And along with that, you can pass some arguments."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 414.4,
+            "end": 418.4,
+            "text": " You are passing 3 and 5 here. In this line, you are passing 7 and 5."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 418.4,
+            "end": 420.4,
+            "text": " In this line, you are passing 3 and 13. Okay?"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 420.4,
+            "end": 425.4,
+            "text": " Suppose I want a parameter called C. Which is optional."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 425.4,
+            "end": 429.4,
+            "text": " So, I will write C is equal to 3. C will be by default 3."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 429.4,
+            "end": 433.4,
+            "text": " And I want to return a plus b plus c."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 433.4,
+            "end": 437.4,
+            "text": " So, I will write a plus b plus c here and document the format."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 437.4,
+            "end": 442.4,
+            "text": " So, as soon as I run it, the sum of these numbers is 11, 15, and 19."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 442.4,
+            "end": 447.4,
+            "text": " So, 5 and 3 are 8. And the default value of 8 is given."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 447.4,
+            "end": 452.4,
+            "text": " 8 and 3 are 11. And 7 and 5 are 12."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 452.4,
+            "end": 455.4,
+            "text": " So, I will write 3 and 15. And then, 13 and 3 are 16."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 455.4,
+            "end": 460.4,
+            "text": " And when 16 is combined, 19 will come. So, these are the three default values of C."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 460.4,
+            "end": 466.4,
+            "text": " They say, default parameter. One function has the default value of the argument."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 466.4,
+            "end": 471.4,
+            "text": " And when we will do C is equal to 3, the default value of C will be 3."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 471.4,
+            "end": 475.4,
+            "text": " Now, if I want to pass a special value of C instead of 1,"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 475.4,
+            "end": 478.4,
+            "text": " i.e. 13 plus 3, 16 plus 1, 17, print."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 478.4,
+            "end": 483.4,
+            "text": " So, if we are passing C, which was optional, then you will get 17 in result 3."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 483.4,
+            "end": 487.4,
+            "text": " As you can see on your computer screen. So, this is our function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 487.4,
+            "end": 491.4,
+            "text": " We make it like this from the function keyword. We call it as many times as we want."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 491.4,
+            "end": 496.4,
+            "text": " We will give it the name as a string. So, this block will be executed."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 496.4,
+            "end": 499.4,
+            "text": " And as many times as we will do it, it will be done as many times as possible."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 499.4,
+            "end": 502.4,
+            "text": " Along with that, we can also get a return value."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 502.4,
+            "end": 505.4,
+            "text": " So, the way I write that sum is equal to a, b, c."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 505.4,
+            "end": 508.4,
+            "text": " And I gave the default value of c. A and b will be passed."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 508.4,
+            "end": 511.4,
+            "text": " It is compulsory. You will have to give it. You cannot do that."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 511.4,
+            "end": 515.4,
+            "text": " You just did sum 3. Because if you do something like this and run it,"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 515.4,
+            "end": 518.4,
+            "text": " then you will get an error and you will get a nann."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 518.4,
+            "end": 522.4,
+            "text": " Nann means not a number. Why did you do nann?"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 522.4,
+            "end": 526.4,
+            "text": " Because you did not pass b. So, the return value did not come."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 526.4,
+            "end": 530.4,
+            "text": " If I show you console.lock."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 530.4,
+            "end": 533.4,
+            "text": " And I say a, b and c. Lock 3."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 533.4,
+            "end": 536.4,
+            "text": " So, the value of b has been undefined. I will show you."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 536.4,
+            "end": 539.4,
+            "text": " So, b has been undefined. When 3 passed."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 539.4,
+            "end": 542.4,
+            "text": " And when b's time came, then undefined passed."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 542.4,
+            "end": 546.4,
+            "text": " And you do undefined plus any number. So, JavaScript returns nann."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 546.4,
+            "end": 550.4,
+            "text": " And nann means not a number. So, you are getting the not a number."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 550.4,
+            "end": 552.4,
+            "text": " Because you did not pass the argument correctly."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 552.4,
+            "end": 557.4,
+            "text": " So, if I write 3, any number, like 2, then 3, 2, 5 and 3."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 557.4,
+            "end": 560.4,
+            "text": " 8 will come. So, you can see here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 560.4,
+            "end": 563.4,
+            "text": " 5 and 3 will be seen here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 563.4,
+            "end": 567.4,
+            "text": " And 15 and 17 will be printed here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 567.4,
+            "end": 572.4,
+            "text": " Because we are getting it. And we can use this sum function many times."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 572.4,
+            "end": 576.4,
+            "text": " In this code. Okay. In this program."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 576.4,
+            "end": 578.4,
+            "text": " So, that was about functions in JavaScript."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 578.4,
+            "end": 580.4,
+            "text": " Now, I will tell you about arrow function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 580.4,
+            "end": 585.4,
+            "text": " And I will tell you that you can put functions in a variable like this."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 585.4,
+            "end": 587.4,
+            "text": " And you can use a syntax like this."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 587.4,
+            "end": 589.4,
+            "text": " Which is called arrow function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 589.4,
+            "end": 595.4,
+            "text": " And here you can say that a console.log"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 595.4,
+            "end": 597.4,
+            "text": " I am an arrow function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 597.4,
+            "end": 599.4,
+            "text": " Okay. You wrote like this."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 599.4,
+            "end": 601.4,
+            "text": " And here you wrote."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 601.4,
+            "end": 605.4,
+            "text": " I will write a here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 605.4,
+            "end": 607.4,
+            "text": " Or I will write x here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 607.4,
+            "end": 611.4,
+            "text": " I can write a here. I want to write x here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 611.4,
+            "end": 617.4,
+            "text": " So, if I run it from 34 to 64."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 617.4,
+            "end": 623.4,
+            "text": " And I run it from 66 to 84."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 623.4,
+            "end": 625.4,
+            "text": " And I run it."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 625.4,
+            "end": 629.4,
+            "text": " So, you see 34. I am an arrow function 34."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 629.4,
+            "end": 631.4,
+            "text": " Then 66, then 84."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 631.4,
+            "end": 633.4,
+            "text": " So, this function can be used."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 633.4,
+            "end": 635.4,
+            "text": " And this is called arrow function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 635.4,
+            "end": 637.4,
+            "text": " This is a convenient syntax."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 637.4,
+            "end": 642.4,
+            "text": " And you can easily store a function in a variable."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 642.4,
+            "end": 645.4,
+            "text": " So, there is a variable which is a function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 645.4,
+            "end": 648.4,
+            "text": " So, you can make a variable like this."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 648.4,
+            "end": 653.4,
+            "text": " So, the benefit of doing this is that you can pass the function to another function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 653.4,
+            "end": 655.4,
+            "text": " So, I have said this a little complex."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 655.4,
+            "end": 657.4,
+            "text": " If you are beginner, you will feel a little complex."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 657.4,
+            "end": 659.4,
+            "text": " But that is the fact."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 659.4,
+            "end": 661.4,
+            "text": " So, if you are not downloading JavaScript's notes."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 661.4,
+            "end": 663.4,
+            "text": " Then you can go here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 664.4,
+            "end": 667.4,
+            "text": " And do grab the copy of JavaScript's notes."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 667.4,
+            "end": 670.4,
+            "text": " Because I have told you a lot of terminology here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 670.4,
+            "end": 673.4,
+            "text": " Like you see here this function with parameter."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 673.4,
+            "end": 676.4,
+            "text": " These parameters are behaving as local variables."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 676.4,
+            "end": 679.4,
+            "text": " Here you see the function is being invoked."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 679.4,
+            "end": 683.4,
+            "text": " And function invocation is a way that you use the function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 683.4,
+            "end": 685.4,
+            "text": " Basically, what we have put the function calls."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 685.4,
+            "end": 687.4,
+            "text": " It is called function invocation."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 687.4,
+            "end": 689.4,
+            "text": " You can call the function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 689.4,
+            "end": 691.4,
+            "text": " You can say the function I invoked."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 691.4,
+            "end": 693.4,
+            "text": " It is equal to the value of the function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 693.4,
+            "end": 695.4,
+            "text": " Now, I have told you about the return value."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 695.4,
+            "end": 698.4,
+            "text": " And I have told you about the arrow function syntax."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 698.4,
+            "end": 700.4,
+            "text": " Which is a fancy syntax."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 700.4,
+            "end": 704.4,
+            "text": " And along with that, you can add a function to a variable."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 704.4,
+            "end": 707.4,
+            "text": " So, if you want to add a function to a variable."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 707.4,
+            "end": 710.4,
+            "text": " Then you can easily add it to the arrow function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 710.4,
+            "end": 712.4,
+            "text": " I hope that this video is helpful for you."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 712.4,
+            "end": 715.4,
+            "text": " And you have accessed the playlists of Sigma Development Express."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 715.4,
+            "end": 718.4,
+            "text": " If you haven't done it, then go and bookmark and save."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 718.4,
+            "end": 720.4,
+            "text": " That's all for now."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 721.4,
+            "end": 723.4,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " Sometimes our code gets repetitive and when it gets repetitive we have to package a particular code to a function. The advantage of making functions in JavaScript is that you can pass arguments and do a particular work. For example, print some statements, sum up numbers, take out the average of numbers. There are many other functions that can be made in JavaScript. What are these functions? What is the syntax? Let's see why we should use this function. Let's write a sigma batch in the comment section. Let's go to the computer screen. Let's roll the intro. So, what is the function of a function in JavaScript? In JavaScript, a function is a block of code. If we want to use it again and again, we use it. Let me explain what it is. I will make a folder named video number 58 and I will quickly open it in my VS code. I will show you directly by making a function. I will show you by making a function and I will say index.js. Now, I will tell you to print, hey, Harry, you are nice. Suppose you have to do this. Then you have to do this for other people. Or let's do one thing, you are nice. You have to write, hey, Harry, you are good. And hey, Harry, your t-shirt is nice. Then I will write hey, Harry, your course is good too. Suppose I have written this. Now what will I do? I will run it here. I have run it. So, you see what will happen here? That this will be my output. That hey, Harry, you are nice. Hey, Harry, you are good. Now, suppose I have to change this. And I have to do Rohan instead of Harry. So, what will I have to do? That I have to change all these instances. If this was 4000, I would have to change it 4000 times. So, what will be convenient for me? That I make a function of this. And I will variable this thing here. So that if I have to run it for someone else, then I can run it. So, to make a function, we use the function keyword. And here you will see a snippet that will take your function's name and parameters. So, if I name this here, that this function is nice. And I will tap and write the name in the place of the parameters. And I will say that what will it do? That first, it will print hey. And then whatever name will be here, it will print. So, I will make a string here and concatenate the string. And you can do concatenate on the string. So, what will happen here? Hey will come, space will come, then whatever name will come, it will come. And here you will get nice. Or whatever I will give, it will come. And all these things will come. So, what will I do basically? That whatever I did like this, I will do it like this. So, we did it like this. You are nice. Then we did it like this. You are good. And after that we did it like this. Your t-shirt is nice. And what we did was, your course is nice. Your course is good too. Okay, oops, I will copy it. And here your course is good too. I will put it here. So, now if I have to change the name too, then what will I do? If I run a nice Heady here, then I will get to see all these things for Heady. And if I do a nice Rohan here, then you will see that I will get to see all these things for Rohan. So, I will have to change all the lines again and again. I have made a block of code here which runs according to certain parameters. So, I hope you understood why you people use the function. That is why it is used because we don't want that we are repetitive. We want that we do one thing over and over again through a function. Now, suppose I have to do this thing for Rohan too. And suppose I have to do this thing for Shivam too. And when I do this thing for Shivam, then you see that you are nice. You are nice. I did it twice actually. And you are good. And after that all these things are done for Shivam too. So, we can reuse a function. Plus, we have to change it in the function. So, we can also get that change. So, we are basically packaging a block of code like this. In a particular name which is nice. Nice means that whatever name is given, it will print four lines here. Now, let's talk about another basic function which is very simple. Its name is sum. Okay. S-U-M-Sum. And after doing this, what will I do? I will give A and B. And what will I do here? I will say that the sum function locks A plus B. Okay. It locks A plus B. And I will have to call a function. I will have to write a nice Rohan like this. Otherwise, it won't automatically run. I will tell you this too. So, if I write sum 1, 2 here. If I write sum here. Or if I write 3, 5 here. Then I will get 8 here. So, I will run. So, I got 8 here. Because when I say sum 3, 5. So, 3 and 5 will go here. 3 will go in A. 5 will go in B. And when I do A plus B. So, the 8 will be printed. So, it is a very simple thing. When I wrote the function sum here and gave 3 and 5. So, 3 plus 5 will be printed by a console lock here. Okay. Now, suppose that I want to lock a console here. And I want to say the sum of these numbers is. And I want to write sum here. Whatever is sum. Okay. Suppose that I want to put it in result. So, if I say something like this. Result is equal to. So, in result, the sum of 5 and 3 won't come. Because the JavaScript program doesn't know what value to put. So, to put the value, we use the return keyword. And we say A plus B. So, when I write sum A B and return A plus B here. So, the value of A plus B will come in result. And the return keyword is given as a value. And when we call sum 3 5. So, 3 will go as A. 5 will go as B. And 3 plus 5 will be our 8. Which will come in our result. And now, I will run this program. So, you will get to see the sum of these numbers as 8. Because 8 has come in the result. So, it is a very simple thing. I hope you have understood. The function is used for this. Now, if I want to do this thing again and again. I can do it again and again. I can do it again. Result 1, result 2. Suppose I want to do it again. Result 1. Oops! I want to call it result 1. I want to call it result 2. And I want to call it result 3. And I change these numbers here. Suppose I make this 13. Result 1, result 2, result 3. And I will do the same thing here. I will do 1, 2, and 3. And you see, I added more numbers using the function of the same sum. So, this sum function is reusable. So, why is the function used? Because it is reusable in your code. And along with that, you can pass some arguments. You are passing 3 and 5 here. In this line, you are passing 7 and 5. In this line, you are passing 3 and 13. Okay? Suppose I want a parameter called C. Which is optional. So, I will write C is equal to 3. C will be by default 3. And I want to return a plus b plus c. So, I will write a plus b plus c here and document the format. So, as soon as I run it, the sum of these numbers is 11, 15, and 19. So, 5 and 3 are 8. And the default value of 8 is given. 8 and 3 are 11. And 7 and 5 are 12. So, I will write 3 and 15. And then, 13 and 3 are 16. And when 16 is combined, 19 will come. So, these are the three default values of C. They say, default parameter. One function has the default value of the argument. And when we will do C is equal to 3, the default value of C will be 3. Now, if I want to pass a special value of C instead of 1, i.e. 13 plus 3, 16 plus 1, 17, print. So, if we are passing C, which was optional, then you will get 17 in result 3. As you can see on your computer screen. So, this is our function. We make it like this from the function keyword. We call it as many times as we want. We will give it the name as a string. So, this block will be executed. And as many times as we will do it, it will be done as many times as possible. Along with that, we can also get a return value. So, the way I write that sum is equal to a, b, c. And I gave the default value of c. A and b will be passed. It is compulsory. You will have to give it. You cannot do that. You just did sum 3. Because if you do something like this and run it, then you will get an error and you will get a nann. Nann means not a number. Why did you do nann? Because you did not pass b. So, the return value did not come. If I show you console.lock. And I say a, b and c. Lock 3. So, the value of b has been undefined. I will show you. So, b has been undefined. When 3 passed. And when b's time came, then undefined passed. And you do undefined plus any number. So, JavaScript returns nann. And nann means not a number. So, you are getting the not a number. Because you did not pass the argument correctly. So, if I write 3, any number, like 2, then 3, 2, 5 and 3. 8 will come. So, you can see here. 5 and 3 will be seen here. And 15 and 17 will be printed here. Because we are getting it. And we can use this sum function many times. In this code. Okay. In this program. So, that was about functions in JavaScript. Now, I will tell you about arrow function. And I will tell you that you can put functions in a variable like this. And you can use a syntax like this. Which is called arrow function. And here you can say that a console.log I am an arrow function. Okay. You wrote like this. And here you wrote. I will write a here. Or I will write x here. I can write a here. I want to write x here. So, if I run it from 34 to 64. And I run it from 66 to 84. And I run it. So, you see 34. I am an arrow function 34. Then 66, then 84. So, this function can be used. And this is called arrow function. This is a convenient syntax. And you can easily store a function in a variable. So, there is a variable which is a function. So, you can make a variable like this. So, the benefit of doing this is that you can pass the function to another function. So, I have said this a little complex. If you are beginner, you will feel a little complex. But that is the fact. So, if you are not downloading JavaScript's notes. Then you can go here. And do grab the copy of JavaScript's notes. Because I have told you a lot of terminology here. Like you see here this function with parameter. These parameters are behaving as local variables. Here you see the function is being invoked. And function invocation is a way that you use the function. Basically, what we have put the function calls. It is called function invocation. You can call the function. You can say the function I invoked. It is equal to the value of the function. Now, I have told you about the return value. And I have told you about the arrow function syntax. Which is a fancy syntax. And along with that, you can add a function to a variable. So, if you want to add a function to a variable. Then you can easily add it to the arrow function. I hope that this video is helpful for you. And you have accessed the playlists of Sigma Development Express. If you haven't done it, then go and bookmark and save. That's all for now. And I will see you next time."
+}

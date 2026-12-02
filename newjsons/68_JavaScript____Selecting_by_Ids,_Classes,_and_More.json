@@ -1,0 +1,656 @@
+{
+    "chunks": [
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 0.0,
+            "end": 15.0,
+            "text": " In JavaScript, there are many methods to search DOM  like getElementById, getElementsByClass,  then there is a document.querySelector  so that you can use CSS selector to target any element.  I will tell you all these methods in this video"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 15.0,
+            "end": 36.52,
+            "text": " and when and which one to use.  Do like this video and write a sigma patch in the comment section.  Let's go to the computer screen.  Let's all then try.  I have come here and click here and here and here."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 36.52,
+            "end": 53.68,
+            "text": " After that, I will press here and make a folder here.  I will write here and click here.  Then I will click here and write here.  And today what we are going to talk about is so important  that you will use it in most of the projects."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 53.68,
+            "end": 64.92,
+            "text": " document.getElementById  document.getElementsByClass  document.querySelector  document.querySelectorAll  What are all these things?"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 64.92,
+            "end": 77.08,
+            "text": " What are you talking about?  Let me tell you now.  Here I will make a first five boxes.  And I will write one thing in these boxes.  And what will that be?"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 77.08,
+            "end": 90.08,
+            "text": " I have written a name here.  And what will I do here?  I will write a script.  script src and script.js  And I will make a script here."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 90.08,
+            "end": 109.24,
+            "text": " script.js  And here you see the script.js I have written console.log  and here I will write Harry.  And as soon as I run my index.html, you will see here.  What I want to tell you is that you target individual elements"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 109.24,
+            "end": 121.52,
+            "text": " and change their CSS class.  So I want to know that this is the third one.  See all these are the first ones.  All these are the first ones.  And I want to style here."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 121.52,
+            "end": 134.04,
+            "text": " And I will write in the dot box.  The height is 34 pixels.  Width is 34 pixels.  And your margin is 34 pixels.  Margin is 34 pixels."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 134.04,
+            "end": 145.51999999999998,
+            "text": " And padding is 34 pixels.  And border is 2 pixels.  Solid, black.  So by doing this, we will see these boxes as follows.  Now I want my third box to be red."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 145.52,
+            "end": 169.84,
+            "text": " So how will I target it?  Or I have told you in the previous video,  that you can target the parent and access the third child.  And you can say that I want the third child.  And I can change the dot style, dot background color."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 169.84,
+            "end": 183.76,
+            "text": " But it is not necessary.  If I use a method here.  Let A is equal to or let B.H.U.S.  I.e. Bhupendra Joghiji is equal to.  Bhupendra Joghiji is equal to."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 183.76,
+            "end": 197.76,
+            "text": " And I am writing document.getElements by class name.  And you don't need to type your ID.  You will be told.  And I will say that I want all the elements.  In which the class is written in the box."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 197.76,
+            "end": 207.88,
+            "text": " And I want to print it.  I want to log on to console.  If I write J, Bhupendra Joghiji will come.  Because this one will take B and this one will take J.  So as you can see here,"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 207.88,
+            "end": 219.88,
+            "text": " I will show you the console.  So all these boxes have come here.  Now I can say that my second one,  i.e. index 2,  because it is the third Bhupendra Joghiji."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 219.88,
+            "end": 231.0,
+            "text": " I can say that  Bhupendra Joghiji is 2.  And I will write dot style,  dot style, dot CSS,  dot style, dot background color."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 231.0,
+            "end": 241.0,
+            "text": " background color  is equal to  and if I write red,  then I will get the background color red.  As you can see."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 241.0,
+            "end": 251.0,
+            "text": " I will do one thing.  I will box it so that it represents  the object.  You can make variables in your code.  You can make variables in your code."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 251.0,
+            "end": 261.12,
+            "text": " I will write boxes here.  And I have written that  the second index box  has red its background color.  It is a very simple work."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 261.12,
+            "end": 271.12,
+            "text": " I have not done anything big.  But think that I will  insert another box here.  I will insert another box here.  And I will do one more thing."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 271.12,
+            "end": 281.12,
+            "text": " I will write 1, 2, 3,  4,  5.  Now here it depends on the ordering.  I have done the third box."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 281.12,
+            "end": 291.24,
+            "text": " But I want the third box not red.  Or the third box red.  I mean to say that  I have inserted a new box here.  2.5"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 291.24,
+            "end": 301.24,
+            "text": " So what will happen?  Now the third box will not be red.  Why will it be red?  Because who am I doing red here?  I am doing the second index element."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 301.24,
+            "end": 311.24,
+            "text": " But I want to do a particular element.  So what will I do?  I will give it an id.  And when do we give id?  When we have to target a particular element."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 311.24,
+            "end": 321.36,
+            "text": " I told you.  And instead of saying that  Boxes2.style.backgroundColor is equal to red.  I can use  document.getElementById."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 321.36,
+            "end": 331.36,
+            "text": " So you write  ge.getElement.b  write i.  Enter and getElementById will come.  This is the trick."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 331.36,
+            "end": 341.36,
+            "text": " You write g, e, b and it will automatically suggest.  It will work for your variable names.  It will also work for your built-in methods.  It will also work for your built-in methods.  And here I will write"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 341.36,
+            "end": 351.36,
+            "text": " g.getElementById.  And here .backgroundColor is equal to red.  I will do the things I did here.  Now what will happen?  Instead of"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 351.36,
+            "end": 361.36,
+            "text": " redding the second index element  what will he do?  He will see that  I will do one more thing here.  I will write id here."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 361.36,
+            "end": 376.36,
+            "text": " Which id?  What will he do?  The id of red name.  I can also write its name.  I have written red box here, it says that the element that is in the red box, it should be selected"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 376.36,
+            "end": 395.36,
+            "text": " its style should be red  so what will happen this time? this red will be in which I have added the ID  now if I insert an element here, 1.5  then this element will be red because I have selected it from the ID  so you see here that this is the element red"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 395.36,
+            "end": 412.36,
+            "text": " so that's why we use it  I hope everyone is understanding why we have to use this method  and what is its use  and there are many simple things but we are going to use it the most  when we make big projects in this course, we will use it"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 412.36,
+            "end": 432.36,
+            "text": " now see here, DOM navigation properties are helpful when the elements are close to each other  if they are not close to each other, we have some more methods  now see what happens, parent, sibling, next sibling, previous sibling  when the elements are close to each other and there are less elements  then you can use the parent child method that we used in the last video"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 432.36,
+            "end": 450.36,
+            "text": " but sometimes you want to target a particular element from the ID  document.getElementById  sometimes you want to target it from the class name  and here there are getElements, remember this  getElements by class name because one class can be in different elements"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 450.36,
+            "end": 461.36,
+            "text": " multiple elements can be in it  so there are elements here  but in the ID element there is an element  because there is only one element in the ID  that ID cannot be in another element"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 461.36,
+            "end": 476.36,
+            "text": " now if you put it in, it will be wrong  but by rule you will put the ID means identifier in the same element  then there is query selector  let me tell you the query selector  now I can do this with the query selector"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 476.36,
+            "end": 494.36,
+            "text": " I can say document.querySelector  and I can say .box  what will it do? it will select the first box  the first box will select the class box  note one thing, I didn't put . here I am putting ."
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 494.36,
+            "end": 508.36,
+            "text": " here I will use css selector  now if I choose style.backgroundColor is equal to green  so the background color will be green  let me do the word wrap  and here you see the background color"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 508.36,
+            "end": 521.36,
+            "text": " it should have been green, it didn't happen  let me see what's wrong, I have made a spelling mistake  I have got document.querySelector.box  so here I got this computed style  now it will be green"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 521.36,
+            "end": 538.36,
+            "text": " so it becomes green  whenever you add it in linecss by JavaScript  so I added inlinecss by using JavaScript  but one thing, it won't green all the boxes  it will work with the first selector"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 538.36,
+            "end": 553.36,
+            "text": " but you want it and I want all the boxes  so what will you do for that?  you will use document.querySelectorAll  but it won't be that simple  document.querySelectorAll you will do"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 553.36,
+            "end": 567.36,
+            "text": " what will happen? I will show you by locking the console  this will return an HTML collection  when you say document.querySelector.box  then this first element returns  which matches with the dot box selector"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 567.36,
+            "end": 581.36,
+            "text": " but when you say document.querySelectorAll  then it will return an HTML collection  and that HTML collection will look something like this  in which all the elements will come  in which there is a class box"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 581.36,
+            "end": 591.36,
+            "text": " in which there is a class box  now you want all the background to be green  so what will you do? you will have to use it  you have to use it a little  it's not like if you do this"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 591.36,
+            "end": 601.36,
+            "text": " then many people will think that  this will be done, no  it won't happen, even if I lock the console  it won't happen, I will write it properly  and I will tell you that it won't happen"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 601.36,
+            "end": 611.36,
+            "text": " so if I do this  then it will say that in HTML collection  you can't do dot style and background color green  look there is an error  it says that cannot set properties of a defined"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 611.36,
+            "end": 621.36,
+            "text": " set background color  it says that there is no dot style of an error  sorry, there is no dot style of HTML collection  if you do an error  or string dot style"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 621.36,
+            "end": 631.36,
+            "text": " what does that mean?  if you do an element dot style  then it comes in the sense  so you have to use for loop  to access all the elements"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 631.36,
+            "end": 641.36,
+            "text": " of this HTML collection  of this node list  it returns a node list  so all the elements of this  will have to be set"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 641.36,
+            "end": 651.36,
+            "text": " by doing this  how will they do it?  so for that we have a method for each  so I won't do this  I will say dot for each"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 651.36,
+            "end": 661.36,
+            "text": " and here I will write an arrow function  and after writing arrow function  if I put console.loge  then all the elements will be printed  look here, 1, 2, 3, 4, 5"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 661.36,
+            "end": 671.36,
+            "text": " I have also printed it  I won't print it, I will write  e.  dot style  and the background color"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 671.36,
+            "end": 681.36,
+            "text": " that I have greened  I will paste it here  so if you do this  all the elements will be green  I had to do for loop"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 681.36,
+            "end": 691.36,
+            "text": " can I use traditional for loop  classical for loop for i is equal to 0  i is less than  this node list dot length  you can do it, it is your choice"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 691.36,
+            "end": 701.36,
+            "text": " use any for loop  so you should know this  so here if I am  getting a node list from query selector  then I will have to"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 701.36,
+            "end": 711.36,
+            "text": " iterate this node list  and I will have to green the  style dot background color  you should know this  so here you have seen"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 711.36,
+            "end": 721.36,
+            "text": " when we use query selector  we can do it directly because it only  returns one element  but query selector returns  multiple elements in node list"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 721.36,
+            "end": 731.36,
+            "text": " so we will have to iterate this node list  and we will have to do this with multiple elements  we will do this a lot  when we will make projects  so you have to remember this"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 731.36,
+            "end": 741.36,
+            "text": " so I have told you the query selector  I have told you all the query selector  now what happens is get elements by tag name  get elements by tag name  if I say document dot"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 741.36,
+            "end": 751.36,
+            "text": " document dot get elements by tag name  all if I do div here  then all the divs will come  all the divs will come  there will be parent div in this container"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 751.36,
+            "end": 761.36,
+            "text": " all the divs will come  so if you want  and this HTML collection returns  this is node list return  do you need to remember that HTML"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 761.36,
+            "end": 771.36,
+            "text": " collection returns or node list returns  no, you don't need to remember  because we will do  all the work we do  and over the period of time"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 771.36,
+            "end": 781.36,
+            "text": " we will memorize  all the things that we have in mind  automatically, I have done all the work  I have never done this  so you have to remember this"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 781.36,
+            "end": 791.36,
+            "text": " make projects and work in industry  that's about it  so tag name  I have told you all this  then you can use get elements by name"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 791.36,
+            "end": 801.36,
+            "text": " which is search name attribute  then there is another one  matches, closes and contains  I will tell you these methods  very short"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 801.36,
+            "end": 811.36,
+            "text": " if you write in any element  element dot matches and gives a css  then it will check  if it matches the css  means if a css selector"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 811.36,
+            "end": 821.36,
+            "text": " target that element  then it will be target  so this is an element  it matches a given css  let me show you the example"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 821.36,
+            "end": 831.36,
+            "text": " as I said  what I want  I want to say  E is equal to  I want all these elements"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 831.36,
+            "end": 841.36,
+            "text": " so I say E4  E4  matches  this selector  red box"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 841.36,
+            "end": 851.36,
+            "text": " it has red box id  so it will return  but if I do this with E3  then it will not return  it is not a selector"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 851.36,
+            "end": 861.36,
+            "text": " cool  so this is our matches  now what is the closest  to look for the nearest ancestor  that matches the given css selector"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 861.36,
+            "end": 871.36,
+            "text": " you gave a css  and after that  it will see  which is the closest  element that matches the css selector"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 871.36,
+            "end": 881.36,
+            "text": " I will show you  I will write the closest  and you will know  and I wrote E3.closes  and it gave null because it does not match"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 881.36,
+            "end": 891.36,
+            "text": " nor does it match parent  and so on  if I write dot container  then what will happen  then its parent matches the css selector"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 891.36,
+            "end": 901.36,
+            "text": " so what will it do  it will go to parent  if I write  html  then it will check"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 901.36,
+            "end": 911.36,
+            "text": " it will go to parent  it will check on the element  if it is not a selector  then it will go to parent  then it will go to parent"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 911.36,
+            "end": 921.36,
+            "text": " until it matches  it will return null  then it will return contains  returns true if element V is inside element  if element B is inside element A"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 921.36,
+            "end": 931.36,
+            "text": " then it will return true  and if element A is element B  then it will return true  so if I say  document.query selector"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 931.36,
+            "end": 941.36,
+            "text": " I will show you  the container  and after that  if I say contains  it contains"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 941.36,
+            "end": 951.36,
+            "text": " and I will write  E2  which is  the second one of E  this is the second one"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 951.36,
+            "end": 961.36,
+            "text": " okay  it returns contains  and it says it contains  I have written wrong  it contains"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 961.36,
+            "end": 971.36,
+            "text": " yes it contains  but if I say  query selector  container.contains  and if I write"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 971.36,
+            "end": 981.36,
+            "text": " does it contain  it contains itself then it will return true  okay it returns  when you ask  if it contains it then it returns true"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 981.36,
+            "end": 991.36,
+            "text": " but if I write  .contains  document.query selector  and  I write body"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 991.36,
+            "end": 1001.36,
+            "text": " okay  so here  you will get false view  because the body is not inside this container  in fact it is inside the body"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 1001.36,
+            "end": 1011.36,
+            "text": " so if I switch both things  I will offer body  and here I will offer container  then it will tell me true  because the body tagger is a container"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 1011.36,
+            "end": 1021.36,
+            "text": " if you see here  the body is inside this container  it is not inside the container  so these three methods are also very useful  so I say download the notes"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 1021.36,
+            "end": 1031.3600000000001,
+            "text": " I hope you understood all this  I would like to say one thing here  and that is if you are bored  then all these things will be useful  when we come to projects"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 1031.36,
+            "end": 1041.36,
+            "text": " and trust me  that I will be making you  in the course of good projects  and you will enjoy a lot  but some basics"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 1041.36,
+            "end": 1051.36,
+            "text": " I know that many people will not be clear  do you want to ask yourself  that you knew about these three methods  do you want to ask yourself  that you knew about all this"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 1051.36,
+            "end": 1061.36,
+            "text": " that you knew about this child note  parent note  and if you are thinking about making projects  then you will understand this  and if you are thinking about making projects"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 1061.36,
+            "end": 1071.36,
+            "text": " then we will make projects too  do not worry about it  and if you have not accessed the playlist  then do access it and save it  thank you so much guys for watching this video"
+        },
+        {
+            "number": "68",
+            "title": "JavaScript - Selecting by Ids, Classes, and More",
+            "start": 1071.36,
+            "end": 1073.36,
+            "text": " and I will see you next time"
+        }
+    ],
+    "text": " In JavaScript, there are many methods to search DOM like getElementById, getElementsByClass, then there is a document.querySelector so that you can use CSS selector to target any element. I will tell you all these methods in this video and when and which one to use. Do like this video and write a sigma patch in the comment section. Let's go to the computer screen. Let's all then try. I have come here and click here and here and here. After that, I will press here and make a folder here. I will write here and click here. Then I will click here and write here. And today what we are going to talk about is so important that you will use it in most of the projects. document.getElementById document.getElementsByClass document.querySelector document.querySelectorAll What are all these things? What are you talking about? Let me tell you now. Here I will make a first five boxes. And I will write one thing in these boxes. And what will that be? I have written a name here. And what will I do here? I will write a script. script src and script.js And I will make a script here. script.js And here you see the script.js I have written console.log and here I will write Harry. And as soon as I run my index.html, you will see here. What I want to tell you is that you target individual elements and change their CSS class. So I want to know that this is the third one. See all these are the first ones. All these are the first ones. And I want to style here. And I will write in the dot box. The height is 34 pixels. Width is 34 pixels. And your margin is 34 pixels. Margin is 34 pixels. And padding is 34 pixels. And border is 2 pixels. Solid, black. So by doing this, we will see these boxes as follows. Now I want my third box to be red. So how will I target it? Or I have told you in the previous video, that you can target the parent and access the third child. And you can say that I want the third child. And I can change the dot style, dot background color. But it is not necessary. If I use a method here. Let A is equal to or let B.H.U.S. I.e. Bhupendra Joghiji is equal to. Bhupendra Joghiji is equal to. And I am writing document.getElements by class name. And you don't need to type your ID. You will be told. And I will say that I want all the elements. In which the class is written in the box. And I want to print it. I want to log on to console. If I write J, Bhupendra Joghiji will come. Because this one will take B and this one will take J. So as you can see here, I will show you the console. So all these boxes have come here. Now I can say that my second one, i.e. index 2, because it is the third Bhupendra Joghiji. I can say that Bhupendra Joghiji is 2. And I will write dot style, dot style, dot CSS, dot style, dot background color. background color is equal to and if I write red, then I will get the background color red. As you can see. I will do one thing. I will box it so that it represents the object. You can make variables in your code. You can make variables in your code. I will write boxes here. And I have written that the second index box has red its background color. It is a very simple work. I have not done anything big. But think that I will insert another box here. I will insert another box here. And I will do one more thing. I will write 1, 2, 3, 4, 5. Now here it depends on the ordering. I have done the third box. But I want the third box not red. Or the third box red. I mean to say that I have inserted a new box here. 2.5 So what will happen? Now the third box will not be red. Why will it be red? Because who am I doing red here? I am doing the second index element. But I want to do a particular element. So what will I do? I will give it an id. And when do we give id? When we have to target a particular element. I told you. And instead of saying that Boxes2.style.backgroundColor is equal to red. I can use document.getElementById. So you write ge.getElement.b write i. Enter and getElementById will come. This is the trick. You write g, e, b and it will automatically suggest. It will work for your variable names. It will also work for your built-in methods. It will also work for your built-in methods. And here I will write g.getElementById. And here .backgroundColor is equal to red. I will do the things I did here. Now what will happen? Instead of redding the second index element what will he do? He will see that I will do one more thing here. I will write id here. Which id? What will he do? The id of red name. I can also write its name. I have written red box here, it says that the element that is in the red box, it should be selected its style should be red so what will happen this time? this red will be in which I have added the ID now if I insert an element here, 1.5 then this element will be red because I have selected it from the ID so you see here that this is the element red so that's why we use it I hope everyone is understanding why we have to use this method and what is its use and there are many simple things but we are going to use it the most when we make big projects in this course, we will use it now see here, DOM navigation properties are helpful when the elements are close to each other if they are not close to each other, we have some more methods now see what happens, parent, sibling, next sibling, previous sibling when the elements are close to each other and there are less elements then you can use the parent child method that we used in the last video but sometimes you want to target a particular element from the ID document.getElementById sometimes you want to target it from the class name and here there are getElements, remember this getElements by class name because one class can be in different elements multiple elements can be in it so there are elements here but in the ID element there is an element because there is only one element in the ID that ID cannot be in another element now if you put it in, it will be wrong but by rule you will put the ID means identifier in the same element then there is query selector let me tell you the query selector now I can do this with the query selector I can say document.querySelector and I can say .box what will it do? it will select the first box the first box will select the class box note one thing, I didn't put . here I am putting . here I will use css selector now if I choose style.backgroundColor is equal to green so the background color will be green let me do the word wrap and here you see the background color it should have been green, it didn't happen let me see what's wrong, I have made a spelling mistake I have got document.querySelector.box so here I got this computed style now it will be green so it becomes green whenever you add it in linecss by JavaScript so I added inlinecss by using JavaScript but one thing, it won't green all the boxes it will work with the first selector but you want it and I want all the boxes so what will you do for that? you will use document.querySelectorAll but it won't be that simple document.querySelectorAll you will do what will happen? I will show you by locking the console this will return an HTML collection when you say document.querySelector.box then this first element returns which matches with the dot box selector but when you say document.querySelectorAll then it will return an HTML collection and that HTML collection will look something like this in which all the elements will come in which there is a class box in which there is a class box now you want all the background to be green so what will you do? you will have to use it you have to use it a little it's not like if you do this then many people will think that this will be done, no it won't happen, even if I lock the console it won't happen, I will write it properly and I will tell you that it won't happen so if I do this then it will say that in HTML collection you can't do dot style and background color green look there is an error it says that cannot set properties of a defined set background color it says that there is no dot style of an error sorry, there is no dot style of HTML collection if you do an error or string dot style what does that mean? if you do an element dot style then it comes in the sense so you have to use for loop to access all the elements of this HTML collection of this node list it returns a node list so all the elements of this will have to be set by doing this how will they do it? so for that we have a method for each so I won't do this I will say dot for each and here I will write an arrow function and after writing arrow function if I put console.loge then all the elements will be printed look here, 1, 2, 3, 4, 5 I have also printed it I won't print it, I will write e. dot style and the background color that I have greened I will paste it here so if you do this all the elements will be green I had to do for loop can I use traditional for loop classical for loop for i is equal to 0 i is less than this node list dot length you can do it, it is your choice use any for loop so you should know this so here if I am getting a node list from query selector then I will have to iterate this node list and I will have to green the style dot background color you should know this so here you have seen when we use query selector we can do it directly because it only returns one element but query selector returns multiple elements in node list so we will have to iterate this node list and we will have to do this with multiple elements we will do this a lot when we will make projects so you have to remember this so I have told you the query selector I have told you all the query selector now what happens is get elements by tag name get elements by tag name if I say document dot document dot get elements by tag name all if I do div here then all the divs will come all the divs will come there will be parent div in this container all the divs will come so if you want and this HTML collection returns this is node list return do you need to remember that HTML collection returns or node list returns no, you don't need to remember because we will do all the work we do and over the period of time we will memorize all the things that we have in mind automatically, I have done all the work I have never done this so you have to remember this make projects and work in industry that's about it so tag name I have told you all this then you can use get elements by name which is search name attribute then there is another one matches, closes and contains I will tell you these methods very short if you write in any element element dot matches and gives a css then it will check if it matches the css means if a css selector target that element then it will be target so this is an element it matches a given css let me show you the example as I said what I want I want to say E is equal to I want all these elements so I say E4 E4 matches this selector red box it has red box id so it will return but if I do this with E3 then it will not return it is not a selector cool so this is our matches now what is the closest to look for the nearest ancestor that matches the given css selector you gave a css and after that it will see which is the closest element that matches the css selector I will show you I will write the closest and you will know and I wrote E3.closes and it gave null because it does not match nor does it match parent and so on if I write dot container then what will happen then its parent matches the css selector so what will it do it will go to parent if I write html then it will check it will go to parent it will check on the element if it is not a selector then it will go to parent then it will go to parent until it matches it will return null then it will return contains returns true if element V is inside element if element B is inside element A then it will return true and if element A is element B then it will return true so if I say document.query selector I will show you the container and after that if I say contains it contains and I will write E2 which is the second one of E this is the second one okay it returns contains and it says it contains I have written wrong it contains yes it contains but if I say query selector container.contains and if I write does it contain it contains itself then it will return true okay it returns when you ask if it contains it then it returns true but if I write .contains document.query selector and I write body okay so here you will get false view because the body is not inside this container in fact it is inside the body so if I switch both things I will offer body and here I will offer container then it will tell me true because the body tagger is a container if you see here the body is inside this container it is not inside the container so these three methods are also very useful so I say download the notes I hope you understood all this I would like to say one thing here and that is if you are bored then all these things will be useful when we come to projects and trust me that I will be making you in the course of good projects and you will enjoy a lot but some basics I know that many people will not be clear do you want to ask yourself that you knew about these three methods do you want to ask yourself that you knew about all this that you knew about this child note parent note and if you are thinking about making projects then you will understand this and if you are thinking about making projects then we will make projects too do not worry about it and if you have not accessed the playlist then do access it and save it thank you so much guys for watching this video and I will see you next time"
+}

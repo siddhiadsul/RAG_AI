@@ -1,0 +1,663 @@
+{
+    "chunks": [
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 0.0,
+            "end": 3.0,
+            "text": " In today's video, I am going to make you a faulty calculator."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 3.0,
+            "end": 8.0,
+            "text": " I am going to give you an exercise in which I will explain you a faulty calculator."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 8.0,
+            "end": 12.0,
+            "text": " How to get the input and output of your calculator."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 12.0,
+            "end": 15.0,
+            "text": " And you have to make a faulty calculator accordingly."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 15.0,
+            "end": 17.0,
+            "text": " What is the exact question? I will tell you in a few days."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 17.0,
+            "end": 22.0,
+            "text": " But if you like this video and write a challenge except for it in the comment section,"
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 22.0,
+            "end": 25.0,
+            "text": " If you plan to solve it, let's go to the computer screen."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 25.0,
+            "end": 27.0,
+            "text": " Let's remain true."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 31.0,
+            "end": 37.0,
+            "text": " So, today's exercise is very simple."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 37.0,
+            "end": 41.0,
+            "text": " What you have to do is to make a faulty calculator."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 41.0,
+            "end": 46.0,
+            "text": " I will make a folder named video59."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 46.0,
+            "end": 48.0,
+            "text": " I have made it in the name of video50."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 48.0,
+            "end": 50.0,
+            "text": " I want to make it in the name of video59."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 50.0,
+            "end": 51.0,
+            "text": " Video59."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 51.0,
+            "end": 54.0,
+            "text": " And here I will open it."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 54.0,
+            "end": 56.0,
+            "text": " With my VS code."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 56.0,
+            "end": 58.0,
+            "text": " And you have to make a faulty calculator with the help of Node."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 58.0,
+            "end": 64.0,
+            "text": " You can make it with index.html, index.js and index.js."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 64.0,
+            "end": 69.0,
+            "text": " Problem statement is to create a faulty calculator."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 69.0,
+            "end": 71.0,
+            "text": " I will comment it out."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 71.0,
+            "end": 75.0,
+            "text": " And I am going to use the multi-line comment here so that you don't have any problem."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 75.0,
+            "end": 77.0,
+            "text": " You can see it clearly."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 77.0,
+            "end": 82.0,
+            "text": " The problem statement is to create a faulty calculator using JavaScript."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 82.0,
+            "end": 87.0,
+            "text": " This faulty calculator does following."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 88.0,
+            "end": 95.0,
+            "text": " It takes two numbers as input from the user."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 95.0,
+            "end": 99.0,
+            "text": " So, two numbers from the user will be taken as an input."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 99.0,
+            "end": 100.0,
+            "text": " This is number one."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 100.0,
+            "end": 103.0,
+            "text": " This is the first thing that the faulty calculator will do."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 103.0,
+            "end": 108.0,
+            "text": " The second thing that the faulty calculator will do is that it will do it in the place of addition."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 108.0,
+            "end": 116.0,
+            "text": " It performs wrong operations as follows."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 116.0,
+            "end": 119.0,
+            "text": " So, what will the plus do in the place of addition?"
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 119.0,
+            "end": 122.0,
+            "text": " It will perform minus on the place of addition."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 122.0,
+            "end": 126.0,
+            "text": " It will perform plus on the place of multiply."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 126.0,
+            "end": 129.0,
+            "text": " Then, what will the minus do in the place of addition?"
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 129.0,
+            "end": 137.0,
+            "text": " It will perform divide and it will perform the exponentiation in the place of divide."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 137.0,
+            "end": 140.0,
+            "text": " So, you have to make a faulty calculator like this."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 140.0,
+            "end": 143.0,
+            "text": " It will do the wrong thing."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 143.0,
+            "end": 153.0,
+            "text": " And this will do only 10% of the times."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 153.0,
+            "end": 157.0,
+            "text": " So, the 10% of the times here is a catch."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 157.0,
+            "end": 166.0,
+            "text": " It performs wrong operations 10% of the times."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 166.0,
+            "end": 168.0,
+            "text": " Now, what does this mean?"
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 168.0,
+            "end": 171.0,
+            "text": " This calculator is used by any person."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 171.0,
+            "end": 173.0,
+            "text": " Consider that it is an exam."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 173.0,
+            "end": 176.0,
+            "text": " Now, you have not allowed the calculator in the exam."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 176.0,
+            "end": 177.0,
+            "text": " Let us assume that."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 177.0,
+            "end": 181.0,
+            "text": " Now, it is said that the calculator is not to be used in the exam."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 181.0,
+            "end": 185.0,
+            "text": " But, if anyone wants to use it, they can use this calculator."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 185.0,
+            "end": 187.0,
+            "text": " Now, it is not known that this is a faulty calculator."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 187.0,
+            "end": 189.0,
+            "text": " If we do this, then obviously it will be visible."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 189.0,
+            "end": 192.0,
+            "text": " If it does 1 plus 1, then it will be visible."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 192.0,
+            "end": 194.0,
+            "text": " That it is 1 minus 1."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 194.0,
+            "end": 195.0,
+            "text": " Which will be zero."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 195.0,
+            "end": 197.0,
+            "text": " It will say that this is a correct calculator."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 197.0,
+            "end": 199.0,
+            "text": " But, we have to do it confused."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 199.0,
+            "end": 205.0,
+            "text": " So, we have to perform the correct calculation with the probability of 10% of the times."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 205.0,
+            "end": 208.0,
+            "text": " How will this happen?"
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 208.0,
+            "end": 212.0,
+            "text": " This will generate a random number."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 212.0,
+            "end": 216.0,
+            "text": " You generate a random number between 1 to 100."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 216.0,
+            "end": 219.0,
+            "text": " And by generating that random number,"
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 219.0,
+            "end": 224.0,
+            "text": " you have to find out that it is smaller than 10."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 224.0,
+            "end": 227.0,
+            "text": " So, generate a random number between 1 to 100."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 227.0,
+            "end": 229.0,
+            "text": " Let me give you some context."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 229.0,
+            "end": 232.0,
+            "text": " If you did not access these notes, then you will be in trouble."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 232.0,
+            "end": 234.0,
+            "text": " But, I want to give you just that."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 234.0,
+            "end": 236.0,
+            "text": " I am going to open the rappel of the note."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 236.0,
+            "end": 239.0,
+            "text": " So, I will write the note here first."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 239.0,
+            "end": 241.0,
+            "text": " Let me zoom it out to show you."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 241.0,
+            "end": 245.0,
+            "text": " Now, I will write A is equal to and I will write mad dot random."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 245.0,
+            "end": 248.0,
+            "text": " So, you see that a random number is generated."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 248.0,
+            "end": 250.0,
+            "text": " Which is between 0 and 1."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 250.0,
+            "end": 253.0,
+            "text": " So, you do not have to generate between 1 to 100."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 253.0,
+            "end": 258.0,
+            "text": " Let me see if this number is less than 0.1 or not."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 258.0,
+            "end": 261.0,
+            "text": " So, I will see if it is smaller than 0.1 or not."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 261.0,
+            "end": 263.0,
+            "text": " It is not."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 263.0,
+            "end": 265.0,
+            "text": " Most of the cases, this is not possible."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 265.0,
+            "end": 268.0,
+            "text": " Because, the probability of 10% is very low."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 268.0,
+            "end": 272.0,
+            "text": " And here, you see, if you had done the wrong calculation,"
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 272.0,
+            "end": 274.0,
+            "text": " if anyone would have used it, then it is fine."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 274.0,
+            "end": 276.0,
+            "text": " So, we have to do this."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " We have to make a faulty calculator."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 278.0,
+            "end": 281.0,
+            "text": " So, you use this function and use the fls."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 281.0,
+            "end": 284.0,
+            "text": " I am waiting for you."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 284.0,
+            "end": 287.0,
+            "text": " I have already told you a lot of things."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 287.0,
+            "end": 292.0,
+            "text": " Now, I want to test the practical information of you."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 292.0,
+            "end": 294.0,
+            "text": " So, write the challenge accepted."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 294.0,
+            "end": 296.0,
+            "text": " And post your solution."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 296.0,
+            "end": 298.0,
+            "text": " Because, I am going to give the solution to solve whatever you do."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 298.0,
+            "end": 300.0,
+            "text": " If you have not done the playlist yet,"
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 300.0,
+            "end": 302.0,
+            "text": " then click here and save it."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 302.0,
+            "end": 304.0,
+            "text": " And click here and open it."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 304.0,
+            "end": 305.0,
+            "text": " If you are not doing it, then do it."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 305.0,
+            "end": 307.0,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 307.0,
+            "end": 309.0,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "59",
+            "title": "Exercise 9 & Faulty Calculator",
+            "start": 311.0,
+            "end": 313.0,
+            "text": " Bye."
+        }
+    ],
+    "text": " In today's video, I am going to make you a faulty calculator. I am going to give you an exercise in which I will explain you a faulty calculator. How to get the input and output of your calculator. And you have to make a faulty calculator accordingly. What is the exact question? I will tell you in a few days. But if you like this video and write a challenge except for it in the comment section, If you plan to solve it, let's go to the computer screen. Let's remain true. So, today's exercise is very simple. What you have to do is to make a faulty calculator. I will make a folder named video59. I have made it in the name of video50. I want to make it in the name of video59. Video59. And here I will open it. With my VS code. And you have to make a faulty calculator with the help of Node. You can make it with index.html, index.js and index.js. Problem statement is to create a faulty calculator. I will comment it out. And I am going to use the multi-line comment here so that you don't have any problem. You can see it clearly. The problem statement is to create a faulty calculator using JavaScript. This faulty calculator does following. It takes two numbers as input from the user. So, two numbers from the user will be taken as an input. This is number one. This is the first thing that the faulty calculator will do. The second thing that the faulty calculator will do is that it will do it in the place of addition. It performs wrong operations as follows. So, what will the plus do in the place of addition? It will perform minus on the place of addition. It will perform plus on the place of multiply. Then, what will the minus do in the place of addition? It will perform divide and it will perform the exponentiation in the place of divide. So, you have to make a faulty calculator like this. It will do the wrong thing. And this will do only 10% of the times. So, the 10% of the times here is a catch. It performs wrong operations 10% of the times. Now, what does this mean? This calculator is used by any person. Consider that it is an exam. Now, you have not allowed the calculator in the exam. Let us assume that. Now, it is said that the calculator is not to be used in the exam. But, if anyone wants to use it, they can use this calculator. Now, it is not known that this is a faulty calculator. If we do this, then obviously it will be visible. If it does 1 plus 1, then it will be visible. That it is 1 minus 1. Which will be zero. It will say that this is a correct calculator. But, we have to do it confused. So, we have to perform the correct calculation with the probability of 10% of the times. How will this happen? This will generate a random number. You generate a random number between 1 to 100. And by generating that random number, you have to find out that it is smaller than 10. So, generate a random number between 1 to 100. Let me give you some context. If you did not access these notes, then you will be in trouble. But, I want to give you just that. I am going to open the rappel of the note. So, I will write the note here first. Let me zoom it out to show you. Now, I will write A is equal to and I will write mad dot random. So, you see that a random number is generated. Which is between 0 and 1. So, you do not have to generate between 1 to 100. Let me see if this number is less than 0.1 or not. So, I will see if it is smaller than 0.1 or not. It is not. Most of the cases, this is not possible. Because, the probability of 10% is very low. And here, you see, if you had done the wrong calculation, if anyone would have used it, then it is fine. So, we have to do this. We have to make a faulty calculator. So, you use this function and use the fls. I am waiting for you. I have already told you a lot of things. Now, I want to test the practical information of you. So, write the challenge accepted. And post your solution. Because, I am going to give the solution to solve whatever you do. If you have not done the playlist yet, then click here and save it. And click here and open it. If you are not doing it, then do it. Thank you so much guys for watching this video. And I will see you next time. Bye."
+}

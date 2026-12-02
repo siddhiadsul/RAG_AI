@@ -1,0 +1,824 @@
+{
+    "chunks": [
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 0.0,
+            "end": 16.0,
+            "text": " In today's video, I will tell you about CSS specificity.  Hit an element that is styled through two types of CSS.  Meaning, we have used two types of selectors to style it.  And both styles are saying different things.  Let us say, one style is called, red background color,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 16.0,
+            "end": 27.0,
+            "text": " and the other is called, yellow background color.  Which one will be applied?  This will be determined by the use of specificity in CSS.  In this video, I will tell you all the rules.  How does specificity work in CSS?"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 27.0,
+            "end": 51.0,
+            "text": " Write down in the comments, SIGMA BACHOPI.  Let's go to the computer screen and let's roll the intro.  I have already entered my computer screen.  And today's video is going to be important because in today's video,  I am going to tell you how to decide which conflicted classes"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 51.0,
+            "end": 64.5,
+            "text": " or which conflicted property value pairs will be applied in CSS.  I will make the video here in the name of 21.  And I will open it in my VS code.  I will make the video in the name of index.html.  And I will start this video with a question."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 64.5,
+            "end": 76.5,
+            "text": " The question I am going to ask you is that,  suppose you have a devS, you have an H1.  And it is written in H1, CSS,  Oops, I pressed the Ctrl-S button.  Specificity."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 76.5,
+            "end": 86.0,
+            "text": " Suppose this is written.  And I have added two classes in this.  Suppose, yellow,  a C-Red,  a C-Purple."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 86.0,
+            "end": 95.0,
+            "text": " I have added these three classes.  Now I will apply a style here.  And I will say that, look, it is H1.  Color it red.  Or, color it aqua."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 95.0,
+            "end": 108.0,
+            "text": " And then I will say that,  the yellow class, dot yellow,  color it according to that.  And along with that, the C-Red class,  color red,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 108.0,
+            "end": 120.0,
+            "text": " and along with that, the purple class,  dot C-Purple.  As per that, color it.  Purple.  So I have applied this here."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 120.0,
+            "end": 130.0,
+            "text": " And I will click here to show you that  the color of this purple is applied here.  What is the basis of purple color?  I mean, why is it not yellow?  Because I have added color aqua in H1."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 130.0,
+            "end": 140.0,
+            "text": " I have given color according to dot yellow.  Then I have given color according to C-Red.  Was it because of purple?  Or was it because of purple?  That here,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 140.0,
+            "end": 148.0,
+            "text": " this is the class.  I mean, what is the basis of the things  in CSS?  I will tell you this today.  Look, I have lowered H1."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 148.0,
+            "end": 157.0,
+            "text": " And now I will show you that it is also purple.  So what is the thing that is deciding  which color, which conflicting property  will be applied?  So here I want to tell you that"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 157.0,
+            "end": 167.0,
+            "text": " in CSS, there is an algorithm  whose name is Cascade Algorithm.  CSS stands for Cascading Style Sheets.  And to resolve any kind of conflicts,  Cascade Algorithm is used in CSS."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 167.0,
+            "end": 177.0,
+            "text": " This algorithm determines  which property will be applied in CSS  and which will not be applied.  Now look here, we have a lot of  color properties applied here."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 177.0,
+            "end": 187.0,
+            "text": " In the same element, there are different ways.  Which property will win here?  Which will be the winning property?  This is the Cascade Algorithm.  So there are four rules in Cascade Algorithm"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 187.0,
+            "end": 194.0,
+            "text": " at a very high level.  The first rule is that  look, position and order of appearance  are important.  If you keep the position after"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 194.0,
+            "end": 204.0,
+            "text": " something, then that property will be applied.  For example, here you saw that  H1, which was placed above H1.  And you saw that the dot C  was the lagoon of the property."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 204.0,
+            "end": 213.0,
+            "text": " If I keep the dot C red  after, then it will be lagoon.  That is, they are using  the class selector.  And they are using the class selector"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 213.0,
+            "end": 222.0,
+            "text": " in a similar way.  So even after using the class selector,  the lowest, the most  variable in programming languages  is overrided."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 222.0,
+            "end": 232.0,
+            "text": " Similarly, they can be overrided.  If there is the same type of selector,  then look here,  C red will be red here.  C red will be red later."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 232.0,
+            "end": 241.0,
+            "text": " But where the selector  changes, then it is used  for specificity.  Now what is specificity?  Specificity is calculated"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 241.0,
+            "end": 247.0,
+            "text": " for a particular selector.  I will tell you this.  So first of all, let's understand  position and order of appearance.  What is the effect of position?"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 247.0,
+            "end": 256.0,
+            "text": " See, whatever you write later,  if it is the same selector,  as you are using,  the element selector,  and you are using only the class selector,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 256.0,
+            "end": 266.0,
+            "text": " then the one that will be later will win.  Suppose I am not using this,  I will comment on it.  So dot yellow, dot C purple,  and dot C red will win,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 266.0,
+            "end": 276.0,
+            "text": " the one that is later.  If I do dot yellow later, then it will win.  That is, if the selector is the same type of class selector,  or ID selector, or  any other selectors,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 276.0,
+            "end": 284.0,
+            "text": " then the conflict will be resolved in those three.  So you saw here,  the one that was later,  it won.  Here it is yellow, because yellow was later."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 284.0,
+            "end": 294.0,
+            "text": " But, where we change the selector,  like suppose I make it  an ID selector, or I make it  an element selector, like H1,  then we use specificity here."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 294.0,
+            "end": 304.0,
+            "text": " Now what is specificity?  What is specificity?  Let me tell you what is specificity.  Specificity is basically  calculated for value."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 304.0,
+            "end": 314.0,
+            "text": " Specificity is that  the most specific  one is the ESS selector.  Like, here I will show you.  So the ID selector"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 314.0,
+            "end": 324.0,
+            "text": " is considered as the most specific one.  But it is considered as the most specific inline style.  If you have put inline style,  that means that style is equal to anything,  then it will be considered as the Guru Mantra"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 324.0,
+            "end": 334.0,
+            "text": " by that tag.  Like I will tell you,  that if I  write style is equal to  color blue, then the matter is over."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 334.0,
+            "end": 344.0,
+            "text": " If I write style is equal to color blue,  then the most specificity  is in the specificity.  So you won't see what is written in the CSS.  Color will be applied"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 344.0,
+            "end": 354.0,
+            "text": " in blue, like you can see here.  Now if I show you,  if I remove it,  then the matter will come on specificity.  So, which one is more specific selector,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 354.0,
+            "end": 364.0,
+            "text": " then the specificity is calculated.  Now, how do I calculate the specificity?  Let me show you.  If you have a very simple selector,  then it is given as priority."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 364.0,
+            "end": 374.0,
+            "text": " Then comes id selector.  If you have selected something from id,  then it is the most specific.  That means, if you have put in id in the style you have,  then it will be the same."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 374.0,
+            "end": 384.0,
+            "text": " More than if you have put in class,  then you have used attribute selector.  By the way, I will also tell you the attribute selector.  Suppose I have  a letter"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 384.0,
+            "end": 394.0,
+            "text": " area,  or I will put something like this,  data x is equal to 1.  So, I can say that  where"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 394.0,
+            "end": 404.0,
+            "text": " the value of data x  is  A,  I will put equals to A here.  What should I do there?"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 404.0,
+            "end": 414.0,
+            "text": " Reduce the background color.  So, data x equals to A.  Here I will show you,  background color is red.  So, this is attribute selector."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 414.0,
+            "end": 424.0,
+            "text": " I am saying that the element in which  the value of data x is A,  will be the attribute selector.  I was telling you what are attribute selector.  So, the most specific inline styles"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 424.0,
+            "end": 434.0,
+            "text": " will be id selector,  class attribute selector,  element selector,  universal selector.  You will always try to use"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 434.0,
+            "end": 444.0,
+            "text": " specific selector.  Why? Because it will be easy to overwrite.  Suppose I have written any style,  using universal selector.  Now, I have made a mood that I will overwrite it."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 444.0,
+            "end": 454.0,
+            "text": " So, I will overwrite it using element selector.  If I have written any style,  I will overwrite it using class attribute selector.  I will overwrite it using id selector.  But, when I have used line style,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 454.0,
+            "end": 464.0,
+            "text": " it will be difficult to overwrite it.  What will I do?  This gives some problem.  So, here you see that  the position is matter."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 464.0,
+            "end": 474.0,
+            "text": " If there is one type of selector,  the selector is exactly same.  The specificity is same.  So, you see the position.  The most important thing is that it will be lag."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 474.0,
+            "end": 484.0,
+            "text": " You can calculate the specificity.  I will teach you the exact value.  But, I have told you on a high level that  the line styles are the most priority.  After that,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 484.0,
+            "end": 494.0,
+            "text": " if you have used id selector,  you will give priority to it.  Then, comes the origin.  The order in which CSS appears  and where it comes from."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 494.0,
+            "end": 504.0,
+            "text": " Now, the origin is very important here.  Because, if your  CSS is coming from your browser style,  because  there is no element in it,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 504.0,
+            "end": 514.0,
+            "text": " if you have not used CSS,  then it is the style sheet of your browser.  Which is called user agent style sheet.  So, if I write here and  inspect you,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 514.0,
+            "end": 524.0,
+            "text": " then you can see the heading of the position.  So, here some styles are coming from  user agent style sheet.  This means that the browser  has put it itself."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 524.0,
+            "end": 534.0,
+            "text": " So, where it comes from,  if you have written styles,  then it will overwrite the user agent style sheet.  So, this is the origin.  It has very less role, but it is very important to know about it."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 534.0,
+            "end": 544.0,
+            "text": " After this, it is important.  If you have put it important somewhere,  then it will be most important.  So, if you have put it important,  then it will be very important."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 544.0,
+            "end": 554.0,
+            "text": " And then, you will have to  apply CSS.  That means, it will overwrite the inline styles.  For example, suppose that I have done  the color inline styles, suppose red."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 554.0,
+            "end": 564.0,
+            "text": " Style is equal to,  suppose that I have done the color aqua.  I will do something else.  I don't know why there is no color.  Suppose, I will maroon it."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 564.0,
+            "end": 574.0,
+            "text": " Now, if I want to overwrite it,  then I can overwrite it one thing.  That is important in CSS.  If I put it like this, color blue.  Actually, I am putting it on the style of"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 574.0,
+            "end": 584.0,
+            "text": " element. That is, I am putting inline styles.  That is why, it is changing here.  But I will reload it.  And what I will do here, which is not  applying class in it."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 584.0,
+            "end": 594.0,
+            "text": " Suppose, I put it here.  It will not apply. But if I do  color blue important.  That means, the yellow class,  color blue important."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 594.0,
+            "end": 604.0,
+            "text": " And if I do it here,  important, then it will be blue.  So, the important thing you have put here,  that is the most priority. It will  overwrite the inline styles."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 604.0,
+            "end": 614.0,
+            "text": " So, this is the specificity.  In this video, in the coming time, I will tell you  a very important note.  And it is so important, you will  also be able to write a note."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 614.0,
+            "end": 624.0,
+            "text": " But before that, I will tell you  any specificity of  any particular element.  This is very important.  Now, in this specificity calculation,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 624.0,
+            "end": 634.0,
+            "text": " what you do is, give the universal  selector 0 points.  If there are elements, selectors or pseudo elements,  give it 1 point. If there are class selector,  attribute selector or pseudo class, give it 10 points."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 634.0,
+            "end": 644.0,
+            "text": " After this, give the id selector  100 points. Give the inline styles  1000 points. So, these values  will give points according to this.  And what happens with this?"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 644.0,
+            "end": 654.0,
+            "text": " It is easy to solve questions.  I will tell you how.  For example, you have  to calculate  how many of these"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 654.0,
+            "end": 664.0,
+            "text": " specificities are there.  So, here you can see that we have  different types of selectors.  I told you that the element selector  has so many specificities."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 664.0,
+            "end": 674.0,
+            "text": " Give it 1. If there is universal selector,  give it 0. And you will give  the element selector as 1.  And here, I will give the value  1. The specificity"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 674.0,
+            "end": 684.0,
+            "text": " of this  is 1.  I will comment out here.  I will give the value of 1.  And the specificity of the class selector"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 684.0,
+            "end": 694.0,
+            "text": " is 10.  And same goes for this.  It will also be 10.  I will copy it from here.  It will also be 10."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 694.0,
+            "end": 708.0,
+            "text": " I will document the format.  I will write here.  This is an example of  an example of  attribute selector."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 708.0,
+            "end": 718.0,
+            "text": " And the specificity of  attribute selector is  10.  The element attribute selector is 10.  So, I will write it like this."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 718.0,
+            "end": 728.0,
+            "text": " I have told you this.  Now, you will see  whose specificity is the most.  The most specificity is these three.  The most specificity is the tie."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 728.0,
+            "end": 738.0,
+            "text": " To break the tie,  the position is the most.  The most specificity is yellow.  I will remove the yellow color.  I will give you an example of it."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 738.0,
+            "end": 748.0,
+            "text": " Here, you can see  the color of it.  Oops, I will preview it.  But, if I lower it  like this,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 748.0,
+            "end": 758.0,
+            "text": " then obviously, it will be red.  No surprises there.  It will be red.  No surprises.  No gifts to guess."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 758.0,
+            "end": 768.0,
+            "text": " Now, here,  this is an example of attribute selector.  I will do one thing.  The specificity of attribute selector is 10.  I want to show you one thing."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 768.0,
+            "end": 778.0,
+            "text": " I will work in data access equal to A.  I will make the color red.  Now, you write in the comment section.  What color will you get?  Everyone, please comment."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 778.0,
+            "end": 788.0,
+            "text": " Because, if there is two interactions,  then you are happy with the heart.  Especially, when you solve problems,  then you are happy with the day.  I know that you are following the same thing."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 788.0,
+            "end": 798.0,
+            "text": " So, tell me in the comment section  what color will be this H1.  Come on.  I hope you all have commented.  If you have said the right comment,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 798.0,
+            "end": 808.0,
+            "text": " because the specificity is 10, then it will be Maroon.  But, if I cut it up,  and do it here,  then what will happen?  I will document the format."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 808.0,
+            "end": 818.0,
+            "text": " Then what will happen? Color.  It will be red.  Why will it be red?  Because, it has a specificity of 10.  And because it has a specificity of 10,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 818.0,
+            "end": 828.0,
+            "text": " then what will we do?  We will red it.  Now, I will tell you one thing.  And listen to this very carefully.  Because it is very important."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 828.0,
+            "end": 838.0,
+            "text": " These are simple selectors.  But, selectors are not always simple.  You know this.  Sometimes, selectors are like this.  A.red, A.C. red."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 838.0,
+            "end": 848.0,
+            "text": " And inside that, there is a paragraph.  There are selectors of this type too.  A.red, A.red.  And if there is a paragraph inside that,  then we have complex selectors."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 848.0,
+            "end": 858.0,
+            "text": " How to calculate their specificity?  I will tell you this.  To calculate their specificity,  you simply have to add values.  Suppose, I write here."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 858.0,
+            "end": 868.0,
+            "text": " H1.yellow.  So, because of H1,  its specificity will be so much.  Because H1 is an element.  H1 will be H1."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 868.0,
+            "end": 878.0,
+            "text": " And H1.yellow  will be 10.  So, 1 plus 10 is equal to 11.  Now, its specificity has increased here.  So, now, the color will be yellow."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 878.0,
+            "end": 888.0,
+            "text": " Now, because the specificity is so much,  the color will be yellow.  Look here, the color will be yellow.  Why? Because it has got  1's specificity because of element."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 888.0,
+            "end": 898.0,
+            "text": " And it also had class.  So, I hope you understood this.  So, this way, the specificity value  is calculated for any selector.  Now, many people may not understand this video."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 898.0,
+            "end": 908.0,
+            "text": " If you have seen it in one run,  you are watching this video.  And you are paying attention to it.  So, I need more focus in this video.  So, do one thing. I will recommend it."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 908.0,
+            "end": 918.0,
+            "text": " Watch this particular video again.  If you don't understand.  Because I have explained things very well.  And I will give you the link in the description.  You also have to read this tutorial of this blog."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 918.0,
+            "end": 928.0,
+            "text": " I have explained these things very well.  So, you can read this too.  You don't need to remember the values from here.  And I will tell you that later.  I will tell you one thing in a while."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 928.0,
+            "end": 938.0,
+            "text": " That will also come.  But here you have seen that you can do it this way.  Now, the specificity of inline styles is 1000.  And if you have put an important one,  then the specificity adds up to 10,000 points."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 938.0,
+            "end": 948.0,
+            "text": " If you have put an important one,  then it is very difficult to overwrite it.  So, I hope you have understood all these things.  I have given a quick quiz here.  That, please don't cheat."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 948.0,
+            "end": 958.0,
+            "text": " I have given a solution in this.  Don't cheat.  Please tell me the specificity value of this.  If this is the class.  Tell me quickly by commenting."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 958.0,
+            "end": 968.0,
+            "text": " Pause the video.  Because I will solve it directly.  But you will tell me the specificity of this.  And here I will definitely change the color.  And I will color it."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 968.0,
+            "end": 978.0,
+            "text": " Suppose blue violet.  I am doing blue violet here.  And I hope you understand.  I am waiting for your comments.  Okay."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 978.0,
+            "end": 988.0,
+            "text": " I hope you have commented.  So, let's calculate the specificity of this.  First, what will be the specificity of A?  Because of A, we will get the specificity of 1.  Because this is an element."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 988.0,
+            "end": 998.0,
+            "text": " Then, because of class, we will get 10.  Because of Harry, we will get 10 again.  Because of Rohan, we will get 10 again.  Then, here,  there is an HRF."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 998.0,
+            "end": 1008.0,
+            "text": " What does this mean?  This is an attribute selector.  And it says that if H1 is there,  then, if I have written only H1 here.  If you have written data x is equal to A,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1008.0,
+            "end": 1018.0,
+            "text": " then, if you have written data x,  then, if you have written only data x,  then, if you have written data x in the element,  then,  then, if you have written HRF, then,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1018.0,
+            "end": 1028.0,
+            "text": " then, here, 1 plus 10 plus 10.  Then, an attribute selector.  Which is 10, the specificity.  As I told you, I will drop it here.  As I told you, it is 10."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1028.0,
+            "end": 1038.0,
+            "text": " So, we will get 10 more.  And here, I told you that,  if you add pseudo class, you will get 10.  So, here, plus 10 is more.  That is, 10, 20, 30, 40, 41."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1038.0,
+            "end": 1048.0,
+            "text": " So, its specificity is 41.  Okay?  If you have taken 41 out, then,  it is absolutely right.  And the more specificity,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1048.0,
+            "end": 1058.0,
+            "text": " the more this style will be specific.  And the probability of its lagu is  more.  If there is no more specificity than this,  that is, if there is no other selector"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1058.0,
+            "end": 1068.0,
+            "text": " who is going to target this element,  then, what will happen?  So, our classes will be applied.  Properties will be applied, sorry, not classes.  These are the properties applied."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1068.0,
+            "end": 1078.0,
+            "text": " So, 41 and I have explained the solution here  as well.  And here, I have given the values.  How much value is given from which.  I will tell you what I was talking about."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1078.0,
+            "end": 1088.0,
+            "text": " I told you about specificity.  I told you what is important.  I also told you how  specificity is calculated.  I told you all these things."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1088.0,
+            "end": 1098.0,
+            "text": " And I will tell you one thing.  If you have written classes or styles,  ensure that you never  leave any reader or fellow programmer  confused."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1098.0,
+            "end": 1108.0,
+            "text": " Meaning, why do you have to  target any element again and again?  Why do you write classes?  Meaning, you are saying that H1 color is red.  And you are saying that for the same class element,"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1108.0,
+            "end": 1118.0,
+            "text": " you have to do this.  Make your websites simple.  If you have targeted someone with an ID,  then you are sure that  you don't need to overwrite it."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1118.0,
+            "end": 1128.0,
+            "text": " I am using a specific selector.  Avoid inline styles.  Because overwriting it is  only possible with importance.  And avoid importance as we"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1128.0,
+            "end": 1138.0,
+            "text": " don't want to go so specifically in our web pages.  Try to use classes  so that you can reuse them.  So that you can apply  the properties in the classes."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1138.0,
+            "end": 1148.0,
+            "text": " So you can easily apply them.  I hope you understand what I am trying to say here.  But,  if you interview the web dev,  then you are asked about it."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1148.0,
+            "end": 1158.0,
+            "text": " And this is what is being trapped.  So I wanted to tell you this.  You should know what is the  cascade algorithm.  These are the four things that"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1158.0,
+            "end": 1168.0,
+            "text": " the CSS property  values are deciding.  So you should understand these things.  This was very important from the  theory point of view."
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1168.0,
+            "end": 1178.0,
+            "text": " If you have not like the video,  then do like the video.  Click on the playlist,  share it with friends.  And make sure to subscribe to"
+        },
+        {
+            "number": "21",
+            "title": "CSS Specificity & Cascade",
+            "start": 1178.0,
+            "end": 1206.0,
+            "text": " my channel.  Thank you so much for watching this video.  And I will see you in the next one.  Thanks for watching.  ."
+        }
+    ],
+    "text": " In today's video, I will tell you about CSS specificity. Hit an element that is styled through two types of CSS. Meaning, we have used two types of selectors to style it. And both styles are saying different things. Let us say, one style is called, red background color, and the other is called, yellow background color. Which one will be applied? This will be determined by the use of specificity in CSS. In this video, I will tell you all the rules. How does specificity work in CSS? Write down in the comments, SIGMA BACHOPI. Let's go to the computer screen and let's roll the intro. I have already entered my computer screen. And today's video is going to be important because in today's video, I am going to tell you how to decide which conflicted classes or which conflicted property value pairs will be applied in CSS. I will make the video here in the name of 21. And I will open it in my VS code. I will make the video in the name of index.html. And I will start this video with a question. The question I am going to ask you is that, suppose you have a devS, you have an H1. And it is written in H1, CSS, Oops, I pressed the Ctrl-S button. Specificity. Suppose this is written. And I have added two classes in this. Suppose, yellow, a C-Red, a C-Purple. I have added these three classes. Now I will apply a style here. And I will say that, look, it is H1. Color it red. Or, color it aqua. And then I will say that, the yellow class, dot yellow, color it according to that. And along with that, the C-Red class, color red, and along with that, the purple class, dot C-Purple. As per that, color it. Purple. So I have applied this here. And I will click here to show you that the color of this purple is applied here. What is the basis of purple color? I mean, why is it not yellow? Because I have added color aqua in H1. I have given color according to dot yellow. Then I have given color according to C-Red. Was it because of purple? Or was it because of purple? That here, this is the class. I mean, what is the basis of the things in CSS? I will tell you this today. Look, I have lowered H1. And now I will show you that it is also purple. So what is the thing that is deciding which color, which conflicting property will be applied? So here I want to tell you that in CSS, there is an algorithm whose name is Cascade Algorithm. CSS stands for Cascading Style Sheets. And to resolve any kind of conflicts, Cascade Algorithm is used in CSS. This algorithm determines which property will be applied in CSS and which will not be applied. Now look here, we have a lot of color properties applied here. In the same element, there are different ways. Which property will win here? Which will be the winning property? This is the Cascade Algorithm. So there are four rules in Cascade Algorithm at a very high level. The first rule is that look, position and order of appearance are important. If you keep the position after something, then that property will be applied. For example, here you saw that H1, which was placed above H1. And you saw that the dot C was the lagoon of the property. If I keep the dot C red after, then it will be lagoon. That is, they are using the class selector. And they are using the class selector in a similar way. So even after using the class selector, the lowest, the most variable in programming languages is overrided. Similarly, they can be overrided. If there is the same type of selector, then look here, C red will be red here. C red will be red later. But where the selector changes, then it is used for specificity. Now what is specificity? Specificity is calculated for a particular selector. I will tell you this. So first of all, let's understand position and order of appearance. What is the effect of position? See, whatever you write later, if it is the same selector, as you are using, the element selector, and you are using only the class selector, then the one that will be later will win. Suppose I am not using this, I will comment on it. So dot yellow, dot C purple, and dot C red will win, the one that is later. If I do dot yellow later, then it will win. That is, if the selector is the same type of class selector, or ID selector, or any other selectors, then the conflict will be resolved in those three. So you saw here, the one that was later, it won. Here it is yellow, because yellow was later. But, where we change the selector, like suppose I make it an ID selector, or I make it an element selector, like H1, then we use specificity here. Now what is specificity? What is specificity? Let me tell you what is specificity. Specificity is basically calculated for value. Specificity is that the most specific one is the ESS selector. Like, here I will show you. So the ID selector is considered as the most specific one. But it is considered as the most specific inline style. If you have put inline style, that means that style is equal to anything, then it will be considered as the Guru Mantra by that tag. Like I will tell you, that if I write style is equal to color blue, then the matter is over. If I write style is equal to color blue, then the most specificity is in the specificity. So you won't see what is written in the CSS. Color will be applied in blue, like you can see here. Now if I show you, if I remove it, then the matter will come on specificity. So, which one is more specific selector, then the specificity is calculated. Now, how do I calculate the specificity? Let me show you. If you have a very simple selector, then it is given as priority. Then comes id selector. If you have selected something from id, then it is the most specific. That means, if you have put in id in the style you have, then it will be the same. More than if you have put in class, then you have used attribute selector. By the way, I will also tell you the attribute selector. Suppose I have a letter area, or I will put something like this, data x is equal to 1. So, I can say that where the value of data x is A, I will put equals to A here. What should I do there? Reduce the background color. So, data x equals to A. Here I will show you, background color is red. So, this is attribute selector. I am saying that the element in which the value of data x is A, will be the attribute selector. I was telling you what are attribute selector. So, the most specific inline styles will be id selector, class attribute selector, element selector, universal selector. You will always try to use specific selector. Why? Because it will be easy to overwrite. Suppose I have written any style, using universal selector. Now, I have made a mood that I will overwrite it. So, I will overwrite it using element selector. If I have written any style, I will overwrite it using class attribute selector. I will overwrite it using id selector. But, when I have used line style, it will be difficult to overwrite it. What will I do? This gives some problem. So, here you see that the position is matter. If there is one type of selector, the selector is exactly same. The specificity is same. So, you see the position. The most important thing is that it will be lag. You can calculate the specificity. I will teach you the exact value. But, I have told you on a high level that the line styles are the most priority. After that, if you have used id selector, you will give priority to it. Then, comes the origin. The order in which CSS appears and where it comes from. Now, the origin is very important here. Because, if your CSS is coming from your browser style, because there is no element in it, if you have not used CSS, then it is the style sheet of your browser. Which is called user agent style sheet. So, if I write here and inspect you, then you can see the heading of the position. So, here some styles are coming from user agent style sheet. This means that the browser has put it itself. So, where it comes from, if you have written styles, then it will overwrite the user agent style sheet. So, this is the origin. It has very less role, but it is very important to know about it. After this, it is important. If you have put it important somewhere, then it will be most important. So, if you have put it important, then it will be very important. And then, you will have to apply CSS. That means, it will overwrite the inline styles. For example, suppose that I have done the color inline styles, suppose red. Style is equal to, suppose that I have done the color aqua. I will do something else. I don't know why there is no color. Suppose, I will maroon it. Now, if I want to overwrite it, then I can overwrite it one thing. That is important in CSS. If I put it like this, color blue. Actually, I am putting it on the style of element. That is, I am putting inline styles. That is why, it is changing here. But I will reload it. And what I will do here, which is not applying class in it. Suppose, I put it here. It will not apply. But if I do color blue important. That means, the yellow class, color blue important. And if I do it here, important, then it will be blue. So, the important thing you have put here, that is the most priority. It will overwrite the inline styles. So, this is the specificity. In this video, in the coming time, I will tell you a very important note. And it is so important, you will also be able to write a note. But before that, I will tell you any specificity of any particular element. This is very important. Now, in this specificity calculation, what you do is, give the universal selector 0 points. If there are elements, selectors or pseudo elements, give it 1 point. If there are class selector, attribute selector or pseudo class, give it 10 points. After this, give the id selector 100 points. Give the inline styles 1000 points. So, these values will give points according to this. And what happens with this? It is easy to solve questions. I will tell you how. For example, you have to calculate how many of these specificities are there. So, here you can see that we have different types of selectors. I told you that the element selector has so many specificities. Give it 1. If there is universal selector, give it 0. And you will give the element selector as 1. And here, I will give the value 1. The specificity of this is 1. I will comment out here. I will give the value of 1. And the specificity of the class selector is 10. And same goes for this. It will also be 10. I will copy it from here. It will also be 10. I will document the format. I will write here. This is an example of an example of attribute selector. And the specificity of attribute selector is 10. The element attribute selector is 10. So, I will write it like this. I have told you this. Now, you will see whose specificity is the most. The most specificity is these three. The most specificity is the tie. To break the tie, the position is the most. The most specificity is yellow. I will remove the yellow color. I will give you an example of it. Here, you can see the color of it. Oops, I will preview it. But, if I lower it like this, then obviously, it will be red. No surprises there. It will be red. No surprises. No gifts to guess. Now, here, this is an example of attribute selector. I will do one thing. The specificity of attribute selector is 10. I want to show you one thing. I will work in data access equal to A. I will make the color red. Now, you write in the comment section. What color will you get? Everyone, please comment. Because, if there is two interactions, then you are happy with the heart. Especially, when you solve problems, then you are happy with the day. I know that you are following the same thing. So, tell me in the comment section what color will be this H1. Come on. I hope you all have commented. If you have said the right comment, because the specificity is 10, then it will be Maroon. But, if I cut it up, and do it here, then what will happen? I will document the format. Then what will happen? Color. It will be red. Why will it be red? Because, it has a specificity of 10. And because it has a specificity of 10, then what will we do? We will red it. Now, I will tell you one thing. And listen to this very carefully. Because it is very important. These are simple selectors. But, selectors are not always simple. You know this. Sometimes, selectors are like this. A.red, A.C. red. And inside that, there is a paragraph. There are selectors of this type too. A.red, A.red. And if there is a paragraph inside that, then we have complex selectors. How to calculate their specificity? I will tell you this. To calculate their specificity, you simply have to add values. Suppose, I write here. H1.yellow. So, because of H1, its specificity will be so much. Because H1 is an element. H1 will be H1. And H1.yellow will be 10. So, 1 plus 10 is equal to 11. Now, its specificity has increased here. So, now, the color will be yellow. Now, because the specificity is so much, the color will be yellow. Look here, the color will be yellow. Why? Because it has got 1's specificity because of element. And it also had class. So, I hope you understood this. So, this way, the specificity value is calculated for any selector. Now, many people may not understand this video. If you have seen it in one run, you are watching this video. And you are paying attention to it. So, I need more focus in this video. So, do one thing. I will recommend it. Watch this particular video again. If you don't understand. Because I have explained things very well. And I will give you the link in the description. You also have to read this tutorial of this blog. I have explained these things very well. So, you can read this too. You don't need to remember the values from here. And I will tell you that later. I will tell you one thing in a while. That will also come. But here you have seen that you can do it this way. Now, the specificity of inline styles is 1000. And if you have put an important one, then the specificity adds up to 10,000 points. If you have put an important one, then it is very difficult to overwrite it. So, I hope you have understood all these things. I have given a quick quiz here. That, please don't cheat. I have given a solution in this. Don't cheat. Please tell me the specificity value of this. If this is the class. Tell me quickly by commenting. Pause the video. Because I will solve it directly. But you will tell me the specificity of this. And here I will definitely change the color. And I will color it. Suppose blue violet. I am doing blue violet here. And I hope you understand. I am waiting for your comments. Okay. I hope you have commented. So, let's calculate the specificity of this. First, what will be the specificity of A? Because of A, we will get the specificity of 1. Because this is an element. Then, because of class, we will get 10. Because of Harry, we will get 10 again. Because of Rohan, we will get 10 again. Then, here, there is an HRF. What does this mean? This is an attribute selector. And it says that if H1 is there, then, if I have written only H1 here. If you have written data x is equal to A, then, if you have written data x, then, if you have written only data x, then, if you have written data x in the element, then, then, if you have written HRF, then, then, here, 1 plus 10 plus 10. Then, an attribute selector. Which is 10, the specificity. As I told you, I will drop it here. As I told you, it is 10. So, we will get 10 more. And here, I told you that, if you add pseudo class, you will get 10. So, here, plus 10 is more. That is, 10, 20, 30, 40, 41. So, its specificity is 41. Okay? If you have taken 41 out, then, it is absolutely right. And the more specificity, the more this style will be specific. And the probability of its lagu is more. If there is no more specificity than this, that is, if there is no other selector who is going to target this element, then, what will happen? So, our classes will be applied. Properties will be applied, sorry, not classes. These are the properties applied. So, 41 and I have explained the solution here as well. And here, I have given the values. How much value is given from which. I will tell you what I was talking about. I told you about specificity. I told you what is important. I also told you how specificity is calculated. I told you all these things. And I will tell you one thing. If you have written classes or styles, ensure that you never leave any reader or fellow programmer confused. Meaning, why do you have to target any element again and again? Why do you write classes? Meaning, you are saying that H1 color is red. And you are saying that for the same class element, you have to do this. Make your websites simple. If you have targeted someone with an ID, then you are sure that you don't need to overwrite it. I am using a specific selector. Avoid inline styles. Because overwriting it is only possible with importance. And avoid importance as we don't want to go so specifically in our web pages. Try to use classes so that you can reuse them. So that you can apply the properties in the classes. So you can easily apply them. I hope you understand what I am trying to say here. But, if you interview the web dev, then you are asked about it. And this is what is being trapped. So I wanted to tell you this. You should know what is the cascade algorithm. These are the four things that the CSS property values are deciding. So you should understand these things. This was very important from the theory point of view. If you have not like the video, then do like the video. Click on the playlist, share it with friends. And make sure to subscribe to my channel. Thank you so much for watching this video. And I will see you in the next one. Thanks for watching. ."
+}

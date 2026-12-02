@@ -1,0 +1,208 @@
+{
+    "chunks": [
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 0.0,
+            "end": 18.8,
+            "text": " Guys, in exercise 8, I had given you a bounce animation.  Some of you made it, some of you made it wrong.  I will give you the solution in this video first.  And then I will give a shoutout to all the people who solved it or wrote the challenge accepted.  Do like this video and write a sigma badge on the comment section."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 18.8,
+            "end": 45.480000000000004,
+            "text": " Let's go to the computer screen.  Let's roll the intro.  So guys, I have come to my computer screen and I am going to make a new folder here.  I will go to the new folder and make a folder named video51.  So the exercise 8 I gave you, I gave you in video number 48."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 45.480000000000004,
+            "end": 65.76,
+            "text": " So I will do the video number 48 index.html.  I will bring it here.  And after that, I will write a shift right here and open it with code.  And yes, I believe that there was a little brain-intentioned exercise somewhere.  So yes, if you solved it correctly, then I know that you get very good CSS HTML."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 65.76,
+            "end": 76.28,
+            "text": " But now see what we have to do.  We have to make this ball bounce.  Once like this, once like this.  Now we will put two animations in it.  So the first animation that I am going to make is using keyframes."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 76.28,
+            "end": 88.56,
+            "text": " In the name of animateX.  And the second one I will make is in the name of animateY.  And I will also put form here and I will put 2 here.  So from where to where are they going?  What are the things that I will write here."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 88.56,
+            "end": 106.48,
+            "text": " So I made an animation, animateX.  I made one animation, animateY.  I did it on animateX from left to zero to 100% and I will do it in animateY.  From bottom to bottom, 100%  So if I put animation here and I write here that I just want to see animateX."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 106.48,
+            "end": 121.19999999999999,
+            "text": " How is it and suppose I write 3 seconds.  That I want to put it for 3 seconds.  So what I will do is that I will write it as linear.  And along with linear, I will go to repeat it infinite times.  So now I will show you this animation."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 121.19999999999999,
+            "end": 137.68,
+            "text": " So see how it will repeat.  So it will go like this and it will repeat.  Now I will remove this animation.  And I will say that I want this animation but I want it in y.  Now the y animation, I will ease it out."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 137.68,
+            "end": 154.60000000000002,
+            "text": " I will not do linear because when the ball goes, I will ease it out.  When you throw the ball towards the top, it will ease out.  And I will reduce the time so that the ball bounces.  I did animateY, 1 second, ease out, infinite.  And I will alternate it so that it keeps going one after the other."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 154.60000000000002,
+            "end": 166.16000000000003,
+            "text": " And now I will see here, see how the ball bounces.  I have alternated it.  Okay, one time back, one time back, one time back.  And this is the function of ease out.  See exactly like that."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 166.16000000000003,
+            "end": 179.12,
+            "text": " See what ease out means, it slows down on the outside.  And what will happen if you alternate it?  That it will come like this, it went.  Okay, so this ball bounces like this.  I don't want to do anything, you put both the animations together."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 179.12,
+            "end": 187.24,
+            "text": " That's about it.  I will do it uncomment.  And I will put comma here.  You can put multiple animations by putting comma.  And here our ball bounced."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 187.24,
+            "end": 194.88,
+            "text": " See, you have become realistic.  This ball bounces.  See this.  See this.  And see this, the ball bounces."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 194.88,
+            "end": 204.0,
+            "text": " Okay, so we had to make this.  If you want to bounce once, bounce twice, bounce so many times,  then you have to do some calculation.  I have a video of projectile motion.  Anyway, leave it."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 204.0,
+            "end": 212.92000000000002,
+            "text": " You can watch it if you want.  But leave it now.  Leave projectile motion.  And this is a very simple thing.  If you know physics, then if you don't know physics,"
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 212.92000000000002,
+            "end": 225.16,
+            "text": " then it can be a little complicated for you.  But again, you have learned the animation.  Ease out means, you have alternated the animation.  It is different from Y or X.  I don't think you will have any problem if you don't know physics."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 225.16,
+            "end": 240.72,
+            "text": " Now what I will do is, I will give you a shout out.  The one who has solved this question, I am going to give a shout out.  And I will open the video for him.  And the one who has commented on it, I will give a shout out.  And along with that, I will do one thing."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 240.72,
+            "end": 250.36,
+            "text": " I will close this so that you can see when I give a shout out.  Or shout out to Rishabh.  But brother, you have to attempt.  You don't have to write only the solution.  After this, shout out to Zubair Khan."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 250.36,
+            "end": 258.52,
+            "text": " Then Rishabh wrote the challenge accepted.  Shout out to Harry Duaale.  Then shout out to Yash Nagrale.  Shout out to Arpith.  Shout out to Abhish."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 258.52,
+            "end": 270.4,
+            "text": " Shout out to Hina Naaz.  Then shout out to Vivaan Yadav.  Shout out to Navneet.  Actually, the user names are not written in the space.  That is why I am having a problem in studying."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 270.4,
+            "end": 275.67999999999995,
+            "text": " But that is fine.  Shout out to everyone.  Shout out to Jamil.  Shout out to Ujwal.  Shout out to Solo."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 275.67999999999995,
+            "end": 281.59999999999997,
+            "text": " Shout out to Storm.  Shout out to the great Navit.  Shout out to Sarex.  Shout out to Jay.  Shout out to Kodwit."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 281.59999999999997,
+            "end": 294.28,
+            "text": " Shout out to Krish.  Shout out to Harhar Mahadev.  Shout out to Jamil.  Congratulations to the great Navit Khan Ali Hamza.  Send him back to\ud07cchi and tweeted his name."
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 294.28,
+            "end": 327.96,
+            "text": " Shout out to Aman Kumar.  Shout out to N  So that's not a problem, if you understand its solution and try again  Try to make another similar animation  You can do many things and you can do it and you will increase your skills"
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 327.96,
+            "end": 351.96,
+            "text": " So I hope you understood this question and you understood clearly how to achieve this kind of animation in X and Y  So if you haven't accessed the playlists of Sigma Web Development course yet  You can access it, there are already 1 million views in the playlists  Which is a good thing, you can click and bookmark here and save here  And as you can see, there are many people saying that why didn't we get Sigma course before"
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 351.96,
+            "end": 375.96,
+            "text": " So I will tell you that I have made this course in my mind that this is going to be the best course for web development  Even if you don't see it after years  Front end doesn't seem to be the same and this is going to be the best course out there  I am not saying that they are saying that they have given feedback and they have done this course  And I will tell you one more thing, I won't praise the course more because the course speaks for itself"
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 375.96,
+            "end": 395.96,
+            "text": " And the best is yet to come, there are still many things that I am going to add in this course  Which will tell you the worth of this course  If there are free courses, then please don't take them lightly, I will add many things in this course  And I know that there are very few views in the last videos, which are the videos below  But I don't care about it, I will put as much energy as I can"
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 395.96,
+            "end": 412.96,
+            "text": " And I will make this course the best course  So remember this, I don't want to talk much about it  Time will tell that how good web development you will teach  And my goal will be to make you ready for job  And I want more people to access this and be ready for job"
+        },
+        {
+            "number": "51",
+            "title": "Exercise 8 Solution & Shoutouts",
+            "start": 412.96,
+            "end": 439.96,
+            "text": " With that said, thank you so much guys for watching this video  And I will see you next time  Music"
+        }
+    ],
+    "text": " Guys, in exercise 8, I had given you a bounce animation. Some of you made it, some of you made it wrong. I will give you the solution in this video first. And then I will give a shoutout to all the people who solved it or wrote the challenge accepted. Do like this video and write a sigma badge on the comment section. Let's go to the computer screen. Let's roll the intro. So guys, I have come to my computer screen and I am going to make a new folder here. I will go to the new folder and make a folder named video51. So the exercise 8 I gave you, I gave you in video number 48. So I will do the video number 48 index.html. I will bring it here. And after that, I will write a shift right here and open it with code. And yes, I believe that there was a little brain-intentioned exercise somewhere. So yes, if you solved it correctly, then I know that you get very good CSS HTML. But now see what we have to do. We have to make this ball bounce. Once like this, once like this. Now we will put two animations in it. So the first animation that I am going to make is using keyframes. In the name of animateX. And the second one I will make is in the name of animateY. And I will also put form here and I will put 2 here. So from where to where are they going? What are the things that I will write here. So I made an animation, animateX. I made one animation, animateY. I did it on animateX from left to zero to 100% and I will do it in animateY. From bottom to bottom, 100% So if I put animation here and I write here that I just want to see animateX. How is it and suppose I write 3 seconds. That I want to put it for 3 seconds. So what I will do is that I will write it as linear. And along with linear, I will go to repeat it infinite times. So now I will show you this animation. So see how it will repeat. So it will go like this and it will repeat. Now I will remove this animation. And I will say that I want this animation but I want it in y. Now the y animation, I will ease it out. I will not do linear because when the ball goes, I will ease it out. When you throw the ball towards the top, it will ease out. And I will reduce the time so that the ball bounces. I did animateY, 1 second, ease out, infinite. And I will alternate it so that it keeps going one after the other. And now I will see here, see how the ball bounces. I have alternated it. Okay, one time back, one time back, one time back. And this is the function of ease out. See exactly like that. See what ease out means, it slows down on the outside. And what will happen if you alternate it? That it will come like this, it went. Okay, so this ball bounces like this. I don't want to do anything, you put both the animations together. That's about it. I will do it uncomment. And I will put comma here. You can put multiple animations by putting comma. And here our ball bounced. See, you have become realistic. This ball bounces. See this. See this. And see this, the ball bounces. Okay, so we had to make this. If you want to bounce once, bounce twice, bounce so many times, then you have to do some calculation. I have a video of projectile motion. Anyway, leave it. You can watch it if you want. But leave it now. Leave projectile motion. And this is a very simple thing. If you know physics, then if you don't know physics, then it can be a little complicated for you. But again, you have learned the animation. Ease out means, you have alternated the animation. It is different from Y or X. I don't think you will have any problem if you don't know physics. Now what I will do is, I will give you a shout out. The one who has solved this question, I am going to give a shout out. And I will open the video for him. And the one who has commented on it, I will give a shout out. And along with that, I will do one thing. I will close this so that you can see when I give a shout out. Or shout out to Rishabh. But brother, you have to attempt. You don't have to write only the solution. After this, shout out to Zubair Khan. Then Rishabh wrote the challenge accepted. Shout out to Harry Duaale. Then shout out to Yash Nagrale. Shout out to Arpith. Shout out to Abhish. Shout out to Hina Naaz. Then shout out to Vivaan Yadav. Shout out to Navneet. Actually, the user names are not written in the space. That is why I am having a problem in studying. But that is fine. Shout out to everyone. Shout out to Jamil. Shout out to Ujwal. Shout out to Solo. Shout out to Storm. Shout out to the great Navit. Shout out to Sarex. Shout out to Jay. Shout out to Kodwit. Shout out to Krish. Shout out to Harhar Mahadev. Shout out to Jamil. Congratulations to the great Navit Khan Ali Hamza. Send him back to\ud07cchi and tweeted his name. Shout out to Aman Kumar. Shout out to N So that's not a problem, if you understand its solution and try again Try to make another similar animation You can do many things and you can do it and you will increase your skills So I hope you understood this question and you understood clearly how to achieve this kind of animation in X and Y So if you haven't accessed the playlists of Sigma Web Development course yet You can access it, there are already 1 million views in the playlists Which is a good thing, you can click and bookmark here and save here And as you can see, there are many people saying that why didn't we get Sigma course before So I will tell you that I have made this course in my mind that this is going to be the best course for web development Even if you don't see it after years Front end doesn't seem to be the same and this is going to be the best course out there I am not saying that they are saying that they have given feedback and they have done this course And I will tell you one more thing, I won't praise the course more because the course speaks for itself And the best is yet to come, there are still many things that I am going to add in this course Which will tell you the worth of this course If there are free courses, then please don't take them lightly, I will add many things in this course And I know that there are very few views in the last videos, which are the videos below But I don't care about it, I will put as much energy as I can And I will make this course the best course So remember this, I don't want to talk much about it Time will tell that how good web development you will teach And my goal will be to make you ready for job And I want more people to access this and be ready for job With that said, thank you so much guys for watching this video And I will see you next time Music"
+}

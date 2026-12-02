@@ -1,0 +1,866 @@
+{
+    "chunks": [
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 14.120000000000001,
+            "text": " Guys, I gave you guys a flexible and related exercise.  You guys solved it.  Now, I want to give a shout out to all those who solved it.  Like the video and write a sigma match in the comment section.  Let's go to the computer screen."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 14.120000000000001,
+            "end": 39.04,
+            "text": " Let's roll the intro.  Guys, I'm in the computer screen and I'll make a new folder here.  It's called Video 43 and we're going to solve our previous exercise.  So, here I'll make an index.html.  Index.html and here I'll put a boilerplate template."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 39.04,
+            "end": 61.04,
+            "text": " And if you guys see here, we made a navbar from a flexbox.  So, I'll go to the link and this link, I'll design the navbar using flexbox.  So, the first thing I see here is that I have to reserve the space for this which is the Ultra Edit logo.  Then, I have to write product pricing resources and about us here.  Okay, let's go."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 61.04,
+            "end": 77.8,
+            "text": " So, here I'll do the first thing that I'll make a header here.  And I'll put a nav in the header.  In the nav, I'll put a div.log.  Along with that, I'll put div.write.  And here, let's say I write UL which is our unordered list."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 77.8,
+            "end": 93.28,
+            "text": " After this, some list items.  So, I'll write exactly the same list items here.  Like products.  Okay, after this, I'll write our next list item is pricing resources.  Pricing and then our resources."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 94.64,
+            "end": 106.32,
+            "text": " Resources.  Then about us.  And after this, you guys can put the icon.  But what I'll do here is that our dot logo.  I'll style it."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 106.32,
+            "end": 117.84,
+            "text": " I'll say, look, my dot logo.  The width of it is 40 pixels.  And the height is 23 pixels.  I'll tell you why I'm doing this.  Color the background."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 117.84,
+            "end": 126.68,
+            "text": " Let us say blue.  Okay, I did this.  And if I show you its preview, it'll look something like this.  And you'll be like, what's this joke?  It's not a joke."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 126.68,
+            "end": 135.48000000000002,
+            "text": " I'll make a flex box here.  And I'll say display it.  Flex.  I'll come back to nav bar.  But I want to show you two things."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 135.48000000000002,
+            "end": 145.28,
+            "text": " I've made nav bar flex box.  And this is my UL.  I'll have to make this flex box.  Okay.  In fact, I'll do my dot right."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 145.28,
+            "end": 152.84,
+            "text": " I'll do display flex.  So I'll do it on UL.  I'll do it on dot right.  Display flex.  What will happen if we do this?"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 152.84,
+            "end": 162.92000000000002,
+            "text": " All of these will come horizontally.  Okay.  And after this, our UL.  Or I'll say dot right UL.  The li."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 162.92000000000002,
+            "end": 169.88,
+            "text": " What do you do?  The list style.  Make it none.  Okay.  You've made the list style none."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 169.88,
+            "end": 178.23999999999998,
+            "text": " Good.  So this is how it came out.  Now I'll show you one thing.  Or you can find out by putting a background.  Or else the best thing is to open Chrome."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 178.23999999999998,
+            "end": 186.39999999999998,
+            "text": " DevTools.  Okay.  This is my nav bar which is a flex.  What I'll do first is that I'll say its items.  Justify the content."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 186.39999999999998,
+            "end": 198.12,
+            "text": " If you center it, it'll center.  And I'll try different values.  So if I do this flex and flex start.  Space around is the property I'm looking for.  And align items."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 198.12,
+            "end": 207.16000000000003,
+            "text": " I'll center it so that everything is vertically centered.  Okay.  You saw why I did this.  And I've told you in my flexbox video that why I didn't do align content.  Why I did align items."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 207.16000000000003,
+            "end": 215.88000000000002,
+            "text": " Okay.  So you won't ask me why.  I know.  Because you know, if you ask me, I'll send you directly in the flexbox video.  So that's what I have to read."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 215.88000000000002,
+            "end": 223.56,
+            "text": " You have to go and watch the flexbox video.  If you don't understand.  Okay.  So here I'll tell you in short.  I'll use align items when we have only one row."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 223.56,
+            "end": 232.4,
+            "text": " If there are multiple rows, then we'll do align content.  Okay.  I hope you understood everything.  Now see what will happen here.  I've space around it."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 232.4,
+            "end": 243.8,
+            "text": " I want this logo here.  So here I'll tap the open image.  Either I'll use this logo.  Which is to be honest not a very good practice.  Why isn't this a good practice?"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 243.8,
+            "end": 256.76,
+            "text": " Why am I saying this?  You'll say you're using it yourself.  And you're saying not a very good practice.  So see what can happen that this image can disappear from this link in the future.  You can't refute your website on any other website."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 256.76,
+            "end": 265.56,
+            "text": " You can't say that I'm going to do this on the website of ultra-edit.  I'm going to depend on it.  I'm using its logo.  No, you won't do this.  Okay."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 265.56,
+            "end": 277.2,
+            "text": " Then what I did with the width and height of the logo.  I'm the IMG of the dot logo.  Don't target the IMG directly.  Select it like this.  You're doing only the IMG of the face."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 277.2,
+            "end": 285.28,
+            "text": " You shouldn't be like this.  You've never seen the image of the entire page in the footer.  The height of the image you're giving here.  So you have to give it to me.  Select 34 pixels."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 285.28,
+            "end": 292.03999999999996,
+            "text": " So I'm setting it.  Let's say I'm 34 pixels.  Which is a little smaller.  I'll remove this background color blue from here.  I'll give it to him."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 292.03999999999996,
+            "end": 297.24,
+            "text": " It's a little bigger.  134.  No, actually it's not bigger.  To be honest, this is absolutely right.  Okay."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 297.24,
+            "end": 306.2,
+            "text": " In fact, I'll increase it.  I'll make it 164.  Yes, it's a little better now.  Okay.  Now I told you about the Gap property in the flex box."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 306.2,
+            "end": 315.64,
+            "text": " So here's what happens when your knowledge increases.  Now what will I do here?  I'll say that I'll give the gap to 34 pixels.  So I had to give the gap to 34 pixels.  The gap came all the way to the four sides."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 315.64,
+            "end": 328.2,
+            "text": " So here we've made this nav bar.  I told you not to use the hover animation.  We'll learn all these things from JavaScript.  Many things happen through pure CSS.  But again, I told you to take it easy."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 328.2,
+            "end": 340.6,
+            "text": " And here I see that this image.  This image.  Where is this image coming from?  So this is, I guess, an XML.  I'm not sure what the background of this scene is."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 340.6,
+            "end": 350.24,
+            "text": " Okay.  Let's see how the image is coming from.  Open image in new tab.  To be honest, I didn't pay special attention to this image.  But now I'm going to directly use this image."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 350.24,
+            "end": 364.08000000000004,
+            "text": " Okay.  So after that, what I'll do here is  that either I'll put this image in the LI.  But if I put a div dot here,  and I put an IMG here."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 364.08,
+            "end": 377.56,
+            "text": " So look, this div has come down.  So it might be a good idea to put this div inside of this Lexbox.  As an LI.  Okay.  So I'll do this and then I'll do LI here."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 377.56,
+            "end": 386.36,
+            "text": " Let's see how I can do this.  And where did my...  Here it is.  Okay.  Good."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 386.36,
+            "end": 392.79999999999995,
+            "text": " And as you can see, this image has come here.  Like it was here.  Okay.  This image has come here.  Good."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 392.8,
+            "end": 404.56,
+            "text": " Now if you want the icon to be equal to this,  you can take that too.  So what I'll do is,  where will this tulu come from?  So I need SVG of this tulu."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 404.56,
+            "end": 416.52,
+            "text": " So first of all, I'll see if I'll get this tulu here.  If I get this tulu here,  then it's good that I'll use this tulu directly.  This is the after content actually.  So here you can see that"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 416.52,
+            "end": 428.84000000000003,
+            "text": " they made it using CSS.  And I'm just seeing how they made it.  They made it using CSS.  Content 3 and here.  Again, I don't know how they've done it."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 428.84000000000003,
+            "end": 442.16,
+            "text": " And I don't want to waste time on this.  But if I talk about a very quick and dirty way,  then I'll say down arrow.  Huge icons.  Okay."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 442.16,
+            "end": 452.84,
+            "text": " So actually, huge icons are the website.  Huge icons.  And I'll see if I get an icon here.  So the stroke icon is free.  Down arrow."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 452.84,
+            "end": 461.12,
+            "text": " Okay.  And there are many websites.  Arrow, arrow.  Look, I got it.  I copied this SVG."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 461.12,
+            "end": 467.91999999999996,
+            "text": " And I'll put it here after everyone.  Okay.  I'll put it here first.  Then I'll put it here.  Let's see how it looks."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 467.91999999999996,
+            "end": 478.68,
+            "text": " So I'll have to see how it looks.  Where did my website go?  Look, it looks like this.  So I'll have to work on the down arrow.  So what will I do?"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 478.68,
+            "end": 488.0,
+            "text": " I'll show you what I'll do.  All the things I wrote here.  This, this, and this.  I'll put it in a span.  Okay."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 488.0,
+            "end": 503.03999999999996,
+            "text": " And I'll just do an opening span tag.  And here, before my SVG,  a closing span tag.  I actually pressed the windows.  It's okay."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 503.03999999999996,
+            "end": 510.4,
+            "text": " It happens.  It doesn't matter.  And look at this.  Now, things will get better according to me.  But I have to do one more thing."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 510.4,
+            "end": 516.0799999999999,
+            "text": " Let me tell you.  So I did all this.  Okay.  If I inspect it.  So look, there's a problem."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 516.0799999999999,
+            "end": 526.76,
+            "text": " Look, the most dangerous power of a flex box.  I think that if I make the LI as a flex box.  I said display flex.  And I'll justify content.  I don't even need to center."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 526.76,
+            "end": 533.0799999999999,
+            "text": " I need to center the line item.  This is all already my work.  I removed it.  Okay.  I'll definitely center the line item."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 533.0799999999999,
+            "end": 539.52,
+            "text": " So that everything comes in the center.  So I have to do the LI display flex and line item center.  Okay.  Let's go.  Let's go."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 539.52,
+            "end": 554.4,
+            "text": " So I have to do display flex and line items center.  Okay.  And here you can see that if you want,  you can change its width and height SVG.  So I'll change the width and height like this."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 554.4,
+            "end": 566.72,
+            "text": " And we'll see how small it is to do 14.  I think this is perfect.  You can find out which is this.  And you are good to go.  But what I'll do here is,"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 566.72,
+            "end": 580.2,
+            "text": " I'll bring it from Google.  I'll check which font it is.  If they give me a family,  you can search for COGY here in the computer.  So if I say font family here,"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 580.2,
+            "end": 589.52,
+            "text": " where did I say font family?  My NAV font family.  COGY.  Okay.  And let's see how it looks."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 589.52,
+            "end": 598.0400000000001,
+            "text": " And if I don't have the exact font,  maybe it won't look like what I want.  But it is looking pretty good to be honest.  Okay.  So I'll reload it."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 598.0400000000001,
+            "end": 603.0,
+            "text": " And I'll show you here.  So look at this.  And this is how it looks.  Okay.  Good."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 603.0,
+            "end": 611.88,
+            "text": " Maybe I need to increase its height a little.  So here it is written 14.  Change all occurrences.  Maybe we'll make it 18.  Or we'll do 19."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 611.88,
+            "end": 618.2,
+            "text": " If it doesn't look good.  I think 18 is good.  Let's do it 20.  Okay.  This trial and error is easy to do at home."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 618.2,
+            "end": 627.36,
+            "text": " But you got the point.  How do you make things like this?  Now yes, I know there's a little padding on the left side of the SVG.  So give it if you want.  Let it be if you don't want to."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 627.36,
+            "end": 632.7600000000001,
+            "text": " No problem.  Okay.  I'm feeling good.  I'm telling you the budget.  If you want to give it."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 632.7600000000001,
+            "end": 641.32,
+            "text": " So give it.  The span in the LI.  Say something like this.  The span in the LI.  The span in it."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 641.32,
+            "end": 649.32,
+            "text": " I want it.  0 9 pixels from padding.  Okay.  So by doing this.  This is padding."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 649.32,
+            "end": 657.0,
+            "text": " Maybe 9 pixels is a little bit more harsh.  But you got the point.  Take as much as you want.  Padding.  Do the rest of the cursor pointer here."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 657.0,
+            "end": 663.6400000000001,
+            "text": " Okay.  If you point the cursor in the LI.  Then you'll take the arrow.  So your hand will come.  Look, I'll take the arrow on it."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 663.6400000000001,
+            "end": 670.5200000000001,
+            "text": " The hand came.  Okay.  So that's how production websites are made.  It's not like that.  It's a big game to make production websites."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 670.5200000000001,
+            "end": 675.32,
+            "text": " UltraEdit must have made a website.  So it must have been made like this.  Okay.  So you got the point.  Okay."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 675.32,
+            "end": 681.6,
+            "text": " Now here you see ultra edit.  This is this.  This is this.  This is this.  Now let's go to this exercise."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 681.6,
+            "end": 694.12,
+            "text": " I want to give a shout out to those who solved it.  I'll scroll down and I'll give a shout out from above.  I told you that I'm going to shout out to many people in this video.  So I shout out to AtmosphereLyrics.  Shout out to Amish."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 694.12,
+            "end": 698.8,
+            "text": " Shout out to Dev.  Shout out to Paul.  Shout out to Omnaliya.  Shout out to Parah.  Shout out to Codewin."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 698.8,
+            "end": 707.2,
+            "text": " Let me tell you.  In this video, I'm only giving a shout out.  So if you're in a hurry, you have exams.  Or if you've taken a very short time.  So you can leave the video in the next video."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 707.24,
+            "end": 718.1600000000001,
+            "text": " But I'm going to give a shout-out to all of you.  A shout out to CodewithNaim, Nishant.  Shout out to the otakugamer.  Shout out to Panda, Indite.  Shout out to GameShots"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 718.1600000000001,
+            "end": 725.76,
+            "text": " Shout out to Ovas, Nadim.  Shout out to TaukhirShek.  Shout out to Dakesu.  Shout out to Ankit.  Shout out to Anish."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 725.76,
+            "end": 731.6,
+            "text": " Shout out to Amish. bliq.  Shout out to Krath.  Shout out to Aake.  Shout out to Pawan."
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 731.6,
+            "end": 738.08,
+            "text": " Shout out to ARCodes.  Then PranavTimes.  Then SujiDe.  Then Ashukhahn.  Munir Haider Official"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 738.08,
+            "end": 748.08,
+            "text": " Anzee Shanmughal  Bhaagya Shree Patil  Neel Kumar  Many comments from Neel Kumar  Himanshu"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 748.08,
+            "end": 758.08,
+            "text": " Indoria  Overwatch Gaming  Shahida Begum  Uttarash  Artik Roy"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 758.08,
+            "end": 768.08,
+            "text": " Umesh Technique  Jay Shree Ram  Soham Singh Rajput  Alphia Khanam  Ajit"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 768.08,
+            "end": 778.08,
+            "text": " Atmosphere Lyrics  Dhanjeet Zanath  Tech Shamsi  Rahul Samanta  Chaitanya Zunkurkar"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 778.08,
+            "end": 788.08,
+            "text": " Love 39 Gaming  Baiti Sot X Point  Gurkira Singh Guman  Abdo Samat Patil  7901"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 788.08,
+            "end": 798.08,
+            "text": " Gokirath Singh Guman  Abdul Samat Patil  Then Raja Fahad  I will scroll down  And scroll down"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 798.08,
+            "end": 808.08,
+            "text": " Then I will shout out to those  Who solved it  So from here I am  Mac Gaming and Elm or Texem  Sanju Behran"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 808.08,
+            "end": 818.08,
+            "text": " Neelam  Kauana Shub Ajay  Islamics Ravi Karan Singh  Little Fiction Shots  Rahat Piy"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 818.08,
+            "end": 828.08,
+            "text": " Aman Negi  I will look at the solution  User  Then Kodi Anderson  Paramji Singh"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 828.08,
+            "end": 838.08,
+            "text": " Ravi Karan Singh  Then Mac Gaming  Then Navneed Gupta  Saif Ansari  Patel Manan"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 838.08,
+            "end": 848.08,
+            "text": " Arnav Andall  Sharash Enrique  Rishabh Jack Order  Rahat Piy  Then after that Love Mark Kale"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 848.08,
+            "end": 858.08,
+            "text": " So these are user handles  But again  Bhawani Jangit  Mohamma Tanveer Alam  Nishant"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 858.08,
+            "end": 868.08,
+            "text": " LV Kumar Love Kumar  Vicky  Shree Fanesha  Animals Funny Videos  Felix Bhawan Jangit"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 868.08,
+            "end": 878.08,
+            "text": " Mohit  Mohamma Tanveer Alam  Abuzhar Afridi  Wiser Gaming Rishabh  Vijay Lakshmi Gupta"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 878.08,
+            "end": 888.08,
+            "text": " Godwit Krishwan  Lakshman Baisho Karma  User  Parmar  Rahul Bajwa"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 888.08,
+            "end": 898.08,
+            "text": " Vivaan Yadav  Code With Rohit  Yusuf Khan  Jamil  Askira"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 898.08,
+            "end": 908.08,
+            "text": " Shreef  Rayan  Vanshop  Shamsi  Chaitan Upadya"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 908.08,
+            "end": 918.08,
+            "text": " Sarangi  Gaurav  Chaitanya  Rathan Veer Art  Vishal"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 918.08,
+            "end": 928.08,
+            "text": " Abu Dharus  Karchu  B-Cotter Games  Quester  Zeeshan"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 928.08,
+            "end": 938.08,
+            "text": " Code With Sunil  Shiraz  Vardhan  Rishabh  Swaroop"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 938.08,
+            "end": 948.08,
+            "text": " Tirtharaj  Turghar  Tanmay Tanay  Thirtharaj  Code With Dharia"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 948.08,
+            "end": 958.08,
+            "text": " B-Tech Block  N-Chinu  Helix  Tiger  Shakil"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 958.08,
+            "end": 968.08,
+            "text": " Vivek  RRC  Shakeel  Burr  Shakil"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 968.08,
+            "end": 978.08,
+            "text": " Laksharaj  Laksharaj has been watching my videos  for a long time  Legendary Gaming  Sweet Elite"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 978.08,
+            "end": 988.08,
+            "text": " Code X  Sabah Sahar  Mayur Garg  Bobbin  Viva La"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 988.08,
+            "end": 998.08,
+            "text": " Aziz Jutji  Deepak Bind  Vicky Shukla  Priyanshu  Adwik Swaraj"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 998.08,
+            "end": 1008.08,
+            "text": " Dipta Tanukundu  Adham's Fact  Aritrik Roy  Crispy  Mr Pratik Dole"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1008.08,
+            "end": 1018.08,
+            "text": " Chaitan Singh  Old S.T. Song  Lai Bakhan  Sour Scord  Pratik"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1018.08,
+            "end": 1028.08,
+            "text": " Let's do that  I hope no one missed the source code  I missed it  Deep  Tanukundu"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1028.08,
+            "end": 1038.08,
+            "text": " Sour Scord  The title is also well matched  I am very happy  They used the display inline flex  They didn't use the display flex"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1038.08,
+            "end": 1048.08,
+            "text": " because they wanted to use the inline properties  to apply the flex  I am very happy  They used the same image  which is actually a good thing"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1048.08,
+            "end": 1058.08,
+            "text": " What is this image  I want to see  Nice  They used the same image  It's a very good thing"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1058.08,
+            "end": 1068.08,
+            "text": " You all have a good common sense  I like it  I also learn a lot  from your views  You can see"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1068.08,
+            "end": 1078.08,
+            "text": " The same thing they did  They used the same image  which is a good thing  If you are making a clone  you can make it a static"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1078.08,
+            "end": 1088.08,
+            "text": " I don't want to compromise  I love this mentality  Who has this solution  Codexbug  Amazing man"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1088.08,
+            "end": 1098.08,
+            "text": " Shoutout to you  After this  RRC Gaming has solved it  I am so happy  that you have matched"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1098.08,
+            "end": 1108.08,
+            "text": " After this  a solution journey07  They didn't capital U  They made it a little less  I hope"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1108.08,
+            "end": 1118.08,
+            "text": " U capital  They made it from the bottom  Nice  And did they have a solution  Mr.Meph developed it"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1118.08,
+            "end": 1128.08,
+            "text": " And he has done exactly the same thing  which is amazing  They missed the side image  But that should be fine  They used the same image"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1128.08,
+            "end": 1138.08,
+            "text": " Because eventually  it's better to use the link  I didn't use the link  I should have done that  But I made it a UIClone"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1138.08,
+            "end": 1148.08,
+            "text": " UIClone  And I hope I didn't miss anyone  And I didn't  I didn't  I didn't"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1148.08,
+            "end": 1158.08,
+            "text": " I did it  I missed the side image  So they did the same thing  He has done the same thing  And Navneed Gupta"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1158.08,
+            "end": 1168.08,
+            "text": " He did the same  Which is very nice  Very nice  And  After this I didn't miss anyone"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1168.08,
+            "end": 1178.08,
+            "text": " So everyone shoutout  The one who  did this  I will run this  This is a visual shoutout"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1178.08,
+            "end": 1188.08,
+            "text": " Okay  I  I will run it  This is a little fast  I will run it"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1188.08,
+            "end": 1198.08,
+            "text": " I hope you are not confused  I tried my best  To shoutout everyone  I hope you enjoyed this video  And if you haven't"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1198.08,
+            "end": 1208.08,
+            "text": " accessed the Sigma and DL playlist  Then do it  That's all for now  Thank you so much for watching this video  And I will see you next time"
+        },
+        {
+            "number": "43",
+            "title": "Exercise 6 & Solution & Shoutouts",
+            "start": 1212.08,
+            "end": 1214.08,
+            "text": " Subscribe to our channel"
+        }
+    ],
+    "text": " Guys, I gave you guys a flexible and related exercise. You guys solved it. Now, I want to give a shout out to all those who solved it. Like the video and write a sigma match in the comment section. Let's go to the computer screen. Let's roll the intro. Guys, I'm in the computer screen and I'll make a new folder here. It's called Video 43 and we're going to solve our previous exercise. So, here I'll make an index.html. Index.html and here I'll put a boilerplate template. And if you guys see here, we made a navbar from a flexbox. So, I'll go to the link and this link, I'll design the navbar using flexbox. So, the first thing I see here is that I have to reserve the space for this which is the Ultra Edit logo. Then, I have to write product pricing resources and about us here. Okay, let's go. So, here I'll do the first thing that I'll make a header here. And I'll put a nav in the header. In the nav, I'll put a div.log. Along with that, I'll put div.write. And here, let's say I write UL which is our unordered list. After this, some list items. So, I'll write exactly the same list items here. Like products. Okay, after this, I'll write our next list item is pricing resources. Pricing and then our resources. Resources. Then about us. And after this, you guys can put the icon. But what I'll do here is that our dot logo. I'll style it. I'll say, look, my dot logo. The width of it is 40 pixels. And the height is 23 pixels. I'll tell you why I'm doing this. Color the background. Let us say blue. Okay, I did this. And if I show you its preview, it'll look something like this. And you'll be like, what's this joke? It's not a joke. I'll make a flex box here. And I'll say display it. Flex. I'll come back to nav bar. But I want to show you two things. I've made nav bar flex box. And this is my UL. I'll have to make this flex box. Okay. In fact, I'll do my dot right. I'll do display flex. So I'll do it on UL. I'll do it on dot right. Display flex. What will happen if we do this? All of these will come horizontally. Okay. And after this, our UL. Or I'll say dot right UL. The li. What do you do? The list style. Make it none. Okay. You've made the list style none. Good. So this is how it came out. Now I'll show you one thing. Or you can find out by putting a background. Or else the best thing is to open Chrome. DevTools. Okay. This is my nav bar which is a flex. What I'll do first is that I'll say its items. Justify the content. If you center it, it'll center. And I'll try different values. So if I do this flex and flex start. Space around is the property I'm looking for. And align items. I'll center it so that everything is vertically centered. Okay. You saw why I did this. And I've told you in my flexbox video that why I didn't do align content. Why I did align items. Okay. So you won't ask me why. I know. Because you know, if you ask me, I'll send you directly in the flexbox video. So that's what I have to read. You have to go and watch the flexbox video. If you don't understand. Okay. So here I'll tell you in short. I'll use align items when we have only one row. If there are multiple rows, then we'll do align content. Okay. I hope you understood everything. Now see what will happen here. I've space around it. I want this logo here. So here I'll tap the open image. Either I'll use this logo. Which is to be honest not a very good practice. Why isn't this a good practice? Why am I saying this? You'll say you're using it yourself. And you're saying not a very good practice. So see what can happen that this image can disappear from this link in the future. You can't refute your website on any other website. You can't say that I'm going to do this on the website of ultra-edit. I'm going to depend on it. I'm using its logo. No, you won't do this. Okay. Then what I did with the width and height of the logo. I'm the IMG of the dot logo. Don't target the IMG directly. Select it like this. You're doing only the IMG of the face. You shouldn't be like this. You've never seen the image of the entire page in the footer. The height of the image you're giving here. So you have to give it to me. Select 34 pixels. So I'm setting it. Let's say I'm 34 pixels. Which is a little smaller. I'll remove this background color blue from here. I'll give it to him. It's a little bigger. 134. No, actually it's not bigger. To be honest, this is absolutely right. Okay. In fact, I'll increase it. I'll make it 164. Yes, it's a little better now. Okay. Now I told you about the Gap property in the flex box. So here's what happens when your knowledge increases. Now what will I do here? I'll say that I'll give the gap to 34 pixels. So I had to give the gap to 34 pixels. The gap came all the way to the four sides. So here we've made this nav bar. I told you not to use the hover animation. We'll learn all these things from JavaScript. Many things happen through pure CSS. But again, I told you to take it easy. And here I see that this image. This image. Where is this image coming from? So this is, I guess, an XML. I'm not sure what the background of this scene is. Okay. Let's see how the image is coming from. Open image in new tab. To be honest, I didn't pay special attention to this image. But now I'm going to directly use this image. Okay. So after that, what I'll do here is that either I'll put this image in the LI. But if I put a div dot here, and I put an IMG here. So look, this div has come down. So it might be a good idea to put this div inside of this Lexbox. As an LI. Okay. So I'll do this and then I'll do LI here. Let's see how I can do this. And where did my... Here it is. Okay. Good. And as you can see, this image has come here. Like it was here. Okay. This image has come here. Good. Now if you want the icon to be equal to this, you can take that too. So what I'll do is, where will this tulu come from? So I need SVG of this tulu. So first of all, I'll see if I'll get this tulu here. If I get this tulu here, then it's good that I'll use this tulu directly. This is the after content actually. So here you can see that they made it using CSS. And I'm just seeing how they made it. They made it using CSS. Content 3 and here. Again, I don't know how they've done it. And I don't want to waste time on this. But if I talk about a very quick and dirty way, then I'll say down arrow. Huge icons. Okay. So actually, huge icons are the website. Huge icons. And I'll see if I get an icon here. So the stroke icon is free. Down arrow. Okay. And there are many websites. Arrow, arrow. Look, I got it. I copied this SVG. And I'll put it here after everyone. Okay. I'll put it here first. Then I'll put it here. Let's see how it looks. So I'll have to see how it looks. Where did my website go? Look, it looks like this. So I'll have to work on the down arrow. So what will I do? I'll show you what I'll do. All the things I wrote here. This, this, and this. I'll put it in a span. Okay. And I'll just do an opening span tag. And here, before my SVG, a closing span tag. I actually pressed the windows. It's okay. It happens. It doesn't matter. And look at this. Now, things will get better according to me. But I have to do one more thing. Let me tell you. So I did all this. Okay. If I inspect it. So look, there's a problem. Look, the most dangerous power of a flex box. I think that if I make the LI as a flex box. I said display flex. And I'll justify content. I don't even need to center. I need to center the line item. This is all already my work. I removed it. Okay. I'll definitely center the line item. So that everything comes in the center. So I have to do the LI display flex and line item center. Okay. Let's go. Let's go. So I have to do display flex and line items center. Okay. And here you can see that if you want, you can change its width and height SVG. So I'll change the width and height like this. And we'll see how small it is to do 14. I think this is perfect. You can find out which is this. And you are good to go. But what I'll do here is, I'll bring it from Google. I'll check which font it is. If they give me a family, you can search for COGY here in the computer. So if I say font family here, where did I say font family? My NAV font family. COGY. Okay. And let's see how it looks. And if I don't have the exact font, maybe it won't look like what I want. But it is looking pretty good to be honest. Okay. So I'll reload it. And I'll show you here. So look at this. And this is how it looks. Okay. Good. Maybe I need to increase its height a little. So here it is written 14. Change all occurrences. Maybe we'll make it 18. Or we'll do 19. If it doesn't look good. I think 18 is good. Let's do it 20. Okay. This trial and error is easy to do at home. But you got the point. How do you make things like this? Now yes, I know there's a little padding on the left side of the SVG. So give it if you want. Let it be if you don't want to. No problem. Okay. I'm feeling good. I'm telling you the budget. If you want to give it. So give it. The span in the LI. Say something like this. The span in the LI. The span in it. I want it. 0 9 pixels from padding. Okay. So by doing this. This is padding. Maybe 9 pixels is a little bit more harsh. But you got the point. Take as much as you want. Padding. Do the rest of the cursor pointer here. Okay. If you point the cursor in the LI. Then you'll take the arrow. So your hand will come. Look, I'll take the arrow on it. The hand came. Okay. So that's how production websites are made. It's not like that. It's a big game to make production websites. UltraEdit must have made a website. So it must have been made like this. Okay. So you got the point. Okay. Now here you see ultra edit. This is this. This is this. This is this. Now let's go to this exercise. I want to give a shout out to those who solved it. I'll scroll down and I'll give a shout out from above. I told you that I'm going to shout out to many people in this video. So I shout out to AtmosphereLyrics. Shout out to Amish. Shout out to Dev. Shout out to Paul. Shout out to Omnaliya. Shout out to Parah. Shout out to Codewin. Let me tell you. In this video, I'm only giving a shout out. So if you're in a hurry, you have exams. Or if you've taken a very short time. So you can leave the video in the next video. But I'm going to give a shout-out to all of you. A shout out to CodewithNaim, Nishant. Shout out to the otakugamer. Shout out to Panda, Indite. Shout out to GameShots Shout out to Ovas, Nadim. Shout out to TaukhirShek. Shout out to Dakesu. Shout out to Ankit. Shout out to Anish. Shout out to Amish.bliq. Shout out to Krath. Shout out to Aake. Shout out to Pawan. Shout out to ARCodes. Then PranavTimes. Then SujiDe. Then Ashukhahn. Munir Haider Official Anzee Shanmughal Bhaagya Shree Patil Neel Kumar Many comments from Neel Kumar Himanshu Indoria Overwatch Gaming Shahida Begum Uttarash Artik Roy Umesh Technique Jay Shree Ram Soham Singh Rajput Alphia Khanam Ajit Atmosphere Lyrics Dhanjeet Zanath Tech Shamsi Rahul Samanta Chaitanya Zunkurkar Love 39 Gaming Baiti Sot X Point Gurkira Singh Guman Abdo Samat Patil 7901 Gokirath Singh Guman Abdul Samat Patil Then Raja Fahad I will scroll down And scroll down Then I will shout out to those Who solved it So from here I am Mac Gaming and Elm or Texem Sanju Behran Neelam Kauana Shub Ajay Islamics Ravi Karan Singh Little Fiction Shots Rahat Piy Aman Negi I will look at the solution User Then Kodi Anderson Paramji Singh Ravi Karan Singh Then Mac Gaming Then Navneed Gupta Saif Ansari Patel Manan Arnav Andall Sharash Enrique Rishabh Jack Order Rahat Piy Then after that Love Mark Kale So these are user handles But again Bhawani Jangit Mohamma Tanveer Alam Nishant LV Kumar Love Kumar Vicky Shree Fanesha Animals Funny Videos Felix Bhawan Jangit Mohit Mohamma Tanveer Alam Abuzhar Afridi Wiser Gaming Rishabh Vijay Lakshmi Gupta Godwit Krishwan Lakshman Baisho Karma User Parmar Rahul Bajwa Vivaan Yadav Code With Rohit Yusuf Khan Jamil Askira Shreef Rayan Vanshop Shamsi Chaitan Upadya Sarangi Gaurav Chaitanya Rathan Veer Art Vishal Abu Dharus Karchu B-Cotter Games Quester Zeeshan Code With Sunil Shiraz Vardhan Rishabh Swaroop Tirtharaj Turghar Tanmay Tanay Thirtharaj Code With Dharia B-Tech Block N-Chinu Helix Tiger Shakil Vivek RRC Shakeel Burr Shakil Laksharaj Laksharaj has been watching my videos for a long time Legendary Gaming Sweet Elite Code X Sabah Sahar Mayur Garg Bobbin Viva La Aziz Jutji Deepak Bind Vicky Shukla Priyanshu Adwik Swaraj Dipta Tanukundu Adham's Fact Aritrik Roy Crispy Mr Pratik Dole Chaitan Singh Old S.T. Song Lai Bakhan Sour Scord Pratik Let's do that I hope no one missed the source code I missed it Deep Tanukundu Sour Scord The title is also well matched I am very happy They used the display inline flex They didn't use the display flex because they wanted to use the inline properties to apply the flex I am very happy They used the same image which is actually a good thing What is this image I want to see Nice They used the same image It's a very good thing You all have a good common sense I like it I also learn a lot from your views You can see The same thing they did They used the same image which is a good thing If you are making a clone you can make it a static I don't want to compromise I love this mentality Who has this solution Codexbug Amazing man Shoutout to you After this RRC Gaming has solved it I am so happy that you have matched After this a solution journey07 They didn't capital U They made it a little less I hope U capital They made it from the bottom Nice And did they have a solution Mr.Meph developed it And he has done exactly the same thing which is amazing They missed the side image But that should be fine They used the same image Because eventually it's better to use the link I didn't use the link I should have done that But I made it a UIClone UIClone And I hope I didn't miss anyone And I didn't I didn't I didn't I did it I missed the side image So they did the same thing He has done the same thing And Navneed Gupta He did the same Which is very nice Very nice And After this I didn't miss anyone So everyone shoutout The one who did this I will run this This is a visual shoutout Okay I I will run it This is a little fast I will run it I hope you are not confused I tried my best To shoutout everyone I hope you enjoyed this video And if you haven't accessed the Sigma and DL playlist Then do it That's all for now Thank you so much for watching this video And I will see you next time Subscribe to our channel"
+}

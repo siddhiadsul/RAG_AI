@@ -1,0 +1,1055 @@
+{
+    "chunks": [
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 0.0,
+            "end": 16.7,
+            "text": " After watching this video, you won't be confused about the flexbox.  This is not my claim, it's a guarantee.  In this video, I am going to tell you everything about flexbox.  With examples, with practical scenarios.  And I will quickly cover the things that are used the most."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 16.7,
+            "end": 32.4,
+            "text": " So that you can easily make layouts through your own website.  This video is part of my Sigma Web Development course.  But if you watch this video independently, then the flexbox will come to you.  The topic of flexbox is the most confusing topic.  In which advanced developers are also confused."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 32.4,
+            "end": 45.9,
+            "text": " So I will make this video so that you can see from the beginning to the end.  So you will get the flexbox in a very good way.  Like this video.  And if you are watching this video through Sigma Web Development course,  then do write in the comment section below."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 45.9,
+            "end": 64.7,
+            "text": " So let's go to the computer screen.  Let's roll the intro.  So guys, I have made a folder named Video38 here.  And I will tell you the flexbox first.  That you will also say that is it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 64.7,
+            "end": 78.9,
+            "text": " The flexbox is so easy.  Then after that I will do a detailed breakdown.  All the properties that are used in the flexbox.  So I will quickly make index.html here.  And before that, I will tell you a little history of the flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 78.9,
+            "end": 96.80000000000001,
+            "text": " First of all, people used to use floats, positioning.  And it was very difficult to center a dev for web developers.  Then the web developers said that how to introduce things in CSS 3.  It is very easy to align the content with it.  And how will it be very easy?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 96.80000000000001,
+            "end": 110.3,
+            "text": " Put simple things like I want content in the center,  I want content in the side,  I want content in the end.  There was no content in CSS till this much.  It means there was no content in CSS till a basic layout was set."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 110.3,
+            "end": 124.69999999999999,
+            "text": " And to add that content, the flexbox was made.  So see what happens flexbox.  First of all, I will tell you that you will also say that is this flexbox so easy.  Yes, you will say that it will come out of your mouth.  So I will quickly use this style tag."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 124.69999999999999,
+            "end": 138.39999999999998,
+            "text": " And first of all, I have a main here.  And I have a container here.  And I have some items in this container.  So I wrote a div.item here.  And I have put 5 items here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 138.39999999999998,
+            "end": 150.29999999999998,
+            "text": " You can see it well.  Now listen to me carefully.  I am giving some styling in these items.  I will say that I will give some styling in the container.  And I will give some styling in the item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 150.29999999999998,
+            "end": 163.4,
+            "text": " The height will be 12 pixels.  And the width will be 12 pixels.  And its background color.  I will choose the color of the background.  So let's say that I choose violet."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 163.4,
+            "end": 172.7,
+            "text": " Okay, no problem.  And I will show you by previewing it.  I have set my settings so that it looks like this.  I will open and browse.  So you can see it here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 172.7,
+            "end": 190.8,
+            "text": " Now see what I will do.  When I say here border 2 pixels, solid black.  And along with that, I will give margin 4 pixels.  Okay, now see you.  And I will give the container name."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 190.8,
+            "end": 204.4,
+            "text": " Border 2 pixels, solid red.  So these items are laid down in this container.  Which is a very simple behavior.  Now suppose I want to do it straight.  I want it to be laid in this direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 204.4,
+            "end": 215.8,
+            "text": " So my layout will be something like this.  Boxes will be in this direction from left to right.  So this is a big problem in CSS.  How to do it?  Now with the help of Flexbox, Flexbox says that on the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 215.8,
+            "end": 228.5,
+            "text": " Not on items, but on the container.  Okay, on the container, what we have to do?  We have to give the display flex.  So this will become a flexbox.  Display flex means that now you can use the properties of the flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 228.5,
+            "end": 243.70000000000002,
+            "text": " So here I have written display flex.  And now you can use the property of the flexbox here.  By default, Flexbox automatically left your items to right.  The logic of this is that flexbox says that you are using the flexbox.  Maybe you have to do something by default behavior."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 243.70000000000002,
+            "end": 255.7,
+            "text": " So the items on your left to right have come.  Okay, I will increase the width of the flexbox.  I have done these 12 pixels here.  I will increase the width and height of the flexbox.  Say 32 32 so that it is a little bigger."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 255.7,
+            "end": 268.7,
+            "text": " So this will be our container.  And the items will be like this.  I can put more items here as much as I want.  And I can replicate it.  By using Alt Shift and Down Arrow."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 268.7,
+            "end": 281.7,
+            "text": " I will quickly open the screencast mode and turn on the word wrap.  There are so many items here.  I will increase the size of the box.  I will do it 60 to 62.  So it will be bigger."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 281.7,
+            "end": 296.7,
+            "text": " I will increase the size of the box.  Maybe I will do it 90 to 92 so that it will start coming down.  Now it will not come down by default.  But the most of the properties we use of the flexbox.  We put the display flex in it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 296.7,
+            "end": 306.7,
+            "text": " And we are justifying these items.  I will reduce these items for now.  So that it takes so much space.  So by default all these items are left to right.  If I want all these items to be centered."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 306.7,
+            "end": 317.7,
+            "text": " Then what will I do?  And suppose the height of the container.  I will do it 80 VH.  So this container is like this.  These are my items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 317.7,
+            "end": 326.7,
+            "text": " And I have also put only display flex.  I have not done much work in it.  I just put display flex.  I want these items to be horizontally centered.  So I don't want to do anything."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 326.7,
+            "end": 338.7,
+            "text": " I will write here Justify Content Center.  And as soon as I write justify content center.  After this I will write Align Item Center.  Align Item Center.  So this will be vertically centered."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 338.7,
+            "end": 348.7,
+            "text": " And let me tell you one thing guys.  That the most of the flexbox is used.  I will say 70% of the time you will get it doing this.  You will see yourself doing this.  You have put display flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 348.7,
+            "end": 358.7,
+            "text": " You have put justify content center.  You have put Align Content Center.  And yes, the center is put mostly.  The more I make projects, the more experience I have.  I have gone mostly to the center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 358.7,
+            "end": 368.7,
+            "text": " I have gone to the flexbox.  But for some reason you want it to be at the top.  So you can change the value of Align items.  Align items have some properties.  I will talk about them."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 368.7,
+            "end": 378.7,
+            "text": " And all these properties are put on the container.  They are not put on individual items.  If you go inside the container.  And if you change justify content.  And not center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 378.7,
+            "end": 388.7,
+            "text": " Suppose you will do flex end.  Then it will go towards the end of the flex.  If you start flex, it will go towards the start of the flex.  If you write it.  Then it will become right."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 388.7,
+            "end": 398.7,
+            "text": " If you will surround the space.  Then the space around will be a little bit.  If you do space between.  Then it will become like this.  Space around and space between."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 398.7,
+            "end": 408.7,
+            "text": " There is a difference.  There is space here too.  If I will surround the space, then space will be here.  It gives equal space.  And if we do space between."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 408.7,
+            "end": 418.7,
+            "text": " Then we will get space like this.  There will be space between them.  Space evenly.  Then I told you at the start.  These are all properties."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 418.7,
+            "end": 428.7,
+            "text": " So you can use these properties.  Horizontally you can do all the items.  Then you can change the align items.  You can write the same thing.  Like flex start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 428.7,
+            "end": 438.7,
+            "text": " Flex end.  Flex start will come up.  Flex end will come.  Center I told you.  Then in the baseline."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 438.7,
+            "end": 448.7,
+            "text": " It is the baseline of all the items.  For example, if you want to meet the center.  If you want to meet all the centers.  Then you can meet all the centers.  And do it on a baseline."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 448.7,
+            "end": 458.7,
+            "text": " It is very rarely used.  Most of the time flex start, flex end and center are used.  So you can use all the properties.  And use the center.  So this was the flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 458.7,
+            "end": 468.7,
+            "text": " That you will be able to work.  Now if you go from here.  Even if you leave the video.  You will be able to work.  But don't leave it. Because I will tell you something like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 468.7,
+            "end": 478.7,
+            "text": " It will be fun.  Flex box should come.  It is very good.  It is very good.  In your 70% projects."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 478.7,
+            "end": 488.7,
+            "text": " It will be used.  And if you use something else.  It will be very rarely used.  Now some concepts.  And I will tell you."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 488.7,
+            "end": 498.7,
+            "text": " First concept.  The items in the flex box.  They are left to right.  They are in the flex direction.  You should understand this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 498.7,
+            "end": 508.7,
+            "text": " The flex direction.  Where items are being laid.  By default it is left to right.  But this flex direction can be changed.  You can also do top to bottom."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 508.7,
+            "end": 518.7,
+            "text": " If I put a property in my container.  And I write flex direction.  And I write column.  So it will be laid from top to bottom.  Now I will put the number."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 518.7,
+            "end": 528.7,
+            "text": " I will tell you why I am putting the number.  You will know why I am putting the number.  So I put 1,2,3,4.  And I leave the rest empty.  And I have put 1,2,3,4."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 528.7,
+            "end": 538.7,
+            "text": " And I have columned the flex direction.  So I will take this row.  And I will take the items in column.  Like you can see from top to bottom.  1,2,3,4."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 538.7,
+            "end": 548.7,
+            "text": " If I change the flex direction.  And I will do column reverse.  Column reverse.  Then it will be taken with the opposite items.  Now all my items are same."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 548.7,
+            "end": 558.7,
+            "text": " Sometimes if I have something like this.  For example I have some navigation tabs.  Home.  Services.  All these tabs are with me."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 558.7,
+            "end": 568.7,
+            "text": " So what I will do?  If I do column reverse.  Then it will be wrong.  If I want the connectors to come first.  And if the home goes to the end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 568.7,
+            "end": 578.7,
+            "text": " Then I will reverse the column.  Sorry I will reverse the row.  Because it is usually in row.  But now I understood.  If I reverse the column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 578.7,
+            "end": 588.7,
+            "text": " Then it will be wrong.  If I do row.  Then I will have to understand the row.  I hope you understood.  Now let's understand some more concepts."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 588.7,
+            "end": 598.7,
+            "text": " Let's go to all depth.  And clear our understanding.  How do I tell you?  Suppose this is my flex box.  I have made this flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 598.7,
+            "end": 608.7,
+            "text": " I have put some items in it.  Now if I give this flex box.  If I give this flex box.  Then by default.  Which direction will I go?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 608.7,
+            "end": 618.7,
+            "text": " My items will go in this direction.  This is your flex direction row.  If the flex direction.  If it is row.  Then the scene will be like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 618.7,
+            "end": 628.7,
+            "text": " If the flex direction is row.  Then the scene will be like this.  That items will be in this direction.  This is your first item.  Then your second item will come here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 628.7,
+            "end": 638.7,
+            "text": " Then your third item will come.  And so on.  So your items will be like this.  I will show you items again.  This is how it will be written."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 638.7,
+            "end": 648.7,
+            "text": " From here to here.  So this axis.  It is called as main axis.  What it is called as main axis.  And this is cross axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 648.7,
+            "end": 658.7,
+            "text": " If flex direction is row.  Then the direction where items are being taken.  That is main axis.  And the direction where items are not being taken.  That is perpendicular to the direction of items being taken."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 658.7,
+            "end": 668.7,
+            "text": " Cross axis is like here.  Now the main axis.  And cross axis.  Can be changed.  Now I will call the flex direction as column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 668.7,
+            "end": 678.7,
+            "text": " If the flex direction is column.  Then the scene will look like this.  If the flex direction is column.  Then your main axis will be here.  Your cross axis will be here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 678.7,
+            "end": 688.7,
+            "text": " Now what happens is that the  Justify content and align items properties.  They work according to the main axis and cross axis.  When you say justify content center.  Then it is said that"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 688.7,
+            "end": 698.7,
+            "text": " Center in the main axis.  Then justify content center will do like this.  And what it will do is justify content center.  I will make it bigger.  So that you can understand it properly."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 698.7,
+            "end": 708.7,
+            "text": " Suppose these items are laid like this.  They are not laid in the center.  Then what will justify content center do?  It will not look like horizontal vertical.  It will look like the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 708.7,
+            "end": 718.7,
+            "text": " And it will say that this is the main axis.  Then let's center it in the main axis.  Then it will center like this.  So many beginners get confused  about this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 718.7,
+            "end": 728.7,
+            "text": " That I had read that  horizontally center is wrong.  Justify content center  will look at the flex direction first.  Then it will determine the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 728.7,
+            "end": 738.7,
+            "text": " If the main axis is rho then it will be this.  If the column is this.  And it will center in the main axis.  I hope you understood that  it will center in the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 738.7,
+            "end": 748.7,
+            "text": " If you call justify content as flex start.  Then it will bring the main start  in the main axis.  Now what is the main start?  I am not going to go into terminology"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 748.7,
+            "end": 758.7,
+            "text": " but let's go.  This is the main start.  What is the main start?  This is the main start.  And here is the main end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 758.7,
+            "end": 768.7,
+            "text": " That is the main axis end.  And similarly  this is the cross start.  This is the cross start.  And this is the cross end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 768.7,
+            "end": 778.7,
+            "text": " Cross axis start.  Cross axis end.  I will quickly add the label.  Main start.  Cross start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 778.7,
+            "end": 788.7,
+            "text": " Cross start is the cross start.  And the cross axis end  is the cross end.  And similarly the main start and main end.  And similarly the main start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 788.7,
+            "end": 798.7,
+            "text": " Main start will be here.  Main end will be here.  And cross start will be here.  Cross end will be here.  Cross axis is over."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 798.7,
+            "end": 808.7,
+            "text": " If you understand that it is equal.  Write it in the comment section below.  It is equal.  Let's move on.  This is the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 808.7,
+            "end": 818.7,
+            "text": " The distance from here is the main size.  The size from here is the cross size.  Similarly the distance from here is the cross size.  And the distance from here is the main size.  I hope you understand."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 818.7,
+            "end": 828.7,
+            "text": " Now let me tell you about the flex wrap concept.  I have so many items.  And I don't have enough space to fit.  And I will replicate it.  And I will make it so many items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 828.7,
+            "end": 838.7,
+            "text": " That I don't have enough space to fit.  And its flex direction.  See it is leaking.  See it is overflowing.  I will make it so many times."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 838.7,
+            "end": 848.7,
+            "text": " Because in most of the cases we encounter  flex direction and row.  I have commented this.  Justify center.  I keep align item center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 848.7,
+            "end": 858.7,
+            "text": " I don't keep justify center.  So it will look like this.  It will be vertically centered.  Now you will see that there are many boxes.  But it is overflowing."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 858.7,
+            "end": 868.7,
+            "text": " And it is very difficult.  So I want it to wrap down.  Because if you think that  the content in my phone  I am showing it in the photo gallery."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 868.7,
+            "end": 878.7,
+            "text": " All the photos are in my computer.  So I want it to look down in the phone.  I don't want it to overflow and hide.  So what I will do here is  I will use flex wrap property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 878.7,
+            "end": 888.7,
+            "text": " Where does it look like?  All the properties are on the container.  And what will be flex wrap?  Wrap.  So what will happen? It will wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 888.7,
+            "end": 898.7,
+            "text": " What does wrap mean?  It will be folded like this.  So that the new content will come down.  And so on.  If I put two more in it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 898.7,
+            "end": 908.7,
+            "text": " Suppose I have  replicated it like this.  So it will come down.  And it will keep going like this.  So I have told you"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 908.7,
+            "end": 918.7,
+            "text": " about justify content.  I have told you about align items.  There is also an align content.  Now what is align content?  Look, when we have"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 918.7,
+            "end": 928.7,
+            "text": " more lines here.  So it looks like this.  Now I want  multiple lines to come in the center.  So I will not use align items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 928.7,
+            "end": 938.7,
+            "text": " Now I will use align content.  So I will say align content center.  And these two lines will come in the center.  So I will write it on the container.  Align items center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 938.7,
+            "end": 948.7,
+            "text": " Align content center.  Align content center.  When we have only one line.  If we don't have one line in the other line.  So we use align items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 948.7,
+            "end": 958.7,
+            "text": " And if we have more than one line.  So we use align content.  So I will center align content.  So it will come in the center.  I can start flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 958.7,
+            "end": 968.7,
+            "text": " I can end flex.  And all this will come in the center.  And it will come at the end.  Depending upon whether I have used center.  I have used flex start and flex end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 968.7,
+            "end": 978.7,
+            "text": " So you can see here that  this is how align content starts.  Now listen carefully.  There are items and align content.  Do we have justify items?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 978.7,
+            "end": 988.7,
+            "text": " No, we don't justify items.  Because it is not required in flex box.  There is no justify  items in flex box.  In flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 988.7,
+            "end": 998.7,
+            "text": " In flex box, we don't justify items.  And this is not used at all.  Justify content.  Align items.  And align content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 998.7,
+            "end": 1008.7,
+            "text": " When we have only one line.  And when we use align content.  We have multiple lines.  When we have multiple lines.  When we will wrap our items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1008.7,
+            "end": 1018.7,
+            "text": " That means they will come in the other line.  Overflow and come in the other line.  We have wrap rivers.  Which means it will wrap upside down.  1,2,3,4."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1018.7,
+            "end": 1028.7,
+            "text": " Now see here. I will reverse it.  If I reverse it.  It will wrap like this.  It will take the first one.  Then it will wrap upside down."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1028.7,
+            "end": 1038.7,
+            "text": " So it will wrap upside down.  In most of the cases, we use wrap no wrap.  No wrap is a default property.  If you don't wrap it, you will do it.  I hope this is clear to you."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1038.7,
+            "end": 1050.7,
+            "text": " Now we will talk about flex flow property.  What is flex flow property?  First of all, you tell me where to wrap.  Suppose I want to wrap.  Column reverse."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1050.7,
+            "end": 1060.7,
+            "text": " Or I want to do row reverse.  First of all, I will tell the direction of flex.  I want to do flex direction.  And after that, I will tell you  where to do flex wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1060.7,
+            "end": 1070.7,
+            "text": " Suppose I want to do row reverse.  Suppose I have set these two things.  I have set flex direction.  Then I have set flex wrap.  See here, it tells you"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1070.7,
+            "end": 1080.7,
+            "text": " that this property  can be set together.  A flex direction.  And what is the other one? Flex wrap.  So we have this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1080.7,
+            "end": 1090.7,
+            "text": " Now I told you about these properties.  These were the properties of container.  That is, of flex box.  These properties are also on items.  So now we will talk about items property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1090.7,
+            "end": 1100.7,
+            "text": " But before that, I will talk about items property.  Which we will use here.  I want to tell you about the gap property.  Suppose I have done here  the gap 30 pixels."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1100.7,
+            "end": 1110.7,
+            "text": " And I will finish the padding here.  I have given padding in the item.  I have given margin.  In fact, I will finish the margin here.  And you see that this gap is"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1110.7,
+            "end": 1120.7,
+            "text": " the spacing of the gap property.  I will refresh it.  Now it tells me that  this is invalid property value.  And it tells me that I have made a mistake here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1120.7,
+            "end": 1130.7,
+            "text": " First of all, I have written flex direction here.  Then write flex wrap.  Which is wrap no wrap.  And then wrap reverse.  This should be written here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1130.7,
+            "end": 1140.7,
+            "text": " If I write wrap reverse here.  Then it will be wrap reverse.  But I don't want it to be wrap reverse.  I want it to be wrap.  So I have written row and wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1140.7,
+            "end": 1150.7,
+            "text": " So first of all, we have to write flex direction  and then wrap it.  So the gap between these items  will be 30 pixels.  The horizontal and vertical between all items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1150.7,
+            "end": 1160.7,
+            "text": " If I remove it, it will stick.  So the gap property is that  you have defined the gap between items.  Now I will show you one more thing here.  You can define the gap between the gap and column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1160.7,
+            "end": 1170.7,
+            "text": " If I write row gap.  And I write  40 pixels.  So the gap between rows will be 40 pixels.  And if I say column gap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1170.7,
+            "end": 1180.7,
+            "text": " Column gap.  Column gap.  Malo writes 10 pixels.  The gap between columns is 10 pixels.  The gap between rows is increased."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1180.7,
+            "end": 1190.7,
+            "text": " So this is the difference between  row gap and column gap.  I hope you understood what row gap is.  Column gap.  Now I can define the gap like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1190.7,
+            "end": 1200.7,
+            "text": " I will bring it here so that you get a syntax  when I give you code.  So here you see that  I will document the format.  I can write the gap like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1200.7,
+            "end": 1210.7,
+            "text": " If I write it 10 pixels, 40 pixels.  So this is the short end of row and column.  So first write row gap.  Then column gap.  So if I want to write the same thing."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1210.7,
+            "end": 1220.7,
+            "text": " I will write 40 first and then 10 later.  Because  first comes row gap.  Then column gap.  So if I don't put all these gaps here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1220.7,
+            "end": 1230.7,
+            "text": " I will put only this much.  So this will be understood.  That the gap between rows is 40.  The gap is 10.  I hope you all understand this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1230.7,
+            "end": 1240.7,
+            "text": " So this way  the container properties of Flexbox work.  A very common mistake that people do  is that  the container properties are put in items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1240.7,
+            "end": 1250.7,
+            "text": " Don't put the item property in the container.  Don't do that.  You will have to remember which property is  the item and which property is the container.  You will have to remember."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1250.7,
+            "end": 1260.7,
+            "text": " I don't know how to keep it.  You have to remember it.  So this is the container.  I want to tell you this.  The container properties are most common."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1260.7,
+            "end": 1270.7,
+            "text": " Now I will tell you the property of item.  The first property of item that I want to discuss  is  order.  So if I make"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1270.7,
+            "end": 1280.7,
+            "text": " 3 classes here.  And I say order.  Order 1.  This means order 1.  So I say order 2."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1280.7,
+            "end": 1290.7,
+            "text": " And order 2.  And what is the order  of order 3?  The flex item.  I will make it 3."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1290.7,
+            "end": 1300.7,
+            "text": " So the flex items  by default.  The order that you have put in the container.  Your order 1 will come here.  But if I reduce the order of any item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1300.7,
+            "end": 1310.7,
+            "text": " Then it will come first.  So I will make it 1.  The 4 written here.  I will put 1 class.  So the order property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1310.7,
+            "end": 1320.7,
+            "text": " The order will be more.  The order is the most.  The order that will be less.  If I give this item.  I will give this item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1320.7,
+            "end": 1330.7,
+            "text": " Order.  I will zoom it.  So you can see.  So the first item.  This item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1330.7,
+            "end": 1340.7,
+            "text": " If I give this item.  The order will be 100.  The more order.  You can order an item.  In that item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1340.7,
+            "end": 1350.7,
+            "text": " You can change the order of the CSS property.  If I want.  The 2.  After this box.  I will set the order."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1350.7,
+            "end": 1360.7,
+            "text": " Such that.  The least order will come first.  The most order will come later.  As simple as that.  This property is very easy."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1360.7,
+            "end": 1370.7,
+            "text": " So what happens with the order.  You will notice that the order will come later.  So by order 1.  The order will come later.  I will write 66."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1370.7,
+            "end": 1380.7,
+            "text": " In random.  I will write the order 1.  I will put the order 1 class.  The less order will come first.  The more order will come later."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1380.7,
+            "end": 1390.7,
+            "text": " The default order is 0.  Now understand.  The order that I put.  The default order is 0.  So all of these orders are 0."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1390.7,
+            "end": 1400.7,
+            "text": " So this is why it came here.  This 4.  I have put the order 1.  This is also the order 1.  The 66."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1400.7,
+            "end": 1410.7,
+            "text": " The order I have put.  The order is equal.  The first one came first.  The later one will come later.  The less order."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1410.7,
+            "end": 1420.7,
+            "text": " The default order is 0.  You can set the order.  Take your items.  The same will happen with the flex direction.  The items are in the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1420.7,
+            "end": 1430.7,
+            "text": " In most of the cases.  You can set the items.  The left and right.  I have changed my HTML.  I have some items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1430.7,
+            "end": 1440.7,
+            "text": " I have only 1 row.  I have only 1 row.  I want to tell you about a property.  The name is flex grow.  I will do the flex grow 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1440.7,
+            "end": 1450.7,
+            "text": " I will do the flex grow 1.  I will say flex grow 1.  The flex grow is 0.  By default.  The flex grow is 0."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1450.7,
+            "end": 1460.7,
+            "text": " We will take all the items in the same place.  Taking the entire width.  And the particular item.  The name is item 1.  I will do flex grow 2."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1460.7,
+            "end": 1470.7,
+            "text": " So now this will take place of 2.  I will do flex grow 2.  So it will take place of 2.  Like you can see here.  So the places of the items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1470.7,
+            "end": 1485.7,
+            "text": " The places of the items.  I will show you.  By inspecting.  If I want to make some good layouts.  So if you want to know the value of this item, you can see that the more value it will increase, the more it will take place relative to other items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1485.7,
+            "end": 1515.7,
+            "text": " So here all the items will come in one row and this particular item will grow as necessary.  Now I will tell you about the flex shrink property.  So if you think I have written flex shrink here, I will write flex shrink and I will write flex shrink 2 and I will remove flex grow from here.  And I will remove flex grow 1 from here.  So you see flex shrink is the ability of a flex item to shrink if necessary."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1515.7,
+            "end": 1534.7,
+            "text": " Now when will it be necessary to shrink?  Look at this item, I have put flex shrink.  So if I take a small layout and remove the wrap from here, I will remove the wrap from here.  I will remove flex wrap from the container.  And you see, the way I will make it smaller, what will happen is that which item is smaller and you see, I will remove the wrap from here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1534.7,
+            "end": 1546.7,
+            "text": " I have removed flex wrap from here.  You see, the wall item is getting smaller, this is the ability of it to get smaller.  How small can it be?  It can be 2, not half.  The smaller I do it, the smaller it can be."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1546.7,
+            "end": 1563.7,
+            "text": " You see, it has become so small.  So flex shrink means to shrink from double speed.  That element on which flex shrink 2 is kept.  These properties are very few used, flex grow, flex shrink, but you should know about them.  Then last but not the least, one more property which I would like to tell you about is Align Self."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1563.7,
+            "end": 1576.7,
+            "text": " And what will Align Self do?  It will align this particular element.  Let me say flex start, okay?  Or flex end, I say flex end.  And to do this, I will have to remove Align content which I have put."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1576.7,
+            "end": 1595.7,
+            "text": " So because I have only a single line, so I will remove Align content.  I will keep Align items and you see, Align item was the center.  But because I have aligned self for flex end in this element, it came to flex end.  Similarly, if you know that I want to align this particular element to flex start,  I will say Align Self and I will say flex start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1595.7,
+            "end": 1611.7,
+            "text": " And it went up.  So if you want to override a particular item,  whether it is aligned or not,  if you align yourself, you can use Align Self property.  So this was flex box in nutshell."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1611.7,
+            "end": 1625.7,
+            "text": " That much will be used and this was comprehensive flex box.  I have covered 99% properties here.  And it is not even used much.  So I hope you understood this thing.  What will I do?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1625.7,
+            "end": 1639.7,
+            "text": " I will export this diagram as a PDF.  So I will export it as an image.  And I have exported this diagram for you.  And you can see that it is showing something like this.  And it will understand you very well."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1639.7,
+            "end": 1649.7,
+            "text": " I have done flex box, eye revision for you.  I hope you liked this video.  How did you like it?  Do let me know in the comment section.  And keep writing Sigma Badge OP."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1649.7,
+            "end": 1674.7,
+            "text": " Do save this playlist for Bookmarock.  Thank you so much for watching this video.  And I will see you next time.  Thank you."
+        }
+    ],
+    "text": " After watching this video, you won't be confused about the flexbox. This is not my claim, it's a guarantee. In this video, I am going to tell you everything about flexbox. With examples, with practical scenarios. And I will quickly cover the things that are used the most. So that you can easily make layouts through your own website. This video is part of my Sigma Web Development course. But if you watch this video independently, then the flexbox will come to you. The topic of flexbox is the most confusing topic. In which advanced developers are also confused. So I will make this video so that you can see from the beginning to the end. So you will get the flexbox in a very good way. Like this video. And if you are watching this video through Sigma Web Development course, then do write in the comment section below. So let's go to the computer screen. Let's roll the intro. So guys, I have made a folder named Video38 here. And I will tell you the flexbox first. That you will also say that is it. The flexbox is so easy. Then after that I will do a detailed breakdown. All the properties that are used in the flexbox. So I will quickly make index.html here. And before that, I will tell you a little history of the flexbox. First of all, people used to use floats, positioning. And it was very difficult to center a dev for web developers. Then the web developers said that how to introduce things in CSS 3. It is very easy to align the content with it. And how will it be very easy? Put simple things like I want content in the center, I want content in the side, I want content in the end. There was no content in CSS till this much. It means there was no content in CSS till a basic layout was set. And to add that content, the flexbox was made. So see what happens flexbox. First of all, I will tell you that you will also say that is this flexbox so easy. Yes, you will say that it will come out of your mouth. So I will quickly use this style tag. And first of all, I have a main here. And I have a container here. And I have some items in this container. So I wrote a div.item here. And I have put 5 items here. You can see it well. Now listen to me carefully. I am giving some styling in these items. I will say that I will give some styling in the container. And I will give some styling in the item. The height will be 12 pixels. And the width will be 12 pixels. And its background color. I will choose the color of the background. So let's say that I choose violet. Okay, no problem. And I will show you by previewing it. I have set my settings so that it looks like this. I will open and browse. So you can see it here. Now see what I will do. When I say here border 2 pixels, solid black. And along with that, I will give margin 4 pixels. Okay, now see you. And I will give the container name. Border 2 pixels, solid red. So these items are laid down in this container. Which is a very simple behavior. Now suppose I want to do it straight. I want it to be laid in this direction. So my layout will be something like this. Boxes will be in this direction from left to right. So this is a big problem in CSS. How to do it? Now with the help of Flexbox, Flexbox says that on the container. Not on items, but on the container. Okay, on the container, what we have to do? We have to give the display flex. So this will become a flexbox. Display flex means that now you can use the properties of the flexbox. So here I have written display flex. And now you can use the property of the flexbox here. By default, Flexbox automatically left your items to right. The logic of this is that flexbox says that you are using the flexbox. Maybe you have to do something by default behavior. So the items on your left to right have come. Okay, I will increase the width of the flexbox. I have done these 12 pixels here. I will increase the width and height of the flexbox. Say 32 32 so that it is a little bigger. So this will be our container. And the items will be like this. I can put more items here as much as I want. And I can replicate it. By using Alt Shift and Down Arrow. I will quickly open the screencast mode and turn on the word wrap. There are so many items here. I will increase the size of the box. I will do it 60 to 62. So it will be bigger. I will increase the size of the box. Maybe I will do it 90 to 92 so that it will start coming down. Now it will not come down by default. But the most of the properties we use of the flexbox. We put the display flex in it. And we are justifying these items. I will reduce these items for now. So that it takes so much space. So by default all these items are left to right. If I want all these items to be centered. Then what will I do? And suppose the height of the container. I will do it 80 VH. So this container is like this. These are my items. And I have also put only display flex. I have not done much work in it. I just put display flex. I want these items to be horizontally centered. So I don't want to do anything. I will write here Justify Content Center. And as soon as I write justify content center. After this I will write Align Item Center. Align Item Center. So this will be vertically centered. And let me tell you one thing guys. That the most of the flexbox is used. I will say 70% of the time you will get it doing this. You will see yourself doing this. You have put display flex. You have put justify content center. You have put Align Content Center. And yes, the center is put mostly. The more I make projects, the more experience I have. I have gone mostly to the center. I have gone to the flexbox. But for some reason you want it to be at the top. So you can change the value of Align items. Align items have some properties. I will talk about them. And all these properties are put on the container. They are not put on individual items. If you go inside the container. And if you change justify content. And not center. Suppose you will do flex end. Then it will go towards the end of the flex. If you start flex, it will go towards the start of the flex. If you write it. Then it will become right. If you will surround the space. Then the space around will be a little bit. If you do space between. Then it will become like this. Space around and space between. There is a difference. There is space here too. If I will surround the space, then space will be here. It gives equal space. And if we do space between. Then we will get space like this. There will be space between them. Space evenly. Then I told you at the start. These are all properties. So you can use these properties. Horizontally you can do all the items. Then you can change the align items. You can write the same thing. Like flex start. Flex end. Flex start will come up. Flex end will come. Center I told you. Then in the baseline. It is the baseline of all the items. For example, if you want to meet the center. If you want to meet all the centers. Then you can meet all the centers. And do it on a baseline. It is very rarely used. Most of the time flex start, flex end and center are used. So you can use all the properties. And use the center. So this was the flex box. That you will be able to work. Now if you go from here. Even if you leave the video. You will be able to work. But don't leave it. Because I will tell you something like this. It will be fun. Flex box should come. It is very good. It is very good. In your 70% projects. It will be used. And if you use something else. It will be very rarely used. Now some concepts. And I will tell you. First concept. The items in the flex box. They are left to right. They are in the flex direction. You should understand this. The flex direction. Where items are being laid. By default it is left to right. But this flex direction can be changed. You can also do top to bottom. If I put a property in my container. And I write flex direction. And I write column. So it will be laid from top to bottom. Now I will put the number. I will tell you why I am putting the number. You will know why I am putting the number. So I put 1,2,3,4. And I leave the rest empty. And I have put 1,2,3,4. And I have columned the flex direction. So I will take this row. And I will take the items in column. Like you can see from top to bottom. 1,2,3,4. If I change the flex direction. And I will do column reverse. Column reverse. Then it will be taken with the opposite items. Now all my items are same. Sometimes if I have something like this. For example I have some navigation tabs. Home. Services. All these tabs are with me. So what I will do? If I do column reverse. Then it will be wrong. If I want the connectors to come first. And if the home goes to the end. Then I will reverse the column. Sorry I will reverse the row. Because it is usually in row. But now I understood. If I reverse the column. Then it will be wrong. If I do row. Then I will have to understand the row. I hope you understood. Now let's understand some more concepts. Let's go to all depth. And clear our understanding. How do I tell you? Suppose this is my flex box. I have made this flex box. I have put some items in it. Now if I give this flex box. If I give this flex box. Then by default. Which direction will I go? My items will go in this direction. This is your flex direction row. If the flex direction. If it is row. Then the scene will be like this. If the flex direction is row. Then the scene will be like this. That items will be in this direction. This is your first item. Then your second item will come here. Then your third item will come. And so on. So your items will be like this. I will show you items again. This is how it will be written. From here to here. So this axis. It is called as main axis. What it is called as main axis. And this is cross axis. If flex direction is row. Then the direction where items are being taken. That is main axis. And the direction where items are not being taken. That is perpendicular to the direction of items being taken. Cross axis is like here. Now the main axis. And cross axis. Can be changed. Now I will call the flex direction as column. If the flex direction is column. Then the scene will look like this. If the flex direction is column. Then your main axis will be here. Your cross axis will be here. Now what happens is that the Justify content and align items properties. They work according to the main axis and cross axis. When you say justify content center. Then it is said that Center in the main axis. Then justify content center will do like this. And what it will do is justify content center. I will make it bigger. So that you can understand it properly. Suppose these items are laid like this. They are not laid in the center. Then what will justify content center do? It will not look like horizontal vertical. It will look like the main axis. And it will say that this is the main axis. Then let's center it in the main axis. Then it will center like this. So many beginners get confused about this. That I had read that horizontally center is wrong. Justify content center will look at the flex direction first. Then it will determine the main axis. If the main axis is rho then it will be this. If the column is this. And it will center in the main axis. I hope you understood that it will center in the main axis. If you call justify content as flex start. Then it will bring the main start in the main axis. Now what is the main start? I am not going to go into terminology but let's go. This is the main start. What is the main start? This is the main start. And here is the main end. That is the main axis end. And similarly this is the cross start. This is the cross start. And this is the cross end. Cross axis start. Cross axis end. I will quickly add the label. Main start. Cross start. Cross start is the cross start. And the cross axis end is the cross end. And similarly the main start and main end. And similarly the main start. Main start will be here. Main end will be here. And cross start will be here. Cross end will be here. Cross axis is over. If you understand that it is equal. Write it in the comment section below. It is equal. Let's move on. This is the main axis. The distance from here is the main size. The size from here is the cross size. Similarly the distance from here is the cross size. And the distance from here is the main size. I hope you understand. Now let me tell you about the flex wrap concept. I have so many items. And I don't have enough space to fit. And I will replicate it. And I will make it so many items. That I don't have enough space to fit. And its flex direction. See it is leaking. See it is overflowing. I will make it so many times. Because in most of the cases we encounter flex direction and row. I have commented this. Justify center. I keep align item center. I don't keep justify center. So it will look like this. It will be vertically centered. Now you will see that there are many boxes. But it is overflowing. And it is very difficult. So I want it to wrap down. Because if you think that the content in my phone I am showing it in the photo gallery. All the photos are in my computer. So I want it to look down in the phone. I don't want it to overflow and hide. So what I will do here is I will use flex wrap property. Where does it look like? All the properties are on the container. And what will be flex wrap? Wrap. So what will happen? It will wrap. What does wrap mean? It will be folded like this. So that the new content will come down. And so on. If I put two more in it. Suppose I have replicated it like this. So it will come down. And it will keep going like this. So I have told you about justify content. I have told you about align items. There is also an align content. Now what is align content? Look, when we have more lines here. So it looks like this. Now I want multiple lines to come in the center. So I will not use align items. Now I will use align content. So I will say align content center. And these two lines will come in the center. So I will write it on the container. Align items center. Align content center. Align content center. When we have only one line. If we don't have one line in the other line. So we use align items. And if we have more than one line. So we use align content. So I will center align content. So it will come in the center. I can start flex. I can end flex. And all this will come in the center. And it will come at the end. Depending upon whether I have used center. I have used flex start and flex end. So you can see here that this is how align content starts. Now listen carefully. There are items and align content. Do we have justify items? No, we don't justify items. Because it is not required in flex box. There is no justify items in flex box. In flex box. In flex box, we don't justify items. And this is not used at all. Justify content. Align items. And align content. When we have only one line. And when we use align content. We have multiple lines. When we have multiple lines. When we will wrap our items. That means they will come in the other line. Overflow and come in the other line. We have wrap rivers. Which means it will wrap upside down. 1,2,3,4. Now see here. I will reverse it. If I reverse it. It will wrap like this. It will take the first one. Then it will wrap upside down. So it will wrap upside down. In most of the cases, we use wrap no wrap. No wrap is a default property. If you don't wrap it, you will do it. I hope this is clear to you. Now we will talk about flex flow property. What is flex flow property? First of all, you tell me where to wrap. Suppose I want to wrap. Column reverse. Or I want to do row reverse. First of all, I will tell the direction of flex. I want to do flex direction. And after that, I will tell you where to do flex wrap. Suppose I want to do row reverse. Suppose I have set these two things. I have set flex direction. Then I have set flex wrap. See here, it tells you that this property can be set together. A flex direction. And what is the other one? Flex wrap. So we have this. Now I told you about these properties. These were the properties of container. That is, of flex box. These properties are also on items. So now we will talk about items property. But before that, I will talk about items property. Which we will use here. I want to tell you about the gap property. Suppose I have done here the gap 30 pixels. And I will finish the padding here. I have given padding in the item. I have given margin. In fact, I will finish the margin here. And you see that this gap is the spacing of the gap property. I will refresh it. Now it tells me that this is invalid property value. And it tells me that I have made a mistake here. First of all, I have written flex direction here. Then write flex wrap. Which is wrap no wrap. And then wrap reverse. This should be written here. If I write wrap reverse here. Then it will be wrap reverse. But I don't want it to be wrap reverse. I want it to be wrap. So I have written row and wrap. So first of all, we have to write flex direction and then wrap it. So the gap between these items will be 30 pixels. The horizontal and vertical between all items. If I remove it, it will stick. So the gap property is that you have defined the gap between items. Now I will show you one more thing here. You can define the gap between the gap and column. If I write row gap. And I write 40 pixels. So the gap between rows will be 40 pixels. And if I say column gap. Column gap. Column gap. Malo writes 10 pixels. The gap between columns is 10 pixels. The gap between rows is increased. So this is the difference between row gap and column gap. I hope you understood what row gap is. Column gap. Now I can define the gap like this. I will bring it here so that you get a syntax when I give you code. So here you see that I will document the format. I can write the gap like this. If I write it 10 pixels, 40 pixels. So this is the short end of row and column. So first write row gap. Then column gap. So if I want to write the same thing. I will write 40 first and then 10 later. Because first comes row gap. Then column gap. So if I don't put all these gaps here. I will put only this much. So this will be understood. That the gap between rows is 40. The gap is 10. I hope you all understand this. So this way the container properties of Flexbox work. A very common mistake that people do is that the container properties are put in items. Don't put the item property in the container. Don't do that. You will have to remember which property is the item and which property is the container. You will have to remember. I don't know how to keep it. You have to remember it. So this is the container. I want to tell you this. The container properties are most common. Now I will tell you the property of item. The first property of item that I want to discuss is order. So if I make 3 classes here. And I say order. Order 1. This means order 1. So I say order 2. And order 2. And what is the order of order 3? The flex item. I will make it 3. So the flex items by default. The order that you have put in the container. Your order 1 will come here. But if I reduce the order of any item. Then it will come first. So I will make it 1. The 4 written here. I will put 1 class. So the order property. The order will be more. The order is the most. The order that will be less. If I give this item. I will give this item. Order. I will zoom it. So you can see. So the first item. This item. If I give this item. The order will be 100. The more order. You can order an item. In that item. You can change the order of the CSS property. If I want. The 2. After this box. I will set the order. Such that. The least order will come first. The most order will come later. As simple as that. This property is very easy. So what happens with the order. You will notice that the order will come later. So by order 1. The order will come later. I will write 66. In random. I will write the order 1. I will put the order 1 class. The less order will come first. The more order will come later. The default order is 0. Now understand. The order that I put. The default order is 0. So all of these orders are 0. So this is why it came here. This 4. I have put the order 1. This is also the order 1. The 66. The order I have put. The order is equal. The first one came first. The later one will come later. The less order. The default order is 0. You can set the order. Take your items. The same will happen with the flex direction. The items are in the main axis. In most of the cases. You can set the items. The left and right. I have changed my HTML. I have some items. I have only 1 row. I have only 1 row. I want to tell you about a property. The name is flex grow. I will do the flex grow 1. I will do the flex grow 1. I will say flex grow 1. The flex grow is 0. By default. The flex grow is 0. We will take all the items in the same place. Taking the entire width. And the particular item. The name is item 1. I will do flex grow 2. So now this will take place of 2. I will do flex grow 2. So it will take place of 2. Like you can see here. So the places of the items. The places of the items. I will show you. By inspecting. If I want to make some good layouts. So if you want to know the value of this item, you can see that the more value it will increase, the more it will take place relative to other items. So here all the items will come in one row and this particular item will grow as necessary. Now I will tell you about the flex shrink property. So if you think I have written flex shrink here, I will write flex shrink and I will write flex shrink 2 and I will remove flex grow from here. And I will remove flex grow 1 from here. So you see flex shrink is the ability of a flex item to shrink if necessary. Now when will it be necessary to shrink? Look at this item, I have put flex shrink. So if I take a small layout and remove the wrap from here, I will remove the wrap from here. I will remove flex wrap from the container. And you see, the way I will make it smaller, what will happen is that which item is smaller and you see, I will remove the wrap from here. I have removed flex wrap from here. You see, the wall item is getting smaller, this is the ability of it to get smaller. How small can it be? It can be 2, not half. The smaller I do it, the smaller it can be. You see, it has become so small. So flex shrink means to shrink from double speed. That element on which flex shrink 2 is kept. These properties are very few used, flex grow, flex shrink, but you should know about them. Then last but not the least, one more property which I would like to tell you about is Align Self. And what will Align Self do? It will align this particular element. Let me say flex start, okay? Or flex end, I say flex end. And to do this, I will have to remove Align content which I have put. So because I have only a single line, so I will remove Align content. I will keep Align items and you see, Align item was the center. But because I have aligned self for flex end in this element, it came to flex end. Similarly, if you know that I want to align this particular element to flex start, I will say Align Self and I will say flex start. And it went up. So if you want to override a particular item, whether it is aligned or not, if you align yourself, you can use Align Self property. So this was flex box in nutshell. That much will be used and this was comprehensive flex box. I have covered 99% properties here. And it is not even used much. So I hope you understood this thing. What will I do? I will export this diagram as a PDF. So I will export it as an image. And I have exported this diagram for you. And you can see that it is showing something like this. And it will understand you very well. I have done flex box, eye revision for you. I hope you liked this video. How did you like it? Do let me know in the comment section. And keep writing Sigma Badge OP. Do save this playlist for Bookmarock. Thank you so much for watching this video. And I will see you next time. Thank you."
+}

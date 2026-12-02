@@ -1,0 +1,215 @@
+{
+    "chunks": [
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 0.0,
+            "end": 14.8,
+            "text": " In today's video, I will give you guys a website builder exercise  which will help you guys build your own website  What you have to do is, I will tell you all this  and you will get to know from this exercise  what we had studied about Dom's"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 14.8,
+            "end": 36.6,
+            "text": " Like this video and write a challenge accepted in the comment section  Let's go to the computer screen  Let's roll the intro  So guys, here I am going to make a folder to give you guys the next exercise  which will be our video"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 36.6,
+            "end": 50.92,
+            "text": " The folder of 73  And in the folder of 73, I will roll a simple vscode folder  make index.html  I will waste some time and put a boilerplate  And here I will tell you the question"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 50.92,
+            "end": 64.03999999999999,
+            "text": " I will give you a card  I will give you a photo of that card  What you have to do is, you have to put that card  with some data  The data in that card should be added"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 64.03999999999999,
+            "end": 76.32,
+            "text": " Whenever you will run a function  and you will give those functions what they have in that card  Let me explain what you have to do  Then you will also get to know what you have to do  So this is card.png, this is a png file"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 76.32,
+            "end": 85.47999999999999,
+            "text": " What you have to do is, this is the title  This is the channel name  This is the number of views  And this is how old the video is  You have to design this card completely"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 85.47999999999999,
+            "end": 98.24000000000001,
+            "text": " And this is your image  You have to put this image  And this time is also to give you as an input  So what you have to do is, you have to write a function  Let me make it a little more clearer"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 98.24000000000001,
+            "end": 115.68,
+            "text": " Script.js  And I will also make script.js  So you have to create a function  Now I don't know what you are going to write in this function  But you have to finish this function"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 115.68,
+            "end": 128.36,
+            "text": " I will add one thing  And that is div.container  In which there will be many cards  And you have to use the class .card  You have to use the class called card"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 128.36,
+            "end": 142.48000000000002,
+            "text": " And you have to write it using this function  You have to write that your card will have the class called card  What will this input take?  One is the title  What will the other take?"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 142.48,
+            "end": 156.88,
+            "text": " The other thing will take channel name  I will write the name of the channel  The third thing will take number of views  What will the fourth take?  And I will tell you one thing, the number of views is a integer"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 156.88,
+            "end": 168.67999999999998,
+            "text": " Now I don't know how you will do it by using k  This is your job  Yes, the level has increased  If it is 727000, then you have to write it yourself  727k"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 168.68,
+            "end": 184.88,
+            "text": " If it is 727000, then you have to write 727m  You have to do it yourself  You have to do this process yourself in this function  And after this, how old is this?  I will let it stay months"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 184.88,
+            "end": 196.16,
+            "text": " I will keep it months old  Although I can tell you that I will give you a date when it is published  And you have to tell me how old is it?  I am not doing that yet  I have made it simple"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 196.16,
+            "end": 213.68,
+            "text": " Then duration, then duration  And duration is a string which you have to write as it is  So I will show you a sample call  So in the create card, it will be  Sigma Web Dev Video number 2"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 213.68,
+            "end": 225.36,
+            "text": " This is the title of the video  Suppose we are writing introduction to back end  And this is how our video title came  What is the second argument?  The second argument is channel name"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 225.36,
+            "end": 235.36,
+            "text": " Channel name is Manloh  Code with Harry  I will toggle the wordrap so that you can see  What is the third thing?  Views"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 235.36,
+            "end": 241.96,
+            "text": " Manloh Views  560  How much is this?  5 lakh  How do you have to write it?"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 241.96,
+            "end": 248.32000000000002,
+            "text": " You have to write it as 560k  How will you write it?  You can see  After this  Months old"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 248.32000000000002,
+            "end": 257.08,
+            "text": " How old is it?  I will make it 7 months old  Duration  I said duration is a string  So Manloh 3120"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 257.08,
+            "end": 267.68,
+            "text": " You have to write duration here  After this, there will be an image  One more thing  Thumbnail  So this thumbnail is the link to give you"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 267.68,
+            "end": 278.68,
+            "text": " So I will take the thumbnail link from here  Open image in new tab  So I will take this  I took the thumbnail  So I gave the URL of the thumbnail"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 278.68,
+            "end": 288.88,
+            "text": " Now if you want you can give any other image  But you have to do this  You have to give the URL of the thumbnail  If I tap the new in the open image  I will paste it"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 288.88,
+            "end": 297.88,
+            "text": " So look here  The duration is not burned in the thumbnail  It is applied separately  And the duration is applied separately  And how is this applied?"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 297.88,
+            "end": 306.88,
+            "text": " Using the position property  You have to apply it  So you have to do all this work  Everyone write the challenge accepted below  And apply it on work"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 306.88,
+            "end": 316.08,
+            "text": " And one more thing  Whenever I run this create card  Till then what should be done?  You should go to the card  Ideally we will map it from a button"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 316.08,
+            "end": 326.08,
+            "text": " Click on a button  Then the card will be added dynamically  But again you have to give some styles to the container  When the cards are added  Then it should be properly added"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 326.08,
+            "end": 336.08,
+            "text": " So that the cards will be spread on your screen  You have to keep that too  So get to work  And go to the challenge accepted  It will be fun"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 336.08,
+            "end": 346.28,
+            "text": " So if you haven't accessed the playlist  Then access it too  If you are losing interest in this  Then this is a repetitive thing  There will be a lot of interesting projects"
+        },
+        {
+            "number": "73",
+            "title": "JavaScript Exercise 13 & Dynamic Website Builder",
+            "start": 346.28,
+            "end": 372.28,
+            "text": " That's all for now  Thank you"
+        }
+    ],
+    "text": " In today's video, I will give you guys a website builder exercise which will help you guys build your own website What you have to do is, I will tell you all this and you will get to know from this exercise what we had studied about Dom's Like this video and write a challenge accepted in the comment section Let's go to the computer screen Let's roll the intro So guys, here I am going to make a folder to give you guys the next exercise which will be our video The folder of 73 And in the folder of 73, I will roll a simple vscode folder make index.html I will waste some time and put a boilerplate And here I will tell you the question I will give you a card I will give you a photo of that card What you have to do is, you have to put that card with some data The data in that card should be added Whenever you will run a function and you will give those functions what they have in that card Let me explain what you have to do Then you will also get to know what you have to do So this is card.png, this is a png file What you have to do is, this is the title This is the channel name This is the number of views And this is how old the video is You have to design this card completely And this is your image You have to put this image And this time is also to give you as an input So what you have to do is, you have to write a function Let me make it a little more clearer Script.js And I will also make script.js So you have to create a function Now I don't know what you are going to write in this function But you have to finish this function I will add one thing And that is div.container In which there will be many cards And you have to use the class .card You have to use the class called card And you have to write it using this function You have to write that your card will have the class called card What will this input take? One is the title What will the other take? The other thing will take channel name I will write the name of the channel The third thing will take number of views What will the fourth take? And I will tell you one thing, the number of views is a integer Now I don't know how you will do it by using k This is your job Yes, the level has increased If it is 727000, then you have to write it yourself 727k If it is 727000, then you have to write 727m You have to do it yourself You have to do this process yourself in this function And after this, how old is this? I will let it stay months I will keep it months old Although I can tell you that I will give you a date when it is published And you have to tell me how old is it? I am not doing that yet I have made it simple Then duration, then duration And duration is a string which you have to write as it is So I will show you a sample call So in the create card, it will be Sigma Web Dev Video number 2 This is the title of the video Suppose we are writing introduction to back end And this is how our video title came What is the second argument? The second argument is channel name Channel name is Manloh Code with Harry I will toggle the wordrap so that you can see What is the third thing? Views Manloh Views 560 How much is this? 5 lakh How do you have to write it? You have to write it as 560k How will you write it? You can see After this Months old How old is it? I will make it 7 months old Duration I said duration is a string So Manloh 3120 You have to write duration here After this, there will be an image One more thing Thumbnail So this thumbnail is the link to give you So I will take the thumbnail link from here Open image in new tab So I will take this I took the thumbnail So I gave the URL of the thumbnail Now if you want you can give any other image But you have to do this You have to give the URL of the thumbnail If I tap the new in the open image I will paste it So look here The duration is not burned in the thumbnail It is applied separately And the duration is applied separately And how is this applied? Using the position property You have to apply it So you have to do all this work Everyone write the challenge accepted below And apply it on work And one more thing Whenever I run this create card Till then what should be done? You should go to the card Ideally we will map it from a button Click on a button Then the card will be added dynamically But again you have to give some styles to the container When the cards are added Then it should be properly added So that the cards will be spread on your screen You have to keep that too So get to work And go to the challenge accepted It will be fun So if you haven't accessed the playlist Then access it too If you are losing interest in this Then this is a repetitive thing There will be a lot of interesting projects That's all for now Thank you"
+}

@@ -1,0 +1,621 @@
+{
+    "chunks": [
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 0.0,
+            "end": 9.700000000000001,
+            "text": " Suppose I have a website with a sidebar,  Suppose I click on a button,  Then the sidebar comes out from the left side.  You tell me yourself,  Will the sidebar look good in this way,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 9.700000000000001,
+            "end": 21.400000000000002,
+            "text": " Or will it look good in this way?  You have seen this smooth transition on your screen,  This transition is made with the help of property in CSS.  That is, we say that,  In order to go from one property to another,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 21.400000000000002,
+            "end": 30.0,
+            "text": " There is a very smooth transition,  So that it looks appealing to the eyes.  In today's video,  We will learn how to make transitions like this.  Like this video,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 30.0,
+            "end": 49.2,
+            "text": " And do write a sigma batch in the comment section below.  Let's go to the computer screen,  Let's roll the intro.  So guys, I have come back to the computer screen,  And I will make a new folder called Video45."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 49.2,
+            "end": 58.5,
+            "text": " Now, what is this transition?  First of all, I will tell you this,  Because if you don't know what transition is,  Then you can't understand this property.  Transition means,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 58.5,
+            "end": 71.1,
+            "text": " Going from one state to another is very smooth.  So what happens in CSS transition?  It is the same thing.  Going from one state to another is very smooth.  Now, suppose I have a container."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 71.1,
+            "end": 82.4,
+            "text": " And after this, I have a box in it.  Suppose I write some styles here.  So I will put a style here.  Now suppose I put some styles here.  I will write .container here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 82.4,
+            "end": 91.7,
+            "text": " And after that, I will write .box here.  What will I write in .container?  I will write in .container.  Let's write a background color.  Now, don't say that I am choosing red."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 91.7,
+            "end": 99.2,
+            "text": " I want to.  Now, I will write background color here.  Let's say aqua marine.  So, if this is the case, I will aqua.  It's not going to be so bad."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 99.2,
+            "end": 106.2,
+            "text": " I have done this.  I have done antique white.  Now, I will show you its preview.  You have seen the preview.  I know, but I have not put its width height."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 106.2,
+            "end": 117.2,
+            "text": " So, we don't have to do it so soon.  So, I will width it.  Let's say 50vw.  And I will height it.  From 40vh."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 117.5,
+            "end": 129.5,
+            "text": " And here, I will reduce its height by 10 times.  Basically, this is a very simple box.  So, this is our structure.  Now, I want it to be translated to the front.  So, if I put a class here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 129.5,
+            "end": 139.5,
+            "text": " I will write class here.  .tr which will translate.  I will name it translate.  And what I am doing in this?  I am saying that the transform."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 139.5,
+            "end": 147.5,
+            "text": " You do it.  Translate x.  You have talked about it.  Translate x.  Let's do it with the letter x."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 147.5,
+            "end": 157.5,
+            "text": " It is 10%.  And I want to translate y.  So, if I translate x.  I will translate y.  And I will put the name of the class."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 157.5,
+            "end": 167.5,
+            "text": " I will put the name of the class.  So, as soon as I put the name of the class.  It will be translated to 10%.  It will be translated to 10%.  It will be translated to 10%."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 167.5,
+            "end": 177.5,
+            "text": " And the percentage will be the percentage of the width.  So, if I do it a little more.  Or I will do one thing.  I will do one thing.  I will not do it with the VWE."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 177.5,
+            "end": 187.5,
+            "text": " I will not do it with VHE.  So, if I remove one of the class.  I will show you by inspecting.  We do this with JavaScript.  But, I will show you now."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 187.5,
+            "end": 197.5,
+            "text": " And I will put it.  It is coming from a straight line.  So, what does it mean?  It means that it is not smooth.  Transition."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 197.5,
+            "end": 207.5,
+            "text": " It is coming from a very easy way.  No, it is not.  It is smooth.  And it is the same thing.  So, what will I do?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 207.5,
+            "end": 217.5,
+            "text": " I will say that, wherever the dot is translated.  Or in this element.  I will say that,  Put the transition property.  The transition property is made of 4 properties."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 217.5,
+            "end": 227.5,
+            "text": " It is made of 4 properties.  Never learn the transition property directly.  Learn 4 properties.  First, transition property.  What is transition property?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 227.5,
+            "end": 237.5,
+            "text": " Then, your transition.  One is the timing function.  Then, the transition duration.  The second is the number path transition duration.  Then, the transition timing function."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 237.5,
+            "end": 247.5,
+            "text": " Transition timing function.  And after that, the transition delay.  So, you can remember these 4 functions.  Which property I want to  transition to."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 247.5,
+            "end": 257.5,
+            "text": " Transform property.  How much duration?  I will do it for 3 seconds.  What will be the function?  We have an ease in and out."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 257.5,
+            "end": 267.5,
+            "text": " If you do it like this, you will get many functions.  What does it mean?  I will tell you.  But for now, let's do ease in and out.  Ease in and out."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 267.5,
+            "end": 277.5,
+            "text": " What is the difference between ease out?  I will tell you.  And transition delay.  I want it after 4 seconds.  I want it after 1 second."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 277.5,
+            "end": 287.5,
+            "text": " Let me explain 4 properties.  What is the transition property?  Let me show you the output.  I will reload it.  Look at this."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 287.5,
+            "end": 297.5,
+            "text": " And how many seconds will it take to go from here to there?  It will take 4 seconds.  The number of seconds I have put there.  How many seconds I have put?  Transition duration."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 297.5,
+            "end": 307.5,
+            "text": " How much duration do you want to transition?  That is your transition duration.  So, what I had kept?  I had kept 3 seconds.  What will happen with transition delay?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 307.5,
+            "end": 317.5,
+            "text": " As soon as this class is applied, it will affect.  So, that is transition delay.  As soon as I tick, it will start working after 1 second.  And it will go down for 3 seconds.  So, this transition duration and transition delay"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 317.5,
+            "end": 327.5,
+            "text": " have the difference.  Transition duration means, how long will this animation take?  Transition delay means,  how long will this animation take?  Now, I am using the word animation."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 327.5,
+            "end": 337.5,
+            "text": " It means, you should not confuse animation with property.  I will tell you that in the upcoming videos.  But, it happens that it is an animation.  But property is not an animation.  It is a transition."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 337.5,
+            "end": 347.5,
+            "text": " So, the transition we are doing is,  which is the transform property.  It will be a transition.  So, instead of going from 1 to 100,  you will go to 1, 2, 3, 4, 5, 6, 7, 8, 7, 10."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 347.5,
+            "end": 357.5,
+            "text": " Like you have put a petrol,  you must have seen that it is not 100%  from 1 to 500.  Transition is 100%.  1 is 100%, 2 is 100%,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 357.5,
+            "end": 367.5,
+            "text": " it goes on, it is 2.33%,  3.88%,  and your petrol will be 100%.  Some people put 20% of petrol.  But, it is not 100%."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 367.5,
+            "end": 377.5,
+            "text": " How much will you put?  You will have to go ahead.  And, you will have to combine these 4 properties  in one property.  Now, what happens?"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 377.5,
+            "end": 387.5,
+            "text": " You can combine these 4 properties in one property.  Who will write this long?  We do not write here,  Lawram 59.  Lawram 23, Lawram 34, Lawram 45."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 387.5,
+            "end": 397.5,
+            "text": " How much time do we have?  So, it has a short end.  Before telling the short end,  I will tell you that you can also do the transition all.  If you do the transition all,"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 397.5,
+            "end": 407.5,
+            "text": " in the background,  change the background color  and make the letter blue.  Now,  I will remove this properties."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 407.5,
+            "end": 417.5,
+            "text": " I will remove the Translate class from this property.  I have removed the Translate class.  I will put the Translate class from here.  I will get my face.  So, I removed the Translate class from here."
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 417.5,
+            "end": 457.5,
+            "text": " I remove it.  When I remove the Translate class,  it goes on.  And, the color has changed.  and then transform it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 457.5,
+            "end": 466.5,
+            "text": " so here if you come and after this you will do this again  so you will remove this translated classes  so as soon as you remove it  so see after 1 second  it is gone"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 466.5,
+            "end": 476.5,
+            "text": " so you can also transition only 2 properties  but you can use all of them  if you want to transition all properties  you can also put transform multiple  as I already told you"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 476.5,
+            "end": 486.5,
+            "text": " if you want to scale it too  so if I say scale  and I say 2  it will get bigger  and if I remove it from this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 486.5,
+            "end": 493.5,
+            "text": " the class translated  so if I translate it  so this class is not there  so it will go up  see it got smaller"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 493.5,
+            "end": 499.5,
+            "text": " then it will get bigger  if it will go down  so if I translate it  so this class is done  after 1 second"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 499.5,
+            "end": 509.5,
+            "text": " it will go down like this  now let me tell you about the timing function  see the timing function  here your dev tool is very good friend  so transition timing function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 509.5,
+            "end": 517.5,
+            "text": " first look at linear  so linear means  it goes from here to here  it is growing  its speed is increasing"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 517.5,
+            "end": 525.5,
+            "text": " then after this  you have ease in out  what is ease in out  this is ease in out  and now look down here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 525.5,
+            "end": 531.5,
+            "text": " it is written  this is ease in out  it goes like this  you can also make your own function by the way  by dragging it like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 531.5,
+            "end": 539.5,
+            "text": " and see how the animation will go  see it is like this  so this animation will go like this  that this speed will increase  then it will be constant"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 539.5,
+            "end": 546.5,
+            "text": " so see this animation will go like this  if you want it to go like this  then it will go like this  if you want it to go like this  then it will grow"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 546.5,
+            "end": 552.5,
+            "text": " it will get slow  first it will increase speed  then it will become saturated  it will stop  so if you do this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 552.5,
+            "end": 558.5,
+            "text": " then it will become like this  look it will become like this  it will become very fast  then it will slowly stop  see its traces are also visible"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 558.5,
+            "end": 565.5,
+            "text": " and you can also make your own  if you want to use this function  after making it  copy it  copy it and bring it here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 565.5,
+            "end": 575.5,
+            "text": " where I wrote ease in out  it should be taken there  so this is the cubic bezier function  you don't have to remember this function  don't forget all the way"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 575.5,
+            "end": 582.5,
+            "text": " make it yourself  there are other tools to make it  but I think  if you are developing web  then the best tool is this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 582.5,
+            "end": 590.5,
+            "text": " if you do editing  then you know that this is also in Premiere Pro  when you use scale  or when you try to make  smooth animations"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 590.5,
+            "end": 597.5,
+            "text": " then you can do it by right clicking  in your keyframes  you can select it  Temporal interpolation  ease in out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 597.5,
+            "end": 603.5,
+            "text": " that is all the options  but we will see in Premiere Pro  now we are seeing  Css  so remember"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 603.5,
+            "end": 609.5,
+            "text": " this is the function  this is how it will work  this is how it will work  I have spoiled it  but this is how it will work"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 609.5,
+            "end": 616.5,
+            "text": " this is our fast out linear in  and here it is ease in  see there are many other functions  this is ease in  this is sign"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 616.5,
+            "end": 623.5,
+            "text": " this is enquired  see there are many functions  see there are so many functions  you can take any function  copy and paste it"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 623.5,
+            "end": 629.5,
+            "text": " use it  as simple as that  so this is the function in  Gullmila transition  there is nothing more"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 629.5,
+            "end": 634.5,
+            "text": " but one more thing  let me tell you  short end property  which is  one of these four"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 634.5,
+            "end": 639.5,
+            "text": " as I told you  we are ALCI people  we don't have time  so you write here  transition"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 639.5,
+            "end": 646.5,
+            "text": " and then write  these four properties  that if I want to do all the properties  for 3 seconds  I want to do ease in out"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 646.5,
+            "end": 653.5,
+            "text": " or we want to do ease in  let's do ease in out  and 1 second delay  these four properties are set  after that"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 653.5,
+            "end": 658.5,
+            "text": " if you need help  click on MDN reference  and you will go on  MDN reference  and here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 658.5,
+            "end": 663.5,
+            "text": " in MDN reference  you will get  all these  see with comment  you will get to see syntax"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 663.5,
+            "end": 671.5,
+            "text": " so syntax is never my priority  I understand the concept  and coming from VS code  feels good  because"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 671.5,
+            "end": 678.5,
+            "text": " you come on official documentation  and you can see things  ok  so here you see  that this is working"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 678.5,
+            "end": 688.5,
+            "text": " if I show you my page  so if I translate it  after 1 second  it will go up  and I will translate it again"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 688.5,
+            "end": 695.5,
+            "text": " so this is 1 second delay  it will go up to 3 seconds  everything is working  even ease in out is working  let's change this function"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 695.5,
+            "end": 701.5,
+            "text": " let's make it a little aggressive  let's make this function  make it like this  it will go very fast  and then slow"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 701.5,
+            "end": 707.5,
+            "text": " I will make it like this  it will go very fast  and then slow  it will go very fast  and then it will be like this"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 707.5,
+            "end": 716.5,
+            "text": " so I will take this function  copy it there  so I have made this cubic bezier function  I will keep it in ease in out  and I will reload the page"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 716.5,
+            "end": 726.5,
+            "text": " and translate it again  and you see how aggressive it is  it has started and it has slowed down  and if I translate it again  it will start very aggressive"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 726.5,
+            "end": 733.5,
+            "text": " so you can make it like this  whatever function you like  make it from here  and take the cubic bezier equivalent  and bring it here"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 733.5,
+            "end": 742.5,
+            "text": " it will work  that was all about transition property  I don't want to drag this course too much  let me tell you that we have to keep the short end to the point  if you haven't done exercise solve"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 742.5,
+            "end": 750.5,
+            "text": " then do the previous video  because it will be a solution soon  and people will get shout out  so I won't record it  you have time"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 750.5,
+            "end": 756.5,
+            "text": " you design this grid  and you will get shout out  and many people were saying  if views are less  then don't be a devotee"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 756.5,
+            "end": 764.5,
+            "text": " then I will make videos  to be very honest  I am making  web development  the best course"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 764.5,
+            "end": 771.5,
+            "text": " by putting 100% on your side  I should be able to do it  I can do it  I can't do anything more  this is all in my hands"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 771.5,
+            "end": 778.5,
+            "text": " and I am doing that  okay  I am doing it very well  and I will continue to do it in the upcoming videos  you guys access the github code"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 778.5,
+            "end": 784.5,
+            "text": " you guys access this playlist  by clicking here  by clicking here  by clicking here  and do like the video"
+        },
+        {
+            "number": "45",
+            "title": "CSS Transition Property",
+            "start": 784.5,
+            "end": 790.5,
+            "text": " it will give you motivation  thank you so much guys  for watching this video  and I will see you  next time"
+        }
+    ],
+    "text": " Suppose I have a website with a sidebar, Suppose I click on a button, Then the sidebar comes out from the left side. You tell me yourself, Will the sidebar look good in this way, Or will it look good in this way? You have seen this smooth transition on your screen, This transition is made with the help of property in CSS. That is, we say that, In order to go from one property to another, There is a very smooth transition, So that it looks appealing to the eyes. In today's video, We will learn how to make transitions like this. Like this video, And do write a sigma batch in the comment section below. Let's go to the computer screen, Let's roll the intro. So guys, I have come back to the computer screen, And I will make a new folder called Video45. Now, what is this transition? First of all, I will tell you this, Because if you don't know what transition is, Then you can't understand this property. Transition means, Going from one state to another is very smooth. So what happens in CSS transition? It is the same thing. Going from one state to another is very smooth. Now, suppose I have a container. And after this, I have a box in it. Suppose I write some styles here. So I will put a style here. Now suppose I put some styles here. I will write .container here. And after that, I will write .box here. What will I write in .container? I will write in .container. Let's write a background color. Now, don't say that I am choosing red. I want to. Now, I will write background color here. Let's say aqua marine. So, if this is the case, I will aqua. It's not going to be so bad. I have done this. I have done antique white. Now, I will show you its preview. You have seen the preview. I know, but I have not put its width height. So, we don't have to do it so soon. So, I will width it. Let's say 50vw. And I will height it. From 40vh. And here, I will reduce its height by 10 times. Basically, this is a very simple box. So, this is our structure. Now, I want it to be translated to the front. So, if I put a class here. I will write class here. .tr which will translate. I will name it translate. And what I am doing in this? I am saying that the transform. You do it. Translate x. You have talked about it. Translate x. Let's do it with the letter x. It is 10%. And I want to translate y. So, if I translate x. I will translate y. And I will put the name of the class. I will put the name of the class. So, as soon as I put the name of the class. It will be translated to 10%. It will be translated to 10%. It will be translated to 10%. And the percentage will be the percentage of the width. So, if I do it a little more. Or I will do one thing. I will do one thing. I will not do it with the VWE. I will not do it with VHE. So, if I remove one of the class. I will show you by inspecting. We do this with JavaScript. But, I will show you now. And I will put it. It is coming from a straight line. So, what does it mean? It means that it is not smooth. Transition. It is coming from a very easy way. No, it is not. It is smooth. And it is the same thing. So, what will I do? I will say that, wherever the dot is translated. Or in this element. I will say that, Put the transition property. The transition property is made of 4 properties. It is made of 4 properties. Never learn the transition property directly. Learn 4 properties. First, transition property. What is transition property? Then, your transition. One is the timing function. Then, the transition duration. The second is the number path transition duration. Then, the transition timing function. Transition timing function. And after that, the transition delay. So, you can remember these 4 functions. Which property I want to transition to. Transform property. How much duration? I will do it for 3 seconds. What will be the function? We have an ease in and out. If you do it like this, you will get many functions. What does it mean? I will tell you. But for now, let's do ease in and out. Ease in and out. What is the difference between ease out? I will tell you. And transition delay. I want it after 4 seconds. I want it after 1 second. Let me explain 4 properties. What is the transition property? Let me show you the output. I will reload it. Look at this. And how many seconds will it take to go from here to there? It will take 4 seconds. The number of seconds I have put there. How many seconds I have put? Transition duration. How much duration do you want to transition? That is your transition duration. So, what I had kept? I had kept 3 seconds. What will happen with transition delay? As soon as this class is applied, it will affect. So, that is transition delay. As soon as I tick, it will start working after 1 second. And it will go down for 3 seconds. So, this transition duration and transition delay have the difference. Transition duration means, how long will this animation take? Transition delay means, how long will this animation take? Now, I am using the word animation. It means, you should not confuse animation with property. I will tell you that in the upcoming videos. But, it happens that it is an animation. But property is not an animation. It is a transition. So, the transition we are doing is, which is the transform property. It will be a transition. So, instead of going from 1 to 100, you will go to 1, 2, 3, 4, 5, 6, 7, 8, 7, 10. Like you have put a petrol, you must have seen that it is not 100% from 1 to 500. Transition is 100%. 1 is 100%, 2 is 100%, it goes on, it is 2.33%, 3.88%, and your petrol will be 100%. Some people put 20% of petrol. But, it is not 100%. How much will you put? You will have to go ahead. And, you will have to combine these 4 properties in one property. Now, what happens? You can combine these 4 properties in one property. Who will write this long? We do not write here, Lawram 59. Lawram 23, Lawram 34, Lawram 45. How much time do we have? So, it has a short end. Before telling the short end, I will tell you that you can also do the transition all. If you do the transition all, in the background, change the background color and make the letter blue. Now, I will remove this properties. I will remove the Translate class from this property. I have removed the Translate class. I will put the Translate class from here. I will get my face. So, I removed the Translate class from here. I remove it. When I remove the Translate class, it goes on. And, the color has changed. and then transform it so here if you come and after this you will do this again so you will remove this translated classes so as soon as you remove it so see after 1 second it is gone so you can also transition only 2 properties but you can use all of them if you want to transition all properties you can also put transform multiple as I already told you if you want to scale it too so if I say scale and I say 2 it will get bigger and if I remove it from this the class translated so if I translate it so this class is not there so it will go up see it got smaller then it will get bigger if it will go down so if I translate it so this class is done after 1 second it will go down like this now let me tell you about the timing function see the timing function here your dev tool is very good friend so transition timing function first look at linear so linear means it goes from here to here it is growing its speed is increasing then after this you have ease in out what is ease in out this is ease in out and now look down here it is written this is ease in out it goes like this you can also make your own function by the way by dragging it like this and see how the animation will go see it is like this so this animation will go like this that this speed will increase then it will be constant so see this animation will go like this if you want it to go like this then it will go like this if you want it to go like this then it will grow it will get slow first it will increase speed then it will become saturated it will stop so if you do this then it will become like this look it will become like this it will become very fast then it will slowly stop see its traces are also visible and you can also make your own if you want to use this function after making it copy it copy it and bring it here where I wrote ease in out it should be taken there so this is the cubic bezier function you don't have to remember this function don't forget all the way make it yourself there are other tools to make it but I think if you are developing web then the best tool is this if you do editing then you know that this is also in Premiere Pro when you use scale or when you try to make smooth animations then you can do it by right clicking in your keyframes you can select it Temporal interpolation ease in out that is all the options but we will see in Premiere Pro now we are seeing Css so remember this is the function this is how it will work this is how it will work I have spoiled it but this is how it will work this is our fast out linear in and here it is ease in see there are many other functions this is ease in this is sign this is enquired see there are many functions see there are so many functions you can take any function copy and paste it use it as simple as that so this is the function in Gullmila transition there is nothing more but one more thing let me tell you short end property which is one of these four as I told you we are ALCI people we don't have time so you write here transition and then write these four properties that if I want to do all the properties for 3 seconds I want to do ease in out or we want to do ease in let's do ease in out and 1 second delay these four properties are set after that if you need help click on MDN reference and you will go on MDN reference and here in MDN reference you will get all these see with comment you will get to see syntax so syntax is never my priority I understand the concept and coming from VS code feels good because you come on official documentation and you can see things ok so here you see that this is working if I show you my page so if I translate it after 1 second it will go up and I will translate it again so this is 1 second delay it will go up to 3 seconds everything is working even ease in out is working let's change this function let's make it a little aggressive let's make this function make it like this it will go very fast and then slow I will make it like this it will go very fast and then slow it will go very fast and then it will be like this so I will take this function copy it there so I have made this cubic bezier function I will keep it in ease in out and I will reload the page and translate it again and you see how aggressive it is it has started and it has slowed down and if I translate it again it will start very aggressive so you can make it like this whatever function you like make it from here and take the cubic bezier equivalent and bring it here it will work that was all about transition property I don't want to drag this course too much let me tell you that we have to keep the short end to the point if you haven't done exercise solve then do the previous video because it will be a solution soon and people will get shout out so I won't record it you have time you design this grid and you will get shout out and many people were saying if views are less then don't be a devotee then I will make videos to be very honest I am making web development the best course by putting 100% on your side I should be able to do it I can do it I can't do anything more this is all in my hands and I am doing that okay I am doing it very well and I will continue to do it in the upcoming videos you guys access the github code you guys access this playlist by clicking here by clicking here by clicking here and do like the video it will give you motivation thank you so much guys for watching this video and I will see you next time"
+}

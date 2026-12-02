@@ -1,0 +1,5248 @@
+{
+    "chunks": [
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 0.0,
+            "end": 4.6000000000000005,
+            "text": " After watching this video, you won't be confused about the flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 4.6000000000000005,
+            "end": 6.1000000000000005,
+            "text": " This is not my claim, it's a guarantee."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 6.1000000000000005,
+            "end": 10.1,
+            "text": " In this video, I am going to tell you everything about flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 10.1,
+            "end": 13.3,
+            "text": " With examples, with practical scenarios."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 13.3,
+            "end": 16.7,
+            "text": " And I will quickly cover the things that are used the most."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 16.7,
+            "end": 21.400000000000002,
+            "text": " So that you can easily make layouts through your own website."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 21.400000000000002,
+            "end": 24.400000000000002,
+            "text": " This video is part of my Sigma Web Development course."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 24.400000000000002,
+            "end": 28.2,
+            "text": " But if you watch this video independently, then the flexbox will come to you."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 28.2,
+            "end": 30.599999999999998,
+            "text": " The topic of flexbox is the most confusing topic."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 30.599999999999998,
+            "end": 32.4,
+            "text": " In which advanced developers are also confused."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 32.4,
+            "end": 35.6,
+            "text": " So I will make this video so that you can see from the beginning to the end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 35.6,
+            "end": 38.1,
+            "text": " So you will get the flexbox in a very good way."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 38.1,
+            "end": 39.4,
+            "text": " Like this video."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 39.4,
+            "end": 43.2,
+            "text": " And if you are watching this video through Sigma Web Development course,"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 43.2,
+            "end": 45.9,
+            "text": " then do write in the comment section below."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 45.9,
+            "end": 47.4,
+            "text": " So let's go to the computer screen."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 47.4,
+            "end": 48.9,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 48.9,
+            "end": 59.9,
+            "text": " So guys, I have made a folder named Video38 here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 59.9,
+            "end": 62.2,
+            "text": " And I will tell you the flexbox first."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 62.2,
+            "end": 64.7,
+            "text": " That you will also say that is it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 64.7,
+            "end": 66.1,
+            "text": " The flexbox is so easy."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 66.1,
+            "end": 68.1,
+            "text": " Then after that I will do a detailed breakdown."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 68.1,
+            "end": 71.1,
+            "text": " All the properties that are used in the flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 71.1,
+            "end": 73.7,
+            "text": " So I will quickly make index.html here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 73.9,
+            "end": 78.9,
+            "text": " And before that, I will tell you a little history of the flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 78.9,
+            "end": 82.9,
+            "text": " First of all, people used to use floats, positioning."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 82.9,
+            "end": 87.0,
+            "text": " And it was very difficult to center a dev for web developers."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 87.0,
+            "end": 91.30000000000001,
+            "text": " Then the web developers said that how to introduce things in CSS 3."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 91.30000000000001,
+            "end": 95.0,
+            "text": " It is very easy to align the content with it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 95.0,
+            "end": 96.80000000000001,
+            "text": " And how will it be very easy?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 96.80000000000001,
+            "end": 100.0,
+            "text": " Put simple things like I want content in the center,"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 100.0,
+            "end": 101.60000000000001,
+            "text": " I want content in the side,"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 101.60000000000001,
+            "end": 103.10000000000001,
+            "text": " I want content in the end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 103.19999999999999,
+            "end": 105.69999999999999,
+            "text": " There was no content in CSS till this much."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 105.69999999999999,
+            "end": 110.3,
+            "text": " It means there was no content in CSS till a basic layout was set."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 110.3,
+            "end": 113.69999999999999,
+            "text": " And to add that content, the flexbox was made."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 113.69999999999999,
+            "end": 115.19999999999999,
+            "text": " So see what happens flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 115.19999999999999,
+            "end": 119.1,
+            "text": " First of all, I will tell you that you will also say that is this flexbox so easy."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 119.1,
+            "end": 121.1,
+            "text": " Yes, you will say that it will come out of your mouth."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 121.1,
+            "end": 124.69999999999999,
+            "text": " So I will quickly use this style tag."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 124.69999999999999,
+            "end": 128.0,
+            "text": " And first of all, I have a main here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 128.0,
+            "end": 130.29999999999998,
+            "text": " And I have a container here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 130.29999999999998,
+            "end": 132.7,
+            "text": " And I have some items in this container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 133.29999999999998,
+            "end": 135.6,
+            "text": " So I wrote a div.item here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 135.6,
+            "end": 138.39999999999998,
+            "text": " And I have put 5 items here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 138.39999999999998,
+            "end": 139.89999999999998,
+            "text": " You can see it well."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 139.89999999999998,
+            "end": 142.1,
+            "text": " Now listen to me carefully."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 142.1,
+            "end": 144.5,
+            "text": " I am giving some styling in these items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 144.5,
+            "end": 147.6,
+            "text": " I will say that I will give some styling in the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 147.6,
+            "end": 150.29999999999998,
+            "text": " And I will give some styling in the item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 150.29999999999998,
+            "end": 153.1,
+            "text": " The height will be 12 pixels."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 153.1,
+            "end": 155.6,
+            "text": " And the width will be 12 pixels."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 155.6,
+            "end": 158.6,
+            "text": " And its background color."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 158.6,
+            "end": 160.5,
+            "text": " I will choose the color of the background."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 160.6,
+            "end": 163.4,
+            "text": " So let's say that I choose violet."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 163.4,
+            "end": 164.9,
+            "text": " Okay, no problem."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 164.9,
+            "end": 167.1,
+            "text": " And I will show you by previewing it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 167.1,
+            "end": 169.9,
+            "text": " I have set my settings so that it looks like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 169.9,
+            "end": 171.7,
+            "text": " I will open and browse."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 171.7,
+            "end": 172.7,
+            "text": " So you can see it here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 172.7,
+            "end": 174.5,
+            "text": " Now see what I will do."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 174.5,
+            "end": 182.1,
+            "text": " When I say here border 2 pixels, solid black."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 182.1,
+            "end": 187.1,
+            "text": " And along with that, I will give margin 4 pixels."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 187.1,
+            "end": 188.8,
+            "text": " Okay, now see you."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 188.8,
+            "end": 190.8,
+            "text": " And I will give the container name."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 190.8,
+            "end": 193.60000000000002,
+            "text": " Border 2 pixels, solid red."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 193.60000000000002,
+            "end": 197.4,
+            "text": " So these items are laid down in this container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 197.4,
+            "end": 199.60000000000002,
+            "text": " Which is a very simple behavior."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 199.60000000000002,
+            "end": 201.4,
+            "text": " Now suppose I want to do it straight."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 201.4,
+            "end": 204.4,
+            "text": " I want it to be laid in this direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 204.4,
+            "end": 206.4,
+            "text": " So my layout will be something like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 206.4,
+            "end": 208.9,
+            "text": " Boxes will be in this direction from left to right."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 208.9,
+            "end": 211.4,
+            "text": " So this is a big problem in CSS."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 211.4,
+            "end": 212.20000000000002,
+            "text": " How to do it?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 212.20000000000002,
+            "end": 215.8,
+            "text": " Now with the help of Flexbox, Flexbox says that on the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 215.8,
+            "end": 217.9,
+            "text": " Not on items, but on the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 217.9,
+            "end": 220.9,
+            "text": " Okay, on the container, what we have to do?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 220.9,
+            "end": 222.1,
+            "text": " We have to give the display flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 222.1,
+            "end": 223.5,
+            "text": " So this will become a flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 223.5,
+            "end": 228.5,
+            "text": " Display flex means that now you can use the properties of the flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 228.5,
+            "end": 230.3,
+            "text": " So here I have written display flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 230.3,
+            "end": 233.3,
+            "text": " And now you can use the property of the flexbox here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 233.3,
+            "end": 237.5,
+            "text": " By default, Flexbox automatically left your items to right."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 237.5,
+            "end": 241.1,
+            "text": " The logic of this is that flexbox says that you are using the flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 241.1,
+            "end": 243.70000000000002,
+            "text": " Maybe you have to do something by default behavior."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 243.70000000000002,
+            "end": 246.70000000000002,
+            "text": " So the items on your left to right have come."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 246.7,
+            "end": 248.7,
+            "text": " Okay, I will increase the width of the flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 248.7,
+            "end": 250.7,
+            "text": " I have done these 12 pixels here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 250.7,
+            "end": 252.7,
+            "text": " I will increase the width and height of the flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 252.7,
+            "end": 255.7,
+            "text": " Say 32 32 so that it is a little bigger."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 255.7,
+            "end": 257.7,
+            "text": " So this will be our container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 257.7,
+            "end": 259.7,
+            "text": " And the items will be like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 259.7,
+            "end": 261.7,
+            "text": " I can put more items here as much as I want."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 261.7,
+            "end": 265.7,
+            "text": " And I can replicate it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 265.7,
+            "end": 268.7,
+            "text": " By using Alt Shift and Down Arrow."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 268.7,
+            "end": 271.7,
+            "text": " I will quickly open the screencast mode and turn on the word wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 271.7,
+            "end": 273.7,
+            "text": " There are so many items here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 273.7,
+            "end": 276.7,
+            "text": " I will increase the size of the box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 276.7,
+            "end": 279.7,
+            "text": " I will do it 60 to 62."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 279.7,
+            "end": 281.7,
+            "text": " So it will be bigger."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 281.7,
+            "end": 283.7,
+            "text": " I will increase the size of the box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 283.7,
+            "end": 288.7,
+            "text": " Maybe I will do it 90 to 92 so that it will start coming down."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 288.7,
+            "end": 290.7,
+            "text": " Now it will not come down by default."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 290.7,
+            "end": 294.7,
+            "text": " But the most of the properties we use of the flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 294.7,
+            "end": 296.7,
+            "text": " We put the display flex in it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 296.7,
+            "end": 298.7,
+            "text": " And we are justifying these items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 298.7,
+            "end": 300.7,
+            "text": " I will reduce these items for now."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 300.7,
+            "end": 302.7,
+            "text": " So that it takes so much space."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 302.7,
+            "end": 304.7,
+            "text": " So by default all these items are left to right."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 304.7,
+            "end": 306.7,
+            "text": " If I want all these items to be centered."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 306.7,
+            "end": 308.7,
+            "text": " Then what will I do?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 308.7,
+            "end": 310.7,
+            "text": " And suppose the height of the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 310.7,
+            "end": 313.7,
+            "text": " I will do it 80 VH."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 313.7,
+            "end": 315.7,
+            "text": " So this container is like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 315.7,
+            "end": 317.7,
+            "text": " These are my items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 317.7,
+            "end": 319.7,
+            "text": " And I have also put only display flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 319.7,
+            "end": 321.7,
+            "text": " I have not done much work in it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 321.7,
+            "end": 322.7,
+            "text": " I just put display flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 322.7,
+            "end": 324.7,
+            "text": " I want these items to be horizontally centered."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 324.7,
+            "end": 326.7,
+            "text": " So I don't want to do anything."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 326.7,
+            "end": 328.7,
+            "text": " I will write here Justify Content Center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 328.7,
+            "end": 330.7,
+            "text": " And as soon as I write justify content center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 330.7,
+            "end": 333.7,
+            "text": " After this I will write Align Item Center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 333.7,
+            "end": 335.7,
+            "text": " Align Item Center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 335.7,
+            "end": 338.7,
+            "text": " So this will be vertically centered."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 338.7,
+            "end": 340.7,
+            "text": " And let me tell you one thing guys."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 340.7,
+            "end": 342.7,
+            "text": " That the most of the flexbox is used."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 342.7,
+            "end": 345.7,
+            "text": " I will say 70% of the time you will get it doing this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 345.7,
+            "end": 347.7,
+            "text": " You will see yourself doing this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 347.7,
+            "end": 348.7,
+            "text": " You have put display flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 348.7,
+            "end": 350.7,
+            "text": " You have put justify content center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 350.7,
+            "end": 352.7,
+            "text": " You have put Align Content Center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 352.7,
+            "end": 354.7,
+            "text": " And yes, the center is put mostly."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 354.7,
+            "end": 356.7,
+            "text": " The more I make projects, the more experience I have."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 356.7,
+            "end": 358.7,
+            "text": " I have gone mostly to the center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 358.7,
+            "end": 360.7,
+            "text": " I have gone to the flexbox."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 360.7,
+            "end": 362.7,
+            "text": " But for some reason you want it to be at the top."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 362.7,
+            "end": 364.7,
+            "text": " So you can change the value of Align items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 364.7,
+            "end": 366.7,
+            "text": " Align items have some properties."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 366.7,
+            "end": 368.7,
+            "text": " I will talk about them."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 368.7,
+            "end": 370.7,
+            "text": " And all these properties are put on the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 370.7,
+            "end": 372.7,
+            "text": " They are not put on individual items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 372.7,
+            "end": 374.7,
+            "text": " If you go inside the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 374.7,
+            "end": 376.7,
+            "text": " And if you change justify content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 376.7,
+            "end": 378.7,
+            "text": " And not center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 378.7,
+            "end": 380.7,
+            "text": " Suppose you will do flex end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 380.7,
+            "end": 382.7,
+            "text": " Then it will go towards the end of the flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 382.7,
+            "end": 384.7,
+            "text": " If you start flex, it will go towards the start of the flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 384.7,
+            "end": 386.7,
+            "text": " If you write it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 386.7,
+            "end": 388.7,
+            "text": " Then it will become right."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 388.7,
+            "end": 390.7,
+            "text": " If you will surround the space."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 390.7,
+            "end": 392.7,
+            "text": " Then the space around will be a little bit."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 392.7,
+            "end": 394.7,
+            "text": " If you do space between."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 394.7,
+            "end": 396.7,
+            "text": " Then it will become like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 396.7,
+            "end": 398.7,
+            "text": " Space around and space between."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 398.7,
+            "end": 400.7,
+            "text": " There is a difference."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 400.7,
+            "end": 402.7,
+            "text": " There is space here too."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 402.7,
+            "end": 404.7,
+            "text": " If I will surround the space, then space will be here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 404.7,
+            "end": 406.7,
+            "text": " It gives equal space."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 406.7,
+            "end": 408.7,
+            "text": " And if we do space between."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 408.7,
+            "end": 410.7,
+            "text": " Then we will get space like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 410.7,
+            "end": 412.7,
+            "text": " There will be space between them."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 412.7,
+            "end": 414.7,
+            "text": " Space evenly."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 414.7,
+            "end": 416.7,
+            "text": " Then I told you at the start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 416.7,
+            "end": 418.7,
+            "text": " These are all properties."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 418.7,
+            "end": 420.7,
+            "text": " So you can use these properties."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 420.7,
+            "end": 422.7,
+            "text": " Horizontally you can do all the items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 422.7,
+            "end": 424.7,
+            "text": " Then you can change the align items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 424.7,
+            "end": 426.7,
+            "text": " You can write the same thing."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 426.7,
+            "end": 428.7,
+            "text": " Like flex start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 428.7,
+            "end": 430.7,
+            "text": " Flex end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 430.7,
+            "end": 432.7,
+            "text": " Flex start will come up."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 432.7,
+            "end": 434.7,
+            "text": " Flex end will come."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 434.7,
+            "end": 436.7,
+            "text": " Center I told you."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 436.7,
+            "end": 438.7,
+            "text": " Then in the baseline."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 438.7,
+            "end": 440.7,
+            "text": " It is the baseline of all the items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 440.7,
+            "end": 442.7,
+            "text": " For example, if you want to meet the center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 442.7,
+            "end": 444.7,
+            "text": " If you want to meet all the centers."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 444.7,
+            "end": 446.7,
+            "text": " Then you can meet all the centers."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 446.7,
+            "end": 448.7,
+            "text": " And do it on a baseline."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 448.7,
+            "end": 450.7,
+            "text": " It is very rarely used."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 450.7,
+            "end": 452.7,
+            "text": " Most of the time flex start, flex end and center are used."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 452.7,
+            "end": 454.7,
+            "text": " So you can use all the properties."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 454.7,
+            "end": 456.7,
+            "text": " And use the center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 456.7,
+            "end": 458.7,
+            "text": " So this was the flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 458.7,
+            "end": 460.7,
+            "text": " That you will be able to work."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 460.7,
+            "end": 462.7,
+            "text": " Now if you go from here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 462.7,
+            "end": 464.7,
+            "text": " Even if you leave the video."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 464.7,
+            "end": 466.7,
+            "text": " You will be able to work."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 466.7,
+            "end": 468.7,
+            "text": " But don't leave it. Because I will tell you something like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 468.7,
+            "end": 470.7,
+            "text": " It will be fun."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 470.7,
+            "end": 472.7,
+            "text": " Flex box should come."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 472.7,
+            "end": 474.7,
+            "text": " It is very good."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 474.7,
+            "end": 476.7,
+            "text": " It is very good."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 476.7,
+            "end": 478.7,
+            "text": " In your 70% projects."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 478.7,
+            "end": 480.7,
+            "text": " It will be used."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 480.7,
+            "end": 482.7,
+            "text": " And if you use something else."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 482.7,
+            "end": 484.7,
+            "text": " It will be very rarely used."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 484.7,
+            "end": 486.7,
+            "text": " Now some concepts."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 486.7,
+            "end": 488.7,
+            "text": " And I will tell you."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 488.7,
+            "end": 490.7,
+            "text": " First concept."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 490.7,
+            "end": 492.7,
+            "text": " The items in the flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 492.7,
+            "end": 494.7,
+            "text": " They are left to right."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 494.7,
+            "end": 496.7,
+            "text": " They are in the flex direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 496.7,
+            "end": 498.7,
+            "text": " You should understand this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 498.7,
+            "end": 500.7,
+            "text": " The flex direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 500.7,
+            "end": 502.7,
+            "text": " Where items are being laid."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 502.7,
+            "end": 504.7,
+            "text": " By default it is left to right."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 504.7,
+            "end": 506.7,
+            "text": " But this flex direction can be changed."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 506.7,
+            "end": 508.7,
+            "text": " You can also do top to bottom."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 508.7,
+            "end": 510.7,
+            "text": " If I put a property in my container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 510.7,
+            "end": 512.7,
+            "text": " And I write flex direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 512.7,
+            "end": 514.7,
+            "text": " And I write column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 514.7,
+            "end": 516.7,
+            "text": " So it will be laid from top to bottom."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 516.7,
+            "end": 518.7,
+            "text": " Now I will put the number."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 518.7,
+            "end": 520.7,
+            "text": " I will tell you why I am putting the number."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 520.7,
+            "end": 522.7,
+            "text": " You will know why I am putting the number."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 522.7,
+            "end": 524.7,
+            "text": " So I put 1,2,3,4."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 524.7,
+            "end": 526.7,
+            "text": " And I leave the rest empty."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 526.7,
+            "end": 528.7,
+            "text": " And I have put 1,2,3,4."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 528.7,
+            "end": 530.7,
+            "text": " And I have columned the flex direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 530.7,
+            "end": 532.7,
+            "text": " So I will take this row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 532.7,
+            "end": 534.7,
+            "text": " And I will take the items in column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 534.7,
+            "end": 536.7,
+            "text": " Like you can see from top to bottom."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 536.7,
+            "end": 538.7,
+            "text": " 1,2,3,4."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 538.7,
+            "end": 540.7,
+            "text": " If I change the flex direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 540.7,
+            "end": 542.7,
+            "text": " And I will do column reverse."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 542.7,
+            "end": 544.7,
+            "text": " Column reverse."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 544.7,
+            "end": 546.7,
+            "text": " Then it will be taken with the opposite items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 546.7,
+            "end": 548.7,
+            "text": " Now all my items are same."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 548.7,
+            "end": 550.7,
+            "text": " Sometimes if I have something like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 550.7,
+            "end": 552.7,
+            "text": " For example I have some navigation tabs."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 552.7,
+            "end": 554.7,
+            "text": " Home."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 554.7,
+            "end": 556.7,
+            "text": " Services."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 556.7,
+            "end": 558.7,
+            "text": " All these tabs are with me."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 558.7,
+            "end": 560.7,
+            "text": " So what I will do?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 560.7,
+            "end": 562.7,
+            "text": " If I do column reverse."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 562.7,
+            "end": 564.7,
+            "text": " Then it will be wrong."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 564.7,
+            "end": 566.7,
+            "text": " If I want the connectors to come first."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 566.7,
+            "end": 568.7,
+            "text": " And if the home goes to the end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 568.7,
+            "end": 570.7,
+            "text": " Then I will reverse the column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 570.7,
+            "end": 572.7,
+            "text": " Sorry I will reverse the row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 572.7,
+            "end": 574.7,
+            "text": " Because it is usually in row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 574.7,
+            "end": 576.7,
+            "text": " But now I understood."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 576.7,
+            "end": 578.7,
+            "text": " If I reverse the column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 578.7,
+            "end": 580.7,
+            "text": " Then it will be wrong."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 580.7,
+            "end": 582.7,
+            "text": " If I do row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 582.7,
+            "end": 584.7,
+            "text": " Then I will have to understand the row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 584.7,
+            "end": 586.7,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 586.7,
+            "end": 588.7,
+            "text": " Now let's understand some more concepts."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 588.7,
+            "end": 590.7,
+            "text": " Let's go to all depth."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 590.7,
+            "end": 592.7,
+            "text": " And clear our understanding."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 592.7,
+            "end": 594.7,
+            "text": " How do I tell you?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 594.7,
+            "end": 596.7,
+            "text": " Suppose this is my flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 596.7,
+            "end": 598.7,
+            "text": " I have made this flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 598.7,
+            "end": 600.7,
+            "text": " I have put some items in it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 600.7,
+            "end": 602.7,
+            "text": " Now if I give this flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 602.7,
+            "end": 604.7,
+            "text": " If I give this flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 604.7,
+            "end": 606.7,
+            "text": " Then by default."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 606.7,
+            "end": 608.7,
+            "text": " Which direction will I go?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 608.7,
+            "end": 610.7,
+            "text": " My items will go in this direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 610.7,
+            "end": 612.7,
+            "text": " This is your flex direction row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 612.7,
+            "end": 614.7,
+            "text": " If the flex direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 614.7,
+            "end": 616.7,
+            "text": " If it is row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 616.7,
+            "end": 618.7,
+            "text": " Then the scene will be like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 618.7,
+            "end": 620.7,
+            "text": " If the flex direction is row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 620.7,
+            "end": 622.7,
+            "text": " Then the scene will be like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 622.7,
+            "end": 624.7,
+            "text": " That items will be in this direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 624.7,
+            "end": 626.7,
+            "text": " This is your first item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 626.7,
+            "end": 628.7,
+            "text": " Then your second item will come here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 628.7,
+            "end": 630.7,
+            "text": " Then your third item will come."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 630.7,
+            "end": 632.7,
+            "text": " And so on."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 632.7,
+            "end": 634.7,
+            "text": " So your items will be like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 634.7,
+            "end": 636.7,
+            "text": " I will show you items again."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 636.7,
+            "end": 638.7,
+            "text": " This is how it will be written."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 638.7,
+            "end": 640.7,
+            "text": " From here to here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 640.7,
+            "end": 642.7,
+            "text": " So this axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 642.7,
+            "end": 644.7,
+            "text": " It is called as main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 644.7,
+            "end": 646.7,
+            "text": " What it is called as main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 646.7,
+            "end": 648.7,
+            "text": " And this is cross axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 648.7,
+            "end": 650.7,
+            "text": " If flex direction is row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 650.7,
+            "end": 652.7,
+            "text": " Then the direction where items are being taken."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 652.7,
+            "end": 654.7,
+            "text": " That is main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 654.7,
+            "end": 656.7,
+            "text": " And the direction where items are not being taken."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 656.7,
+            "end": 658.7,
+            "text": " That is perpendicular to the direction of items being taken."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 658.7,
+            "end": 660.7,
+            "text": " Cross axis is like here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 660.7,
+            "end": 662.7,
+            "text": " Now the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 662.7,
+            "end": 664.7,
+            "text": " And cross axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 664.7,
+            "end": 666.7,
+            "text": " Can be changed."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 666.7,
+            "end": 668.7,
+            "text": " Now I will call the flex direction as column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 668.7,
+            "end": 670.7,
+            "text": " If the flex direction is column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 670.7,
+            "end": 672.7,
+            "text": " Then the scene will look like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 672.7,
+            "end": 674.7,
+            "text": " If the flex direction is column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 674.7,
+            "end": 676.7,
+            "text": " Then your main axis will be here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 676.7,
+            "end": 678.7,
+            "text": " Your cross axis will be here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 678.7,
+            "end": 680.7,
+            "text": " Now what happens is that the"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 680.7,
+            "end": 682.7,
+            "text": " Justify content and align items properties."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 682.7,
+            "end": 684.7,
+            "text": " They work according to the main axis and cross axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 684.7,
+            "end": 686.7,
+            "text": " When you say justify content center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 686.7,
+            "end": 688.7,
+            "text": " Then it is said that"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 688.7,
+            "end": 690.7,
+            "text": " Center in the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 690.7,
+            "end": 692.7,
+            "text": " Then justify content center will do like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 692.7,
+            "end": 694.7,
+            "text": " And what it will do is justify content center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 694.7,
+            "end": 696.7,
+            "text": " I will make it bigger."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 696.7,
+            "end": 698.7,
+            "text": " So that you can understand it properly."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 698.7,
+            "end": 700.7,
+            "text": " Suppose these items are laid like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 700.7,
+            "end": 702.7,
+            "text": " They are not laid in the center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 702.7,
+            "end": 704.7,
+            "text": " Then what will justify content center do?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 704.7,
+            "end": 706.7,
+            "text": " It will not look like horizontal vertical."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 706.7,
+            "end": 708.7,
+            "text": " It will look like the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 708.7,
+            "end": 710.7,
+            "text": " And it will say that this is the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 710.7,
+            "end": 712.7,
+            "text": " Then let's center it in the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 712.7,
+            "end": 714.7,
+            "text": " Then it will center like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 714.7,
+            "end": 716.7,
+            "text": " So many beginners get confused"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 716.7,
+            "end": 718.7,
+            "text": " about this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 718.7,
+            "end": 720.7,
+            "text": " That I had read that"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 720.7,
+            "end": 722.7,
+            "text": " horizontally center is wrong."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 722.7,
+            "end": 724.7,
+            "text": " Justify content center"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 724.7,
+            "end": 726.7,
+            "text": " will look at the flex direction first."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 726.7,
+            "end": 728.7,
+            "text": " Then it will determine the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 728.7,
+            "end": 730.7,
+            "text": " If the main axis is rho then it will be this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 730.7,
+            "end": 732.7,
+            "text": " If the column is this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 732.7,
+            "end": 734.7,
+            "text": " And it will center in the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 734.7,
+            "end": 736.7,
+            "text": " I hope you understood that"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 736.7,
+            "end": 738.7,
+            "text": " it will center in the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 738.7,
+            "end": 740.7,
+            "text": " If you call justify content as flex start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 740.7,
+            "end": 742.7,
+            "text": " Then it will bring the main start"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 742.7,
+            "end": 744.7,
+            "text": " in the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 744.7,
+            "end": 746.7,
+            "text": " Now what is the main start?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 746.7,
+            "end": 748.7,
+            "text": " I am not going to go into terminology"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 748.7,
+            "end": 750.7,
+            "text": " but let's go."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 750.7,
+            "end": 752.7,
+            "text": " This is the main start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 752.7,
+            "end": 754.7,
+            "text": " What is the main start?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 754.7,
+            "end": 756.7,
+            "text": " This is the main start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 756.7,
+            "end": 758.7,
+            "text": " And here is the main end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 758.7,
+            "end": 760.7,
+            "text": " That is the main axis end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 760.7,
+            "end": 762.7,
+            "text": " And similarly"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 762.7,
+            "end": 764.7,
+            "text": " this is the cross start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 764.7,
+            "end": 766.7,
+            "text": " This is the cross start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 766.7,
+            "end": 768.7,
+            "text": " And this is the cross end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 768.7,
+            "end": 770.7,
+            "text": " Cross axis start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 770.7,
+            "end": 772.7,
+            "text": " Cross axis end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 772.7,
+            "end": 774.7,
+            "text": " I will quickly add the label."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 774.7,
+            "end": 776.7,
+            "text": " Main start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 776.7,
+            "end": 778.7,
+            "text": " Cross start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 778.7,
+            "end": 780.7,
+            "text": " Cross start is the cross start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 780.7,
+            "end": 782.7,
+            "text": " And the cross axis end"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 782.7,
+            "end": 784.7,
+            "text": " is the cross end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 784.7,
+            "end": 786.7,
+            "text": " And similarly the main start and main end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 786.7,
+            "end": 788.7,
+            "text": " And similarly the main start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 788.7,
+            "end": 790.7,
+            "text": " Main start will be here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 790.7,
+            "end": 792.7,
+            "text": " Main end will be here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 792.7,
+            "end": 794.7,
+            "text": " And cross start will be here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 794.7,
+            "end": 796.7,
+            "text": " Cross end will be here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 796.7,
+            "end": 798.7,
+            "text": " Cross axis is over."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 798.7,
+            "end": 800.7,
+            "text": " If you understand that it is equal."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 800.7,
+            "end": 802.7,
+            "text": " Write it in the comment section below."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 802.7,
+            "end": 804.7,
+            "text": " It is equal."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 804.7,
+            "end": 806.7,
+            "text": " Let's move on."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 806.7,
+            "end": 808.7,
+            "text": " This is the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 808.7,
+            "end": 810.7,
+            "text": " The distance from here is the main size."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 810.7,
+            "end": 812.7,
+            "text": " The size from here is the cross size."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 812.7,
+            "end": 814.7,
+            "text": " Similarly the distance from here is the cross size."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 814.7,
+            "end": 816.7,
+            "text": " And the distance from here is the main size."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 816.7,
+            "end": 818.7,
+            "text": " I hope you understand."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 818.7,
+            "end": 820.7,
+            "text": " Now let me tell you about the flex wrap concept."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 820.7,
+            "end": 822.7,
+            "text": " I have so many items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 822.7,
+            "end": 824.7,
+            "text": " And I don't have enough space to fit."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 824.7,
+            "end": 826.7,
+            "text": " And I will replicate it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 826.7,
+            "end": 828.7,
+            "text": " And I will make it so many items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 828.7,
+            "end": 830.7,
+            "text": " That I don't have enough space to fit."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 830.7,
+            "end": 832.7,
+            "text": " And its flex direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 832.7,
+            "end": 834.7,
+            "text": " See it is leaking."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 834.7,
+            "end": 836.7,
+            "text": " See it is overflowing."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 836.7,
+            "end": 838.7,
+            "text": " I will make it so many times."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 838.7,
+            "end": 840.7,
+            "text": " Because in most of the cases we encounter"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 840.7,
+            "end": 842.7,
+            "text": " flex direction and row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 842.7,
+            "end": 844.7,
+            "text": " I have commented this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 844.7,
+            "end": 846.7,
+            "text": " Justify center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 846.7,
+            "end": 848.7,
+            "text": " I keep align item center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 848.7,
+            "end": 850.7,
+            "text": " I don't keep justify center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 850.7,
+            "end": 852.7,
+            "text": " So it will look like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 852.7,
+            "end": 854.7,
+            "text": " It will be vertically centered."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 854.7,
+            "end": 856.7,
+            "text": " Now you will see that there are many boxes."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 856.7,
+            "end": 858.7,
+            "text": " But it is overflowing."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 858.7,
+            "end": 860.7,
+            "text": " And it is very difficult."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 860.7,
+            "end": 862.7,
+            "text": " So I want it to wrap down."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 862.7,
+            "end": 864.7,
+            "text": " Because if you think that"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 864.7,
+            "end": 866.7,
+            "text": " the content in my phone"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 866.7,
+            "end": 868.7,
+            "text": " I am showing it in the photo gallery."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 868.7,
+            "end": 870.7,
+            "text": " All the photos are in my computer."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 870.7,
+            "end": 872.7,
+            "text": " So I want it to look down in the phone."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 872.7,
+            "end": 874.7,
+            "text": " I don't want it to overflow and hide."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 874.7,
+            "end": 876.7,
+            "text": " So what I will do here is"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 876.7,
+            "end": 878.7,
+            "text": " I will use flex wrap property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 878.7,
+            "end": 880.7,
+            "text": " Where does it look like?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 880.7,
+            "end": 882.7,
+            "text": " All the properties are on the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 882.7,
+            "end": 884.7,
+            "text": " And what will be flex wrap?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 884.7,
+            "end": 886.7,
+            "text": " Wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 886.7,
+            "end": 888.7,
+            "text": " So what will happen? It will wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 888.7,
+            "end": 890.7,
+            "text": " What does wrap mean?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 890.7,
+            "end": 892.7,
+            "text": " It will be folded like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 892.7,
+            "end": 894.7,
+            "text": " So that the new content will come down."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 894.7,
+            "end": 896.7,
+            "text": " And so on."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 896.7,
+            "end": 898.7,
+            "text": " If I put two more in it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 898.7,
+            "end": 900.7,
+            "text": " Suppose I have"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 900.7,
+            "end": 902.7,
+            "text": " replicated it like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 902.7,
+            "end": 904.7,
+            "text": " So it will come down."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 904.7,
+            "end": 906.7,
+            "text": " And it will keep going like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 906.7,
+            "end": 908.7,
+            "text": " So I have told you"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 908.7,
+            "end": 910.7,
+            "text": " about justify content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 910.7,
+            "end": 912.7,
+            "text": " I have told you about align items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 912.7,
+            "end": 914.7,
+            "text": " There is also an align content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 914.7,
+            "end": 916.7,
+            "text": " Now what is align content?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 916.7,
+            "end": 918.7,
+            "text": " Look, when we have"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 918.7,
+            "end": 920.7,
+            "text": " more lines here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 920.7,
+            "end": 922.7,
+            "text": " So it looks like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 922.7,
+            "end": 924.7,
+            "text": " Now I want"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 924.7,
+            "end": 926.7,
+            "text": " multiple lines to come in the center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 926.7,
+            "end": 928.7,
+            "text": " So I will not use align items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 928.7,
+            "end": 930.7,
+            "text": " Now I will use align content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 930.7,
+            "end": 932.7,
+            "text": " So I will say align content center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 932.7,
+            "end": 934.7,
+            "text": " And these two lines will come in the center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 934.7,
+            "end": 936.7,
+            "text": " So I will write it on the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 936.7,
+            "end": 938.7,
+            "text": " Align items center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 938.7,
+            "end": 940.7,
+            "text": " Align content center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 940.7,
+            "end": 942.7,
+            "text": " Align content center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 942.7,
+            "end": 944.7,
+            "text": " When we have only one line."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 944.7,
+            "end": 946.7,
+            "text": " If we don't have one line in the other line."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 946.7,
+            "end": 948.7,
+            "text": " So we use align items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 948.7,
+            "end": 950.7,
+            "text": " And if we have more than one line."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 950.7,
+            "end": 952.7,
+            "text": " So we use align content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 952.7,
+            "end": 954.7,
+            "text": " So I will center align content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 954.7,
+            "end": 956.7,
+            "text": " So it will come in the center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 956.7,
+            "end": 958.7,
+            "text": " I can start flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 958.7,
+            "end": 960.7,
+            "text": " I can end flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 960.7,
+            "end": 962.7,
+            "text": " And all this will come in the center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 962.7,
+            "end": 964.7,
+            "text": " And it will come at the end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 964.7,
+            "end": 966.7,
+            "text": " Depending upon whether I have used center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 966.7,
+            "end": 968.7,
+            "text": " I have used flex start and flex end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 968.7,
+            "end": 970.7,
+            "text": " So you can see here that"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 970.7,
+            "end": 972.7,
+            "text": " this is how align content starts."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 972.7,
+            "end": 974.7,
+            "text": " Now listen carefully."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 974.7,
+            "end": 976.7,
+            "text": " There are items and align content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 976.7,
+            "end": 978.7,
+            "text": " Do we have justify items?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 978.7,
+            "end": 980.7,
+            "text": " No, we don't justify items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 980.7,
+            "end": 982.7,
+            "text": " Because it is not required in flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 982.7,
+            "end": 984.7,
+            "text": " There is no justify"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 984.7,
+            "end": 986.7,
+            "text": " items in flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 986.7,
+            "end": 988.7,
+            "text": " In flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 988.7,
+            "end": 990.7,
+            "text": " In flex box, we don't justify items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 990.7,
+            "end": 992.7,
+            "text": " And this is not used at all."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 992.7,
+            "end": 994.7,
+            "text": " Justify content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 994.7,
+            "end": 996.7,
+            "text": " Align items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 996.7,
+            "end": 998.7,
+            "text": " And align content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 998.7,
+            "end": 1000.7,
+            "text": " When we have only one line."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1000.7,
+            "end": 1002.7,
+            "text": " And when we use align content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1002.7,
+            "end": 1004.7,
+            "text": " We have multiple lines."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1004.7,
+            "end": 1006.7,
+            "text": " When we have multiple lines."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1006.7,
+            "end": 1008.7,
+            "text": " When we will wrap our items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1008.7,
+            "end": 1010.7,
+            "text": " That means they will come in the other line."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1010.7,
+            "end": 1012.7,
+            "text": " Overflow and come in the other line."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1012.7,
+            "end": 1014.7,
+            "text": " We have wrap rivers."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1014.7,
+            "end": 1016.7,
+            "text": " Which means it will wrap upside down."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1016.7,
+            "end": 1018.7,
+            "text": " 1,2,3,4."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1018.7,
+            "end": 1020.7,
+            "text": " Now see here. I will reverse it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1020.7,
+            "end": 1022.7,
+            "text": " If I reverse it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1022.7,
+            "end": 1024.7,
+            "text": " It will wrap like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1024.7,
+            "end": 1026.7,
+            "text": " It will take the first one."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1026.7,
+            "end": 1028.7,
+            "text": " Then it will wrap upside down."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1028.7,
+            "end": 1030.7,
+            "text": " So it will wrap upside down."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1030.7,
+            "end": 1032.7,
+            "text": " In most of the cases, we use wrap no wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1032.7,
+            "end": 1034.7,
+            "text": " No wrap is a default property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1034.7,
+            "end": 1036.7,
+            "text": " If you don't wrap it, you will do it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1036.7,
+            "end": 1038.7,
+            "text": " I hope this is clear to you."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1038.7,
+            "end": 1042.7,
+            "text": " Now we will talk about flex flow property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1042.7,
+            "end": 1044.7,
+            "text": " What is flex flow property?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1044.7,
+            "end": 1046.7,
+            "text": " First of all, you tell me where to wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1046.7,
+            "end": 1048.7,
+            "text": " Suppose I want to wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1048.7,
+            "end": 1050.7,
+            "text": " Column reverse."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1050.7,
+            "end": 1052.7,
+            "text": " Or I want to do row reverse."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1052.7,
+            "end": 1054.7,
+            "text": " First of all, I will tell the direction of flex."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1054.7,
+            "end": 1056.7,
+            "text": " I want to do flex direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1056.7,
+            "end": 1058.7,
+            "text": " And after that, I will tell you"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1058.7,
+            "end": 1060.7,
+            "text": " where to do flex wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1060.7,
+            "end": 1062.7,
+            "text": " Suppose I want to do row reverse."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1062.7,
+            "end": 1064.7,
+            "text": " Suppose I have set these two things."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1064.7,
+            "end": 1066.7,
+            "text": " I have set flex direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1066.7,
+            "end": 1068.7,
+            "text": " Then I have set flex wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1068.7,
+            "end": 1070.7,
+            "text": " See here, it tells you"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1070.7,
+            "end": 1072.7,
+            "text": " that this property"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1072.7,
+            "end": 1074.7,
+            "text": " can be set together."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1074.7,
+            "end": 1076.7,
+            "text": " A flex direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1076.7,
+            "end": 1078.7,
+            "text": " And what is the other one? Flex wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1078.7,
+            "end": 1080.7,
+            "text": " So we have this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1080.7,
+            "end": 1082.7,
+            "text": " Now I told you about these properties."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1082.7,
+            "end": 1084.7,
+            "text": " These were the properties of container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1084.7,
+            "end": 1086.7,
+            "text": " That is, of flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1086.7,
+            "end": 1088.7,
+            "text": " These properties are also on items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1088.7,
+            "end": 1090.7,
+            "text": " So now we will talk about items property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1090.7,
+            "end": 1092.7,
+            "text": " But before that, I will talk about items property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1092.7,
+            "end": 1094.7,
+            "text": " Which we will use here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1094.7,
+            "end": 1096.7,
+            "text": " I want to tell you about the gap property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1096.7,
+            "end": 1098.7,
+            "text": " Suppose I have done here"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1098.7,
+            "end": 1100.7,
+            "text": " the gap 30 pixels."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1100.7,
+            "end": 1102.7,
+            "text": " And I will finish the padding here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1102.7,
+            "end": 1104.7,
+            "text": " I have given padding in the item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1104.7,
+            "end": 1106.7,
+            "text": " I have given margin."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1106.7,
+            "end": 1108.7,
+            "text": " In fact, I will finish the margin here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1108.7,
+            "end": 1110.7,
+            "text": " And you see that this gap is"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1110.7,
+            "end": 1112.7,
+            "text": " the spacing of the gap property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1112.7,
+            "end": 1114.7,
+            "text": " I will refresh it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1114.7,
+            "end": 1116.7,
+            "text": " Now it tells me that"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1116.7,
+            "end": 1118.7,
+            "text": " this is invalid property value."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1118.7,
+            "end": 1120.7,
+            "text": " And it tells me that I have made a mistake here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1120.7,
+            "end": 1122.7,
+            "text": " First of all, I have written flex direction here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1122.7,
+            "end": 1124.7,
+            "text": " Then write flex wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1124.7,
+            "end": 1126.7,
+            "text": " Which is wrap no wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1126.7,
+            "end": 1128.7,
+            "text": " And then wrap reverse."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1128.7,
+            "end": 1130.7,
+            "text": " This should be written here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1130.7,
+            "end": 1132.7,
+            "text": " If I write wrap reverse here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1132.7,
+            "end": 1134.7,
+            "text": " Then it will be wrap reverse."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1134.7,
+            "end": 1136.7,
+            "text": " But I don't want it to be wrap reverse."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1136.7,
+            "end": 1138.7,
+            "text": " I want it to be wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1138.7,
+            "end": 1140.7,
+            "text": " So I have written row and wrap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1140.7,
+            "end": 1142.7,
+            "text": " So first of all, we have to write flex direction"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1142.7,
+            "end": 1144.7,
+            "text": " and then wrap it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1144.7,
+            "end": 1146.7,
+            "text": " So the gap between these items"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1146.7,
+            "end": 1148.7,
+            "text": " will be 30 pixels."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1148.7,
+            "end": 1150.7,
+            "text": " The horizontal and vertical between all items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1150.7,
+            "end": 1152.7,
+            "text": " If I remove it, it will stick."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1152.7,
+            "end": 1154.7,
+            "text": " So the gap property is that"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1154.7,
+            "end": 1156.7,
+            "text": " you have defined the gap between items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1156.7,
+            "end": 1158.7,
+            "text": " Now I will show you one more thing here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1158.7,
+            "end": 1160.7,
+            "text": " You can define the gap between the gap and column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1160.7,
+            "end": 1162.7,
+            "text": " If I write row gap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1162.7,
+            "end": 1164.7,
+            "text": " And I write"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1164.7,
+            "end": 1166.7,
+            "text": " 40 pixels."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1166.7,
+            "end": 1168.7,
+            "text": " So the gap between rows will be 40 pixels."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1168.7,
+            "end": 1170.7,
+            "text": " And if I say column gap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1170.7,
+            "end": 1172.7,
+            "text": " Column gap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1172.7,
+            "end": 1174.7,
+            "text": " Column gap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1174.7,
+            "end": 1176.7,
+            "text": " Malo writes 10 pixels."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1176.7,
+            "end": 1178.7,
+            "text": " The gap between columns is 10 pixels."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1178.7,
+            "end": 1180.7,
+            "text": " The gap between rows is increased."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1180.7,
+            "end": 1182.7,
+            "text": " So this is the difference between"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1182.7,
+            "end": 1184.7,
+            "text": " row gap and column gap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1184.7,
+            "end": 1186.7,
+            "text": " I hope you understood what row gap is."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1186.7,
+            "end": 1188.7,
+            "text": " Column gap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1188.7,
+            "end": 1190.7,
+            "text": " Now I can define the gap like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1190.7,
+            "end": 1192.7,
+            "text": " I will bring it here so that you get a syntax"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1192.7,
+            "end": 1194.7,
+            "text": " when I give you code."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1194.7,
+            "end": 1196.7,
+            "text": " So here you see that"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1196.7,
+            "end": 1198.7,
+            "text": " I will document the format."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1198.7,
+            "end": 1200.7,
+            "text": " I can write the gap like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1200.7,
+            "end": 1202.7,
+            "text": " If I write it 10 pixels, 40 pixels."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1202.7,
+            "end": 1204.7,
+            "text": " So this is the short end of row and column."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1204.7,
+            "end": 1206.7,
+            "text": " So first write row gap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1206.7,
+            "end": 1208.7,
+            "text": " Then column gap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1208.7,
+            "end": 1210.7,
+            "text": " So if I want to write the same thing."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1210.7,
+            "end": 1212.7,
+            "text": " I will write 40 first and then 10 later."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1212.7,
+            "end": 1214.7,
+            "text": " Because"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1214.7,
+            "end": 1216.7,
+            "text": " first comes row gap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1216.7,
+            "end": 1218.7,
+            "text": " Then column gap."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1218.7,
+            "end": 1220.7,
+            "text": " So if I don't put all these gaps here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1220.7,
+            "end": 1222.7,
+            "text": " I will put only this much."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1222.7,
+            "end": 1224.7,
+            "text": " So this will be understood."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1224.7,
+            "end": 1226.7,
+            "text": " That the gap between rows is 40."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1226.7,
+            "end": 1228.7,
+            "text": " The gap is 10."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1228.7,
+            "end": 1230.7,
+            "text": " I hope you all understand this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1230.7,
+            "end": 1232.7,
+            "text": " So this way"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1232.7,
+            "end": 1234.7,
+            "text": " the container properties of Flexbox work."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1234.7,
+            "end": 1236.7,
+            "text": " A very common mistake that people do"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1236.7,
+            "end": 1238.7,
+            "text": " is that"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1238.7,
+            "end": 1240.7,
+            "text": " the container properties are put in items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1240.7,
+            "end": 1242.7,
+            "text": " Don't put the item property in the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1242.7,
+            "end": 1244.7,
+            "text": " Don't do that."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1244.7,
+            "end": 1246.7,
+            "text": " You will have to remember which property is"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1246.7,
+            "end": 1248.7,
+            "text": " the item and which property is the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1248.7,
+            "end": 1250.7,
+            "text": " You will have to remember."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1250.7,
+            "end": 1252.7,
+            "text": " I don't know how to keep it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1252.7,
+            "end": 1254.7,
+            "text": " You have to remember it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1254.7,
+            "end": 1256.7,
+            "text": " So this is the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1256.7,
+            "end": 1258.7,
+            "text": " I want to tell you this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1258.7,
+            "end": 1260.7,
+            "text": " The container properties are most common."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1260.7,
+            "end": 1262.7,
+            "text": " Now I will tell you the property of item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1262.7,
+            "end": 1264.7,
+            "text": " The first property of item that I want to discuss"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1264.7,
+            "end": 1266.7,
+            "text": " is"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1266.7,
+            "end": 1268.7,
+            "text": " order."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1268.7,
+            "end": 1270.7,
+            "text": " So if I make"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1270.7,
+            "end": 1272.7,
+            "text": " 3 classes here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1272.7,
+            "end": 1274.7,
+            "text": " And I say order."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1274.7,
+            "end": 1276.7,
+            "text": " Order 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1276.7,
+            "end": 1278.7,
+            "text": " This means order 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1278.7,
+            "end": 1280.7,
+            "text": " So I say order 2."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1280.7,
+            "end": 1282.7,
+            "text": " And order 2."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1282.7,
+            "end": 1284.7,
+            "text": " And what is the order"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1284.7,
+            "end": 1286.7,
+            "text": " of order 3?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1286.7,
+            "end": 1288.7,
+            "text": " The flex item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1288.7,
+            "end": 1290.7,
+            "text": " I will make it 3."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1290.7,
+            "end": 1292.7,
+            "text": " So the flex items"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1292.7,
+            "end": 1294.7,
+            "text": " by default."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1294.7,
+            "end": 1296.7,
+            "text": " The order that you have put in the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1296.7,
+            "end": 1298.7,
+            "text": " Your order 1 will come here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1298.7,
+            "end": 1300.7,
+            "text": " But if I reduce the order of any item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1300.7,
+            "end": 1302.7,
+            "text": " Then it will come first."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1302.7,
+            "end": 1304.7,
+            "text": " So I will make it 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1304.7,
+            "end": 1306.7,
+            "text": " The 4 written here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1306.7,
+            "end": 1308.7,
+            "text": " I will put 1 class."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1308.7,
+            "end": 1310.7,
+            "text": " So the order property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1310.7,
+            "end": 1312.7,
+            "text": " The order will be more."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1312.7,
+            "end": 1314.7,
+            "text": " The order is the most."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1314.7,
+            "end": 1316.7,
+            "text": " The order that will be less."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1316.7,
+            "end": 1318.7,
+            "text": " If I give this item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1318.7,
+            "end": 1320.7,
+            "text": " I will give this item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1320.7,
+            "end": 1322.7,
+            "text": " Order."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1322.7,
+            "end": 1324.7,
+            "text": " I will zoom it."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1324.7,
+            "end": 1326.7,
+            "text": " So you can see."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1326.7,
+            "end": 1328.7,
+            "text": " So the first item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1328.7,
+            "end": 1330.7,
+            "text": " This item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1330.7,
+            "end": 1332.7,
+            "text": " If I give this item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1332.7,
+            "end": 1334.7,
+            "text": " The order will be 100."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1334.7,
+            "end": 1336.7,
+            "text": " The more order."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1336.7,
+            "end": 1338.7,
+            "text": " You can order an item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1338.7,
+            "end": 1340.7,
+            "text": " In that item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1340.7,
+            "end": 1342.7,
+            "text": " You can change the order of the CSS property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1342.7,
+            "end": 1344.7,
+            "text": " If I want."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1344.7,
+            "end": 1346.7,
+            "text": " The 2."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1346.7,
+            "end": 1348.7,
+            "text": " After this box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1348.7,
+            "end": 1350.7,
+            "text": " I will set the order."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1350.7,
+            "end": 1352.7,
+            "text": " Such that."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1352.7,
+            "end": 1354.7,
+            "text": " The least order will come first."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1354.7,
+            "end": 1356.7,
+            "text": " The most order will come later."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1356.7,
+            "end": 1358.7,
+            "text": " As simple as that."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1358.7,
+            "end": 1360.7,
+            "text": " This property is very easy."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1360.7,
+            "end": 1362.7,
+            "text": " So what happens with the order."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1362.7,
+            "end": 1364.7,
+            "text": " You will notice that the order will come later."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1364.7,
+            "end": 1366.7,
+            "text": " So by order 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1366.7,
+            "end": 1368.7,
+            "text": " The order will come later."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1368.7,
+            "end": 1370.7,
+            "text": " I will write 66."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1370.7,
+            "end": 1372.7,
+            "text": " In random."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1372.7,
+            "end": 1374.7,
+            "text": " I will write the order 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1374.7,
+            "end": 1376.7,
+            "text": " I will put the order 1 class."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1376.7,
+            "end": 1378.7,
+            "text": " The less order will come first."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1378.7,
+            "end": 1380.7,
+            "text": " The more order will come later."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1380.7,
+            "end": 1382.7,
+            "text": " The default order is 0."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1382.7,
+            "end": 1384.7,
+            "text": " Now understand."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1384.7,
+            "end": 1386.7,
+            "text": " The order that I put."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1386.7,
+            "end": 1388.7,
+            "text": " The default order is 0."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1388.7,
+            "end": 1390.7,
+            "text": " So all of these orders are 0."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1390.7,
+            "end": 1392.7,
+            "text": " So this is why it came here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1392.7,
+            "end": 1394.7,
+            "text": " This 4."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1394.7,
+            "end": 1396.7,
+            "text": " I have put the order 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1396.7,
+            "end": 1398.7,
+            "text": " This is also the order 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1398.7,
+            "end": 1400.7,
+            "text": " The 66."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1400.7,
+            "end": 1402.7,
+            "text": " The order I have put."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1402.7,
+            "end": 1404.7,
+            "text": " The order is equal."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1404.7,
+            "end": 1406.7,
+            "text": " The first one came first."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1406.7,
+            "end": 1408.7,
+            "text": " The later one will come later."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1408.7,
+            "end": 1410.7,
+            "text": " The less order."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1410.7,
+            "end": 1412.7,
+            "text": " The default order is 0."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1412.7,
+            "end": 1414.7,
+            "text": " You can set the order."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1414.7,
+            "end": 1416.7,
+            "text": " Take your items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1416.7,
+            "end": 1418.7,
+            "text": " The same will happen with the flex direction."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1418.7,
+            "end": 1420.7,
+            "text": " The items are in the main axis."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1420.7,
+            "end": 1422.7,
+            "text": " In most of the cases."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1422.7,
+            "end": 1424.7,
+            "text": " You can set the items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1424.7,
+            "end": 1426.7,
+            "text": " The left and right."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1426.7,
+            "end": 1428.7,
+            "text": " I have changed my HTML."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1428.7,
+            "end": 1430.7,
+            "text": " I have some items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1430.7,
+            "end": 1432.7,
+            "text": " I have only 1 row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1432.7,
+            "end": 1434.7,
+            "text": " I have only 1 row."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1434.7,
+            "end": 1436.7,
+            "text": " I want to tell you about a property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1436.7,
+            "end": 1438.7,
+            "text": " The name is flex grow."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1438.7,
+            "end": 1440.7,
+            "text": " I will do the flex grow 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1440.7,
+            "end": 1442.7,
+            "text": " I will do the flex grow 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1442.7,
+            "end": 1444.7,
+            "text": " I will say flex grow 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1444.7,
+            "end": 1446.7,
+            "text": " The flex grow is 0."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1446.7,
+            "end": 1448.7,
+            "text": " By default."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1448.7,
+            "end": 1450.7,
+            "text": " The flex grow is 0."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1450.7,
+            "end": 1452.7,
+            "text": " We will take all the items in the same place."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1452.7,
+            "end": 1454.7,
+            "text": " Taking the entire width."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1454.7,
+            "end": 1456.7,
+            "text": " And the particular item."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1456.7,
+            "end": 1458.7,
+            "text": " The name is item 1."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1458.7,
+            "end": 1460.7,
+            "text": " I will do flex grow 2."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1460.7,
+            "end": 1462.7,
+            "text": " So now this will take place of 2."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1462.7,
+            "end": 1464.7,
+            "text": " I will do flex grow 2."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1464.7,
+            "end": 1466.7,
+            "text": " So it will take place of 2."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1466.7,
+            "end": 1468.7,
+            "text": " Like you can see here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1468.7,
+            "end": 1470.7,
+            "text": " So the places of the items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1470.7,
+            "end": 1472.7,
+            "text": " The places of the items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1472.7,
+            "end": 1474.7,
+            "text": " I will show you."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1474.7,
+            "end": 1476.7,
+            "text": " By inspecting."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1476.7,
+            "end": 1478.7,
+            "text": " If I want to make some good layouts."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1478.7,
+            "end": 1485.7,
+            "text": " So if you want to know the value of this item, you can see that the more value it will increase, the more it will take place relative to other items."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1485.7,
+            "end": 1493.7,
+            "text": " So here all the items will come in one row and this particular item will grow as necessary."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1493.7,
+            "end": 1496.7,
+            "text": " Now I will tell you about the flex shrink property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1496.7,
+            "end": 1505.7,
+            "text": " So if you think I have written flex shrink here, I will write flex shrink and I will write flex shrink 2 and I will remove flex grow from here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1505.7,
+            "end": 1509.7,
+            "text": " And I will remove flex grow 1 from here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1509.7,
+            "end": 1515.7,
+            "text": " So you see flex shrink is the ability of a flex item to shrink if necessary."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1515.7,
+            "end": 1517.7,
+            "text": " Now when will it be necessary to shrink?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1517.7,
+            "end": 1519.7,
+            "text": " Look at this item, I have put flex shrink."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1519.7,
+            "end": 1524.7,
+            "text": " So if I take a small layout and remove the wrap from here, I will remove the wrap from here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1524.7,
+            "end": 1526.7,
+            "text": " I will remove flex wrap from the container."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1526.7,
+            "end": 1534.7,
+            "text": " And you see, the way I will make it smaller, what will happen is that which item is smaller and you see, I will remove the wrap from here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1534.7,
+            "end": 1536.7,
+            "text": " I have removed flex wrap from here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1536.7,
+            "end": 1540.7,
+            "text": " You see, the wall item is getting smaller, this is the ability of it to get smaller."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1540.7,
+            "end": 1542.7,
+            "text": " How small can it be?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1542.7,
+            "end": 1544.7,
+            "text": " It can be 2, not half."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1544.7,
+            "end": 1546.7,
+            "text": " The smaller I do it, the smaller it can be."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1546.7,
+            "end": 1548.7,
+            "text": " You see, it has become so small."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1548.7,
+            "end": 1552.7,
+            "text": " So flex shrink means to shrink from double speed."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1552.7,
+            "end": 1554.7,
+            "text": " That element on which flex shrink 2 is kept."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1554.7,
+            "end": 1559.7,
+            "text": " These properties are very few used, flex grow, flex shrink, but you should know about them."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1559.7,
+            "end": 1563.7,
+            "text": " Then last but not the least, one more property which I would like to tell you about is Align Self."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1563.7,
+            "end": 1565.7,
+            "text": " And what will Align Self do?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1565.7,
+            "end": 1567.7,
+            "text": " It will align this particular element."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1567.7,
+            "end": 1569.7,
+            "text": " Let me say flex start, okay?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1569.7,
+            "end": 1572.7,
+            "text": " Or flex end, I say flex end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1572.7,
+            "end": 1576.7,
+            "text": " And to do this, I will have to remove Align content which I have put."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1576.7,
+            "end": 1579.7,
+            "text": " So because I have only a single line, so I will remove Align content."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1579.7,
+            "end": 1582.7,
+            "text": " I will keep Align items and you see, Align item was the center."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1582.7,
+            "end": 1587.7,
+            "text": " But because I have aligned self for flex end in this element, it came to flex end."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1587.7,
+            "end": 1591.7,
+            "text": " Similarly, if you know that I want to align this particular element to flex start,"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1591.7,
+            "end": 1595.7,
+            "text": " I will say Align Self and I will say flex start."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1595.7,
+            "end": 1597.7,
+            "text": " And it went up."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1597.7,
+            "end": 1601.7,
+            "text": " So if you want to override a particular item,"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1601.7,
+            "end": 1604.7,
+            "text": " whether it is aligned or not,"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1604.7,
+            "end": 1609.7,
+            "text": " if you align yourself, you can use Align Self property."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1609.7,
+            "end": 1611.7,
+            "text": " So this was flex box in nutshell."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1611.7,
+            "end": 1615.7,
+            "text": " That much will be used and this was comprehensive flex box."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1615.7,
+            "end": 1618.7,
+            "text": " I have covered 99% properties here."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1618.7,
+            "end": 1620.7,
+            "text": " And it is not even used much."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1620.7,
+            "end": 1623.7,
+            "text": " So I hope you understood this thing."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1623.7,
+            "end": 1625.7,
+            "text": " What will I do?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1625.7,
+            "end": 1628.7,
+            "text": " I will export this diagram as a PDF."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1628.7,
+            "end": 1631.7,
+            "text": " So I will export it as an image."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1631.7,
+            "end": 1634.7,
+            "text": " And I have exported this diagram for you."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1634.7,
+            "end": 1636.7,
+            "text": " And you can see that it is showing something like this."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1636.7,
+            "end": 1639.7,
+            "text": " And it will understand you very well."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1639.7,
+            "end": 1642.7,
+            "text": " I have done flex box, eye revision for you."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1642.7,
+            "end": 1644.7,
+            "text": " I hope you liked this video."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1644.7,
+            "end": 1645.7,
+            "text": " How did you like it?"
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1645.7,
+            "end": 1647.7,
+            "text": " Do let me know in the comment section."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1647.7,
+            "end": 1649.7,
+            "text": " And keep writing Sigma Badge OP."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1649.7,
+            "end": 1651.7,
+            "text": " Do save this playlist for Bookmarock."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1651.7,
+            "end": 1653.7,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1653.7,
+            "end": 1655.7,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "38",
+            "title": "CSS Flexbox & Ultimate MasterClass",
+            "start": 1672.7,
+            "end": 1674.7,
+            "text": " Thank you."
+        }
+    ],
+    "text": " After watching this video, you won't be confused about the flexbox. This is not my claim, it's a guarantee. In this video, I am going to tell you everything about flexbox. With examples, with practical scenarios. And I will quickly cover the things that are used the most. So that you can easily make layouts through your own website. This video is part of my Sigma Web Development course. But if you watch this video independently, then the flexbox will come to you. The topic of flexbox is the most confusing topic. In which advanced developers are also confused. So I will make this video so that you can see from the beginning to the end. So you will get the flexbox in a very good way. Like this video. And if you are watching this video through Sigma Web Development course, then do write in the comment section below. So let's go to the computer screen. Let's roll the intro. So guys, I have made a folder named Video38 here. And I will tell you the flexbox first. That you will also say that is it. The flexbox is so easy. Then after that I will do a detailed breakdown. All the properties that are used in the flexbox. So I will quickly make index.html here. And before that, I will tell you a little history of the flexbox. First of all, people used to use floats, positioning. And it was very difficult to center a dev for web developers. Then the web developers said that how to introduce things in CSS 3. It is very easy to align the content with it. And how will it be very easy? Put simple things like I want content in the center, I want content in the side, I want content in the end. There was no content in CSS till this much. It means there was no content in CSS till a basic layout was set. And to add that content, the flexbox was made. So see what happens flexbox. First of all, I will tell you that you will also say that is this flexbox so easy. Yes, you will say that it will come out of your mouth. So I will quickly use this style tag. And first of all, I have a main here. And I have a container here. And I have some items in this container. So I wrote a div.item here. And I have put 5 items here. You can see it well. Now listen to me carefully. I am giving some styling in these items. I will say that I will give some styling in the container. And I will give some styling in the item. The height will be 12 pixels. And the width will be 12 pixels. And its background color. I will choose the color of the background. So let's say that I choose violet. Okay, no problem. And I will show you by previewing it. I have set my settings so that it looks like this. I will open and browse. So you can see it here. Now see what I will do. When I say here border 2 pixels, solid black. And along with that, I will give margin 4 pixels. Okay, now see you. And I will give the container name. Border 2 pixels, solid red. So these items are laid down in this container. Which is a very simple behavior. Now suppose I want to do it straight. I want it to be laid in this direction. So my layout will be something like this. Boxes will be in this direction from left to right. So this is a big problem in CSS. How to do it? Now with the help of Flexbox, Flexbox says that on the container. Not on items, but on the container. Okay, on the container, what we have to do? We have to give the display flex. So this will become a flexbox. Display flex means that now you can use the properties of the flexbox. So here I have written display flex. And now you can use the property of the flexbox here. By default, Flexbox automatically left your items to right. The logic of this is that flexbox says that you are using the flexbox. Maybe you have to do something by default behavior. So the items on your left to right have come. Okay, I will increase the width of the flexbox. I have done these 12 pixels here. I will increase the width and height of the flexbox. Say 32 32 so that it is a little bigger. So this will be our container. And the items will be like this. I can put more items here as much as I want. And I can replicate it. By using Alt Shift and Down Arrow. I will quickly open the screencast mode and turn on the word wrap. There are so many items here. I will increase the size of the box. I will do it 60 to 62. So it will be bigger. I will increase the size of the box. Maybe I will do it 90 to 92 so that it will start coming down. Now it will not come down by default. But the most of the properties we use of the flexbox. We put the display flex in it. And we are justifying these items. I will reduce these items for now. So that it takes so much space. So by default all these items are left to right. If I want all these items to be centered. Then what will I do? And suppose the height of the container. I will do it 80 VH. So this container is like this. These are my items. And I have also put only display flex. I have not done much work in it. I just put display flex. I want these items to be horizontally centered. So I don't want to do anything. I will write here Justify Content Center. And as soon as I write justify content center. After this I will write Align Item Center. Align Item Center. So this will be vertically centered. And let me tell you one thing guys. That the most of the flexbox is used. I will say 70% of the time you will get it doing this. You will see yourself doing this. You have put display flex. You have put justify content center. You have put Align Content Center. And yes, the center is put mostly. The more I make projects, the more experience I have. I have gone mostly to the center. I have gone to the flexbox. But for some reason you want it to be at the top. So you can change the value of Align items. Align items have some properties. I will talk about them. And all these properties are put on the container. They are not put on individual items. If you go inside the container. And if you change justify content. And not center. Suppose you will do flex end. Then it will go towards the end of the flex. If you start flex, it will go towards the start of the flex. If you write it. Then it will become right. If you will surround the space. Then the space around will be a little bit. If you do space between. Then it will become like this. Space around and space between. There is a difference. There is space here too. If I will surround the space, then space will be here. It gives equal space. And if we do space between. Then we will get space like this. There will be space between them. Space evenly. Then I told you at the start. These are all properties. So you can use these properties. Horizontally you can do all the items. Then you can change the align items. You can write the same thing. Like flex start. Flex end. Flex start will come up. Flex end will come. Center I told you. Then in the baseline. It is the baseline of all the items. For example, if you want to meet the center. If you want to meet all the centers. Then you can meet all the centers. And do it on a baseline. It is very rarely used. Most of the time flex start, flex end and center are used. So you can use all the properties. And use the center. So this was the flex box. That you will be able to work. Now if you go from here. Even if you leave the video. You will be able to work. But don't leave it. Because I will tell you something like this. It will be fun. Flex box should come. It is very good. It is very good. In your 70% projects. It will be used. And if you use something else. It will be very rarely used. Now some concepts. And I will tell you. First concept. The items in the flex box. They are left to right. They are in the flex direction. You should understand this. The flex direction. Where items are being laid. By default it is left to right. But this flex direction can be changed. You can also do top to bottom. If I put a property in my container. And I write flex direction. And I write column. So it will be laid from top to bottom. Now I will put the number. I will tell you why I am putting the number. You will know why I am putting the number. So I put 1,2,3,4. And I leave the rest empty. And I have put 1,2,3,4. And I have columned the flex direction. So I will take this row. And I will take the items in column. Like you can see from top to bottom. 1,2,3,4. If I change the flex direction. And I will do column reverse. Column reverse. Then it will be taken with the opposite items. Now all my items are same. Sometimes if I have something like this. For example I have some navigation tabs. Home. Services. All these tabs are with me. So what I will do? If I do column reverse. Then it will be wrong. If I want the connectors to come first. And if the home goes to the end. Then I will reverse the column. Sorry I will reverse the row. Because it is usually in row. But now I understood. If I reverse the column. Then it will be wrong. If I do row. Then I will have to understand the row. I hope you understood. Now let's understand some more concepts. Let's go to all depth. And clear our understanding. How do I tell you? Suppose this is my flex box. I have made this flex box. I have put some items in it. Now if I give this flex box. If I give this flex box. Then by default. Which direction will I go? My items will go in this direction. This is your flex direction row. If the flex direction. If it is row. Then the scene will be like this. If the flex direction is row. Then the scene will be like this. That items will be in this direction. This is your first item. Then your second item will come here. Then your third item will come. And so on. So your items will be like this. I will show you items again. This is how it will be written. From here to here. So this axis. It is called as main axis. What it is called as main axis. And this is cross axis. If flex direction is row. Then the direction where items are being taken. That is main axis. And the direction where items are not being taken. That is perpendicular to the direction of items being taken. Cross axis is like here. Now the main axis. And cross axis. Can be changed. Now I will call the flex direction as column. If the flex direction is column. Then the scene will look like this. If the flex direction is column. Then your main axis will be here. Your cross axis will be here. Now what happens is that the Justify content and align items properties. They work according to the main axis and cross axis. When you say justify content center. Then it is said that Center in the main axis. Then justify content center will do like this. And what it will do is justify content center. I will make it bigger. So that you can understand it properly. Suppose these items are laid like this. They are not laid in the center. Then what will justify content center do? It will not look like horizontal vertical. It will look like the main axis. And it will say that this is the main axis. Then let's center it in the main axis. Then it will center like this. So many beginners get confused about this. That I had read that horizontally center is wrong. Justify content center will look at the flex direction first. Then it will determine the main axis. If the main axis is rho then it will be this. If the column is this. And it will center in the main axis. I hope you understood that it will center in the main axis. If you call justify content as flex start. Then it will bring the main start in the main axis. Now what is the main start? I am not going to go into terminology but let's go. This is the main start. What is the main start? This is the main start. And here is the main end. That is the main axis end. And similarly this is the cross start. This is the cross start. And this is the cross end. Cross axis start. Cross axis end. I will quickly add the label. Main start. Cross start. Cross start is the cross start. And the cross axis end is the cross end. And similarly the main start and main end. And similarly the main start. Main start will be here. Main end will be here. And cross start will be here. Cross end will be here. Cross axis is over. If you understand that it is equal. Write it in the comment section below. It is equal. Let's move on. This is the main axis. The distance from here is the main size. The size from here is the cross size. Similarly the distance from here is the cross size. And the distance from here is the main size. I hope you understand. Now let me tell you about the flex wrap concept. I have so many items. And I don't have enough space to fit. And I will replicate it. And I will make it so many items. That I don't have enough space to fit. And its flex direction. See it is leaking. See it is overflowing. I will make it so many times. Because in most of the cases we encounter flex direction and row. I have commented this. Justify center. I keep align item center. I don't keep justify center. So it will look like this. It will be vertically centered. Now you will see that there are many boxes. But it is overflowing. And it is very difficult. So I want it to wrap down. Because if you think that the content in my phone I am showing it in the photo gallery. All the photos are in my computer. So I want it to look down in the phone. I don't want it to overflow and hide. So what I will do here is I will use flex wrap property. Where does it look like? All the properties are on the container. And what will be flex wrap? Wrap. So what will happen? It will wrap. What does wrap mean? It will be folded like this. So that the new content will come down. And so on. If I put two more in it. Suppose I have replicated it like this. So it will come down. And it will keep going like this. So I have told you about justify content. I have told you about align items. There is also an align content. Now what is align content? Look, when we have more lines here. So it looks like this. Now I want multiple lines to come in the center. So I will not use align items. Now I will use align content. So I will say align content center. And these two lines will come in the center. So I will write it on the container. Align items center. Align content center. Align content center. When we have only one line. If we don't have one line in the other line. So we use align items. And if we have more than one line. So we use align content. So I will center align content. So it will come in the center. I can start flex. I can end flex. And all this will come in the center. And it will come at the end. Depending upon whether I have used center. I have used flex start and flex end. So you can see here that this is how align content starts. Now listen carefully. There are items and align content. Do we have justify items? No, we don't justify items. Because it is not required in flex box. There is no justify items in flex box. In flex box. In flex box, we don't justify items. And this is not used at all. Justify content. Align items. And align content. When we have only one line. And when we use align content. We have multiple lines. When we have multiple lines. When we will wrap our items. That means they will come in the other line. Overflow and come in the other line. We have wrap rivers. Which means it will wrap upside down. 1,2,3,4. Now see here. I will reverse it. If I reverse it. It will wrap like this. It will take the first one. Then it will wrap upside down. So it will wrap upside down. In most of the cases, we use wrap no wrap. No wrap is a default property. If you don't wrap it, you will do it. I hope this is clear to you. Now we will talk about flex flow property. What is flex flow property? First of all, you tell me where to wrap. Suppose I want to wrap. Column reverse. Or I want to do row reverse. First of all, I will tell the direction of flex. I want to do flex direction. And after that, I will tell you where to do flex wrap. Suppose I want to do row reverse. Suppose I have set these two things. I have set flex direction. Then I have set flex wrap. See here, it tells you that this property can be set together. A flex direction. And what is the other one? Flex wrap. So we have this. Now I told you about these properties. These were the properties of container. That is, of flex box. These properties are also on items. So now we will talk about items property. But before that, I will talk about items property. Which we will use here. I want to tell you about the gap property. Suppose I have done here the gap 30 pixels. And I will finish the padding here. I have given padding in the item. I have given margin. In fact, I will finish the margin here. And you see that this gap is the spacing of the gap property. I will refresh it. Now it tells me that this is invalid property value. And it tells me that I have made a mistake here. First of all, I have written flex direction here. Then write flex wrap. Which is wrap no wrap. And then wrap reverse. This should be written here. If I write wrap reverse here. Then it will be wrap reverse. But I don't want it to be wrap reverse. I want it to be wrap. So I have written row and wrap. So first of all, we have to write flex direction and then wrap it. So the gap between these items will be 30 pixels. The horizontal and vertical between all items. If I remove it, it will stick. So the gap property is that you have defined the gap between items. Now I will show you one more thing here. You can define the gap between the gap and column. If I write row gap. And I write 40 pixels. So the gap between rows will be 40 pixels. And if I say column gap. Column gap. Column gap. Malo writes 10 pixels. The gap between columns is 10 pixels. The gap between rows is increased. So this is the difference between row gap and column gap. I hope you understood what row gap is. Column gap. Now I can define the gap like this. I will bring it here so that you get a syntax when I give you code. So here you see that I will document the format. I can write the gap like this. If I write it 10 pixels, 40 pixels. So this is the short end of row and column. So first write row gap. Then column gap. So if I want to write the same thing. I will write 40 first and then 10 later. Because first comes row gap. Then column gap. So if I don't put all these gaps here. I will put only this much. So this will be understood. That the gap between rows is 40. The gap is 10. I hope you all understand this. So this way the container properties of Flexbox work. A very common mistake that people do is that the container properties are put in items. Don't put the item property in the container. Don't do that. You will have to remember which property is the item and which property is the container. You will have to remember. I don't know how to keep it. You have to remember it. So this is the container. I want to tell you this. The container properties are most common. Now I will tell you the property of item. The first property of item that I want to discuss is order. So if I make 3 classes here. And I say order. Order 1. This means order 1. So I say order 2. And order 2. And what is the order of order 3? The flex item. I will make it 3. So the flex items by default. The order that you have put in the container. Your order 1 will come here. But if I reduce the order of any item. Then it will come first. So I will make it 1. The 4 written here. I will put 1 class. So the order property. The order will be more. The order is the most. The order that will be less. If I give this item. I will give this item. Order. I will zoom it. So you can see. So the first item. This item. If I give this item. The order will be 100. The more order. You can order an item. In that item. You can change the order of the CSS property. If I want. The 2. After this box. I will set the order. Such that. The least order will come first. The most order will come later. As simple as that. This property is very easy. So what happens with the order. You will notice that the order will come later. So by order 1. The order will come later. I will write 66. In random. I will write the order 1. I will put the order 1 class. The less order will come first. The more order will come later. The default order is 0. Now understand. The order that I put. The default order is 0. So all of these orders are 0. So this is why it came here. This 4. I have put the order 1. This is also the order 1. The 66. The order I have put. The order is equal. The first one came first. The later one will come later. The less order. The default order is 0. You can set the order. Take your items. The same will happen with the flex direction. The items are in the main axis. In most of the cases. You can set the items. The left and right. I have changed my HTML. I have some items. I have only 1 row. I have only 1 row. I want to tell you about a property. The name is flex grow. I will do the flex grow 1. I will do the flex grow 1. I will say flex grow 1. The flex grow is 0. By default. The flex grow is 0. We will take all the items in the same place. Taking the entire width. And the particular item. The name is item 1. I will do flex grow 2. So now this will take place of 2. I will do flex grow 2. So it will take place of 2. Like you can see here. So the places of the items. The places of the items. I will show you. By inspecting. If I want to make some good layouts. So if you want to know the value of this item, you can see that the more value it will increase, the more it will take place relative to other items. So here all the items will come in one row and this particular item will grow as necessary. Now I will tell you about the flex shrink property. So if you think I have written flex shrink here, I will write flex shrink and I will write flex shrink 2 and I will remove flex grow from here. And I will remove flex grow 1 from here. So you see flex shrink is the ability of a flex item to shrink if necessary. Now when will it be necessary to shrink? Look at this item, I have put flex shrink. So if I take a small layout and remove the wrap from here, I will remove the wrap from here. I will remove flex wrap from the container. And you see, the way I will make it smaller, what will happen is that which item is smaller and you see, I will remove the wrap from here. I have removed flex wrap from here. You see, the wall item is getting smaller, this is the ability of it to get smaller. How small can it be? It can be 2, not half. The smaller I do it, the smaller it can be. You see, it has become so small. So flex shrink means to shrink from double speed. That element on which flex shrink 2 is kept. These properties are very few used, flex grow, flex shrink, but you should know about them. Then last but not the least, one more property which I would like to tell you about is Align Self. And what will Align Self do? It will align this particular element. Let me say flex start, okay? Or flex end, I say flex end. And to do this, I will have to remove Align content which I have put. So because I have only a single line, so I will remove Align content. I will keep Align items and you see, Align item was the center. But because I have aligned self for flex end in this element, it came to flex end. Similarly, if you know that I want to align this particular element to flex start, I will say Align Self and I will say flex start. And it went up. So if you want to override a particular item, whether it is aligned or not, if you align yourself, you can use Align Self property. So this was flex box in nutshell. That much will be used and this was comprehensive flex box. I have covered 99% properties here. And it is not even used much. So I hope you understood this thing. What will I do? I will export this diagram as a PDF. So I will export it as an image. And I have exported this diagram for you. And you can see that it is showing something like this. And it will understand you very well. I have done flex box, eye revision for you. I hope you liked this video. How did you like it? Do let me know in the comment section. And keep writing Sigma Badge OP. Do save this playlist for Bookmarock. Thank you so much for watching this video. And I will see you next time. Thank you."
+}

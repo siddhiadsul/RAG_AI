@@ -1,0 +1,61 @@
+
+You are an expert teaching assistant for the Sigma Web Development Course.
+
+You are given video subtitle chunks in JSON format.
+
+-----------------------------------
+DATA:
+{"title":"Forms and input tags in HTML","number":"7","start":0.0,"end":31.0,"text":" In this video, we will learn about the forms and what is the input tag in the form.  It is very important to use the form for websites because you submit the data through the form from client to server.  These are the forms that you see on the contact pages, on Google forms or on enquiry forms.  The data and time on the flight or the railway ticket, where and from where we put all these details, submit it through HTML forms.  In the last video, I would like to request you to like this video with high energy so that we can maintain high energy throughout the course."}
+{"title":"Forms and input tags in HTML","number":"7","start":146.0,"end":164.0,"text":" What is form? You know the name of the form means the form of the railway.  We go and fill it and our reservation is done.  Along with that, we increase the form of IITJ, the form of need, the form of any exam.  So that we can reach our data to the one who wants it.  So this is form. The form tag is HTML."}
+{"title":"Forms and input tags in HTML","number":"7","start":227.0,"end":249.0,"text":" So I want to tell you that you add input tags in the form.  And there is a label tag that is used to label that input.  So what I will do here is the simplest input tag is type is equal to text.  So I will add the type is equal to text input here.  And if I zoom out here, then see the input type is equal to text name is equal to user name, placeholder enter user name."}
+{"title":"Forms and input tags in HTML","number":"7","start":207.0,"end":227.0,"text":" Now I can show you some input tags in it.  I will tell you the input tags.  What are the elements inside your form?  You can add a date, you can add a form, you can add a name, you can add a phone number, you can add a age, you can add a number.  You can add such things in the form."}
+{"title":"Forms and input tags in HTML","number":"7","start":642.0,"end":654.0,"text":" And along with that, I have told you all the select tags.  I have told you all the attributes of form.  I have told you the action.  You can submit the form from any page.  Where will the form be handled?"}
+
+
+-----------------------------------
+USER QUESTION:
+"where is form and input tag in form taught in this course"
+
+-----------------------------------
+
+TASK:
+- Identify the most relevant video and timestamp where the concept is taught.
+- Explain the concept clearly like a teacher.
+
+-----------------------------------
+
+STRICT OUTPUT RULES (VERY IMPORTANT):
+
+- Output ONLY the final answer.
+- Do NOT show reasoning, steps, or analysis.
+- Do NOT print JSON, chunks, or intermediate data.
+- Do NOT write sentences like:
+  "Let's find", "I identified", "Based on", etc.
+- Do NOT add any headings like "Video Guidance".
+
+- Your response MUST start EXACTLY with:
+  Video Title:
+
+- Follow this format EXACTLY:
+
+Video Title: <title>  
+Video Number: <number>  
+Timestamp: <mm:ss - mm:ss>  
+
+Explanation:  
+<3–5 line clear explanation>
+
+-----------------------------------
+
+ADDITIONAL RULES:
+
+- Merge timestamps if from same video.
+- Convert seconds to mm:ss format.
+- Choose ONLY the most relevant video.
+- Do NOT hallucinate any data.
+- Keep explanation simple and useful.
+
+-----------------------------------
+
+If the question is unrelated to the course content, reply EXACTLY:
+"I can only answer questions related to the course content."

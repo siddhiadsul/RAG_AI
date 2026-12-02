@@ -1,0 +1,740 @@
+{
+    "chunks": [
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 0.0,
+            "end": 11.0,
+            "text": " This is the clone of Spotify.  And you can play and pause the song in this.  You can do the next.  We will make the volume and actual play sequence.  Along with that, we will make this hamburger functionality."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 11.0,
+            "end": 20.8,
+            "text": " To make it responsive.  There will be an album in every folder.  And this folder will automatically be detected.  This will look like this on the desktop.  I am very excited to do this project."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 20.8,
+            "end": 37.0,
+            "text": " Let's go to the computer screen.  Let's roll the intro.  Let's see this demo.  This Spotify clone looks like this.  And I can play and pause the song."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 37.0,
+            "end": 44.0,
+            "text": " I can do the volume.  I can mute.  I can use the seek bar.  To seek.  And you can see."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 44.0,
+            "end": 53.0,
+            "text": " Next, previous.  I can play all these songs.  Now here is the song name of the song.  It scans the folder and takes out the song.  I mean if I make a new folder here."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 53.0,
+            "end": 60.0,
+            "text": " I put songs in it.  And put info.json.  So this info.json will rate.  Show title.  Show description."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 60.0,
+            "end": 68.0,
+            "text": " And show all the songs.  No matter how many folders you put.  They will be visible.  As a Spotify playlist.  We have done all this with JavaScript."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 68.0,
+            "end": 75.0,
+            "text": " If I show you in the phone.  This looks like this.  Here you can use seek bar.  And mute.  You can play songs."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 75.0,
+            "end": 83.0,
+            "text": " And along with that.  You can see these songs.  This is Spotify's original homepage.  Which is not responsive at all.  It is our website."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 83.0,
+            "end": 89.0,
+            "text": " But it is responsive.  Here in the homepage.  There are no songs.  There are songs on our homepage.  Automatic folder detection."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 89.0,
+            "end": 97.0,
+            "text": " You will learn a lot in this video.  We will host this project.  We will host it on Web Host.  Here is an AC.  According to me."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 97.0,
+            "end": 105.0,
+            "text": " This is only an AC hosting service.  Which gives you free start.  It doesn't cost 1 rupee.  It doesn't take credit card.  You can start and host it."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 105.0,
+            "end": 117.0,
+            "text": " So we will host the Spotify's clone.  I will first try to open it.  And open it in the folder.  And here in index.html.  I will make a file."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 117.0,
+            "end": 126.0,
+            "text": " I want to tell you that.  You can make an account on this.  On Web Host.  I will tell you the full steps.  Sign in with Google."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 126.0,
+            "end": 132.0,
+            "text": " Confirm.  And make an account.  So what will happen.  If you haven't made an account.  Then create a new account."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 132.0,
+            "end": 141.0,
+            "text": " Click on it.  Fill all these details.  You will get a verification email.  And I clicked on my verification email.  Your address has been verified."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 141.0,
+            "end": 149.0,
+            "text": " Now I will tell you why.  I will tell you this quickly.  This is the service.  You can host free of cost.  Continue to client area."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 149.0,
+            "end": 157.0,
+            "text": " You can go to services.  You can go to my services.  You will get an order new services.  Click on it.  And here 125 MB."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 157.0,
+            "end": 165.0,
+            "text": " Which is enough for me.  If we add 5 MB.  25 songs in Spotify.  Then it will work.  So by combining this service."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 165.0,
+            "end": 172.0,
+            "text": " Click on the right order now.  And after that.  You get 4 options.  One more feature.  You get free subdomain."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 172.0,
+            "end": 178.0,
+            "text": " If I write here.  Spotify.freewebhostmose.com.  I will check.  Is this uploadable or not.  Is this uploadable."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 178.0,
+            "end": 188.0,
+            "text": " So I have taken Spotify.webhostmose.com.  Now if you want to do your own.  Protect SSL.  SSL certificate.  You have to pay."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 188.0,
+            "end": 196.0,
+            "text": " And one good thing.  This is the overgit.  Website.  Free hosting website.  You get free of cost."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 196.0,
+            "end": 204.0,
+            "text": " Hosting.  You get free hosting.  And you get free hosting.  I will continue.  Which you can shift later in paid version."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 204.0,
+            "end": 211.0,
+            "text": " If you have a free service.  Which is simple.  You can host your website.  Temp.  And then you can upgrade later."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 211.0,
+            "end": 219.0,
+            "text": " You can't go to Pro.  If I want to take this website.  I will make it my own company.  I can make it.  If I have this plan."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 219.0,
+            "end": 228.0,
+            "text": " I can update this plan in the coming time.  And save their paid plan.  But I have a free subdomain.  And free hosting for 125 MB.  It is very stable."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 228.0,
+            "end": 234.0,
+            "text": " This is the game changing.  I have read the terms.  I will check out.  I don't have to credit.  Paypal."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 234.0,
+            "end": 241.0,
+            "text": " I don't have to.  I just have to check out.  And our work will be done.  I have chosen AliPay.  And I will check out."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 241.0,
+            "end": 247.0,
+            "text": " You can also do Paypal.  Select.  You don't have to pay.  You have to do your own account.  Just click here."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 247.0,
+            "end": 252.0,
+            "text": " And check out.  AliPay.  Paypal.  Do your work.  Check out."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 252.0,
+            "end": 258.0,
+            "text": " And this is going towards checkout.  And yes.  Order is placed.  Continue to client area.  So here we have continued to client area."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 258.0,
+            "end": 266.0,
+            "text": " We have written one services.  We will click on it.  And here it is our shared web hosting.  Of course there are many more things in it.  But I will log in to direct admin."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 266.0,
+            "end": 275.0,
+            "text": " Where I can change my files.  And we will take some time.  Spotify.web.  Free webhost most.com.  This is our free website."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 275.0,
+            "end": 282.0,
+            "text": " It has been created.  We will host the clones we will make.  So web server is functioning normally.  It is getting leaked.  So what we will do?"
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 282.0,
+            "end": 289.0,
+            "text": " We will wait.  We will let it be set.  And then we will come back to host it.  But what I will do now is.  Make index.html."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 289.0,
+            "end": 301.0,
+            "text": " And I will put boilerplate template.  And after putting boilerplate template.  I will show you the web page.  Which we are going to make.  And we are going to clone it."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 301.0,
+            "end": 309.0,
+            "text": " And this is open.spotify.com.  Now see here.  Their background is black.  So my body is.  I am moving fast."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 309.0,
+            "end": 319.0,
+            "text": " I will go to style.css.  And I will write.  The background of the body is black.  And color is white.  I am moving fast."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 319.0,
+            "end": 326.0,
+            "text": " But that is how it is.  We will have to move fast.  After this.  You see here.  It is divided in two sections."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 326.0,
+            "end": 332.0,
+            "text": " One left side.  One right side.  So we will make two boxes.  And what is this responsive?  Why is it not right-liquid?"
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 332.0,
+            "end": 340.0,
+            "text": " It is closed.  I will not be able to do right-liquid.  I will press control shift.  And the element section will be open.  I will flip myself here."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 340.0,
+            "end": 348.0,
+            "text": " So that you can see this.  You can see all these things here.  Now what I will do?  I will click here.  And I will see if this is responsive or not."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 348.0,
+            "end": 356.0,
+            "text": " So when I am doing it small.  So this is small.  This is not responsive in phone.  It is not responsive at all.  You are seeing."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 356.0,
+            "end": 367.0,
+            "text": " If I see this in iPhone 12 Pro.  So this is something like this.  And there is no option to close it.  Which means.  This is not responsive in iPhone 12 Pro."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 367.0,
+            "end": 375.0,
+            "text": " So what I will have to do?  I will have to make it responsive.  I will make my website responsive.  So I will show you how that works.  So what we will do to do that?"
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 375.0,
+            "end": 381.0,
+            "text": " That we will make a hamburger.  And what will happen in the phone?  That you will see this much.  And here you will see a hamburger.  Click on it."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 381.0,
+            "end": 388.0,
+            "text": " This will come out.  We will make something like this.  But now what we do?  We do the same as per its planning.  That we can do this."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 388.0,
+            "end": 397.0,
+            "text": " So here if I press control shift on Spotify.  I will have to press again.  And I will click on the arrow.  I will click on Spotify.  And let's see what this is."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 397.0,
+            "end": 410.0,
+            "text": " So this is SVG.  So if you want to copy any SVG as it is.  Then copy and copy element here.  And after that what you can do is that here you will make logo.svg.  And save it."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 410.0,
+            "end": 418.0,
+            "text": " So you can save it.  So here you will see that this is SVG.  Now if I write here.  Img.  Oops."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 418.0,
+            "end": 426.0,
+            "text": " Img.  And I write logo.svg.  And I will show it to you.  So this is my SVG.  So this is SVG."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 426.0,
+            "end": 436.0,
+            "text": " Spec.  So after the meeting.  You have to put this XMLS.  So what we will do here.  We will put this part of Excel."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 436.0,
+            "end": 445.0,
+            "text": " And this will work.  You can see that Spotify is written here.  And I am going to link this style.  So what I will do here.  I will write style."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 445.0,
+            "end": 454.0,
+            "text": " I will write link.  And I will write link CSS.  And I have already linked style.css.  So my background will be black.  And this SVG will not show."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 454.0,
+            "end": 463.0,
+            "text": " So it will not show.  Because my SVG.  The color I have given.  Is black.  So it is not black."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 463.0,
+            "end": 469.0,
+            "text": " But we will fix it.  It is not a big deal.  So what I will do.  I will make two boxes.  And for now."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 469.0,
+            "end": 475.0,
+            "text": " What I will do.  That this background color is black.  And these two things I have put on the body.  I will let it stay.  So that I can make my boxes first."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 475.0,
+            "end": 484.0,
+            "text": " I will focus on the main work.  After that I will focus on these things.  So the first thing I am going to do.  Is that.  My SVG."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 484.0,
+            "end": 492.0,
+            "text": " I will remove it.  And I will make one on the left.  And one on the right.  I will make one on the right.  Okay."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 492.0,
+            "end": 497.0,
+            "text": " The one on the left.  That is going to be my left side.  That is going to be the part on the left.  Like in VS code.  You can see this left part."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 497.0,
+            "end": 505.0,
+            "text": " This right part.  I have to break it in two pieces.  And what I will do to make my focus.  I will do it like this.  And after closing everything."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 505.0,
+            "end": 511.0,
+            "text": " I will close Webhost most for now.  You can see here.  Spotify.free.  Webhost most.com.  You can see here."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 511.0,
+            "end": 520.0,
+            "text": " I will close it for now.  Because I will host it later.  I can change the files here.  I will tell you that.  I will finish this track."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 520.0,
+            "end": 526.0,
+            "text": " Before making this clone.  Okay.  So I will do it rightly.  I will do it right.  I will close it."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 526.0,
+            "end": 532.0,
+            "text": " One is this box.  And one is this box.  Around 20% if I am not wrong.  And this is my 80%.  Okay."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 532.0,
+            "end": 540.0,
+            "text": " Or I will keep 25-75%.  So I will keep 25-75%.  So I will keep 25-75%.  Or I will keep 25-75%.  So I will do the width of this."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 540.0,
+            "end": 548.0,
+            "text": " I will do the width of this.  I will say that the left dot.  Do the width of that.  25 VW.  Okay."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 548.0,
+            "end": 557.0,
+            "text": " And the right dot.  Do the width of that.  How much 75 VW.  So I have put these two here.  Now what I will do is."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 557.0,
+            "end": 565.0,
+            "text": " In both of them.  I will make a border class.  Okay.  And this will be border 2 pixels.  Solid red."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 565.0,
+            "end": 571.0,
+            "text": " Okay.  What are you doing?  Why are you putting the border?  So I am putting the border.  I am putting the border class."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 571.0,
+            "end": 577.0,
+            "text": " So that I can see my box.  So I will show you here.  Look at this.  This is my box.  Now what I have to do is."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 577.0,
+            "end": 585.0,
+            "text": " I will have to do the display flex.  So I will do that.  I will make a dot flex class.  Dot flex.  And this will be the display flex."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 585.0,
+            "end": 592.0,
+            "text": " Okay.  And I will make one.  Justify center.  Okay.  And I will simply do it."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 592.0,
+            "end": 598.0,
+            "text": " Justify content center.  Okay.  And after that.  Align.  Center."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 598.0,
+            "end": 606.0,
+            "text": " I will center an item.  And I will name it.  Align.  Item.  Center."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 606.0,
+            "end": 611.0,
+            "text": " Okay.  So I have made a utility class.  Now I will do one.  Utility.CSS.  I will make a file."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 611.0,
+            "end": 616.0,
+            "text": " Okay.  What are you doing?  Tell me something else.  Look.  What are utility classes?"
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 616.0,
+            "end": 624.0,
+            "text": " Which I can use in any element.  Like.  If I talk about these three classes.  In fact, if I talk about these four classes.  So these are all utility classes."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 624.0,
+            "end": 634.0,
+            "text": " Utility classes means that you can use them.  In any element.  Like if I want to put a flex box.  I want to put a display flex.  So I will use this flex class."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 634.0,
+            "end": 639.0,
+            "text": " Justify center.  Justify content center.  So I will use this.  Align.  Item."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 639.0,
+            "end": 644.0,
+            "text": " Center.  So I will use this.  Okay.  So these are utility classes.  And this is my border."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 644.0,
+            "end": 649.0,
+            "text": " Okay.  So I will name it.  Red border.  So I will be able to give it a good justice.  But for now I will give it a border."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 649.0,
+            "end": 654.0,
+            "text": " Because this is my temporary utility file.  Class.  I will give it a border later.  Just to see if it works or not.  I have put it."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 654.0,
+            "end": 660.0,
+            "text": " Okay.  Awesome.  So you will have to link the utility.  There is no such thing.  You will know it."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 660.0,
+            "end": 665.0,
+            "text": " Utility.CSS.  Okay.  So what will I do?  What is my left one?  This is my div.container."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 665.0,
+            "end": 670.0,
+            "text": " I will do it.  Container.  Which will be my main container.  Which is holding the left and right.  I will give it a flex class."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 670.0,
+            "end": 675.0,
+            "text": " I will call it flex box.  So that it looks like this.  Okay.  And this is my main container.  So I will give it a flex class."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 675.0,
+            "end": 680.0,
+            "text": " So that it looks like this.  Okay.  So I will give it a flex class.  Okay.  So that it looks like this."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 680.0,
+            "end": 685.0,
+            "text": " Okay.  And this is my border class.  Okay.  Border class.  Where is the border class?"
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 685.0,
+            "end": 690.0,
+            "text": " This is my.  I will do one more thing.  I will give it a margin.  And I will give it a margin.  Three pixels."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 690.0,
+            "end": 696.0,
+            "text": " So you will say, why is the margin in the border class?  Just to see how it works.  See how it is coming.  If I resize it.  I will put some content in it."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 696.0,
+            "end": 701.0,
+            "text": " In both the boxes.  Okay.  There will be a lot of content in it.  But I will put some dummy content.  This type of dummy content."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 701.0,
+            "end": 706.0,
+            "text": " So see this dummy content.  So my one laptop is coming.  Okay.  Okay.  Okay."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 706.0,
+            "end": 712.0,
+            "text": " Okay.  So see this dummy content is coming.  So my one left side is coming.  One right side is coming.  And I am reducing it."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 712.0,
+            "end": 717.0,
+            "text": " So see this is happening.  Okay.  So this is following throughout.  Okay.  Okay."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 717.0,
+            "end": 724.0,
+            "text": " Good.  Now for this I will keep it like this.  And what I have to do in this is to construct it.  Which you can see right now.  So I will show you in this."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 724.0,
+            "end": 729.0,
+            "text": " There are two boxes.  One is this box.  Okay.  And the other is this library box.  Okay."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 729.0,
+            "end": 734.0,
+            "text": " So one is a home box.  And the other is a library box.  Okay.  So I will do both the boxes here.  So I will make a home box."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 734.0,
+            "end": 739.0,
+            "text": " And I will make a library box.  So what I will do here is simply.  Dev.home and dev.library.  Okay.  Now see we write only in html."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 739.0,
+            "end": 744.0,
+            "text": " Dev.home.  Dev.library.  What is written in home?  This is the home icon.  Search icon."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 744.0,
+            "end": 749.0,
+            "text": " Now this is the home icon.  I will press the control shift icon.  I will click on the arrow here.  I will click on home.  This is also an SVG."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 749.0,
+            "end": 754.0,
+            "text": " Okay.  So I got this SVG.  I will right click on it.  I will click on copy.  I will click on copy element."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 754.0,
+            "end": 759.0,
+            "text": " I will come here.  I will make a new file here.  And I will write here.  Home.svg.  And here I will write here."
+        },
+        {
+            "number": "84",
+            "title": "Spotify Clone using HTML, CSS & JavaScript",
+            "start": 759.0,
+            "end": 770.0,
+            "text": " I will write here.  I will write here.  I will write here.  I will copy this SVG file here.  And you should know what I did just now."
+        }
+    ],
+    "text": " This is the clone of Spotify. And you can play and pause the song in this. You can do the next. We will make the volume and actual play sequence. Along with that, we will make this hamburger functionality. To make it responsive. There will be an album in every folder. And this folder will automatically be detected. This will look like this on the desktop. I am very excited to do this project. Let's go to the computer screen. Let's roll the intro. Let's see this demo. This Spotify clone looks like this. And I can play and pause the song. I can do the volume. I can mute. I can use the seek bar. To seek. And you can see. Next, previous. I can play all these songs. Now here is the song name of the song. It scans the folder and takes out the song. I mean if I make a new folder here. I put songs in it. And put info.json. So this info.json will rate. Show title. Show description. And show all the songs. No matter how many folders you put. They will be visible. As a Spotify playlist. We have done all this with JavaScript. If I show you in the phone. This looks like this. Here you can use seek bar. And mute. You can play songs. And along with that. You can see these songs. This is Spotify's original homepage. Which is not responsive at all. It is our website. But it is responsive. Here in the homepage. There are no songs. There are songs on our homepage. Automatic folder detection. You will learn a lot in this video. We will host this project. We will host it on Web Host. Here is an AC. According to me. This is only an AC hosting service. Which gives you free start. It doesn't cost 1 rupee. It doesn't take credit card. You can start and host it. So we will host the Spotify's clone. I will first try to open it. And open it in the folder. And here in index.html. I will make a file. I want to tell you that. You can make an account on this. On Web Host. I will tell you the full steps. Sign in with Google. Confirm. And make an account. So what will happen. If you haven't made an account. Then create a new account. Click on it. Fill all these details. You will get a verification email. And I clicked on my verification email. Your address has been verified. Now I will tell you why. I will tell you this quickly. This is the service. You can host free of cost. Continue to client area. You can go to services. You can go to my services. You will get an order new services. Click on it. And here 125 MB. Which is enough for me. If we add 5 MB. 25 songs in Spotify. Then it will work. So by combining this service. Click on the right order now. And after that. You get 4 options. One more feature. You get free subdomain. If I write here. Spotify.freewebhostmose.com. I will check. Is this uploadable or not. Is this uploadable. So I have taken Spotify.webhostmose.com. Now if you want to do your own. Protect SSL. SSL certificate. You have to pay. And one good thing. This is the overgit. Website. Free hosting website. You get free of cost. Hosting. You get free hosting. And you get free hosting. I will continue. Which you can shift later in paid version. If you have a free service. Which is simple. You can host your website. Temp. And then you can upgrade later. You can't go to Pro. If I want to take this website. I will make it my own company. I can make it. If I have this plan. I can update this plan in the coming time. And save their paid plan. But I have a free subdomain. And free hosting for 125 MB. It is very stable. This is the game changing. I have read the terms. I will check out. I don't have to credit. Paypal. I don't have to. I just have to check out. And our work will be done. I have chosen AliPay. And I will check out. You can also do Paypal. Select. You don't have to pay. You have to do your own account. Just click here. And check out. AliPay. Paypal. Do your work. Check out. And this is going towards checkout. And yes. Order is placed. Continue to client area. So here we have continued to client area. We have written one services. We will click on it. And here it is our shared web hosting. Of course there are many more things in it. But I will log in to direct admin. Where I can change my files. And we will take some time. Spotify.web. Free webhost most.com. This is our free website. It has been created. We will host the clones we will make. So web server is functioning normally. It is getting leaked. So what we will do? We will wait. We will let it be set. And then we will come back to host it. But what I will do now is. Make index.html. And I will put boilerplate template. And after putting boilerplate template. I will show you the web page. Which we are going to make. And we are going to clone it. And this is open.spotify.com. Now see here. Their background is black. So my body is. I am moving fast. I will go to style.css. And I will write. The background of the body is black. And color is white. I am moving fast. But that is how it is. We will have to move fast. After this. You see here. It is divided in two sections. One left side. One right side. So we will make two boxes. And what is this responsive? Why is it not right-liquid? It is closed. I will not be able to do right-liquid. I will press control shift. And the element section will be open. I will flip myself here. So that you can see this. You can see all these things here. Now what I will do? I will click here. And I will see if this is responsive or not. So when I am doing it small. So this is small. This is not responsive in phone. It is not responsive at all. You are seeing. If I see this in iPhone 12 Pro. So this is something like this. And there is no option to close it. Which means. This is not responsive in iPhone 12 Pro. So what I will have to do? I will have to make it responsive. I will make my website responsive. So I will show you how that works. So what we will do to do that? That we will make a hamburger. And what will happen in the phone? That you will see this much. And here you will see a hamburger. Click on it. This will come out. We will make something like this. But now what we do? We do the same as per its planning. That we can do this. So here if I press control shift on Spotify. I will have to press again. And I will click on the arrow. I will click on Spotify. And let's see what this is. So this is SVG. So if you want to copy any SVG as it is. Then copy and copy element here. And after that what you can do is that here you will make logo.svg. And save it. So you can save it. So here you will see that this is SVG. Now if I write here. Img. Oops. Img. And I write logo.svg. And I will show it to you. So this is my SVG. So this is SVG. Spec. So after the meeting. You have to put this XMLS. So what we will do here. We will put this part of Excel. And this will work. You can see that Spotify is written here. And I am going to link this style. So what I will do here. I will write style. I will write link. And I will write link CSS. And I have already linked style.css. So my background will be black. And this SVG will not show. So it will not show. Because my SVG. The color I have given. Is black. So it is not black. But we will fix it. It is not a big deal. So what I will do. I will make two boxes. And for now. What I will do. That this background color is black. And these two things I have put on the body. I will let it stay. So that I can make my boxes first. I will focus on the main work. After that I will focus on these things. So the first thing I am going to do. Is that. My SVG. I will remove it. And I will make one on the left. And one on the right. I will make one on the right. Okay. The one on the left. That is going to be my left side. That is going to be the part on the left. Like in VS code. You can see this left part. This right part. I have to break it in two pieces. And what I will do to make my focus. I will do it like this. And after closing everything. I will close Webhost most for now. You can see here. Spotify.free. Webhost most.com. You can see here. I will close it for now. Because I will host it later. I can change the files here. I will tell you that. I will finish this track. Before making this clone. Okay. So I will do it rightly. I will do it right. I will close it. One is this box. And one is this box. Around 20% if I am not wrong. And this is my 80%. Okay. Or I will keep 25-75%. So I will keep 25-75%. So I will keep 25-75%. Or I will keep 25-75%. So I will do the width of this. I will do the width of this. I will say that the left dot. Do the width of that. 25 VW. Okay. And the right dot. Do the width of that. How much 75 VW. So I have put these two here. Now what I will do is. In both of them. I will make a border class. Okay. And this will be border 2 pixels. Solid red. Okay. What are you doing? Why are you putting the border? So I am putting the border. I am putting the border class. So that I can see my box. So I will show you here. Look at this. This is my box. Now what I have to do is. I will have to do the display flex. So I will do that. I will make a dot flex class. Dot flex. And this will be the display flex. Okay. And I will make one. Justify center. Okay. And I will simply do it. Justify content center. Okay. And after that. Align. Center. I will center an item. And I will name it. Align. Item. Center. Okay. So I have made a utility class. Now I will do one. Utility.CSS. I will make a file. Okay. What are you doing? Tell me something else. Look. What are utility classes? Which I can use in any element. Like. If I talk about these three classes. In fact, if I talk about these four classes. So these are all utility classes. Utility classes means that you can use them. In any element. Like if I want to put a flex box. I want to put a display flex. So I will use this flex class. Justify center. Justify content center. So I will use this. Align. Item. Center. So I will use this. Okay. So these are utility classes. And this is my border. Okay. So I will name it. Red border. So I will be able to give it a good justice. But for now I will give it a border. Because this is my temporary utility file. Class. I will give it a border later. Just to see if it works or not. I have put it. Okay. Awesome. So you will have to link the utility. There is no such thing. You will know it. Utility.CSS. Okay. So what will I do? What is my left one? This is my div.container. I will do it. Container. Which will be my main container. Which is holding the left and right. I will give it a flex class. I will call it flex box. So that it looks like this. Okay. And this is my main container. So I will give it a flex class. So that it looks like this. Okay. So I will give it a flex class. Okay. So that it looks like this. Okay. And this is my border class. Okay. Border class. Where is the border class? This is my. I will do one more thing. I will give it a margin. And I will give it a margin. Three pixels. So you will say, why is the margin in the border class? Just to see how it works. See how it is coming. If I resize it. I will put some content in it. In both the boxes. Okay. There will be a lot of content in it. But I will put some dummy content. This type of dummy content. So see this dummy content. So my one laptop is coming. Okay. Okay. Okay. Okay. So see this dummy content is coming. So my one left side is coming. One right side is coming. And I am reducing it. So see this is happening. Okay. So this is following throughout. Okay. Okay. Good. Now for this I will keep it like this. And what I have to do in this is to construct it. Which you can see right now. So I will show you in this. There are two boxes. One is this box. Okay. And the other is this library box. Okay. So one is a home box. And the other is a library box. Okay. So I will do both the boxes here. So I will make a home box. And I will make a library box. So what I will do here is simply. Dev.home and dev.library. Okay. Now see we write only in html. Dev.home. Dev.library. What is written in home? This is the home icon. Search icon. Now this is the home icon. I will press the control shift icon. I will click on the arrow here. I will click on home. This is also an SVG. Okay. So I got this SVG. I will right click on it. I will click on copy. I will click on copy element. I will come here. I will make a new file here. And I will write here. Home.svg. And here I will write here. I will write here. I will write here. I will write here. I will copy this SVG file here. And you should know what I did just now."
+}

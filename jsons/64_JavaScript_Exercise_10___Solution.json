@@ -1,0 +1,1853 @@
+{
+    "chunks": [
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 0.0,
+            "end": 4.0,
+            "text": " Exercise number 10, I gave you a question on a business name generator."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 4.0,
+            "end": 7.5,
+            "text": " And some of you solved it. Now I will tell you its solution."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 7.5,
+            "end": 11.5,
+            "text": " And after that we will see all those people who solved this question."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 11.5,
+            "end": 12.5,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 12.5,
+            "end": 17.0,
+            "text": " Like this video and write a 4 script on the comment section."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 17.0,
+            "end": 18.5,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 18.5,
+            "end": 27.5,
+            "text": " Exercise number 10, I gave you a question on a video number 602."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 27.5,
+            "end": 31.5,
+            "text": " So guys, I will tell you the solution of the exercise for the business generator."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 31.5,
+            "end": 35.5,
+            "text": " And after that we will give shout out to all those who solved it."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 35.5,
+            "end": 38.5,
+            "text": " So here you see I have made video number 64."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 38.5,
+            "end": 44.5,
+            "text": " And the question I gave you was video number 62."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 44.5,
+            "end": 54.5,
+            "text": " So I will make an index.html and solve it with the traditional script tag method."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 54.5,
+            "end": 56.5,
+            "text": " And why don't I write JavaScript here?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 56.5,
+            "end": 59.5,
+            "text": " Because we are making the same file, so I write JavaScript directly in the script tag."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 59.5,
+            "end": 60.5,
+            "text": " We can do that."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 60.5,
+            "end": 67.5,
+            "text": " So right now I will go to video number 62 and open this index.js."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 67.5,
+            "end": 69.5,
+            "text": " So I gave you three adjectives."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 69.5,
+            "end": 72.5,
+            "text": " I gave you three shop names and three other words."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 72.5,
+            "end": 77.5,
+            "text": " I said that you will choose one of these three."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 77.5,
+            "end": 78.5,
+            "text": " So what will I do?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 78.5,
+            "end": 80.5,
+            "text": " I will generate a random number."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 80.5,
+            "end": 85.5,
+            "text": " So I will write let rand is equal to mat.random."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 85.5,
+            "end": 88.5,
+            "text": " And this will generate a random number between 0 and 1."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 88.5,
+            "end": 96.5,
+            "text": " Now I will say that if my random number is less than 0.33."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 96.5,
+            "end": 100.5,
+            "text": " See what will happen when we talk about 30%."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 100.5,
+            "end": 108.5,
+            "text": " If I divide 100 from 1 to 100, then how will I divide 100 into 3?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 108.5,
+            "end": 116.5,
+            "text": " From 0 to 0.33 to 0.66 and from 0.66 to 100."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 116.5,
+            "end": 121.5,
+            "text": " Now how do I know how to break it into 3?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 121.5,
+            "end": 124.5,
+            "text": " So I did 1 by 3, 1 by 3, 1 by 3."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 124.5,
+            "end": 129.5,
+            "text": " Because 0.33 is 1 times 1 by 3 and 1 times 2 by 3."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 129.5,
+            "end": 131.5,
+            "text": " So this is 0 to 100, not 0 to 1."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 131.5,
+            "end": 134.5,
+            "text": " Now you generate any number, it will be in this range."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 134.5,
+            "end": 137.5,
+            "text": " Or it will be in this range."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 137.5,
+            "end": 141.5,
+            "text": " And these three differences are equal to the gap in both the numbers."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 141.5,
+            "end": 146.5,
+            "text": " So I have broken the interval between 0 and 1 in these three."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 146.5,
+            "end": 152.5,
+            "text": " So I have done this and after doing this I will say that if it reaches 0 to 0.33."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 152.5,
+            "end": 153.5,
+            "text": " So what to do?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 153.5,
+            "end": 156.5,
+            "text": " So you simply choose the first one."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 156.5,
+            "end": 160.5,
+            "text": " So if this is the first one, then let first is equal to 2."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 160.5,
+            "end": 166.5,
+            "text": " Or let's do one thing, we divide the name into three parts."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 166.5,
+            "end": 169.5,
+            "text": " Let first, second and third."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 169.5,
+            "end": 173.5,
+            "text": " I say that my business name is made up of first, second and third."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 173.5,
+            "end": 178.5,
+            "text": " If the random number is less than 0.33, then what will happen if the first is equal to 2?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 178.5,
+            "end": 181.5,
+            "text": " That will be our crazy."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 181.5,
+            "end": 186.5,
+            "text": " So I will say that first is equal to crazy."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 186.5,
+            "end": 188.5,
+            "text": " Or else what will happen?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 188.5,
+            "end": 190.5,
+            "text": " I will break it up like this."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 190.5,
+            "end": 192.5,
+            "text": " Or else what will happen?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 192.5,
+            "end": 204.5,
+            "text": " Else if rand lies between, rand is less than 0.66 and rand is greater than or equal to 0.33."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 204.5,
+            "end": 205.5,
+            "text": " Then what will we do?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 205.5,
+            "end": 213.5,
+            "text": " When we are doing this in this range between 0.33 and 0.66, then we will say update the first one to the second one."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 213.5,
+            "end": 216.5,
+            "text": " And that is our amazing."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 216.5,
+            "end": 220.5,
+            "text": " Or else we will do first."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 220.5,
+            "end": 226.5,
+            "text": " And I know that this is a lengthy program, but I had given you a challenge, you can't use it first."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 226.5,
+            "end": 231.5,
+            "text": " So we can't use it from that point of view."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 231.5,
+            "end": 232.5,
+            "text": " So I have generated first."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 232.5,
+            "end": 234.5,
+            "text": " Similarly I will generate second."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 234.5,
+            "end": 235.5,
+            "text": " So what will I do?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 235.5,
+            "end": 237.5,
+            "text": " I will press alt shift and down arrow."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 237.5,
+            "end": 241.5,
+            "text": " I will turn on the screencast mode so that you know what I am pressing."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 241.5,
+            "end": 242.5,
+            "text": " Alt shift and down arrow."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 242.5,
+            "end": 244.5,
+            "text": " And it has been duplicated."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 244.5,
+            "end": 250.5,
+            "text": " And I will write here let's generate the second word."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 250.5,
+            "end": 252.5,
+            "text": " Here I will do c control."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 252.5,
+            "end": 255.5,
+            "text": " Or I will do c control and say let's generate the first word."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 255.5,
+            "end": 257.5,
+            "text": " So here I have generated the first word."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 257.5,
+            "end": 261.5,
+            "text": " And here let's generate the second word."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 261.5,
+            "end": 266.5,
+            "text": " And let's generate the third word here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 266.5,
+            "end": 269.5,
+            "text": " T-H-I-R-D."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 269.5,
+            "end": 272.5,
+            "text": " So here where I was first I will do second."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 272.5,
+            "end": 276.5,
+            "text": " So I will copy it and do second here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 276.5,
+            "end": 277.5,
+            "text": " And oops."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 277.5,
+            "end": 280.5,
+            "text": " And the word that has been changed to second has been engine."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 280.5,
+            "end": 281.5,
+            "text": " Food has been changed."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 281.5,
+            "end": 284.5,
+            "text": " So this engine will come here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 284.5,
+            "end": 287.5,
+            "text": " Food will come here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 287.5,
+            "end": 290.5,
+            "text": " And the government will come here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 291.5,
+            "end": 295.5,
+            "text": " And after this I will do the same thing for bros limited and hub."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 295.5,
+            "end": 297.5,
+            "text": " Bros limited and hub."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 297.5,
+            "end": 299.5,
+            "text": " Bros came here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 299.5,
+            "end": 301.5,
+            "text": " This is limited."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 301.5,
+            "end": 303.5,
+            "text": " And this is hub."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 303.5,
+            "end": 307.5,
+            "text": " So I copied this hub and pasted here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 307.5,
+            "end": 309.5,
+            "text": " And here I will do third."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 309.5,
+            "end": 311.5,
+            "text": " And what will be our final word?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 311.5,
+            "end": 313.5,
+            "text": " It will be first plus second plus third."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 313.5,
+            "end": 315.5,
+            "text": " So I will do console.log."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 315.5,
+            "end": 316.5,
+            "text": " And I will use back tick."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 316.5,
+            "end": 318.5,
+            "text": " And what will be our first word?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 318.5,
+            "end": 320.5,
+            "text": " First we will do dollar."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 320.5,
+            "end": 322.5,
+            "text": " First we will use dollar."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 322.5,
+            "end": 324.5,
+            "text": " Then we will do space."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 324.5,
+            "end": 326.5,
+            "text": " And then we will do second."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 326.5,
+            "end": 328.5,
+            "text": " Then we will do space."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 328.5,
+            "end": 329.5,
+            "text": " Third."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 329.5,
+            "end": 331.5,
+            "text": " First second third."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 331.5,
+            "end": 334.5,
+            "text": " So as soon as I will preview it in browser and open console."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 334.5,
+            "end": 337.5,
+            "text": " So you see it will generate a name for me."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 337.5,
+            "end": 339.5,
+            "text": " Crazy engine pros."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 339.5,
+            "end": 341.5,
+            "text": " I will reload another name."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 341.5,
+            "end": 343.5,
+            "text": " And it is amazing foods limited."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 343.5,
+            "end": 345.5,
+            "text": " I will close it."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 345.5,
+            "end": 347.5,
+            "text": " I will reload."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 347.5,
+            "end": 349.5,
+            "text": " Amazing foods limited."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 349.5,
+            "end": 351.5,
+            "text": " Then I will do crazy engine bros."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 351.5,
+            "end": 353.5,
+            "text": " Then I will do amazing foods limited."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 353.5,
+            "end": 355.5,
+            "text": " Amazing foods limited."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 355.5,
+            "end": 357.5,
+            "text": " I have given fire garments hub."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 357.5,
+            "end": 359.5,
+            "text": " Amazing foods limited."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 359.5,
+            "end": 361.5,
+            "text": " Crazy engine bros."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 361.5,
+            "end": 363.5,
+            "text": " Crazy engine bros."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 363.5,
+            "end": 365.5,
+            "text": " Fire garments hub."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 365.5,
+            "end": 367.5,
+            "text": " So why is this amazing foods limited and fire garments hub?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 367.5,
+            "end": 369.5,
+            "text": " So I will have to check this."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 369.5,
+            "end": 371.5,
+            "text": " Okay I got it."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 371.5,
+            "end": 373.5,
+            "text": " So now I will have to update this random number."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 373.5,
+            "end": 375.5,
+            "text": " Because I will generate one random number."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 375.5,
+            "end": 377.5,
+            "text": " To choose my first."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 377.5,
+            "end": 379.5,
+            "text": " Then I will generate one random number."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 379.5,
+            "end": 381.5,
+            "text": " To generate my second."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 381.5,
+            "end": 383.5,
+            "text": " So I will generate this."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 383.5,
+            "end": 385.5,
+            "text": " Let's generate the."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 385.5,
+            "end": 387.5,
+            "text": " If there are 3 different matches."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 387.5,
+            "end": 389.5,
+            "text": " Then there will be different tosses."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 389.5,
+            "end": 391.5,
+            "text": " You will do all the same tosses."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 391.5,
+            "end": 393.5,
+            "text": " So I am doing this in different tosses."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 393.5,
+            "end": 395.5,
+            "text": " And now you will see it will be fun."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 395.5,
+            "end": 397.5,
+            "text": " Now I will reload."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 397.5,
+            "end": 399.5,
+            "text": " Amazing foods limited."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 399.5,
+            "end": 401.5,
+            "text": " And amazing garments hub."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 401.5,
+            "end": 403.5,
+            "text": " Fire garments hub. Crazy engine limited."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 403.5,
+            "end": 405.5,
+            "text": " So see this."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 405.5,
+            "end": 407.5,
+            "text": " So many names are generated."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 407.5,
+            "end": 409.5,
+            "text": " Fire garments bros."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 409.5,
+            "end": 411.5,
+            "text": " And you can do all the matches."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 411.5,
+            "end": 413.5,
+            "text": " If I take all these combinations."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 413.5,
+            "end": 415.5,
+            "text": " I took 3 3."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 415.5,
+            "end": 417.5,
+            "text": " Adjective shop name and 3 3."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 417.5,
+            "end": 419.5,
+            "text": " If I took more."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 419.5,
+            "end": 421.5,
+            "text": " Then maybe I could generate more unique names."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 421.5,
+            "end": 423.5,
+            "text": " So how did you like this solution."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 423.5,
+            "end": 425.5,
+            "text": " Do let me know in the comment section."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 425.5,
+            "end": 427.5,
+            "text": " Now I will give you a shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 427.5,
+            "end": 429.5,
+            "text": " And let's see who solved this question."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 429.5,
+            "end": 431.5,
+            "text": " I will turn off the camera."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 431.5,
+            "end": 433.5,
+            "text": " So that you can give a shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 433.5,
+            "end": 435.5,
+            "text": " So here I am going to open this video."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 435.5,
+            "end": 437.5,
+            "text": " The first one is the business name generator."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 437.5,
+            "end": 439.5,
+            "text": " And after opening it."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 439.5,
+            "end": 441.5,
+            "text": " I will scroll down."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 441.5,
+            "end": 443.5,
+            "text": " And I will sort it here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 443.5,
+            "end": 445.5,
+            "text": " Also our 5 million subscribers are completed."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 445.5,
+            "end": 447.5,
+            "text": " So in the comment section below."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 447.5,
+            "end": 449.5,
+            "text": " Congratulations for everyone."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 449.5,
+            "end": 451.5,
+            "text": " And there are many people in this."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 451.5,
+            "end": 453.5,
+            "text": " Because when we started the Sigma Web Development Code."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 453.5,
+            "end": 455.5,
+            "text": " So there were very few people."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 455.5,
+            "end": 457.5,
+            "text": " And now."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 457.5,
+            "end": 459.5,
+            "text": " People's number has increased."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 459.5,
+            "end": 461.5,
+            "text": " So I will quickly scroll it down."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 461.5,
+            "end": 463.5,
+            "text": " So as you can see here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 463.5,
+            "end": 465.5,
+            "text": " Shout out to Amazon."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 465.5,
+            "end": 467.5,
+            "text": " Shout out to Ankit Sahu."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 467.5,
+            "end": 469.5,
+            "text": " Let me see. I haven't used the arrays."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 469.5,
+            "end": 471.5,
+            "text": " Ankit Sahu's solution is amazing."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 471.5,
+            "end": 473.5,
+            "text": " I love it. It is a shortcut."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 473.5,
+            "end": 475.5,
+            "text": " But I love it. Why do I love it."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 475.5,
+            "end": 477.5,
+            "text": " Because they have used these objects."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 477.5,
+            "end": 479.5,
+            "text": " By making 3 objects."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 479.5,
+            "end": 481.5,
+            "text": " As random numbers."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 481.5,
+            "end": 483.5,
+            "text": " So their RAN1, RAN2 and RAN3."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 483.5,
+            "end": 485.5,
+            "text": " Random numbers."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 485.5,
+            "end": 487.5,
+            "text": " From 1 to 3."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 487.5,
+            "end": 489.5,
+            "text": " And they have used this object."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 489.5,
+            "end": 491.5,
+            "text": " To infer the key."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 491.5,
+            "end": 493.5,
+            "text": " So randomly this will pick one of these."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 493.5,
+            "end": 495.5,
+            "text": " And this will pick one of these."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 495.5,
+            "end": 497.5,
+            "text": " And finally."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 497.5,
+            "end": 499.5,
+            "text": " In a console log."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 499.5,
+            "end": 501.5,
+            "text": " They have generated this solution."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 501.5,
+            "end": 503.5,
+            "text": " Big shout out. Huge shout out to Ankit Sahu."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 503.5,
+            "end": 505.5,
+            "text": " A very good solution."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 505.5,
+            "end": 507.5,
+            "text": " I will tell everyone."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 507.5,
+            "end": 509.5,
+            "text": " To refer to Ankit's solution."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 509.5,
+            "end": 511.5,
+            "text": " I will tell you. The solution I have given you."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 511.5,
+            "end": 513.5,
+            "text": " Big shout out to him."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 513.5,
+            "end": 515.5,
+            "text": " And then to Ankit Sahu."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 515.5,
+            "end": 517.5,
+            "text": " And here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 517.5,
+            "end": 519.5,
+            "text": " Ashish Badboy."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 519.5,
+            "end": 521.5,
+            "text": " I told him."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 521.5,
+            "end": 523.5,
+            "text": " I don't want to use arrays."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 523.5,
+            "end": 525.5,
+            "text": " I want to see it."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 525.5,
+            "end": 527.5,
+            "text": " I really love it."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 527.5,
+            "end": 529.5,
+            "text": " So Ashish shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 529.5,
+            "end": 531.5,
+            "text": " Word of math shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 531.5,
+            "end": 533.5,
+            "text": " Mughal shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 533.5,
+            "end": 535.5,
+            "text": " Agarwal shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 535.5,
+            "end": 537.5,
+            "text": " Subaik shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 537.5,
+            "end": 539.5,
+            "text": " Shiva shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 539.5,
+            "end": 541.5,
+            "text": " Raj shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 541.5,
+            "end": 543.5,
+            "text": " Nehki shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 543.5,
+            "end": 545.5,
+            "text": " Nikhil shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 545.5,
+            "end": 547.5,
+            "text": " Agarwal shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 547.5,
+            "end": 549.5,
+            "text": " Aditya shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 549.5,
+            "end": 551.5,
+            "text": " Sandeep shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 551.5,
+            "end": 553.5,
+            "text": " Word of animate shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 553.5,
+            "end": 555.5,
+            "text": " Adilraza."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 555.5,
+            "end": 557.5,
+            "text": " Subedi shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 557.5,
+            "end": 559.5,
+            "text": " Adheeraj shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 559.5,
+            "end": 561.5,
+            "text": " Nehki shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 561.5,
+            "end": 563.5,
+            "text": " Sehf Ansari shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 563.5,
+            "end": 565.5,
+            "text": " Khizer shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 565.5,
+            "end": 567.5,
+            "text": " Saksham Singh shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 567.5,
+            "end": 569.5,
+            "text": " Prugam Raksha shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 569.5,
+            "end": 571.5,
+            "text": " Ankit Sahu shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 571.5,
+            "end": 573.5,
+            "text": " Mart and Mishra shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 573.5,
+            "end": 575.5,
+            "text": " Harshit Dagar shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 575.5,
+            "end": 577.5,
+            "text": " Rahul Kumar shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 577.5,
+            "end": 579.5,
+            "text": " Kodvesh Sari shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 579.5,
+            "end": 581.5,
+            "text": " User PX shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 581.5,
+            "end": 583.5,
+            "text": " Bilal Hasan shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 583.5,
+            "end": 585.5,
+            "text": " Shiva Narwade shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 585.5,
+            "end": 587.5,
+            "text": " Dipta Tanukundu shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 587.5,
+            "end": 589.5,
+            "text": " Coding Navigator shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 589.5,
+            "end": 591.5,
+            "text": " Adhanu Sharma shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 591.5,
+            "end": 593.5,
+            "text": " Camracer shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 593.5,
+            "end": 595.5,
+            "text": " Usman Mustafa shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 595.5,
+            "end": 597.5,
+            "text": " Lost Gamer shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 597.5,
+            "end": 599.5,
+            "text": " Vinay shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 599.5,
+            "end": 601.5,
+            "text": " Aftab shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 601.5,
+            "end": 603.5,
+            "text": " Deep Jyoti shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 603.5,
+            "end": 605.5,
+            "text": " Kodvedrahid shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 605.5,
+            "end": 607.5,
+            "text": " Arrays customer has not done it."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 607.5,
+            "end": 609.5,
+            "text": " They did it the same way."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 609.5,
+            "end": 611.5,
+            "text": " But I am not sure that they have generated"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 611.5,
+            "end": 613.5,
+            "text": " one random number."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 613.5,
+            "end": 615.5,
+            "text": " They have done it the same way."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 615.5,
+            "end": 617.5,
+            "text": " They have taken 10 combinations."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 617.5,
+            "end": 619.5,
+            "text": " But this is not a good approach."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 619.5,
+            "end": 621.5,
+            "text": " If I increase the number"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 621.5,
+            "end": 623.5,
+            "text": " instead of ABC"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 623.5,
+            "end": 625.5,
+            "text": " then you will face problems."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 625.5,
+            "end": 627.5,
+            "text": " So refer to the first solution"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 627.5,
+            "end": 629.5,
+            "text": " of Ankit Sao."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 629.5,
+            "end": 631.5,
+            "text": " Rohit you should have a good clarity."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 631.5,
+            "end": 633.5,
+            "text": " But I am glad that you have attempted."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 633.5,
+            "end": 635.5,
+            "text": " And you have attempted well."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 635.5,
+            "end": 637.5,
+            "text": " Then Chetan shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 637.5,
+            "end": 639.5,
+            "text": " Habibali shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 639.5,
+            "end": 641.5,
+            "text": " Harsh shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 641.5,
+            "end": 643.5,
+            "text": " And with this I will wrap up the shout outs."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 643.5,
+            "end": 645.5,
+            "text": " And in the coming exercise"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 645.5,
+            "end": 647.5,
+            "text": " more people will be given shout outs."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 647.5,
+            "end": 649.5,
+            "text": " So I hope you have enjoyed this question."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 649.5,
+            "end": 651.5,
+            "text": " And you have seen the solution."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 651.5,
+            "end": 653.5,
+            "text": " So from here you will get stronger."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 653.5,
+            "end": 655.5,
+            "text": " And when we will make projects"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 655.5,
+            "end": 657.5,
+            "text": " then you will get better."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 657.5,
+            "end": 659.5,
+            "text": " So I hope you have played this."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 659.5,
+            "end": 661.5,
+            "text": " You have access to all this."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 661.5,
+            "end": 663.5,
+            "text": " Don't forget to click on the bookmark."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 663.5,
+            "end": 665.5,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 665.5,
+            "end": 667.5,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 681.5,
+            "end": 683.5,
+            "text": " Thank you."
+        }
+    ],
+    "text": " Exercise number 10, I gave you a question on a business name generator. And some of you solved it. Now I will tell you its solution. And after that we will see all those people who solved this question. Let's go to the computer screen. Like this video and write a 4 script on the comment section. Let's roll the intro. Exercise number 10, I gave you a question on a video number 602. So guys, I will tell you the solution of the exercise for the business generator. And after that we will give shout out to all those who solved it. So here you see I have made video number 64. And the question I gave you was video number 62. So I will make an index.html and solve it with the traditional script tag method. And why don't I write JavaScript here? Because we are making the same file, so I write JavaScript directly in the script tag. We can do that. So right now I will go to video number 62 and open this index.js. So I gave you three adjectives. I gave you three shop names and three other words. I said that you will choose one of these three. So what will I do? I will generate a random number. So I will write let rand is equal to mat.random. And this will generate a random number between 0 and 1. Now I will say that if my random number is less than 0.33. See what will happen when we talk about 30%. If I divide 100 from 1 to 100, then how will I divide 100 into 3? From 0 to 0.33 to 0.66 and from 0.66 to 100. Now how do I know how to break it into 3? So I did 1 by 3, 1 by 3, 1 by 3. Because 0.33 is 1 times 1 by 3 and 1 times 2 by 3. So this is 0 to 100, not 0 to 1. Now you generate any number, it will be in this range. Or it will be in this range. And these three differences are equal to the gap in both the numbers. So I have broken the interval between 0 and 1 in these three. So I have done this and after doing this I will say that if it reaches 0 to 0.33. So what to do? So you simply choose the first one. So if this is the first one, then let first is equal to 2. Or let's do one thing, we divide the name into three parts. Let first, second and third. I say that my business name is made up of first, second and third. If the random number is less than 0.33, then what will happen if the first is equal to 2? That will be our crazy. So I will say that first is equal to crazy. Or else what will happen? I will break it up like this. Or else what will happen? Else if rand lies between, rand is less than 0.66 and rand is greater than or equal to 0.33. Then what will we do? When we are doing this in this range between 0.33 and 0.66, then we will say update the first one to the second one. And that is our amazing. Or else we will do first. And I know that this is a lengthy program, but I had given you a challenge, you can't use it first. So we can't use it from that point of view. So I have generated first. Similarly I will generate second. So what will I do? I will press alt shift and down arrow. I will turn on the screencast mode so that you know what I am pressing. Alt shift and down arrow. And it has been duplicated. And I will write here let's generate the second word. Here I will do c control. Or I will do c control and say let's generate the first word. So here I have generated the first word. And here let's generate the second word. And let's generate the third word here. T-H-I-R-D. So here where I was first I will do second. So I will copy it and do second here. And oops. And the word that has been changed to second has been engine. Food has been changed. So this engine will come here. Food will come here. And the government will come here. And after this I will do the same thing for bros limited and hub. Bros limited and hub. Bros came here. This is limited. And this is hub. So I copied this hub and pasted here. And here I will do third. And what will be our final word? It will be first plus second plus third. So I will do console.log. And I will use back tick. And what will be our first word? First we will do dollar. First we will use dollar. Then we will do space. And then we will do second. Then we will do space. Third. First second third. So as soon as I will preview it in browser and open console. So you see it will generate a name for me. Crazy engine pros. I will reload another name. And it is amazing foods limited. I will close it. I will reload. Amazing foods limited. Then I will do crazy engine bros. Then I will do amazing foods limited. Amazing foods limited. I have given fire garments hub. Amazing foods limited. Crazy engine bros. Crazy engine bros. Fire garments hub. So why is this amazing foods limited and fire garments hub? So I will have to check this. Okay I got it. So now I will have to update this random number. Because I will generate one random number. To choose my first. Then I will generate one random number. To generate my second. So I will generate this. Let's generate the. If there are 3 different matches. Then there will be different tosses. You will do all the same tosses. So I am doing this in different tosses. And now you will see it will be fun. Now I will reload. Amazing foods limited. And amazing garments hub. Fire garments hub. Crazy engine limited. So see this. So many names are generated. Fire garments bros. And you can do all the matches. If I take all these combinations. I took 3 3. Adjective shop name and 3 3. If I took more. Then maybe I could generate more unique names. So how did you like this solution. Do let me know in the comment section. Now I will give you a shout out. And let's see who solved this question. I will turn off the camera. So that you can give a shout out. So here I am going to open this video. The first one is the business name generator. And after opening it. I will scroll down. And I will sort it here. Also our 5 million subscribers are completed. So in the comment section below. Congratulations for everyone. And there are many people in this. Because when we started the Sigma Web Development Code. So there were very few people. And now. People's number has increased. So I will quickly scroll it down. So as you can see here. Shout out to Amazon. Shout out to Ankit Sahu. Let me see. I haven't used the arrays. Ankit Sahu's solution is amazing. I love it. It is a shortcut. But I love it. Why do I love it. Because they have used these objects. By making 3 objects. As random numbers. So their RAN1, RAN2 and RAN3. Random numbers. From 1 to 3. And they have used this object. To infer the key. So randomly this will pick one of these. And this will pick one of these. And finally. In a console log. They have generated this solution. Big shout out. Huge shout out to Ankit Sahu. A very good solution. I will tell everyone. To refer to Ankit's solution. I will tell you. The solution I have given you. Big shout out to him. And then to Ankit Sahu. And here. Ashish Badboy. I told him. I don't want to use arrays. I want to see it. I really love it. So Ashish shout out. Word of math shout out. Mughal shout out. Agarwal shout out. Subaik shout out. Shiva shout out. Raj shout out. Nehki shout out. Nikhil shout out. Agarwal shout out. Aditya shout out. Sandeep shout out. Word of animate shout out. Adilraza. Subedi shout out. Adheeraj shout out. Nehki shout out. Sehf Ansari shout out. Khizer shout out. Saksham Singh shout out. Prugam Raksha shout out. Ankit Sahu shout out. Mart and Mishra shout out. Harshit Dagar shout out. Rahul Kumar shout out. Kodvesh Sari shout out. User PX shout out. Bilal Hasan shout out. Shiva Narwade shout out. Dipta Tanukundu shout out. Coding Navigator shout out. Adhanu Sharma shout out. Camracer shout out. Usman Mustafa shout out. Lost Gamer shout out. Vinay shout out. Aftab shout out. Deep Jyoti shout out. Kodvedrahid shout out. Arrays customer has not done it. They did it the same way. But I am not sure that they have generated one random number. They have done it the same way. They have taken 10 combinations. But this is not a good approach. If I increase the number instead of ABC then you will face problems. So refer to the first solution of Ankit Sao. Rohit you should have a good clarity. But I am glad that you have attempted. And you have attempted well. Then Chetan shout out. Habibali shout out. Harsh shout out. And with this I will wrap up the shout outs. And in the coming exercise more people will be given shout outs. So I hope you have enjoyed this question. And you have seen the solution. So from here you will get stronger. And when we will make projects then you will get better. So I hope you have played this. You have access to all this. Don't forget to click on the bookmark. Thank you so much guys for watching this video. And I will see you next time. Thank you."
+}

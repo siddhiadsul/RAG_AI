@@ -1,0 +1,495 @@
+{
+    "chunks": [
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 0.0,
+            "end": 26.0,
+            "text": " In JavaScript, the concept of Async await is very important.  You will see a big codebase of any type of async await implementation.  In this video, we will see why Async await is so important and why it makes things much easier when it comes to dealing with promises.  And why we prefer Async await in our projects.  If you like this video, please comment below and let us know in the comment section."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 26.0,
+            "end": 55.0,
+            "text": " Let's roll the intro in the computer screen.  In this video, I will explain all the concepts in this video.  If you have seen this video, then if you had any problem in the previous video, then it would have ended.  I will give you the guarantee of this video.  But I will give you the guarantee of this video."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 55.0,
+            "end": 75.0,
+            "text": " I will start with this guarantee and the whole effort.  I have made a folder here and I will quickly open it and make an index.html.  So what is promise?  We have passed a callback function.  So what is promise?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 75.0,
+            "end": 95.0,
+            "text": " I will quickly toggle the word app and show you what is promise.  I will put script colon src and script.js.  I will make script.js.  Suppose I have a function.  And that is getData."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 95.0,
+            "end": 115.0,
+            "text": " So this getData function will bring data from the server or not.  How long will it take to get data?  I am doing console.log loading modules.  I am doing console.log loading modules.  I am doing console.log loading modules."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 115.0,
+            "end": 135.0,
+            "text": " I am doing something else.  So my code is running from bottom to bottom.  Now I have to load data.  You have to understand this.  Now process data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 135.0,
+            "end": 155.0,
+            "text": " Now we know what JavaScript does.  Now you have loaded data.  Now you want process data only when you load it.  But I want load data to wait.  Because how will the process data be?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 155.0,
+            "end": 175.0,
+            "text": " So we have to load a wait.  So what will we do?  GetData is equal to getData.  It cannot be done in a short time.  Because it will have to get data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 175.0,
+            "end": 195.0,
+            "text": " It will give you a promise.  It will give you a promise.  So getData will give you a promise.  Now to simulate the promise here.  We can do this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 195.0,
+            "end": 215.0,
+            "text": " So this is the way to make a promise for me.  I will not make this promise forever.  I will use fetch API.  And I am simulating this function.  And I will set timeout."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 215.0,
+            "end": 235.0,
+            "text": " And I will resolve with value 455.  It takes 3 seconds or 3.5 seconds.  So what will happen?  So I will run console.log data.  So you will see that the data is not there."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 235.0,
+            "end": 255.0,
+            "text": " It is a promise.  It is fulfilled later.  So whenever you print a promise object, it shows the timeout.  So ignore this.  But you should understand that it will take time to get this data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 255.0,
+            "end": 275.0,
+            "text": " Because it will take time to get this data, it is returning a promise.  I want to keep bringing this function.  And I am not doing the task.  I am not doing the task.  So basically I want to keep asynchronous JavaScript in control."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 275.0,
+            "end": 295.0,
+            "text": " Listen to me carefully.  See how JavaScript works.  So this works.  And this will work.  And this will work."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 295.0,
+            "end": 315.0,
+            "text": " So you will see that I will reload it and everything is printed.  So this promise is pending.  But the code below is not stopped.  So this is the benefit of asynchronous JavaScript.  But I want this to be not there until the data is there."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 315.0,
+            "end": 335.0,
+            "text": " So I have one way to do this.  So I will say data.then when the data is there, then run this function.  With value.  I will take v and do whatever I want to do.  So I will put all this in this code."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 335.0,
+            "end": 355.0,
+            "text": " But this approach is that we have to give a callback.  We gave callback function to dot then.  And then it will work.  I will show you this approach.  So this is the way to do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 355.0,
+            "end": 375.0,
+            "text": " But this is the way to do it.  But this is the way to do it.  This is the way to do it.  This filming method is used.  This is the approach."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 375.0,
+            "end": 395.0,
+            "text": " But can we do it better?  So this is the way to write a.sync.  I will write it and do the format document.  I will do it like this.  So I want this function to stop here."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 395.0,
+            "end": 415.0,
+            "text": " So I can make this function async.  Async function will work in the background.  So the benefit of making a.sync function is that  it will work in the background.  I mean this is the way to do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 415.0,
+            "end": 435.0,
+            "text": " This is the way to do it.  So I will show you everything.  So I have reloaded it.  So you can see everything.  But I want to wait for this async function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 435.0,
+            "end": 455.0,
+            "text": " So I will wait for this async function.  But to wait for it, I will have to make another function.  I will have to wrap it in a function.  So I will make a main function.  I will do it so that it is easier to wrap."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 455.0,
+            "end": 475.0,
+            "text": " So I have wrapped all the code.  I have wrapped it in a main function.  So I have wrapped it in a main function.  After wrapping this function,  I will make it color."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 475.0,
+            "end": 495.0,
+            "text": " So this will be the main function.  So you are waiting for this.  So this will be the end of this.  So this is the way to use this async function.  So for now, you can see that there should be an async function to use the await."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 495.0,
+            "end": 515.0,
+            "text": " So I am explaining it again.  And I have kept this function here.  This function will work.  Now if I don't write await here, it starts running in the background.  So I will wait for this async function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 515.0,
+            "end": 535.0,
+            "text": " And it will bring the value in the data.  So this is the end of this.  So I can use this async function.  So you should know this.  By the way, if you haven't accessed the nodes yet, then access them."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 535.0,
+            "end": 555.0,
+            "text": " If you don't understand, then the first question you should ask yourself is  whether you have read out the nodes.  If you haven't read out the nodes, then you should be saying that I don't understand.  If you haven't seen the video, then you should have written the code.  If you haven't read out the nodes, then you should be saying that I don't understand."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 555.0,
+            "end": 575.0,
+            "text": " So this is the async await.  So I have told you that this is a special syntax to work with promises.  And nothing else.  So I am explaining it again.  So whenever we make a promise,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 575.0,
+            "end": 595.0,
+            "text": " we get some functions that return the promise.  So this is the get data function.  So we are simulating a new promise.  Simulate getting data from a server.  So we are making a simulation."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 595.0,
+            "end": 615.0,
+            "text": " So wait for the code to run after 3 seconds.  Now I will duplicate this function.  Why do I duplicate?  Because I will convert this function to the actual function.  And I will tell you what fetch API is."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 615.0,
+            "end": 635.0,
+            "text": " Now I will take any dummy API and I am a big fan of JSON placeholder.  JSON placeholder is a free, fake, REST API.  So basically what is fetch API?  Which you can use in some way.  So let X is equal to, let X is equal to,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 635.0,
+            "end": 655.0,
+            "text": " fetch will return a promise.  And then I will say dot then.  And I will do that again.  So this is two promises.  This syntax sometimes seems confusing to people."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 655.0,
+            "end": 675.0,
+            "text": " But this is it.  So what is this doing?  I will prove this.  So let me reload this.  This is also identifying me."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 675.0,
+            "end": 695.0,
+            "text": " Let me see what is wrong.  So I am not doing any return here.  So if I return 455  But here I am loading this data.  So if I await this, this is my casing function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 695.0,
+            "end": 715.0,
+            "text": " I will wait for this fetch API to bring this data.  That data will come.  Then I will say let data is equal to await X.JSON.  So when we do X.JSON, it takes some time to parse in JSON.  And finally when we do console.log data, we get that data on this URL."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 715.0,
+            "end": 735.0,
+            "text": " So let me show you this.  So I will reload this.  I will slow the network.  So first we will see this.  Now the data is coming from the network."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 735.0,
+            "end": 755.0,
+            "text": " And when the data is coming from the network, you will get this printable.  So fetch API is used in this way.  In fetch, we have get request, post request options.  And to see the syntax of fetch API,  you can open its MNR."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 755.0,
+            "end": 775.0,
+            "text": " And we have to wait twice for fetch API to parse.  Because fetch API first returns this promise.  And then we parse it.  And then we also return this promise.  You can also parse in text."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 775.0,
+            "end": 795.0,
+            "text": " If I do this, you will see text here.  I will speed up the network speed.  So this is text, this is string.  If you want to parse in string form, you can do this.  Otherwise you can parse in JSON."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 795.0,
+            "end": 815.0,
+            "text": " Because most of the data we get is in JavaScript object.  And then in fetch API, you don't need to import any module.  You don't need to import any module.  So we made an async function that will bring data in the background.  And then we did this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 815.0,
+            "end": 835.0,
+            "text": " If I don't wait for it, what will happen then?  Will I get data in data? No, I will not.  I will reload it and you see I am getting promise pending.  So if I reload it,  you see promise and not data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 835.0,
+            "end": 855.0,
+            "text": " If you want to see data, I will return this data.  Then you will get this data.  So here I will reload it.  And the data that I have returned,  I have returned a promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 855.0,
+            "end": 875.0,
+            "text": " I have not waited for this promise to be resolved.  So if I want to wait for this promise to be settled,  I will write a wait.  Settle means resolve or reject.  Resolve means promise has"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 875.0,
+            "end": 895.0,
+            "text": " processed or I will say promise has settled  successfully. See these are very important terms and  you didn't understand. Reject means promise has  not settled successfully.  So I will not put this thing here."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 895.0,
+            "end": 915.0,
+            "text": " I will write it at the top.  It is very important. Very few people understand.  This concept is very few people understand.  See we made an async function and we ran it.  So what we will do is we will run this and that."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 915.0,
+            "end": 935.0,
+            "text": " We will wait for the data because it will take time to arrive.  So we will wait for the promise.  So this async function is returning a promise.  So what will happen here?  We will wait for this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 935.0,
+            "end": 955.0,
+            "text": " So here we have waited for this.  So this is pass as json.  So pass as json.  And here it will arrive.  So if you wait for this, you will get a promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 955.0,
+            "end": 975.0,
+            "text": " But we need data.  So we can run a lot of data.  You can do this.  So I would like to tell you that  if you want to use the post request of fetch API,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 975.0,
+            "end": 995.0,
+            "text": " you have an example of MDN.  You have to give additional options to use the post request.  Now I will show you one thing.  I have got this from MDN.  See this is a function of post data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 995.0,
+            "end": 1015.0,
+            "text": " You can give this in fetch.  If you have simple request in fetch,  then you can leave it as we have written simple in fetch.  But if you don't want to get, post, delete or any other request,  then you can specify the method."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1015.0,
+            "end": 1035.0,
+            "text": " You can specify the mode, cash, credentials, headers.  Sometimes we have to give a token in header.  So here we have specified the body as json.string.  So you can give the body as per the content type.  And if you get a template, then the data will arrive."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1035.0,
+            "end": 1055.0,
+            "text": " So I do a lot of search like this.  And then I remove all the comments.  And I mostly need method post.  Content type is what I need.  And after this, I get simple work."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1055.0,
+            "end": 1075.0,
+            "text": " I remove all the comments.  I don't remember the name of the extension.  But I will write it down and document it.  So if I want to cut the post request,  I will show you how to use this function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1075.0,
+            "end": 1095.0,
+            "text": " Post data is just a convenient function.  For example, you can use this function.  I want to show you that the json placeholder  has many examples to use in post request.  So I will show you."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1095.0,
+            "end": 1115.0,
+            "text": " You can use this function.  So to use this function,  they have also given an example.  If you want to do this,  then you can do this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1115.0,
+            "end": 1135.0,
+            "text": " But I am telling you that when you work on production projects,  you will need such examples.  But for now, I will do the post request.  I will document the format.  I will add it like this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1135.0,
+            "end": 1155.0,
+            "text": " I will do it like this.  If I reload it,  it says x.json is not a function.  So I have done the application json.  I have made a post request."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1155.0,
+            "end": 1175.0,
+            "text": " I am not getting data json.  But I think it is getting data json.  I will have to wait for it.  I will have to wait for it.  I will wait for it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1175.0,
+            "end": 1195.0,
+            "text": " Now I am getting the object.  You can do the post request, the delete request,  If you don't know what is the post request,  then you can do it.  If you are accessing this node,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1195.0,
+            "end": 1215.0,
+            "text": " then you can do it.  If you are accessing the website, then you can do it.  You can submit the post request data.  You can do it.  You can do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1215.0,
+            "end": 1235.0,
+            "text": " You can do it.  You can submit the file as well as the post request data.  You can submit files as well as the file.  You can submit way as per your request.  But you can resell a lot of data due to post requests."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1235.0,
+            "end": 1255.0,
+            "text": " Some of customers ours is a complex request like login or post request.  So for security problem, Ductis is done.  There is an options request for the process.  I will not go into detail in this video  Basically, there is a request on the server to know what is permitted and what is not"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1255.0,
+            "end": 1275.0,
+            "text": " This is a small request, so it is sent as an option request  Before performing a big operation on the server, it is not available  I will not go into much of the complications, when we will make the projects  I will tell you the actual usage of the complication  You will enjoy it, you may not enjoy it as much as the theory"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1275.0,
+            "end": 1295.0,
+            "text": " I believe that the concept of promise is difficult to grasp  I also grasped it, and today's day, I don't have any problem  It is very easy, it is very easy  It is a promise of code execution, it is thrown in the background  When it is done, you will take the value from that object"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1295.0,
+            "end": 1315.0,
+            "text": " There is one object that is referencing the code that is going to run in the background  When the code runs, you take the value from it  You can know whether it is rejected or fulfilled  You can understand it as a reference  You will get the code after doing it"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1315.0,
+            "end": 1335.0,
+            "text": " If you are going to ask me a question, I will put it in the promise  You will not get the comment  I have written so many codes, if you have not written it, then the biggest problem is here  The biggest problem is here  You can't understand any paid book, paid teacher"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1335.0,
+            "end": 1355.0,
+            "text": " What is the promise until you write it yourself  You should understand it as soon as possible  You should do your best  The day you understand it, you feel that you are right  You should write the code, you should take the laptop, or the replete"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1355.0,
+            "end": 1375.0,
+            "text": " If you have a laptop, well and good  Then you should do it in the laptop  So when you use all these things, you will understand it clearly  But I hope that I have explained the promise in this video  I want you to write the comment"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1375.0,
+            "end": 1395.0,
+            "text": " The rest is on practice  You will not see the clarity video on your mobile  I will go ahead without lecture  You will get all the updated codes on your laptop  When this video is uploaded, you will get all the updated codes on your laptop"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1395.0,
+            "end": 1421.0,
+            "text": " That's all for now, thank you so much for watching this video  I will see you next time  Thank you for watching this video"
+        }
+    ],
+    "text": " In JavaScript, the concept of Async await is very important. You will see a big codebase of any type of async await implementation. In this video, we will see why Async await is so important and why it makes things much easier when it comes to dealing with promises. And why we prefer Async await in our projects. If you like this video, please comment below and let us know in the comment section. Let's roll the intro in the computer screen. In this video, I will explain all the concepts in this video. If you have seen this video, then if you had any problem in the previous video, then it would have ended. I will give you the guarantee of this video. But I will give you the guarantee of this video. I will start with this guarantee and the whole effort. I have made a folder here and I will quickly open it and make an index.html. So what is promise? We have passed a callback function. So what is promise? I will quickly toggle the word app and show you what is promise. I will put script colon src and script.js. I will make script.js. Suppose I have a function. And that is getData. So this getData function will bring data from the server or not. How long will it take to get data? I am doing console.log loading modules. I am doing console.log loading modules. I am doing console.log loading modules. I am doing something else. So my code is running from bottom to bottom. Now I have to load data. You have to understand this. Now process data. Now we know what JavaScript does. Now you have loaded data. Now you want process data only when you load it. But I want load data to wait. Because how will the process data be? So we have to load a wait. So what will we do? GetData is equal to getData. It cannot be done in a short time. Because it will have to get data. It will give you a promise. It will give you a promise. So getData will give you a promise. Now to simulate the promise here. We can do this. So this is the way to make a promise for me. I will not make this promise forever. I will use fetch API. And I am simulating this function. And I will set timeout. And I will resolve with value 455. It takes 3 seconds or 3.5 seconds. So what will happen? So I will run console.log data. So you will see that the data is not there. It is a promise. It is fulfilled later. So whenever you print a promise object, it shows the timeout. So ignore this. But you should understand that it will take time to get this data. Because it will take time to get this data, it is returning a promise. I want to keep bringing this function. And I am not doing the task. I am not doing the task. So basically I want to keep asynchronous JavaScript in control. Listen to me carefully. See how JavaScript works. So this works. And this will work. And this will work. So you will see that I will reload it and everything is printed. So this promise is pending. But the code below is not stopped. So this is the benefit of asynchronous JavaScript. But I want this to be not there until the data is there. So I have one way to do this. So I will say data.then when the data is there, then run this function. With value. I will take v and do whatever I want to do. So I will put all this in this code. But this approach is that we have to give a callback. We gave callback function to dot then. And then it will work. I will show you this approach. So this is the way to do it. But this is the way to do it. But this is the way to do it. This is the way to do it. This filming method is used. This is the approach. But can we do it better? So this is the way to write a.sync. I will write it and do the format document. I will do it like this. So I want this function to stop here. So I can make this function async. Async function will work in the background. So the benefit of making a.sync function is that it will work in the background. I mean this is the way to do it. This is the way to do it. So I will show you everything. So I have reloaded it. So you can see everything. But I want to wait for this async function. So I will wait for this async function. But to wait for it, I will have to make another function. I will have to wrap it in a function. So I will make a main function. I will do it so that it is easier to wrap. So I have wrapped all the code. I have wrapped it in a main function. So I have wrapped it in a main function. After wrapping this function, I will make it color. So this will be the main function. So you are waiting for this. So this will be the end of this. So this is the way to use this async function. So for now, you can see that there should be an async function to use the await. So I am explaining it again. And I have kept this function here. This function will work. Now if I don't write await here, it starts running in the background. So I will wait for this async function. And it will bring the value in the data. So this is the end of this. So I can use this async function. So you should know this. By the way, if you haven't accessed the nodes yet, then access them. If you don't understand, then the first question you should ask yourself is whether you have read out the nodes. If you haven't read out the nodes, then you should be saying that I don't understand. If you haven't seen the video, then you should have written the code. If you haven't read out the nodes, then you should be saying that I don't understand. So this is the async await. So I have told you that this is a special syntax to work with promises. And nothing else. So I am explaining it again. So whenever we make a promise, we get some functions that return the promise. So this is the get data function. So we are simulating a new promise. Simulate getting data from a server. So we are making a simulation. So wait for the code to run after 3 seconds. Now I will duplicate this function. Why do I duplicate? Because I will convert this function to the actual function. And I will tell you what fetch API is. Now I will take any dummy API and I am a big fan of JSON placeholder. JSON placeholder is a free, fake, REST API. So basically what is fetch API? Which you can use in some way. So let X is equal to, let X is equal to, fetch will return a promise. And then I will say dot then. And I will do that again. So this is two promises. This syntax sometimes seems confusing to people. But this is it. So what is this doing? I will prove this. So let me reload this. This is also identifying me. Let me see what is wrong. So I am not doing any return here. So if I return 455 But here I am loading this data. So if I await this, this is my casing function. I will wait for this fetch API to bring this data. That data will come. Then I will say let data is equal to await X.JSON. So when we do X.JSON, it takes some time to parse in JSON. And finally when we do console.log data, we get that data on this URL. So let me show you this. So I will reload this. I will slow the network. So first we will see this. Now the data is coming from the network. And when the data is coming from the network, you will get this printable. So fetch API is used in this way. In fetch, we have get request, post request options. And to see the syntax of fetch API, you can open its MNR. And we have to wait twice for fetch API to parse. Because fetch API first returns this promise. And then we parse it. And then we also return this promise. You can also parse in text. If I do this, you will see text here. I will speed up the network speed. So this is text, this is string. If you want to parse in string form, you can do this. Otherwise you can parse in JSON. Because most of the data we get is in JavaScript object. And then in fetch API, you don't need to import any module. You don't need to import any module. So we made an async function that will bring data in the background. And then we did this. If I don't wait for it, what will happen then? Will I get data in data? No, I will not. I will reload it and you see I am getting promise pending. So if I reload it, you see promise and not data. If you want to see data, I will return this data. Then you will get this data. So here I will reload it. And the data that I have returned, I have returned a promise. I have not waited for this promise to be resolved. So if I want to wait for this promise to be settled, I will write a wait. Settle means resolve or reject. Resolve means promise has processed or I will say promise has settled successfully. See these are very important terms and you didn't understand. Reject means promise has not settled successfully. So I will not put this thing here. I will write it at the top. It is very important. Very few people understand. This concept is very few people understand. See we made an async function and we ran it. So what we will do is we will run this and that. We will wait for the data because it will take time to arrive. So we will wait for the promise. So this async function is returning a promise. So what will happen here? We will wait for this. So here we have waited for this. So this is pass as json. So pass as json. And here it will arrive. So if you wait for this, you will get a promise. But we need data. So we can run a lot of data. You can do this. So I would like to tell you that if you want to use the post request of fetch API, you have an example of MDN. You have to give additional options to use the post request. Now I will show you one thing. I have got this from MDN. See this is a function of post data. You can give this in fetch. If you have simple request in fetch, then you can leave it as we have written simple in fetch. But if you don't want to get, post, delete or any other request, then you can specify the method. You can specify the mode, cash, credentials, headers. Sometimes we have to give a token in header. So here we have specified the body as json.string. So you can give the body as per the content type. And if you get a template, then the data will arrive. So I do a lot of search like this. And then I remove all the comments. And I mostly need method post. Content type is what I need. And after this, I get simple work. I remove all the comments. I don't remember the name of the extension. But I will write it down and document it. So if I want to cut the post request, I will show you how to use this function. Post data is just a convenient function. For example, you can use this function. I want to show you that the json placeholder has many examples to use in post request. So I will show you. You can use this function. So to use this function, they have also given an example. If you want to do this, then you can do this. But I am telling you that when you work on production projects, you will need such examples. But for now, I will do the post request. I will document the format. I will add it like this. I will do it like this. If I reload it, it says x.json is not a function. So I have done the application json. I have made a post request. I am not getting data json. But I think it is getting data json. I will have to wait for it. I will have to wait for it. I will wait for it. Now I am getting the object. You can do the post request, the delete request, If you don't know what is the post request, then you can do it. If you are accessing this node, then you can do it. If you are accessing the website, then you can do it. You can submit the post request data. You can do it. You can do it. You can do it. You can submit the file as well as the post request data. You can submit files as well as the file. You can submit way as per your request. But you can resell a lot of data due to post requests. Some of customers ours is a complex request like login or post request. So for security problem, Ductis is done. There is an options request for the process. I will not go into detail in this video Basically, there is a request on the server to know what is permitted and what is not This is a small request, so it is sent as an option request Before performing a big operation on the server, it is not available I will not go into much of the complications, when we will make the projects I will tell you the actual usage of the complication You will enjoy it, you may not enjoy it as much as the theory I believe that the concept of promise is difficult to grasp I also grasped it, and today's day, I don't have any problem It is very easy, it is very easy It is a promise of code execution, it is thrown in the background When it is done, you will take the value from that object There is one object that is referencing the code that is going to run in the background When the code runs, you take the value from it You can know whether it is rejected or fulfilled You can understand it as a reference You will get the code after doing it If you are going to ask me a question, I will put it in the promise You will not get the comment I have written so many codes, if you have not written it, then the biggest problem is here The biggest problem is here You can't understand any paid book, paid teacher What is the promise until you write it yourself You should understand it as soon as possible You should do your best The day you understand it, you feel that you are right You should write the code, you should take the laptop, or the replete If you have a laptop, well and good Then you should do it in the laptop So when you use all these things, you will understand it clearly But I hope that I have explained the promise in this video I want you to write the comment The rest is on practice You will not see the clarity video on your mobile I will go ahead without lecture You will get all the updated codes on your laptop When this video is uploaded, you will get all the updated codes on your laptop That's all for now, thank you so much for watching this video I will see you next time Thank you for watching this video"
+}

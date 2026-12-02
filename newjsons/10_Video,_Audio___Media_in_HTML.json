@@ -1,0 +1,579 @@
+{
+    "chunks": [
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 0.0,
+            "end": 25.6,
+            "text": " In today's video, we will learn how to use audio, video and media elements in HTML.  We have seen in our very first video that we can embed videos in HTML.  Today I will tell you how to play video auto.  How can be put in muted video and how can you enable and disable video controls.  Along with that, we will also see a lot of audio that how can be shown in a page."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 25.6,
+            "end": 56.760000000000005,
+            "text": " So do like this video and stay tuned because the examples I have used are very effective for video tags.  Let's go in the video screen. Let's roll the intro.  Friends, this time I have made a folder called video 10 and I will not waste your time by opening the code with shift right click.  In fact, I will make it in index.st.  And today's video is about video."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 56.760000000000005,
+            "end": 68.64,
+            "text": " How to play video in an HTML file.  How to put in video.  How to put in audio.  How to put in media.  So adding video is very straightforward."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 68.64,
+            "end": 86.04,
+            "text": " I will copy it here which is our video tag.  It has an SRC attribute and some other attributes about it that I will discuss with you.  But first of all, I want to tell you that video SRC is equal to this.  So if you have video.mp4, then it will be played.  I have video.mp4."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 86.04,
+            "end": 106.96000000000001,
+            "text": " So let's see here and I have put it here with control and I will click here and preview it.  And you can see that this video has come.  Now it is a very big video, so what can I do to give it a bit?  So I can say that the bit is equal to 555 pixels and as I will do 555 pixels.  In fact, I do not need to write PX, I will just do 555."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 106.96000000000001,
+            "end": 123.48,
+            "text": " As we do not need to write PX in the image.  We do not need to write PX here.  So as soon as I did 555, I will do height is equal to 555 so that it becomes smaller.  In fact, I will make it smaller, I will do 255.  And you see, it came here."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 123.48,
+            "end": 131.2,
+            "text": " I will play it because I can play it in a controlled place.  Look, there is a better road than America.  What is my name?  Bobendra Jogi.  Where have you been to in the US?"
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 131.2,
+            "end": 142.04,
+            "text": " I have been to a lot of places in the US.  Bobendra Jogi.  So you can play video like this.  Now there are some attributes here, video tag.  Look, it is very simple to use video tag."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 142.04,
+            "end": 154.88,
+            "text": " You should have a video.  The path you have given the video, you have given it control.  So these controls will come.  You can download it, you can full screen it, you can mute it, you can do picture in picture.  All this automatically presents your browser."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 154.88,
+            "end": 164.92,
+            "text": " But let me tell you about some attributes.  The first attribute is SRC.  You must know that, put a video here.  The name of the video file is SRC.  This video file can also come from an external URL."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 165.0,
+            "end": 179.64,
+            "text": " If you don't understand, if I have uploaded a video on Amazon S3,  then I can also put a URL there.  I mean, it is not necessary that the file can be on your server or third party.  Now what controls do?  Arts, video controls like play, pause and volume."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 179.64,
+            "end": 195.23999999999998,
+            "text": " Which we saw here in Bobendra Jogi's video.  That you are getting the controls here.  Now what is this thing?  The browser automatically sees what control will be added in your video.  Then what will auto play automatically play like the page load."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 195.23999999999998,
+            "end": 202.0,
+            "text": " So I will put auto play here.  I will put auto play here.  Okay.  What do you see on the market road?  What is happening here?"
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 202.0,
+            "end": 207.92,
+            "text": " So see here.  It is good.  So you can see here that this is auto play.  Okay.  So I will remove the auto play from here."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 207.92,
+            "end": 219.48,
+            "text": " And our next attribute is loop.  That is, once our video is played, then it will be loop.  Like I show you.  What do you see?  Bobendra Jogi."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 219.48,
+            "end": 227.48000000000002,
+            "text": " Where do you see the market?  So this is started again.  Once I have finished this, it started again.  Okay.  So this loop works like this."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 227.48000000000002,
+            "end": 237.20000000000002,
+            "text": " Next attribute is muted.  Muted makes the video mute.  So if I write here muted.  Sometimes we want the video to be muted.  In fact, when I add videos here on code with ariq.com"
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 237.20000000000002,
+            "end": 246.24,
+            "text": " and I demonstrate something,  I am downloading a VSCode from here.  So I use muted attribute.  But I don't want that when I have recorded a video,  if there is any background noise, they will hear you."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 246.24,
+            "end": 254.24,
+            "text": " For example, I want to show you that this is the element.  So I will make a video by scrolling like this.  I will highlight it like this.  So I don't want the audio in it.  So I will mute it."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 254.24,
+            "end": 262.84000000000003,
+            "text": " So you can use muted attribute in your websites.  Then poster.  The poster is very important.  So I have an image here.  Download.jpg."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 262.84000000000003,
+            "end": 270.0,
+            "text": " Okay.  If I write here,  poster is equal to  and I write download.jpg.  So you will see something like this."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 270.0,
+            "end": 274.64,
+            "text": " Okay.  This is how it looks.  I will play it in the poster.  Then the video will be played.  So a thumbnail."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 274.64,
+            "end": 282.71999999999997,
+            "text": " Okay.  The thumbnail of the YouTube video is shown.  This is the poster attribute.  So you can use these attributes.  You know that Width and Height"
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 282.71999999999997,
+            "end": 293.88,
+            "text": " specify the dimension of the video.  Like I have written Width and Height.  So I hope you understood this.  Now,  the thing I want to tell you after this is audio."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 293.88,
+            "end": 302.03999999999996,
+            "text": " So this is for all the attributes of the video.  It is very straightforward.  I want you to make a website.  It was very good.  Which I am going to give you at the end of this video."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 302.03999999999996,
+            "end": 308.52,
+            "text": " In a quick quiz.  So do listen to a quick quiz.  In fact, I will put a quick quiz from the heading.  Okay.  So that I don't forget."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 309.67999999999995,
+            "end": 317.28,
+            "text": " I will give you this now.  And this is going to be a very interesting quiz.  And everyone should solve it.  But before that.  As you write audio,"
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 317.28,
+            "end": 325.28,
+            "text": " SRC comes here.  And I am putting SRC in Sachin.mp3.  So I will put it in Sachin.mp3.  Now look here.  I will reload it."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 325.28,
+            "end": 333.23999999999995,
+            "text": " And here the audio is not here.  Which is strange.  Let me see what is the problem here.  I will not put SRC equal to.  I will have to write controls here."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 333.23999999999995,
+            "end": 339.0,
+            "text": " So if I write with controls,  then I will not see audio.  See, now the audio is here.  I can see the controls here.  I can set the volume of it."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 339.0,
+            "end": 344.96,
+            "text": " So I will play this audio.  What is Sachin in Sachin?  It is a 90s Sachin.  Okay.  So this is our audio."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 344.96,
+            "end": 350.23999999999995,
+            "text": " If I mute it, then it will not work.  I can increase it further.  It is a 90s Sachin.  Okay.  You have seen it."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 350.23999999999995,
+            "end": 358.28,
+            "text": " So this is Sachin.mp3.  Now what we will do?  That we will see some attributes of this audio.  You know from SRC that.  Source."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 358.28,
+            "end": 363.71999999999997,
+            "text": " Video file.  Okay.  Then after that, you know the controls.  Play, pause, and volume.  Which we just saw."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 363.71999999999997,
+            "end": 370.32,
+            "text": " What will auto play?  It will play automatically.  I have played it here.  What is Sachin in Sachin?  It will play automatically."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 370.32,
+            "end": 378.84,
+            "text": " It will play automatically.  So what will auto play?  It will play automatically.  This is our audio.  After that, the next attribute is loop."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 378.84,
+            "end": 386.08,
+            "text": " What will loop do?  It will repeat it.  If I want to loop it, then I have played it.  I will loop it.  What is Sachin in Sachin?"
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 386.08,
+            "end": 390.52,
+            "text": " It is a 90s Sachin.  Once.  What is Sachin in Sachin?  Once again.  90s Sachin."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 390.52,
+            "end": 398.2,
+            "text": " So you saw it was repeated.  Means it was saved once.  Then it was saved again.  Because I had looped the audio.  So you saw it."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 398.2,
+            "end": 404.28,
+            "text": " Sachin.mp3 looped it.  Means it was saved once again.  Then it was saved again.  What is Sachin?  Sachin."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 404.28,
+            "end": 414.67999999999995,
+            "text": " It was repeated again.  Because this mp3 will play again and again.  So there are many cases of it.  When you want this mp3 to be repeated.  Okay."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 414.67999999999995,
+            "end": 425.32,
+            "text": " So if you want your mp3 to be repeated,  then you can use it.  Now after that, what will mutate?  It will mute the audio.  And definitely you don't want your audio to be muted by default."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 425.32,
+            "end": 436.64,
+            "text": " Most of the cases.  But we sometimes want the audio to be muted.  And we can say to the user that we have to listen to it and mute it.  Sachin what is it?  We do this when we have multiple audios."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 436.64,
+            "end": 445.68,
+            "text": " You want to show 5-6 audios once.  You can mute them.  The user who wants can play and mute it.  Okay.  So you have control over your hands."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 445.68,
+            "end": 452.92,
+            "text": " You can use it if you want.  Okay.  By combining it.  So I hope you understand this.  You will have fun."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 452.92,
+            "end": 463.0,
+            "text": " Now preload.  The most confusing attribute.  That's why I have explained it in codebidary.com.  The preload attribute can be evaluated.  The first value can be none."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 463.0,
+            "end": 474.48,
+            "text": " This is the default value.  It indicates that the browser should not preload the audio at all.  Okay.  Preload means that if you want the browser to fetch the data,  then you will use the preload attribute."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 474.48,
+            "end": 480.59999999999997,
+            "text": " Otherwise you won't use the preload attribute.  Okay.  Preload is equal to none.  It is the default value.  Preload is equal to metadata."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 480.64000000000004,
+            "end": 491.92,
+            "text": " It means that the browser will preload the data.  That means that the information about the audio file will be preloaded.  That means it will be preloaded from the beginning.  And auto-load means that the browser will preload the entire audio.  Okay."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 491.92,
+            "end": 502.28000000000003,
+            "text": " So preload is equal to auto.  If I do it, it will be downloaded and automatically loaded.  So that when the user plays, the audio will be saved.  Okay.  So preload attribute works."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 502.28000000000003,
+            "end": 515.4,
+            "text": " And in interviews, it is often asked what preload attribute is.  So you should know what preload attribute is.  Before moving on, I want you to share this playlist with your friends.  Because I am seeing that the interest is declining a lot.  Like we are moving forward in the videos."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 515.4,
+            "end": 531.12,
+            "text": " I request you to like this video.  And along with that, as you are phoning this repository, you have to start it.  Okay.  Your likes and your likes will help me a lot in bringing such free courses.  So this was about audio and video tags."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 531.12,
+            "end": 543.12,
+            "text": " Okay.  I have also told you all the attributes.  And you all have to use this.  I will give you all the images so that you can try out this thing.  Now a lot of people were asking if we can use the replete."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 543.12,
+            "end": 554.4,
+            "text": " Look, I have not used the replete in this course.  But replete.com is an amazing website.  If you want, you can use it in your phone.  HTML, if you want to run it.  It is also a replete app for iOS."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 554.4,
+            "end": 567.72,
+            "text": " It is also for Android.  So now you can try it out.  A lot of people are asking how to record in your phone.  But what I want to do is that the VS Code, which most of the people want to use, prefer.  So I thought why not make videos in VS Code."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 567.72,
+            "end": 586.92,
+            "text": " But I personally use a lot of repletes.  In fact, videos also come in repletes.  The next topic is SVG, related to media.  SVG is a format in which you can create images of high graphics vector images.  So you will copy and you can basically make circles in it."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 586.92,
+            "end": 603.56,
+            "text": " So SVG is used in the same way that is used in our IMG tab.  So look, if I put SVG here, then this SVG will come here.  So look, this circle and SVG came here.  Video, audio, SVG were these line elements.  So we are getting to see one line."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 603.56,
+            "end": 619.88,
+            "text": " Okay, you have seen here.  Now what is here that you can save SVG file separately.  You can save a separate SVG file separately.  So if I write here that img.svg and save SVG content.  So if I write here img and write it."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 619.88,
+            "end": 636.12,
+            "text": " And I will write img.svg.  So you see here that I did not get to see this image.  If I write here and write my SVG image, then you see here that my SVG image came like this.  But I did not get to see SVG.  Why did this happen?"
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 636.2,
+            "end": 655.64,
+            "text": " This happened because SVG is written in the SVG file in browser.  And you can see that you will put a declaration if you want to see SVG file in browser.  I will show you.  So I wrote here SVG file not showing.  So here is the answer of stack overflow which will tell you."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 655.64,
+            "end": 664.12,
+            "text": " So you have to write this.  I will show you.  XML, look at this.  You have to add this.  It is called namespace declaration."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 664.12,
+            "end": 677.24,
+            "text": " So you have to add this SVG.  And now you see here that SVG is visible.  So this is very important.  And many people will get stuck in this problem whenever you make websites in future.  I will keep getting stuck."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 677.24,
+            "end": 688.04,
+            "text": " So I am telling you that the problem that you got stuck in, I already told you.  You did not get any problem.  I told you the problem and the solution.  Next topic is iframes.  Iframes is also a very simple thing."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 688.04,
+            "end": 703.72,
+            "text": " You can embed your website from iframes.  If I want to embed this web page.  I can use iframes like this.  So I wrote iframes and I will copy this URL.  And paste it here."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 703.72,
+            "end": 717.24,
+            "text": " And you see here that the website is embedded.  So in iframes.  You will definitely want to embed in big iframes.  But if you want to embed it, you can do it like this.  I will increase the height of it."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 717.24,
+            "end": 725.24,
+            "text": " So width is equal to width.  Width is equal to 122.  Height is equal to 444.  Okay.  Suppose."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 725.24,
+            "end": 732.84,
+            "text": " So this is how it came out.  Now definitely if you were coming in this width.  So it came in this line.  But I will increase the width a little.  I will increase the width later."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 733.96,
+            "end": 739.64,
+            "text": " 322.  Okay.  So see here.  The entire website is embedded.  You see."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 739.64,
+            "end": 749.5600000000001,
+            "text": " So you can embed a website.  Another use of iframes is YouTube video.  If you want to share YouTube video.  Click on embed here.  It will give you iframe code."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 749.56,
+            "end": 759.0799999999999,
+            "text": " And you can start it here in any way.  If you want to start at a particular time.  You can do that here.  The point where you will share it.  That time comes here."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 759.0799999999999,
+            "end": 767.0799999999999,
+            "text": " I will show you.  I want to start from here.  Okay.  Suppose start video from here.  So what I will do is click on share."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 767.0799999999999,
+            "end": 775.0799999999999,
+            "text": " After clicking on share, I will click on embed.  I will start at 1219.  And I will copy it.  Here is the copy button.  And I will put it in my code here."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 775.0799999999999,
+            "end": 783.3199999999999,
+            "text": " So I will comment this iframe.  And I will put it in the iframe below.  Okay.  I will do the word wrap.  So that you get the right code."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 783.3199999999999,
+            "end": 791.16,
+            "text": " So what I will do now is.  After pasting it.  I will show you the document.  See this video is embedded here.  Okay."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 791.16,
+            "end": 803.16,
+            "text": " So I hope you understood this.  And media is only this much in HTML.  Pretty much.  In every topic you will get to see a lot of things.  But pretty much that's all about media."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 803.16,
+            "end": 812.44,
+            "text": " In HTML audio, video, media is just this much.  This is what you will use 95% of the times.  Okay.  Now I will give you a quick quiz.  And your quick quiz is."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 812.44,
+            "end": 826.12,
+            "text": " Create a website which shows videos of different categories.  Okay.  And audios of different categories.  You can use YouTube videos in an iframe.  Using YouTube's embedding feature."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 826.12,
+            "end": 834.6,
+            "text": " Okay.  So what you have to do is.  You have to make a website.  In which you will get a lot of content.  Now you will use video audio tags."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 834.6,
+            "end": 844.36,
+            "text": " And use this share feature of YouTube.  Like I did this video.  You can also do this.  And make a great website.  And show me."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 844.36,
+            "end": 854.76,
+            "text": " If you want you can give me a GitHub comment.  And if you want you can also tell me a code.  Or explain.  But do try this quiz.  And write down sigma batch op in the comment section."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 854.76,
+            "end": 862.6,
+            "text": " Access this playlist.  Like the video.  Write down sigma batch op.  That's all for now.  Thank you so much for watching this video."
+        },
+        {
+            "number": "10",
+            "title": "Video, Audio & Media in HTML",
+            "start": 862.6,
+            "end": 865.0,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " In today's video, we will learn how to use audio, video and media elements in HTML. We have seen in our very first video that we can embed videos in HTML. Today I will tell you how to play video auto. How can be put in muted video and how can you enable and disable video controls. Along with that, we will also see a lot of audio that how can be shown in a page. So do like this video and stay tuned because the examples I have used are very effective for video tags. Let's go in the video screen. Let's roll the intro. Friends, this time I have made a folder called video 10 and I will not waste your time by opening the code with shift right click. In fact, I will make it in index.st. And today's video is about video. How to play video in an HTML file. How to put in video. How to put in audio. How to put in media. So adding video is very straightforward. I will copy it here which is our video tag. It has an SRC attribute and some other attributes about it that I will discuss with you. But first of all, I want to tell you that video SRC is equal to this. So if you have video.mp4, then it will be played. I have video.mp4. So let's see here and I have put it here with control and I will click here and preview it. And you can see that this video has come. Now it is a very big video, so what can I do to give it a bit? So I can say that the bit is equal to 555 pixels and as I will do 555 pixels. In fact, I do not need to write PX, I will just do 555. As we do not need to write PX in the image. We do not need to write PX here. So as soon as I did 555, I will do height is equal to 555 so that it becomes smaller. In fact, I will make it smaller, I will do 255. And you see, it came here. I will play it because I can play it in a controlled place. Look, there is a better road than America. What is my name? Bobendra Jogi. Where have you been to in the US? I have been to a lot of places in the US. Bobendra Jogi. So you can play video like this. Now there are some attributes here, video tag. Look, it is very simple to use video tag. You should have a video. The path you have given the video, you have given it control. So these controls will come. You can download it, you can full screen it, you can mute it, you can do picture in picture. All this automatically presents your browser. But let me tell you about some attributes. The first attribute is SRC. You must know that, put a video here. The name of the video file is SRC. This video file can also come from an external URL. If you don't understand, if I have uploaded a video on Amazon S3, then I can also put a URL there. I mean, it is not necessary that the file can be on your server or third party. Now what controls do? Arts, video controls like play, pause and volume. Which we saw here in Bobendra Jogi's video. That you are getting the controls here. Now what is this thing? The browser automatically sees what control will be added in your video. Then what will auto play automatically play like the page load. So I will put auto play here. I will put auto play here. Okay. What do you see on the market road? What is happening here? So see here. It is good. So you can see here that this is auto play. Okay. So I will remove the auto play from here. And our next attribute is loop. That is, once our video is played, then it will be loop. Like I show you. What do you see? Bobendra Jogi. Where do you see the market? So this is started again. Once I have finished this, it started again. Okay. So this loop works like this. Next attribute is muted. Muted makes the video mute. So if I write here muted. Sometimes we want the video to be muted. In fact, when I add videos here on code with ariq.com and I demonstrate something, I am downloading a VSCode from here. So I use muted attribute. But I don't want that when I have recorded a video, if there is any background noise, they will hear you. For example, I want to show you that this is the element. So I will make a video by scrolling like this. I will highlight it like this. So I don't want the audio in it. So I will mute it. So you can use muted attribute in your websites. Then poster. The poster is very important. So I have an image here. Download.jpg. Okay. If I write here, poster is equal to and I write download.jpg. So you will see something like this. Okay. This is how it looks. I will play it in the poster. Then the video will be played. So a thumbnail. Okay. The thumbnail of the YouTube video is shown. This is the poster attribute. So you can use these attributes. You know that Width and Height specify the dimension of the video. Like I have written Width and Height. So I hope you understood this. Now, the thing I want to tell you after this is audio. So this is for all the attributes of the video. It is very straightforward. I want you to make a website. It was very good. Which I am going to give you at the end of this video. In a quick quiz. So do listen to a quick quiz. In fact, I will put a quick quiz from the heading. Okay. So that I don't forget. I will give you this now. And this is going to be a very interesting quiz. And everyone should solve it. But before that. As you write audio, SRC comes here. And I am putting SRC in Sachin.mp3. So I will put it in Sachin.mp3. Now look here. I will reload it. And here the audio is not here. Which is strange. Let me see what is the problem here. I will not put SRC equal to. I will have to write controls here. So if I write with controls, then I will not see audio. See, now the audio is here. I can see the controls here. I can set the volume of it. So I will play this audio. What is Sachin in Sachin? It is a 90s Sachin. Okay. So this is our audio. If I mute it, then it will not work. I can increase it further. It is a 90s Sachin. Okay. You have seen it. So this is Sachin.mp3. Now what we will do? That we will see some attributes of this audio. You know from SRC that. Source. Video file. Okay. Then after that, you know the controls. Play, pause, and volume. Which we just saw. What will auto play? It will play automatically. I have played it here. What is Sachin in Sachin? It will play automatically. It will play automatically. So what will auto play? It will play automatically. This is our audio. After that, the next attribute is loop. What will loop do? It will repeat it. If I want to loop it, then I have played it. I will loop it. What is Sachin in Sachin? It is a 90s Sachin. Once. What is Sachin in Sachin? Once again. 90s Sachin. So you saw it was repeated. Means it was saved once. Then it was saved again. Because I had looped the audio. So you saw it. Sachin.mp3 looped it. Means it was saved once again. Then it was saved again. What is Sachin? Sachin. It was repeated again. Because this mp3 will play again and again. So there are many cases of it. When you want this mp3 to be repeated. Okay. So if you want your mp3 to be repeated, then you can use it. Now after that, what will mutate? It will mute the audio. And definitely you don't want your audio to be muted by default. Most of the cases. But we sometimes want the audio to be muted. And we can say to the user that we have to listen to it and mute it. Sachin what is it? We do this when we have multiple audios. You want to show 5-6 audios once. You can mute them. The user who wants can play and mute it. Okay. So you have control over your hands. You can use it if you want. Okay. By combining it. So I hope you understand this. You will have fun. Now preload. The most confusing attribute. That's why I have explained it in codebidary.com. The preload attribute can be evaluated. The first value can be none. This is the default value. It indicates that the browser should not preload the audio at all. Okay. Preload means that if you want the browser to fetch the data, then you will use the preload attribute. Otherwise you won't use the preload attribute. Okay. Preload is equal to none. It is the default value. Preload is equal to metadata. It means that the browser will preload the data. That means that the information about the audio file will be preloaded. That means it will be preloaded from the beginning. And auto-load means that the browser will preload the entire audio. Okay. So preload is equal to auto. If I do it, it will be downloaded and automatically loaded. So that when the user plays, the audio will be saved. Okay. So preload attribute works. And in interviews, it is often asked what preload attribute is. So you should know what preload attribute is. Before moving on, I want you to share this playlist with your friends. Because I am seeing that the interest is declining a lot. Like we are moving forward in the videos. I request you to like this video. And along with that, as you are phoning this repository, you have to start it. Okay. Your likes and your likes will help me a lot in bringing such free courses. So this was about audio and video tags. Okay. I have also told you all the attributes. And you all have to use this. I will give you all the images so that you can try out this thing. Now a lot of people were asking if we can use the replete. Look, I have not used the replete in this course. But replete.com is an amazing website. If you want, you can use it in your phone. HTML, if you want to run it. It is also a replete app for iOS. It is also for Android. So now you can try it out. A lot of people are asking how to record in your phone. But what I want to do is that the VS Code, which most of the people want to use, prefer. So I thought why not make videos in VS Code. But I personally use a lot of repletes. In fact, videos also come in repletes. The next topic is SVG, related to media. SVG is a format in which you can create images of high graphics vector images. So you will copy and you can basically make circles in it. So SVG is used in the same way that is used in our IMG tab. So look, if I put SVG here, then this SVG will come here. So look, this circle and SVG came here. Video, audio, SVG were these line elements. So we are getting to see one line. Okay, you have seen here. Now what is here that you can save SVG file separately. You can save a separate SVG file separately. So if I write here that img.svg and save SVG content. So if I write here img and write it. And I will write img.svg. So you see here that I did not get to see this image. If I write here and write my SVG image, then you see here that my SVG image came like this. But I did not get to see SVG. Why did this happen? This happened because SVG is written in the SVG file in browser. And you can see that you will put a declaration if you want to see SVG file in browser. I will show you. So I wrote here SVG file not showing. So here is the answer of stack overflow which will tell you. So you have to write this. I will show you. XML, look at this. You have to add this. It is called namespace declaration. So you have to add this SVG. And now you see here that SVG is visible. So this is very important. And many people will get stuck in this problem whenever you make websites in future. I will keep getting stuck. So I am telling you that the problem that you got stuck in, I already told you. You did not get any problem. I told you the problem and the solution. Next topic is iframes. Iframes is also a very simple thing. You can embed your website from iframes. If I want to embed this web page. I can use iframes like this. So I wrote iframes and I will copy this URL. And paste it here. And you see here that the website is embedded. So in iframes. You will definitely want to embed in big iframes. But if you want to embed it, you can do it like this. I will increase the height of it. So width is equal to width. Width is equal to 122. Height is equal to 444. Okay. Suppose. So this is how it came out. Now definitely if you were coming in this width. So it came in this line. But I will increase the width a little. I will increase the width later. 322. Okay. So see here. The entire website is embedded. You see. So you can embed a website. Another use of iframes is YouTube video. If you want to share YouTube video. Click on embed here. It will give you iframe code. And you can start it here in any way. If you want to start at a particular time. You can do that here. The point where you will share it. That time comes here. I will show you. I want to start from here. Okay. Suppose start video from here. So what I will do is click on share. After clicking on share, I will click on embed. I will start at 1219. And I will copy it. Here is the copy button. And I will put it in my code here. So I will comment this iframe. And I will put it in the iframe below. Okay. I will do the word wrap. So that you get the right code. So what I will do now is. After pasting it. I will show you the document. See this video is embedded here. Okay. So I hope you understood this. And media is only this much in HTML. Pretty much. In every topic you will get to see a lot of things. But pretty much that's all about media. In HTML audio, video, media is just this much. This is what you will use 95% of the times. Okay. Now I will give you a quick quiz. And your quick quiz is. Create a website which shows videos of different categories. Okay. And audios of different categories. You can use YouTube videos in an iframe. Using YouTube's embedding feature. Okay. So what you have to do is. You have to make a website. In which you will get a lot of content. Now you will use video audio tags. And use this share feature of YouTube. Like I did this video. You can also do this. And make a great website. And show me. If you want you can give me a GitHub comment. And if you want you can also tell me a code. Or explain. But do try this quiz. And write down sigma batch op in the comment section. Access this playlist. Like the video. Write down sigma batch op. That's all for now. Thank you so much for watching this video. And I will see you next time."
+}

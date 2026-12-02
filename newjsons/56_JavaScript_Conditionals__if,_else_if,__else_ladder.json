@@ -1,0 +1,866 @@
+{
+    "chunks": [
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 0.0,
+            "end": 10.84,
+            "text": " Sometimes we use something to meet the condition of JavaScript  And for this we use the JavaScript conditionals  What happens if else?  Why do we have to use?  There are other options in JavaScript"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 10.84,
+            "end": 21.68,
+            "text": " To apply the if else, we will quickly understand in this video  And I will make your understanding very good  You just like this video and write in the comment section below  Sign up for the batch  Let's go to the computer screen"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 21.68,
+            "end": 39.519999999999996,
+            "text": " Let's roll the intro  So guys I have come to my computer screen  And as you can see, I have opened the notes  Which you can access by going to codebidali.com  Slash notes"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 39.519999999999996,
+            "end": 50.16,
+            "text": " Or you can click on the JavaScript PDF notes  It will open, okay  But I have already opened the notes  And I will show you how you can work with conditionals  And expressions in JavaScript"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 50.16,
+            "end": 62.400000000000006,
+            "text": " So here I will make a folder named video56  Video56  Wow, we have reached the video of 56  It's quite fun of course  And I want to make such dangerous websites"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 62.400000000000006,
+            "end": 75.48,
+            "text": " That we can enjoy seeing  I will take index.html and index.js  And I will run my program with the notes  Because I want you to know the expect of the notes  When we will do something with a specific browser"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 75.48,
+            "end": 94.4,
+            "text": " Then we will see how we can do all the things in script.js  Now I will simply write console.log  Hello, I am conditional tutorial  And if I run it, I will show you something  Go to extension and go to code runner"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 94.4,
+            "end": 106.72,
+            "text": " Install the extension named code runner  And as soon as you install the extension named code runner  You will get a play button  You will click on it, it will run your conditional tutorial  Now there is another setting in it"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 106.72,
+            "end": 119.8,
+            "text": " I don't want to bore you, it's a very important setting  There is another setting, you will go to settings  And if you write code runner  Then you will get to see  If you want to run in terminal"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 119.8,
+            "end": 133.08,
+            "text": " Then there is an option called running terminal in code runner  Which I can't find  I will write terminal, I will show it now  I will show it now, where it went  I will quickly find it and check"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 133.08,
+            "end": 143.0,
+            "text": " And now I will run any code  So it will run in my terminal  Like I was running first, it will run like this  So whatever we will do, it will run in our terminal  One more trick, I will tell you about VS code"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 143.0,
+            "end": 151.76,
+            "text": " That you can make a terminal a tab  Suppose I have closed this  I can make a terminal a tab by tracking it  Very few people know this  I am telling you from experience"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 151.76,
+            "end": 160.76,
+            "text": " I also get to know a lot of things  Which I will tell you  If you click on the code, then here  If you run it like this, then it will run here  It will take you directly to this tab"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 160.76,
+            "end": 167.96,
+            "text": " So it becomes very convenient  Both things are side by side  Code output, code output, output output  Okay, good  So what are the conditional statements"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 167.96,
+            "end": 179.56,
+            "text": " We saw that in JavaScript, we have numbers  We have strings  We have objects, there are a lot of things  Suppose I say here  Let A is equal to"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 179.56,
+            "end": 192.56,
+            "text": " Or I say A is equal to  And I write here 45  Now I can configure JavaScript like this  If A is greater than  I will say A is greater than 18"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 192.56,
+            "end": 202.56,
+            "text": " Then what will we do?  We will say console.log  You can drive  Otherwise we will say else  Console.log"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 202.56,
+            "end": 213.56,
+            "text": " You cannot drive  And I will run it like this  By the way, let me tell you one more thing  In JavaScript, the semicolon is optional  But it is always a good idea if you put a semicolon"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 213.56,
+            "end": 225.56,
+            "text": " You will run it  You can drive because it is greater than 18  If this is 5, then what will the program do?  First, you will see what is greater than 18  5 is greater than 18 is false"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 225.56,
+            "end": 239.56,
+            "text": " Because there is a false in it  If there is a false in it, then it goes to else  If it is not there, then it will go to the mug  If it is not there, then it will go to the mug  If it is not there, then it will come here"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 239.56,
+            "end": 253.56,
+            "text": " And here you cannot drive  If I run it, then you can see it like this  So, this is how if else statements work  Now, here what I have written here is the condition  This is our if statement"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 253.56,
+            "end": 264.56,
+            "text": " And this is if block  This is our else block  I told you about the block in the last video  What is the block scope?  I told you that the let is the scope block"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 264.56,
+            "end": 278.56,
+            "text": " And the variables that are made from it  They are called block scope variables  And if you make it from where, then it makes the variables of your global scope  So, while using the where  We will use the let and const"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 278.56,
+            "end": 290.56,
+            "text": " We will do all the projects and videos  Now there are some operators in JavaScript  And you have to divide it by plus or minus  But this is an exponential operator  About which I want to tell you"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 290.56,
+            "end": 300.56,
+            "text": " That if I do it here  Let grace is equal to  I mean, I say grace is equal to 2  I say I give 2 of grace  If your age is greater than"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 300.56,
+            "end": 308.56,
+            "text": " Or age minus grace  And I will write it in the bracket  So that it is evaluated first  Age minus grace  I hope you understand"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 308.56,
+            "end": 317.56,
+            "text": " Age minus grace will be evaluated  If it is greater than 18  Then what will you do?  You can drive it, it will print  So, what will be 5 minus 2?"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 317.56,
+            "end": 324.56,
+            "text": " In fact, I should do it in the age plus  Because I am giving grace  So, if anyone says just 17  Then you will get 2 grace  And he can drive it"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 324.56,
+            "end": 337.56,
+            "text": " So, if I run it, you can drive it  And if I just lock console.  And I say age plus grace  So, you see here  The value of age plus grace is 19"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 337.56,
+            "end": 343.56,
+            "text": " So, what is this?  This is an operator  If I do age here  Suppose 3  And I do age multiply by grace"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 343.56,
+            "end": 349.56,
+            "text": " So, you know what will happen  And you also know that  If I do minus here  Or divide times here  So, you will say"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 349.56,
+            "end": 358.56,
+            "text": " This is our time waste  Because we know to divide times  But if I say age times grace  Star grace  So, what is this?"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 358.56,
+            "end": 365.56,
+            "text": " This is the exponentiation operator  3 to the power 2  This will print 9  So, I will show you  So, this is plus minus times divide"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 365.56,
+            "end": 374.56,
+            "text": " And after this  It has printed the exponentiation  So, this is it  Now, here is a modulus operator  What is modulus operator?"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 374.56,
+            "end": 382.56,
+            "text": " This is a percent  And this tells you the remainder  So, if I put modulus operator here  Like this  So, you see"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 382.56,
+            "end": 389.56,
+            "text": " When we divide  3 to 2  Then 1 remainder will be left  So, you can see 1  So, this is our modulus operator"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 389.56,
+            "end": 395.56,
+            "text": " Now, I will tell you  In increment and decrement operator  What we do is  Update a variable  So, I will tell you about this"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 395.56,
+            "end": 401.56,
+            "text": " In a little while  Now, we will talk about assignment  If we say  A is equal to 1  So, A is 1"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 401.56,
+            "end": 408.56,
+            "text": " So, it is equal to an assignment operator  If I say  A plus equals to 3  This means  3 pairs of values in A"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 408.56,
+            "end": 415.56,
+            "text": " So, I can write something like this  What I wrote  A plus grace  I will  Suppose real age"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 415.56,
+            "end": 423.56,
+            "text": " Okay  And I can make a real age  Suppose  I can make a constant  And I will say"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 423.56,
+            "end": 429.56,
+            "text": " Real age is equal to  I will do one thing  I will update age  I will not make real age  So, I will say"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 429.56,
+            "end": 436.56,
+            "text": " Age is equal to  Or plus equals to grace  So, what will happen in age?  Grace will be added  So, if we print age"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 436.56,
+            "end": 442.56,
+            "text": " Only age will be printed  I will show you  Only age will be printed  So, 5 will come  So, this will be 5"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 442.56,
+            "end": 449.56,
+            "text": " So, age value is 5  After writing this  So, this is  Our  Increment operator"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 449.56,
+            "end": 454.56,
+            "text": " And what is this?  Increment assignment operator  What it does is  What it does is  What it does is"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 454.56,
+            "end": 460.56,
+            "text": " What your variable is  Adds in it  Whatever number you will write  After equals to  Similarly, this"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 460.56,
+            "end": 465.56,
+            "text": " Decrement assignment operator  What it does is  What it does is  Whatever number is there  It decreases that number"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 465.56,
+            "end": 470.56,
+            "text": " Which you will write  On the right side  Then this multiplication  With the divide  With the modules"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 470.56,
+            "end": 477.56,
+            "text": " With the exponentiation  This same thing is going on  In JavaScript  Equal to  Assignment operator"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 477.56,
+            "end": 482.56,
+            "text": " So, obviously  What will be double equal to  Will be equal to  Because equal to  Assignment is equal to"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 482.56,
+            "end": 489.56,
+            "text": " We cannot believe it  So, I have to check the condition  If you want to check me here  If  Age is equals to equals to"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 489.56,
+            "end": 495.56,
+            "text": " 18  Then you can drive  Not 18, you can drive only 18 years  Suppose I want to do something like this  I will comment this now"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 495.56,
+            "end": 504.56,
+            "text": " I will comment this grace too  Suppose I do 18 here  So, I am checking  What age equals to 18  So, this thing"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 504.56,
+            "end": 513.56,
+            "text": " Will be evaluated in true or false  If age is equal to 18  Then it will be true  Otherwise, it will be false  So, I checked age equals to equals to 18"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 513.56,
+            "end": 519.56,
+            "text": " What age is equal to 18  If it is, then you can drive  And yes, it is  So, this program  You can drive will tell"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 519.56,
+            "end": 526.56,
+            "text": " As you can see  You can drive will tell  So, this way we can do it  By the way, let me show you one thing  You can do it side by side"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 526.56,
+            "end": 533.56,
+            "text": " And this looks even better  When you will track here  So, you will see index.js here  Code will come here  So, when you will run"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 533.56,
+            "end": 540.56,
+            "text": " Code will see you here  You will see the output  So, this interface is very beautiful  You see  So, if I show you a little"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 540.56,
+            "end": 545.56,
+            "text": " Like this  You will see it well  That this is the code  This is the output  It is very good"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 545.56,
+            "end": 550.56,
+            "text": " This is fun to do  So, you see  You can drive is written here  If you want  You can do it if you want"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 550.56,
+            "end": 558.56,
+            "text": " So, I am writing the code  So, I will do it like this  And here I have told you  If I have to check age  Is it 18 or not"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 558.56,
+            "end": 565.56,
+            "text": " So, I will use double equals to  I cannot use single equals to  I will do it  So, I will not get that thing  What I want"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 565.56,
+            "end": 570.56,
+            "text": " So, here I have done  Age equals to 18  So, this will always be true  So, if this is not  If it is not"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 570.56,
+            "end": 577.56,
+            "text": " If it is 134  If it is not  Then you can drive  So, this will be wrong  So, if I have to check"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 577.56,
+            "end": 582.56,
+            "text": " If I have to do  So, I will use double equals to  And if I have to say  Not equals to  So, I will write"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 582.56,
+            "end": 587.56,
+            "text": " Exclamation equals to  That means if age is not equals to  So, if I write  Not equals to 18  If I write it like this"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 587.56,
+            "end": 595.56,
+            "text": " Age is not equals to 18  Then what will happen  This thing will be true  And evaluate  When age is not equal to 18"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 595.56,
+            "end": 600.56,
+            "text": " That is, age is different  Now, this will not be true  Now, this will be true  And evaluate  Because age is 19"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 600.56,
+            "end": 606.56,
+            "text": " 19 is not equals to 18  This overall statement is true  And since this is  This overall statement is true  Then we will go into if"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 606.56,
+            "end": 612.56,
+            "text": " So, I will run this  Oops, I have run it by selecting  My bad  Select it and never run  Run it like this"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 612.56,
+            "end": 618.56,
+            "text": " If you select and run anything  Then what it does  It puts the selection in the  Temp code runner file  So, it gets complicated"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 618.56,
+            "end": 625.56,
+            "text": " So, I will delete this file  Which I created by mistake  Never run the code by selecting  Run it like this  Run it like this"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 625.56,
+            "end": 630.56,
+            "text": " So, I have run  And you can see  What is written here  That you can drive  Which means"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 630.56,
+            "end": 637.56,
+            "text": " This is going into if  So, this is not equals to 18  So, this is not equals to 18  So, this is not equals to operator  Similarly, triple equals to operator"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 637.56,
+            "end": 647.56,
+            "text": " Which checks the type  And also checks the value  Let me explain  If I write something here  And I want to tell you about"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 647.56,
+            "end": 656.56,
+            "text": " The rappel of node.js  Which is a re-evaluate print loop  And what is rappel  That if you open the terminal  And open the terminal"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 656.56,
+            "end": 662.56,
+            "text": " You will write the rappel  Sorry, you will write the node  So, here  You will get to see something like this  If you write"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 662.56,
+            "end": 671.56,
+            "text": " You can use this as a calculator  So, this is called rappel  It is called re-evaluate print loop  This is your JavaScript engine  You can do anything here"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 671.56,
+            "end": 678.56,
+            "text": " I will write  What is 3  Equals to 3  Which means  In 3 strings"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 678.56,
+            "end": 686.56,
+            "text": " And 3a  In my number  Is this equal to  Is this equal to  So, it is equal to"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 686.56,
+            "end": 693.56,
+            "text": " But actually  This is not equal  This is not equal  Their value is equal  But this is a string"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 693.56,
+            "end": 700.56,
+            "text": " This is a number  So, this overall statement  Is true  JavaScript gave it a true in double equals to  Because JavaScript has compared the value"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 700.56,
+            "end": 708.56,
+            "text": " It doesn't mean anything from type  If you want to compare the type  Then you should put triple equals to  And now this is false  If I have done this as a number"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 708.56,
+            "end": 714.56,
+            "text": " If I have done this as a number  Then it will be true  Or if I have done this as a string  Then it will be true  As you can see"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 714.56,
+            "end": 721.56,
+            "text": " So, this thing you have to keep in mind  Because  These people forget  We have to match the value and type  If we want to match the type"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 721.56,
+            "end": 727.56,
+            "text": " So, we have to use triple equals to  Then not of double equals to  means value  And type will see both  If it will be right"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 727.56,
+            "end": 736.56,
+            "text": " Then it will return to you  Then this greater than less than  Greater than equal to  Then this is a ternary operator  Which I will tell you about in a while"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 736.56,
+            "end": 741.56,
+            "text": " After this  There are logical operators in JavaScript  Double end  Which means  Que logical end"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 741.56,
+            "end": 746.56,
+            "text": " This parallel is two types  Which mean logical  Or not  Logical not  Which means"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 746.56,
+            "end": 768.56,
+            "text": " Not equals to  if not of true, then reverse it, false it  if not of, a is equal to 6, b is equal to 7, a is not equal to b  this will be true, because it is not equal to a, this is the truth  and I can do something like this, a is not equal to b and b is not equal to a"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 768.56,
+            "end": 791.56,
+            "text": " so if I do this, it will see both, when both are true then it will return true  and if I say that I am a human and I am an alien  or if I say that I am a human and I live on the Moon  so this statement is wrong, overall statement is wrong, let's say you are a human  but you don't live on the Moon, so I said more, because I said more, not end"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 791.56,
+            "end": 813.56,
+            "text": " so with logical end, this statement is false, I am a human and I live on the Moon  am I telling the truth or not, I am human but I live on the Moon  if both conditions are true, then overall statement is true, so this happens in the end  and if I say that I am either a human or I live on the Moon  one of these two is true, so this is overall true, yes I am a human, this is true"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 813.56,
+            "end": 841.56,
+            "text": " so when we put logical end, then any of the two conditions, if one condition is true  then overall statement is true, for example, if I say b is equal to equal to a  and I will put it wrong, because b is equal to equal to a  both are not true, so overall statement is false, but if I put more, double pipe  or it is on your enter, then this will be true, because one of these two is true"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 841.56,
+            "end": 865.56,
+            "text": " so this is true, so this is how our logical operators work  download the notes, I will insist you again, take out the print  and go to your nearest general section and get the spiral branding there  and keep them with you, you can do the same with HTML CSS, I have put a lot of effort  and made it, believe me, trust me, you can see its PDF and print it and keep it with you"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 865.56,
+            "end": 889.56,
+            "text": " I have prepared a resource, I want you to use it, so you print it and  you can spend a little of the spiral branding of HTML CSS JavaScript  it is course free, you will get some money here, so you can put it, this is all I want to tell you  now I will tell you about the comments, if I want to write anything that is not executed  which I am already doing, I am commenting, so I will put forward slash control"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 889.56,
+            "end": 917.56,
+            "text": " then it will ignore the compiler, the interpreter of JavaScript  the engine will ignore, now you can see here that if I want to write a multi-lane comment  in JavaScript, there is one more way, if I write anything in between, if I put a star here  and if I put a star slash here, then whatever I write in between, I am a multi-lane comment  so I can write like this, but now because most of the people use VS code"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 917.56,
+            "end": 942.56,
+            "text": " where they select control slash, I will toggle the screen gas mode here  so believe me, if I want to comment, then put control forward slash and again put control forward slash  I can do this, so if you do this, control forward slash becomes a little convenient  but people used to write multi-lane comments like this, now this is less popular  because very few people use it, people automatically select control forward slash"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 942.56,
+            "end": 971.56,
+            "text": " and their comment becomes uncommented, so this is very simple thing about comments  so let's not discuss it a lot, I will just tell you that which you may not understand by reading  so I will keep it a little fast pace, at the same time I want to make sure that the beginner does it  put effort, read these notes and you will enjoy it, trust me you will enjoy it  now here you see that sometimes we have to execute a block of code, based on a condition"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 971.56,
+            "end": 992.56,
+            "text": " like we have already seen here, we have already seen this, we put it in if  and then it will go into else when it cannot go into if, but there is a ladder  which is called if else ladder, and what we do in that, we put if  we put a condition, if it is true then the code will execute  or it will not execute, this is a very simple if statement, which I told you"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 992.56,
+            "end": 1015.56,
+            "text": " else is not compulsory, it will work only if and if  then there is an if else which I have explained in the age example, in the driving example  that is the if else statement, with if else it is paired  then after this we have another if else if statement  in which multiple if else if else if are, look at this code carefully"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1015.56,
+            "end": 1037.56,
+            "text": " I am saying that age is greater than 0, so print here a valid age  come on let's write a code here, I am saying that age is not equal to 18  so console.log you can drive, now I am saying else if  age is equal to equal to 0  then I am saying console.log are you kidding"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1037.56,
+            "end": 1056.56,
+            "text": " okay I am saying are you kidding  and if I have written age 0 here, what will happen, first of all  it will check if it is not equal to 18, if it is true then it will be  printed, that's it, this is a whole ladder, this if else if  and else are working together, one of these three will be executed"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1056.56,
+            "end": 1076.56,
+            "text": " based on the condition, so this is called if else if  if else if else ladder, okay this is called, in python it is called  if if else ladder, but here it is called if else if else  and you can use this kind of ladder  if you want one of the three statements, one block of code"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1076.56,
+            "end": 1095.56,
+            "text": " execute, like if I run in this case then it will be executed  but it will not execute, because it is done once it is executed  so if I run it and show you, then you see it says you can drive  that's it, it did not say are you kidding, but if you think this statement  gets wrong, it gets false, if I say here I was checking"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1095.56,
+            "end": 1116.56,
+            "text": " age equals to 18, so what is the process, it will first  do the value of age 0, it will come down, it will check if it is true  it will not go in it, it will check the next elif, else if  and it will check else if it is true, age is equal to 0  yes it is equal to 0, so this time it will execute it"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1116.56,
+            "end": 1134.56,
+            "text": " and that's it, after this it will jump out of this ladder, that's why it is called  ladder, it will jump out of this ladder, if it is the next ladder  it will get bigger, it will execute the next block of code  so it is called ladder, so here it will print  and I hope that you are able to connect the dots, it only"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1134.56,
+            "end": 1154.56,
+            "text": " printed are you kidding, why did it print, because only one of these three  will be printed, based on the condition, if I start another if statement  then it will be calculated in another if statement, it will be  printed, so this second if statement will be printed  here I can put multiple elif, if I want to put it here"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1154.56,
+            "end": 1174.56,
+            "text": " age is equals to 1, so I can say are you again kidding  so if I run it, it is showing are you kidding as you can see  it is showing are you kidding, I will keep it here so that it looks  better, are you kidding, but if I  close it here, close it here, something like this"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1174.56,
+            "end": 1194.56,
+            "text": " and now run, so it is saying are you again kidding  why did it say are you again kidding, because it first checked  this false linkla, then it checked it, this also false linkla  but then it checked it and this was true, so it executed this block  and printed are you again kidding, this is a basic if else"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1194.56,
+            "end": 1214.56,
+            "text": " elif ladder, which you might have understood now  and practice it and you will understand it well  but in javascript there is a ternary operator which is one line  if else is the reason for putting it and I will tell you this  with rappels, suppose I say 5 plus 6"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1214.56,
+            "end": 1234.56,
+            "text": " so it will print 11, there is no surprise in this  but if I write a is equal to 5 plus 6, then yes  the value of aim will be 11, if I write a is equal to  5, if or I say c is equal to  6b is equal to 8 and I say c is equal to"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1234.56,
+            "end": 1254.56,
+            "text": " a plus b, I say a plus b  but under a certain condition, if a is greater than b  then a plus b but if b is greater than a  then b minus a, or I will simplify this  I say a minus b if a is greater than b"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1254.56,
+            "end": 1274.56,
+            "text": " so I say if a is greater than b  then what will happen, I will put a minus b  or b minus a  so c is equal to 2 because a was not  greater than b, so this value"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1274.56,
+            "end": 1294.56,
+            "text": " is given to c, I hope you are understanding how it works  so to explain this, I will zoom in once more, we did 6 in a and 8 in b  we said if c is greater than b  or b minus a, this is our statement  I will show you, this is our statement"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1294.56,
+            "end": 1314.56,
+            "text": " I write a is equal to 6  or b is equal to 8 and I will put a is equal to  format document so that the code is nicely formatted  this translates to, which code it translates to and here I will  use multi-line comment because in this video I told you about multi-line comment"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1314.56,
+            "end": 1334.56,
+            "text": " this translates to if a is greater than b  then what should we do, c is equal to a minus b  or else  let c is equal to b minus a  so we did this in one line"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1334.56,
+            "end": 1354.56,
+            "text": " so the developers of JavaScript  who have made JavaScript, they have made it  so we will work hard and give it a line  capability that if it can make this  then a is greater than b"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1354.56,
+            "end": 1374.56,
+            "text": " and if a is greater than b then this  translates to this, you have understood what is the term of the returnary statement  so in the notes it is written that if max is greater than 10 then this is done  or else it is no, I have told this very well  and if you want to solve the practice set"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1374.56,
+            "end": 1394.56,
+            "text": " then you will get a better grasp on JavaScript  but my goal is that in the Sigma Web Development course  in JavaScript I will take you so far that you can do  self-programming, even if it is client-side scripting or back-end  and I will complete this target very quickly"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1394.56,
+            "end": 1414.56,
+            "text": " and I will make this JavaScript course the best JavaScript course  I will just say it and I will do it  and as many people are saying that this course is free and it is not worth it  so I hope you are enjoying this course  I am updating the whole course on GitHub"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1414.56,
+            "end": 1434.56,
+            "text": " you can do one thing, go to my first video and give a review  so that they know that the people who are not even starting this video  then go to the first video and give a review of this course  and as you feel that you can give 5 out of 5 stars in this course  you can put it in the comments of your first video"
+        },
+        {
+            "number": "56",
+            "title": "JavaScript Conditionals if, else if, else ladder",
+            "start": 1434.56,
+            "end": 1446.56,
+            "text": " and I will be very happy if you guys do this  so that's all for now guys, thank you so much for watching this video  and I will see you next time"
+        }
+    ],
+    "text": " Sometimes we use something to meet the condition of JavaScript And for this we use the JavaScript conditionals What happens if else? Why do we have to use? There are other options in JavaScript To apply the if else, we will quickly understand in this video And I will make your understanding very good You just like this video and write in the comment section below Sign up for the batch Let's go to the computer screen Let's roll the intro So guys I have come to my computer screen And as you can see, I have opened the notes Which you can access by going to codebidali.com Slash notes Or you can click on the JavaScript PDF notes It will open, okay But I have already opened the notes And I will show you how you can work with conditionals And expressions in JavaScript So here I will make a folder named video56 Video56 Wow, we have reached the video of 56 It's quite fun of course And I want to make such dangerous websites That we can enjoy seeing I will take index.html and index.js And I will run my program with the notes Because I want you to know the expect of the notes When we will do something with a specific browser Then we will see how we can do all the things in script.js Now I will simply write console.log Hello, I am conditional tutorial And if I run it, I will show you something Go to extension and go to code runner Install the extension named code runner And as soon as you install the extension named code runner You will get a play button You will click on it, it will run your conditional tutorial Now there is another setting in it I don't want to bore you, it's a very important setting There is another setting, you will go to settings And if you write code runner Then you will get to see If you want to run in terminal Then there is an option called running terminal in code runner Which I can't find I will write terminal, I will show it now I will show it now, where it went I will quickly find it and check And now I will run any code So it will run in my terminal Like I was running first, it will run like this So whatever we will do, it will run in our terminal One more trick, I will tell you about VS code That you can make a terminal a tab Suppose I have closed this I can make a terminal a tab by tracking it Very few people know this I am telling you from experience I also get to know a lot of things Which I will tell you If you click on the code, then here If you run it like this, then it will run here It will take you directly to this tab So it becomes very convenient Both things are side by side Code output, code output, output output Okay, good So what are the conditional statements We saw that in JavaScript, we have numbers We have strings We have objects, there are a lot of things Suppose I say here Let A is equal to Or I say A is equal to And I write here 45 Now I can configure JavaScript like this If A is greater than I will say A is greater than 18 Then what will we do? We will say console.log You can drive Otherwise we will say else Console.log You cannot drive And I will run it like this By the way, let me tell you one more thing In JavaScript, the semicolon is optional But it is always a good idea if you put a semicolon You will run it You can drive because it is greater than 18 If this is 5, then what will the program do? First, you will see what is greater than 18 5 is greater than 18 is false Because there is a false in it If there is a false in it, then it goes to else If it is not there, then it will go to the mug If it is not there, then it will go to the mug If it is not there, then it will come here And here you cannot drive If I run it, then you can see it like this So, this is how if else statements work Now, here what I have written here is the condition This is our if statement And this is if block This is our else block I told you about the block in the last video What is the block scope? I told you that the let is the scope block And the variables that are made from it They are called block scope variables And if you make it from where, then it makes the variables of your global scope So, while using the where We will use the let and const We will do all the projects and videos Now there are some operators in JavaScript And you have to divide it by plus or minus But this is an exponential operator About which I want to tell you That if I do it here Let grace is equal to I mean, I say grace is equal to 2 I say I give 2 of grace If your age is greater than Or age minus grace And I will write it in the bracket So that it is evaluated first Age minus grace I hope you understand Age minus grace will be evaluated If it is greater than 18 Then what will you do? You can drive it, it will print So, what will be 5 minus 2? In fact, I should do it in the age plus Because I am giving grace So, if anyone says just 17 Then you will get 2 grace And he can drive it So, if I run it, you can drive it And if I just lock console. And I say age plus grace So, you see here The value of age plus grace is 19 So, what is this? This is an operator If I do age here Suppose 3 And I do age multiply by grace So, you know what will happen And you also know that If I do minus here Or divide times here So, you will say This is our time waste Because we know to divide times But if I say age times grace Star grace So, what is this? This is the exponentiation operator 3 to the power 2 This will print 9 So, I will show you So, this is plus minus times divide And after this It has printed the exponentiation So, this is it Now, here is a modulus operator What is modulus operator? This is a percent And this tells you the remainder So, if I put modulus operator here Like this So, you see When we divide 3 to 2 Then 1 remainder will be left So, you can see 1 So, this is our modulus operator Now, I will tell you In increment and decrement operator What we do is Update a variable So, I will tell you about this In a little while Now, we will talk about assignment If we say A is equal to 1 So, A is 1 So, it is equal to an assignment operator If I say A plus equals to 3 This means 3 pairs of values in A So, I can write something like this What I wrote A plus grace I will Suppose real age Okay And I can make a real age Suppose I can make a constant And I will say Real age is equal to I will do one thing I will update age I will not make real age So, I will say Age is equal to Or plus equals to grace So, what will happen in age? Grace will be added So, if we print age Only age will be printed I will show you Only age will be printed So, 5 will come So, this will be 5 So, age value is 5 After writing this So, this is Our Increment operator And what is this? Increment assignment operator What it does is What it does is What it does is What your variable is Adds in it Whatever number you will write After equals to Similarly, this Decrement assignment operator What it does is What it does is Whatever number is there It decreases that number Which you will write On the right side Then this multiplication With the divide With the modules With the exponentiation This same thing is going on In JavaScript Equal to Assignment operator So, obviously What will be double equal to Will be equal to Because equal to Assignment is equal to We cannot believe it So, I have to check the condition If you want to check me here If Age is equals to equals to 18 Then you can drive Not 18, you can drive only 18 years Suppose I want to do something like this I will comment this now I will comment this grace too Suppose I do 18 here So, I am checking What age equals to 18 So, this thing Will be evaluated in true or false If age is equal to 18 Then it will be true Otherwise, it will be false So, I checked age equals to equals to 18 What age is equal to 18 If it is, then you can drive And yes, it is So, this program You can drive will tell As you can see You can drive will tell So, this way we can do it By the way, let me show you one thing You can do it side by side And this looks even better When you will track here So, you will see index.js here Code will come here So, when you will run Code will see you here You will see the output So, this interface is very beautiful You see So, if I show you a little Like this You will see it well That this is the code This is the output It is very good This is fun to do So, you see You can drive is written here If you want You can do it if you want So, I am writing the code So, I will do it like this And here I have told you If I have to check age Is it 18 or not So, I will use double equals to I cannot use single equals to I will do it So, I will not get that thing What I want So, here I have done Age equals to 18 So, this will always be true So, if this is not If it is not If it is 134 If it is not Then you can drive So, this will be wrong So, if I have to check If I have to do So, I will use double equals to And if I have to say Not equals to So, I will write Exclamation equals to That means if age is not equals to So, if I write Not equals to 18 If I write it like this Age is not equals to 18 Then what will happen This thing will be true And evaluate When age is not equal to 18 That is, age is different Now, this will not be true Now, this will be true And evaluate Because age is 19 19 is not equals to 18 This overall statement is true And since this is This overall statement is true Then we will go into if So, I will run this Oops, I have run it by selecting My bad Select it and never run Run it like this If you select and run anything Then what it does It puts the selection in the Temp code runner file So, it gets complicated So, I will delete this file Which I created by mistake Never run the code by selecting Run it like this Run it like this So, I have run And you can see What is written here That you can drive Which means This is going into if So, this is not equals to 18 So, this is not equals to 18 So, this is not equals to operator Similarly, triple equals to operator Which checks the type And also checks the value Let me explain If I write something here And I want to tell you about The rappel of node.js Which is a re-evaluate print loop And what is rappel That if you open the terminal And open the terminal You will write the rappel Sorry, you will write the node So, here You will get to see something like this If you write You can use this as a calculator So, this is called rappel It is called re-evaluate print loop This is your JavaScript engine You can do anything here I will write What is 3 Equals to 3 Which means In 3 strings And 3a In my number Is this equal to Is this equal to So, it is equal to But actually This is not equal This is not equal Their value is equal But this is a string This is a number So, this overall statement Is true JavaScript gave it a true in double equals to Because JavaScript has compared the value It doesn't mean anything from type If you want to compare the type Then you should put triple equals to And now this is false If I have done this as a number If I have done this as a number Then it will be true Or if I have done this as a string Then it will be true As you can see So, this thing you have to keep in mind Because These people forget We have to match the value and type If we want to match the type So, we have to use triple equals to Then not of double equals to means value And type will see both If it will be right Then it will return to you Then this greater than less than Greater than equal to Then this is a ternary operator Which I will tell you about in a while After this There are logical operators in JavaScript Double end Which means Que logical end This parallel is two types Which mean logical Or not Logical not Which means Not equals to if not of true, then reverse it, false it if not of, a is equal to 6, b is equal to 7, a is not equal to b this will be true, because it is not equal to a, this is the truth and I can do something like this, a is not equal to b and b is not equal to a so if I do this, it will see both, when both are true then it will return true and if I say that I am a human and I am an alien or if I say that I am a human and I live on the Moon so this statement is wrong, overall statement is wrong, let's say you are a human but you don't live on the Moon, so I said more, because I said more, not end so with logical end, this statement is false, I am a human and I live on the Moon am I telling the truth or not, I am human but I live on the Moon if both conditions are true, then overall statement is true, so this happens in the end and if I say that I am either a human or I live on the Moon one of these two is true, so this is overall true, yes I am a human, this is true so when we put logical end, then any of the two conditions, if one condition is true then overall statement is true, for example, if I say b is equal to equal to a and I will put it wrong, because b is equal to equal to a both are not true, so overall statement is false, but if I put more, double pipe or it is on your enter, then this will be true, because one of these two is true so this is true, so this is how our logical operators work download the notes, I will insist you again, take out the print and go to your nearest general section and get the spiral branding there and keep them with you, you can do the same with HTML CSS, I have put a lot of effort and made it, believe me, trust me, you can see its PDF and print it and keep it with you I have prepared a resource, I want you to use it, so you print it and you can spend a little of the spiral branding of HTML CSS JavaScript it is course free, you will get some money here, so you can put it, this is all I want to tell you now I will tell you about the comments, if I want to write anything that is not executed which I am already doing, I am commenting, so I will put forward slash control then it will ignore the compiler, the interpreter of JavaScript the engine will ignore, now you can see here that if I want to write a multi-lane comment in JavaScript, there is one more way, if I write anything in between, if I put a star here and if I put a star slash here, then whatever I write in between, I am a multi-lane comment so I can write like this, but now because most of the people use VS code where they select control slash, I will toggle the screen gas mode here so believe me, if I want to comment, then put control forward slash and again put control forward slash I can do this, so if you do this, control forward slash becomes a little convenient but people used to write multi-lane comments like this, now this is less popular because very few people use it, people automatically select control forward slash and their comment becomes uncommented, so this is very simple thing about comments so let's not discuss it a lot, I will just tell you that which you may not understand by reading so I will keep it a little fast pace, at the same time I want to make sure that the beginner does it put effort, read these notes and you will enjoy it, trust me you will enjoy it now here you see that sometimes we have to execute a block of code, based on a condition like we have already seen here, we have already seen this, we put it in if and then it will go into else when it cannot go into if, but there is a ladder which is called if else ladder, and what we do in that, we put if we put a condition, if it is true then the code will execute or it will not execute, this is a very simple if statement, which I told you else is not compulsory, it will work only if and if then there is an if else which I have explained in the age example, in the driving example that is the if else statement, with if else it is paired then after this we have another if else if statement in which multiple if else if else if are, look at this code carefully I am saying that age is greater than 0, so print here a valid age come on let's write a code here, I am saying that age is not equal to 18 so console.log you can drive, now I am saying else if age is equal to equal to 0 then I am saying console.log are you kidding okay I am saying are you kidding and if I have written age 0 here, what will happen, first of all it will check if it is not equal to 18, if it is true then it will be printed, that's it, this is a whole ladder, this if else if and else are working together, one of these three will be executed based on the condition, so this is called if else if if else if else ladder, okay this is called, in python it is called if if else ladder, but here it is called if else if else and you can use this kind of ladder if you want one of the three statements, one block of code execute, like if I run in this case then it will be executed but it will not execute, because it is done once it is executed so if I run it and show you, then you see it says you can drive that's it, it did not say are you kidding, but if you think this statement gets wrong, it gets false, if I say here I was checking age equals to 18, so what is the process, it will first do the value of age 0, it will come down, it will check if it is true it will not go in it, it will check the next elif, else if and it will check else if it is true, age is equal to 0 yes it is equal to 0, so this time it will execute it and that's it, after this it will jump out of this ladder, that's why it is called ladder, it will jump out of this ladder, if it is the next ladder it will get bigger, it will execute the next block of code so it is called ladder, so here it will print and I hope that you are able to connect the dots, it only printed are you kidding, why did it print, because only one of these three will be printed, based on the condition, if I start another if statement then it will be calculated in another if statement, it will be printed, so this second if statement will be printed here I can put multiple elif, if I want to put it here age is equals to 1, so I can say are you again kidding so if I run it, it is showing are you kidding as you can see it is showing are you kidding, I will keep it here so that it looks better, are you kidding, but if I close it here, close it here, something like this and now run, so it is saying are you again kidding why did it say are you again kidding, because it first checked this false linkla, then it checked it, this also false linkla but then it checked it and this was true, so it executed this block and printed are you again kidding, this is a basic if else elif ladder, which you might have understood now and practice it and you will understand it well but in javascript there is a ternary operator which is one line if else is the reason for putting it and I will tell you this with rappels, suppose I say 5 plus 6 so it will print 11, there is no surprise in this but if I write a is equal to 5 plus 6, then yes the value of aim will be 11, if I write a is equal to 5, if or I say c is equal to 6b is equal to 8 and I say c is equal to a plus b, I say a plus b but under a certain condition, if a is greater than b then a plus b but if b is greater than a then b minus a, or I will simplify this I say a minus b if a is greater than b so I say if a is greater than b then what will happen, I will put a minus b or b minus a so c is equal to 2 because a was not greater than b, so this value is given to c, I hope you are understanding how it works so to explain this, I will zoom in once more, we did 6 in a and 8 in b we said if c is greater than b or b minus a, this is our statement I will show you, this is our statement I write a is equal to 6 or b is equal to 8 and I will put a is equal to format document so that the code is nicely formatted this translates to, which code it translates to and here I will use multi-line comment because in this video I told you about multi-line comment this translates to if a is greater than b then what should we do, c is equal to a minus b or else let c is equal to b minus a so we did this in one line so the developers of JavaScript who have made JavaScript, they have made it so we will work hard and give it a line capability that if it can make this then a is greater than b and if a is greater than b then this translates to this, you have understood what is the term of the returnary statement so in the notes it is written that if max is greater than 10 then this is done or else it is no, I have told this very well and if you want to solve the practice set then you will get a better grasp on JavaScript but my goal is that in the Sigma Web Development course in JavaScript I will take you so far that you can do self-programming, even if it is client-side scripting or back-end and I will complete this target very quickly and I will make this JavaScript course the best JavaScript course I will just say it and I will do it and as many people are saying that this course is free and it is not worth it so I hope you are enjoying this course I am updating the whole course on GitHub you can do one thing, go to my first video and give a review so that they know that the people who are not even starting this video then go to the first video and give a review of this course and as you feel that you can give 5 out of 5 stars in this course you can put it in the comments of your first video and I will be very happy if you guys do this so that's all for now guys, thank you so much for watching this video and I will see you next time"
+}

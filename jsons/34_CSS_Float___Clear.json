@@ -1,0 +1,1874 @@
+{
+    "chunks": [
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 0.0,
+            "end": 2.7600000000000002,
+            "text": " In today's video, we will understand about Float and Clear."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 2.7600000000000002,
+            "end": 7.12,
+            "text": " Since the Flexbox has been released, the use of the Tufts and properties has been reduced."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 7.12,
+            "end": 12.200000000000001,
+            "text": " But if you have a client who shows you a website where there is Float and Clear,"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 12.200000000000001,
+            "end": 16.6,
+            "text": " then your understanding should be so low that you can understand what Float and Clear is."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 16.6,
+            "end": 18.12,
+            "text": " In this video, we are going to watch this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 18.12,
+            "end": 22.16,
+            "text": " Like with high energy and write a sigma batch O in the comment section below."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 22.16,
+            "end": 23.52,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 23.52,
+            "end": 25.0,
+            "text": " Let's go to the end."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 30.0,
+            "end": 35.52,
+            "text": " I have already entered the computer screen."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 35.52,
+            "end": 39.4,
+            "text": " But in this video, I will say one thing that you will also say, what did you say?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 39.4,
+            "end": 43.16,
+            "text": " But before that, I want to explain to you how Float and Clear works."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 43.16,
+            "end": 48.64,
+            "text": " So here you see, I am going to make a folder named video number 34."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 48.64,
+            "end": 52.96,
+            "text": " So I made a folder named video 34 and I opened it in VS Code."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 53.12,
+            "end": 62.4,
+            "text": " And what I am going to do here is that I will show you here that exactly what we will understand the concept of Float and Clear on HTML."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 62.4,
+            "end": 67.88,
+            "text": " And what you will say about CSS Float and Clear that I am going to tell you now."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 67.88,
+            "end": 68.88,
+            "text": " So let's do this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 68.88,
+            "end": 76.36,
+            "text": " We will make a div called dot cards and I will multiply dot card by 3 in it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 76.36,
+            "end": 78.64,
+            "text": " So there is a card in it, there are three more cards."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 79.32000000000001,
+            "end": 83.6,
+            "text": " And I will make a card 1, card 2, card 3 like this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 83.6,
+            "end": 86.96000000000001,
+            "text": " I will make a card 2 here and then I will make a card 3."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 86.96000000000001,
+            "end": 91.32,
+            "text": " It is a very simple HTML that I wrote here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 91.32,
+            "end": 93.12,
+            "text": " I will do open-end browser and it looks like this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 93.12,
+            "end": 94.68,
+            "text": " Okay, very good."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 94.68,
+            "end": 95.68,
+            "text": " Very beautiful."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 95.68,
+            "end": 97.04,
+            "text": " What is Float and Clear?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 97.04,
+            "end": 98.76,
+            "text": " So let me tell you."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 98.76,
+            "end": 101.4,
+            "text": " So what will happen is that I put an IMG here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 101.4,
+            "end": 102.0,
+            "text": " Okay."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 102.0,
+            "end": 105.64,
+            "text": " And I take an image from here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 105.64,
+            "end": 107.16,
+            "text": " Open image in new tab."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 107.32,
+            "end": 109.88,
+            "text": " I take another image of which is a real URL."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 109.88,
+            "end": 111.08,
+            "text": " Let's use this image."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 111.08,
+            "end": 113.39999999999999,
+            "text": " That said, let's use this image."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 113.39999999999999,
+            "end": 118.39999999999999,
+            "text": " And now you see here, as soon as I use this image, this image is here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 118.39999999999999,
+            "end": 120.03999999999999,
+            "text": " Okay, I will give a width here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 120.03999999999999,
+            "end": 122.47999999999999,
+            "text": " I will give width is equal to this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 122.47999999999999,
+            "end": 126.72,
+            "text": " So I will keep width is equal to 23 pixels."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 126.72,
+            "end": 128.92,
+            "text": " And let's see this small image here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 128.92,
+            "end": 130.24,
+            "text": " In fact, let's do 230."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 130.24,
+            "end": 131.4,
+            "text": " If you see, this is the right image."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 131.4,
+            "end": 134.51999999999998,
+            "text": " So this is our image and this is card 1, card 2, card 3."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 134.60000000000002,
+            "end": 136.60000000000002,
+            "text": " You said that it looks very good here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 136.60000000000002,
+            "end": 137.20000000000002,
+            "text": " Tell me in the future."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 137.20000000000002,
+            "end": 141.92000000000002,
+            "text": " So the next scene is, let us say that I put a paragraph under it in card 1."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 141.92000000000002,
+            "end": 145.24,
+            "text": " So in the divaise of card 1, I put a paragraph."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 145.24,
+            "end": 147.60000000000002,
+            "text": " I write loram34 in it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 147.60000000000002,
+            "end": 150.4,
+            "text": " So if I write loram34 in it, it will come down here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 150.4,
+            "end": 154.8,
+            "text": " But what will happen if I say this image,"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 154.8,
+            "end": 160.08,
+            "text": " I want to float this image in it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 160.08,
+            "end": 160.72,
+            "text": " Left."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 160.72,
+            "end": 162.60000000000002,
+            "text": " Okay, I want to say float left."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 162.6,
+            "end": 167.64,
+            "text": " So it will float to the left and allow the content to be on the right side."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 167.64,
+            "end": 169.35999999999999,
+            "text": " Okay, before this, it was not allowed."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 169.35999999999999,
+            "end": 172.35999999999999,
+            "text": " But now it will allow the content to be on the right side."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 172.35999999999999,
+            "end": 174.07999999999998,
+            "text": " So this is our float."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 174.07999999999998,
+            "end": 176.32,
+            "text": " Now I want to show you some things here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 176.32,
+            "end": 179.64,
+            "text": " First of all, I will put a style in dot cards."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 179.64,
+            "end": 184.24,
+            "text": " Which will be border 2 pixels solid black."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 184.24,
+            "end": 187.72,
+            "text": " And along with that, I put this, so look, it came from black color."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 187.72,
+            "end": 188.76,
+            "text": " And why did I put this in the borders?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 188.76,
+            "end": 189.88,
+            "text": " You will also know."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 189.88,
+            "end": 196.96,
+            "text": " And I am going to put border 2 pixels solid red in dot card."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 196.96,
+            "end": 198.35999999999999,
+            "text": " Okay, why did you put this?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 198.35999999999999,
+            "end": 199.35999999999999,
+            "text": " You will know."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 199.35999999999999,
+            "end": 200.84,
+            "text": " So I put this in the cards."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 200.84,
+            "end": 204.56,
+            "text": " So in every card, there is a red color border and in the container, there is a black color border."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 204.56,
+            "end": 207.68,
+            "text": " Now you have seen one thing, when we use float property,"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 207.68,
+            "end": 211.32,
+            "text": " so if the image is overflowing from the container, it is overflowed."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 211.32,
+            "end": 214.72,
+            "text": " It does not accommodate in its container."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 214.72,
+            "end": 217.04,
+            "text": " So we can use this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 217.04,
+            "end": 221.79999999999998,
+            "text": " So we can put a parent container of a property in it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 221.79999999999998,
+            "end": 222.79999999999998,
+            "text": " Display."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 222.79999999999998,
+            "end": 226.32,
+            "text": " And we can put float root in the display."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 226.32,
+            "end": 231.16,
+            "text": " And as soon as we write display float root here, you see that this issue will be solved here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 231.16,
+            "end": 232.16,
+            "text": " It will not overflow."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 232.16,
+            "end": 233.16,
+            "text": " So this is one way."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 233.16,
+            "end": 239.79999999999998,
+            "text": " By putting display float root, we can fit the container within the elements."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 239.79999999999998,
+            "end": 241.72,
+            "text": " What if I had tried float on the right?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 241.72,
+            "end": 245.95999999999998,
+            "text": " If float was on the right side and content was on the left side, then you can see here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 246.0,
+            "end": 249.08,
+            "text": " And it is on the right side and the content is floating here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 249.08,
+            "end": 252.44,
+            "text": " If I write Lorem here, something big was written here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 252.44,
+            "end": 254.52,
+            "text": " I would write Lorem 333."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 254.52,
+            "end": 256.2,
+            "text": " Lorem 333."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 256.2,
+            "end": 258.64,
+            "text": " And Lorem 333 is a good amount of text."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 258.64,
+            "end": 260.72,
+            "text": " Then you see, text will not cut."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 260.72,
+            "end": 263.68,
+            "text": " The image will float here and it will come like this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 263.68,
+            "end": 268.8,
+            "text": " So we used this a lot when we used to make content of newspaper type."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 268.8,
+            "end": 271.96000000000004,
+            "text": " We used to need this in most of the blogs that one side will have an image,"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 271.96000000000004,
+            "end": 273.52,
+            "text": " one side will have content."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 273.56,
+            "end": 278.12,
+            "text": " And the image is floating on the left side and the article is being written on the right side."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 278.12,
+            "end": 281.44,
+            "text": " The modern layouts are not designed like this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 281.44,
+            "end": 284.08,
+            "text": " Now you see here, I will tell you the meaning of clear."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 284.08,
+            "end": 285.68,
+            "text": " We use clear."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 285.68,
+            "end": 286.79999999999995,
+            "text": " So what did we do here?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 286.79999999999995,
+            "end": 289.4,
+            "text": " We said that the image will float on the right side."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 289.4,
+            "end": 292.15999999999997,
+            "text": " We said that there are cards, we put borders on the cards."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 292.15999999999997,
+            "end": 295.03999999999996,
+            "text": " We saw which element exactly, where and how much space is taking."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 295.03999999999996,
+            "end": 295.88,
+            "text": " We also saw this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 295.88,
+            "end": 300.2,
+            "text": " Now if I want to believe that this specific div, this one, which has more text."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 300.2,
+            "end": 304.4,
+            "text": " I want to say that this doesn't allow any element to float on the right side."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 304.4,
+            "end": 306.15999999999997,
+            "text": " Listen to me carefully, I am repeating."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 306.15999999999997,
+            "end": 311.0,
+            "text": " This doesn't allow any element to float on the right side."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 311.0,
+            "end": 315.12,
+            "text": " So it will say that no element should float on my right side."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 315.12,
+            "end": 317.48,
+            "text": " And we use clear property for that."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 317.48,
+            "end": 322.76,
+            "text": " So we will write here clear, exactly the second child of the card."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 322.76,
+            "end": 326.08,
+            "text": " Or I will put another class in it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 326.08,
+            "end": 328.76,
+            "text": " But what I will do here, I will say dot card."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 328.88,
+            "end": 331.59999999999997,
+            "text": " And we will use nth child and write 2."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 331.59999999999997,
+            "end": 335.08,
+            "text": " If the second one is here, then do the background color aqua."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 335.08,
+            "end": 337.44,
+            "text": " And clear the right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 337.44,
+            "end": 340.15999999999997,
+            "text": " That is, I don't want any element in my right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 340.15999999999997,
+            "end": 341.8,
+            "text": " This means clear right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 341.8,
+            "end": 343.15999999999997,
+            "text": " So what is this div saying?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 343.15999999999997,
+            "end": 345.88,
+            "text": " This div is saying that I don't want any element in my right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 345.88,
+            "end": 350.71999999999997,
+            "text": " Suppose if any float is happening on my right, then remove it and give me my place."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 350.71999999999997,
+            "end": 352.76,
+            "text": " So here you see how it will look."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 352.76,
+            "end": 357.15999999999997,
+            "text": " As soon as I have cleared the right here, then this div here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 357.16,
+            "end": 360.28000000000003,
+            "text": " This div is our nth child 2."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 360.28000000000003,
+            "end": 363.12,
+            "text": " And let me see which child it has taken."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 363.12,
+            "end": 365.08000000000004,
+            "text": " Okay, so I should have done n child 3."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 365.08000000000004,
+            "end": 367.96000000000004,
+            "text": " Because this is the first child image of the cards."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 367.96000000000004,
+            "end": 370.12,
+            "text": " This is the second child and this is the third child."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 370.12,
+            "end": 371.8,
+            "text": " So this should have done n child 3."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 371.8,
+            "end": 373.08000000000004,
+            "text": " So look, what did he say?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 373.08000000000004,
+            "end": 376.68,
+            "text": " He said that I don't want any element floating on my right side."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 376.68,
+            "end": 378.12,
+            "text": " He said clear right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 378.12,
+            "end": 379.56,
+            "text": " So he gave it his place."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 379.56,
+            "end": 381.28000000000003,
+            "text": " So he gave it his place."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 381.28000000000003,
+            "end": 384.32000000000005,
+            "text": " But this one was floating on his right side."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 384.32,
+            "end": 389.28,
+            "text": " So whenever you want an element to fall down, then you can clear."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 389.28,
+            "end": 392.4,
+            "text": " You can clear right, you can clear left, you can clear both."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 392.4,
+            "end": 394.52,
+            "text": " Because I don't want any element on both sides."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 394.52,
+            "end": 399.04,
+            "text": " If you don't want any element on the left and right of this div, then you can say clear both."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 399.04,
+            "end": 400.48,
+            "text": " Neither left nor right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 400.48,
+            "end": 405.36,
+            "text": " Now if I have left this float on my right, then what will happen?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 405.36,
+            "end": 406.88,
+            "text": " I will left it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 406.88,
+            "end": 409.84,
+            "text": " If I have left it, then it will float on the left."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 409.84,
+            "end": 411.84,
+            "text": " But now this div will allow."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 411.84,
+            "end": 414.79999999999995,
+            "text": " Because he was saying that don't allow an element on my right side."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 414.79999999999995,
+            "end": 416.15999999999997,
+            "text": " What did he say on this div?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 416.15999999999997,
+            "end": 417.2,
+            "text": " He said clear right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 417.2,
+            "end": 418.79999999999995,
+            "text": " And what does clear right mean?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 418.79999999999995,
+            "end": 421.59999999999997,
+            "text": " There is no element allowed on my right side to float."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 421.59999999999997,
+            "end": 422.96,
+            "text": " But it is allowed on the left."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 422.96,
+            "end": 424.71999999999997,
+            "text": " So it is allowed on the left."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 424.71999999999997,
+            "end": 428.96,
+            "text": " But if I clear both on this, then it means neither I can see nor I can see."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 428.96,
+            "end": 430.32,
+            "text": " I understood that this is the element."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 430.32,
+            "end": 430.88,
+            "text": " What is he saying?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 430.88,
+            "end": 433.84,
+            "text": " In the comment section below, everyone write to me and tell me what this div is saying."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 433.84,
+            "end": 435.76,
+            "text": " This div is saying don't see."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 435.76,
+            "end": 436.55999999999995,
+            "text": " Understood?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 436.55999999999995,
+            "end": 439.2,
+            "text": " Neither you can see nor you can see on the right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 439.28,
+            "end": 440.71999999999997,
+            "text": " Everyone write in the comment section below."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 440.71999999999997,
+            "end": 442.8,
+            "text": " So what is this div saying?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 442.8,
+            "end": 444.96,
+            "text": " This div is saying don't see on my right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 444.96,
+            "end": 446.47999999999996,
+            "text": " Floating and understanding."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 446.47999999999996,
+            "end": 447.12,
+            "text": " Anyone."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 447.12,
+            "end": 448.4,
+            "text": " He is telling everyone."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 448.4,
+            "end": 449.59999999999997,
+            "text": " He is announcing."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 449.59999999999997,
+            "end": 451.12,
+            "text": " He is saying that I will announce."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 451.12,
+            "end": 452.15999999999997,
+            "text": " Don't see on my right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 452.15999999999997,
+            "end": 454.64,
+            "text": " So this is why it is visible on the left."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 454.64,
+            "end": 456.32,
+            "text": " You can see this image on the left."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 456.32,
+            "end": 457.91999999999996,
+            "text": " He says that he was not making it on the left."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 457.91999999999996,
+            "end": 461.44,
+            "text": " Now if he wants to deny it in both places, then he will clear both."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 461.44,
+            "end": 463.36,
+            "text": " So clear left, clear right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 463.36,
+            "end": 464.8,
+            "text": " If he does both,"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 464.8,
+            "end": 466.8,
+            "text": " The element that he says don't see."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 466.8,
+            "end": 468.56,
+            "text": " Neither I can see nor I can see."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 468.64,
+            "end": 469.28000000000003,
+            "text": " Understood?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 469.28000000000003,
+            "end": 471.68,
+            "text": " He says neither I can see nor I can see on the left."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 471.68,
+            "end": 473.52,
+            "text": " Everyone write this in the comment section below."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 473.52,
+            "end": 474.0,
+            "text": " I don't know."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 474.0,
+            "end": 475.12,
+            "text": " There should be two interactions."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 475.12,
+            "end": 476.72,
+            "text": " I will feel bad if you didn't write."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 476.72,
+            "end": 479.04,
+            "text": " If you write, then my day becomes written."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 479.04,
+            "end": 479.52,
+            "text": " Okay?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 479.52,
+            "end": 480.4,
+            "text": " What is he saying?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 480.4,
+            "end": 481.52,
+            "text": " This is a div to write."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 481.52,
+            "end": 482.4,
+            "text": " My day becomes written."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 482.4,
+            "end": 483.84000000000003,
+            "text": " Please write in the comment section below."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 483.84000000000003,
+            "end": 485.52,
+            "text": " Now we have seen the float."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 485.52,
+            "end": 486.88,
+            "text": " What is left, right?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 486.88,
+            "end": 488.8,
+            "text": " Clear, left, right and both."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 488.8,
+            "end": 490.24,
+            "text": " So I have cleared both here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 490.24,
+            "end": 491.12,
+            "text": " So neither you can see nor you can see on the left."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 491.12,
+            "end": 492.16,
+            "text": " Neither you can see on the right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 492.16,
+            "end": 494.0,
+            "text": " So these are the basics of the whole."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 494.0,
+            "end": 497.2,
+            "text": " Now here I told you how to finish the overflow."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 497.2,
+            "end": 498.71999999999997,
+            "text": " There are other ways to finish it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 498.71999999999997,
+            "end": 500.4,
+            "text": " For example, if I remove this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 500.4,
+            "end": 502.32,
+            "text": " If I remove this,"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 502.32,
+            "end": 504.56,
+            "text": " There are other ways to finish the overflow."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 504.56,
+            "end": 506.0,
+            "text": " So what are the ways?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 506.0,
+            "end": 507.84,
+            "text": " You set the margin."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 507.84,
+            "end": 509.68,
+            "text": " Or you auto overflow in this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 509.68,
+            "end": 511.2,
+            "text": " So there are many ways."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 511.2,
+            "end": 512.4,
+            "text": " It's simple."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 512.4,
+            "end": 514.48,
+            "text": " But here I will say one thing."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 514.48,
+            "end": 515.2,
+            "text": " Float and clear."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 515.2,
+            "end": 516.56,
+            "text": " After showing this video."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 516.56,
+            "end": 518.64,
+            "text": " And I will also tell you why I made this video."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 518.64,
+            "end": 520.8,
+            "text": " That I don't want to use it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 520.8,
+            "end": 522.3199999999999,
+            "text": " Now you will say what happened?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 522.3199999999999,
+            "end": 524.0,
+            "text": " You will say that people will catch the mother."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 524.0,
+            "end": 525.36,
+            "text": " What is this?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 526.32,
+            "end": 527.52,
+            "text": " I have told so much."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 527.52,
+            "end": 528.96,
+            "text": " What is this?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 528.96,
+            "end": 533.52,
+            "text": " So this is that I avoid using float and clear."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 533.52,
+            "end": 535.44,
+            "text": " Yes, I am saying clear."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 535.44,
+            "end": 536.72,
+            "text": " I am not saying this sometimes."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 536.72,
+            "end": 538.08,
+            "text": " I am saying it clearly."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 538.08,
+            "end": 540.08,
+            "text": " Neither use float nor use clear."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 540.08,
+            "end": 541.52,
+            "text": " You should know these properties."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 541.52,
+            "end": 543.12,
+            "text": " So that no one asks you."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 543.12,
+            "end": 545.28,
+            "text": " You should know because it is a very simple thing."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 545.28,
+            "end": 547.76,
+            "text": " And if you see an old website or maintain it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 547.76,
+            "end": 550.72,
+            "text": " Someone used float or some kind of property."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 550.72,
+            "end": 552.0,
+            "text": " At least you are like this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 552.0,
+            "end": 555.04,
+            "text": " I am so lucky that you can maintain the website."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 555.1999999999999,
+            "end": 557.76,
+            "text": " So that's why float and clear is very important."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 557.76,
+            "end": 558.8,
+            "text": " You will understand this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 558.8,
+            "end": 560.8,
+            "text": " But make modern layouts from CSS grid."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 560.8,
+            "end": 561.76,
+            "text": " From Flexbox."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 561.76,
+            "end": 563.04,
+            "text": " There are many other ways."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 563.04,
+            "end": 565.04,
+            "text": " Don't read in this circus."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 565.04,
+            "end": 565.5999999999999,
+            "text": " Okay."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 565.5999999999999,
+            "end": 566.4,
+            "text": " Don't read at all."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 566.4,
+            "end": 567.5999999999999,
+            "text": " Float left, float right."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 567.5999999999999,
+            "end": 568.9599999999999,
+            "text": " It gets a little confusing."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 568.9599999999999,
+            "end": 569.4399999999999,
+            "text": " Okay."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 569.4399999999999,
+            "end": 571.5999999999999,
+            "text": " And this is not the right way to create layouts."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 571.5999999999999,
+            "end": 572.56,
+            "text": " In my opinion."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 572.56,
+            "end": 573.68,
+            "text": " My personal opinion."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 573.68,
+            "end": 574.9599999999999,
+            "text": " Don't make layouts from this."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 574.9599999999999,
+            "end": 576.4,
+            "text": " Don't style it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 576.4,
+            "end": 577.68,
+            "text": " Don't do anything here and there."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 577.68,
+            "end": 579.76,
+            "text": " Flexbox is very easy."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 579.76,
+            "end": 580.88,
+            "text": " It is very easy."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 580.88,
+            "end": 582.0799999999999,
+            "text": " You will see in two properties."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 582.0799999999999,
+            "end": 583.12,
+            "text": " In the Flexbox video."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 583.12,
+            "end": 584.4,
+            "text": " How can we set it?"
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 584.4,
+            "end": 586.48,
+            "text": " And I will use very few websites."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 586.48,
+            "end": 587.6,
+            "text": " If I do."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 587.6,
+            "end": 588.56,
+            "text": " You can do it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 588.56,
+            "end": 589.52,
+            "text": " I am free."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 589.52,
+            "end": 590.48,
+            "text": " To use it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 590.48,
+            "end": 591.84,
+            "text": " You are also free to use it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 591.84,
+            "end": 593.1999999999999,
+            "text": " It works."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 593.1999999999999,
+            "end": 594.16,
+            "text": " But."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 594.16,
+            "end": 595.28,
+            "text": " The thing is."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 595.28,
+            "end": 596.8,
+            "text": " If you want to create good websites."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 596.8,
+            "end": 598.16,
+            "text": " Make modern layouts."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 598.16,
+            "end": 599.68,
+            "text": " Don't use it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 599.68,
+            "end": 600.72,
+            "text": " As simple as that."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 600.72,
+            "end": 601.28,
+            "text": " With that said."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 601.28,
+            "end": 604.64,
+            "text": " If you have not accessed the playlists of Sigma Web Dev yet."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 604.64,
+            "end": 606.0799999999999,
+            "text": " Then do it."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 606.0799999999999,
+            "end": 607.36,
+            "text": " Bookmark it here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 607.36,
+            "end": 609.04,
+            "text": " Save it here."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 609.04,
+            "end": 610.48,
+            "text": " Access the source code."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 610.48,
+            "end": 611.28,
+            "text": " Like the video."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 611.28,
+            "end": 612.24,
+            "text": " Subscribe to the channel."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 612.24,
+            "end": 613.04,
+            "text": " Share the video."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 613.04,
+            "end": 614.88,
+            "text": " And give your village and town a name."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 614.88,
+            "end": 616.88,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "34",
+            "title": "CSS Float & Clear",
+            "start": 616.88,
+            "end": 619.4399999999999,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " In today's video, we will understand about Float and Clear. Since the Flexbox has been released, the use of the Tufts and properties has been reduced. But if you have a client who shows you a website where there is Float and Clear, then your understanding should be so low that you can understand what Float and Clear is. In this video, we are going to watch this. Like with high energy and write a sigma batch O in the comment section below. Let's go to the computer screen. Let's go to the end. I have already entered the computer screen. But in this video, I will say one thing that you will also say, what did you say? But before that, I want to explain to you how Float and Clear works. So here you see, I am going to make a folder named video number 34. So I made a folder named video 34 and I opened it in VS Code. And what I am going to do here is that I will show you here that exactly what we will understand the concept of Float and Clear on HTML. And what you will say about CSS Float and Clear that I am going to tell you now. So let's do this. We will make a div called dot cards and I will multiply dot card by 3 in it. So there is a card in it, there are three more cards. And I will make a card 1, card 2, card 3 like this. I will make a card 2 here and then I will make a card 3. It is a very simple HTML that I wrote here. I will do open-end browser and it looks like this. Okay, very good. Very beautiful. What is Float and Clear? So let me tell you. So what will happen is that I put an IMG here. Okay. And I take an image from here. Open image in new tab. I take another image of which is a real URL. Let's use this image. That said, let's use this image. And now you see here, as soon as I use this image, this image is here. Okay, I will give a width here. I will give width is equal to this. So I will keep width is equal to 23 pixels. And let's see this small image here. In fact, let's do 230. If you see, this is the right image. So this is our image and this is card 1, card 2, card 3. You said that it looks very good here. Tell me in the future. So the next scene is, let us say that I put a paragraph under it in card 1. So in the divaise of card 1, I put a paragraph. I write loram34 in it. So if I write loram34 in it, it will come down here. But what will happen if I say this image, I want to float this image in it. Left. Okay, I want to say float left. So it will float to the left and allow the content to be on the right side. Okay, before this, it was not allowed. But now it will allow the content to be on the right side. So this is our float. Now I want to show you some things here. First of all, I will put a style in dot cards. Which will be border 2 pixels solid black. And along with that, I put this, so look, it came from black color. And why did I put this in the borders? You will also know. And I am going to put border 2 pixels solid red in dot card. Okay, why did you put this? You will know. So I put this in the cards. So in every card, there is a red color border and in the container, there is a black color border. Now you have seen one thing, when we use float property, so if the image is overflowing from the container, it is overflowed. It does not accommodate in its container. So we can use this. So we can put a parent container of a property in it. Display. And we can put float root in the display. And as soon as we write display float root here, you see that this issue will be solved here. It will not overflow. So this is one way. By putting display float root, we can fit the container within the elements. What if I had tried float on the right? If float was on the right side and content was on the left side, then you can see here. And it is on the right side and the content is floating here. If I write Lorem here, something big was written here. I would write Lorem 333. Lorem 333. And Lorem 333 is a good amount of text. Then you see, text will not cut. The image will float here and it will come like this. So we used this a lot when we used to make content of newspaper type. We used to need this in most of the blogs that one side will have an image, one side will have content. And the image is floating on the left side and the article is being written on the right side. The modern layouts are not designed like this. Now you see here, I will tell you the meaning of clear. We use clear. So what did we do here? We said that the image will float on the right side. We said that there are cards, we put borders on the cards. We saw which element exactly, where and how much space is taking. We also saw this. Now if I want to believe that this specific div, this one, which has more text. I want to say that this doesn't allow any element to float on the right side. Listen to me carefully, I am repeating. This doesn't allow any element to float on the right side. So it will say that no element should float on my right side. And we use clear property for that. So we will write here clear, exactly the second child of the card. Or I will put another class in it. But what I will do here, I will say dot card. And we will use nth child and write 2. If the second one is here, then do the background color aqua. And clear the right. That is, I don't want any element in my right. This means clear right. So what is this div saying? This div is saying that I don't want any element in my right. Suppose if any float is happening on my right, then remove it and give me my place. So here you see how it will look. As soon as I have cleared the right here, then this div here. This div is our nth child 2. And let me see which child it has taken. Okay, so I should have done n child 3. Because this is the first child image of the cards. This is the second child and this is the third child. So this should have done n child 3. So look, what did he say? He said that I don't want any element floating on my right side. He said clear right. So he gave it his place. So he gave it his place. But this one was floating on his right side. So whenever you want an element to fall down, then you can clear. You can clear right, you can clear left, you can clear both. Because I don't want any element on both sides. If you don't want any element on the left and right of this div, then you can say clear both. Neither left nor right. Now if I have left this float on my right, then what will happen? I will left it. If I have left it, then it will float on the left. But now this div will allow. Because he was saying that don't allow an element on my right side. What did he say on this div? He said clear right. And what does clear right mean? There is no element allowed on my right side to float. But it is allowed on the left. So it is allowed on the left. But if I clear both on this, then it means neither I can see nor I can see. I understood that this is the element. What is he saying? In the comment section below, everyone write to me and tell me what this div is saying. This div is saying don't see. Understood? Neither you can see nor you can see on the right. Everyone write in the comment section below. So what is this div saying? This div is saying don't see on my right. Floating and understanding. Anyone. He is telling everyone. He is announcing. He is saying that I will announce. Don't see on my right. So this is why it is visible on the left. You can see this image on the left. He says that he was not making it on the left. Now if he wants to deny it in both places, then he will clear both. So clear left, clear right. If he does both, The element that he says don't see. Neither I can see nor I can see. Understood? He says neither I can see nor I can see on the left. Everyone write this in the comment section below. I don't know. There should be two interactions. I will feel bad if you didn't write. If you write, then my day becomes written. Okay? What is he saying? This is a div to write. My day becomes written. Please write in the comment section below. Now we have seen the float. What is left, right? Clear, left, right and both. So I have cleared both here. So neither you can see nor you can see on the left. Neither you can see on the right. So these are the basics of the whole. Now here I told you how to finish the overflow. There are other ways to finish it. For example, if I remove this. If I remove this, There are other ways to finish the overflow. So what are the ways? You set the margin. Or you auto overflow in this. So there are many ways. It's simple. But here I will say one thing. Float and clear. After showing this video. And I will also tell you why I made this video. That I don't want to use it. Now you will say what happened? You will say that people will catch the mother. What is this? I have told so much. What is this? So this is that I avoid using float and clear. Yes, I am saying clear. I am not saying this sometimes. I am saying it clearly. Neither use float nor use clear. You should know these properties. So that no one asks you. You should know because it is a very simple thing. And if you see an old website or maintain it. Someone used float or some kind of property. At least you are like this. I am so lucky that you can maintain the website. So that's why float and clear is very important. You will understand this. But make modern layouts from CSS grid. From Flexbox. There are many other ways. Don't read in this circus. Okay. Don't read at all. Float left, float right. It gets a little confusing. Okay. And this is not the right way to create layouts. In my opinion. My personal opinion. Don't make layouts from this. Don't style it. Don't do anything here and there. Flexbox is very easy. It is very easy. You will see in two properties. In the Flexbox video. How can we set it? And I will use very few websites. If I do. You can do it. I am free. To use it. You are also free to use it. It works. But. The thing is. If you want to create good websites. Make modern layouts. Don't use it. As simple as that. With that said. If you have not accessed the playlists of Sigma Web Dev yet. Then do it. Bookmark it here. Save it here. Access the source code. Like the video. Subscribe to the channel. Share the video. And give your village and town a name. Thank you so much guys for watching this video. And I will see you next time."
+}

@@ -1,0 +1,614 @@
+{
+    "chunks": [
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 0.0,
+            "end": 14.0,
+            "text": " Today we will talk about Object Fit and Object Position properties  Sometimes we have to keep the image in this way in the container  so that it covers the whole width  or it comes in the whole box  maintaining its aspect ratio"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 14.0,
+            "end": 32.0,
+            "text": " We use Object Fit property to do this  I will also cover Object Cover property in detail  Do like this video and write a sigma patch in the comment section  Let's roll the intro  Let's start"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 36.0,
+            "end": 50.0,
+            "text": " Object Fit property and Object Position property  solve a big problem in CSS  and in web development  Let me show you what happens  First of all, I have made index.html in video 49"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 50.0,
+            "end": 62.0,
+            "text": " I will add boilerplate template  and I will tell you about CSS  Object Fit  and position  and then we will talk about background position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 62.0,
+            "end": 76.0,
+            "text": " I will make a container  I have made a container  I will write some styles  and I will write in style  that the height of the container is 34 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 76.0,
+            "end": 89.0,
+            "text": " and the width is 88 pixels  and here I will add a border  I will add a solid black border to it  and I will add a background color  and this time I will add color"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 89.0,
+            "end": 99.0,
+            "text": " so this is a container  I have made a container  after making this container  I will add an image  and I will write image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 99.0,
+            "end": 110.0,
+            "text": " and I will get an image  I will tap Open Image New  and here I have got an image  I will copy it and after copying  I will add it here using IMG tech"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 110.0,
+            "end": 122.0,
+            "text": " and I will quickly add word wrap  and also I will do toggle screen cast mode  so you can see what I am doing  I will show you its preview  so you can see how it looks"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 122.0,
+            "end": 132.0,
+            "text": " so this image is coming out  from this container  because the image is big and the container is small  as simple as that  there is no rocket science in it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 132.0,
+            "end": 142.0,
+            "text": " so what can I do?  I can give width to this image  let's do one thing  it is simple  let's give width"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 142.0,
+            "end": 152.0,
+            "text": " I will give width 66 pixels  I have given width of height of height  of my mind  but you know what?  this image is broken"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 152.0,
+            "end": 162.0,
+            "text": " so I have searched for its aspect ratio  and I am worried  what can I do?  I have done 466 pixels  and 488 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 162.0,
+            "end": 172.0,
+            "text": " this image is a little bit scratched  its aspect ratio is not maintained  listen carefully  what can I do to fix it  either I will search for its aspect ratio"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 172.0,
+            "end": 182.0,
+            "text": " and I will calculate its height  its width  so I will calculate its width  so I don't want to read all that  I will use only one property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 182.0,
+            "end": 192.0,
+            "text": " which CSS has provided me  and I respect that property  and that is object fit property  I will put object fit in it  and listen carefully"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 192.0,
+            "end": 202.0,
+            "text": " I am showing you by my finger  because you won't understand  if I write object fit here  I will say cover  this box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 202.0,
+            "end": 212.0,
+            "text": " not this box  I am talking about this width and height  I have written width and height in this image  cover this position  that is 466 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 212.0,
+            "end": 222.0,
+            "text": " and 488 pixels  because you won't be able to fit the image  so I am saying this from the image  look at the image  this box is not fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 222.0,
+            "end": 232.0,
+            "text": " because your aspect ratio is also getting damaged  so why don't you cover this box  because your aspect ratio is maintained  so I have covered this box  and height was 466 pixels"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 232.0,
+            "end": 242.0,
+            "text": " so here you will see  that this portion has been covered  by maintaining the aspect ratio  now how will I know  that it has covered this aspect ratio"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 242.0,
+            "end": 252.0,
+            "text": " so I will do one thing  I will do the same with the parent  look at the parent  there is no point in this container  the height I have given"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 252.0,
+            "end": 262.0,
+            "text": " will be covered  so if you cover object fit  then I will do the same  with the parent  and height 488"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 262.0,
+            "end": 272.0,
+            "text": " so 488  and now you will see  what is the cover  it has covered this  if I show you by inspecting"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 272.0,
+            "end": 282.0,
+            "text": " then you will see  that this container  it has covered this container  and this image has kept this image  covered"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 282.0,
+            "end": 292.0,
+            "text": " if I show this image  but it has only  shown this portion  now I want you to cut this image  this portion has been cut"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 292.0,
+            "end": 302.0,
+            "text": " this portion has been cut  so the CSS will say  or the browser will say  you said you should cover this box  I had to cover this box"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 302.0,
+            "end": 312.0,
+            "text": " I will have to cut it from somewhere  yes I will have to cut it  only then you can cover this box  ok no problem  I will say do one thing"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 312.0,
+            "end": 322.0,
+            "text": " and let the space be left  so we will use object fit container  so if I will contain this  then this object will contain  this image will contain"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 322.0,
+            "end": 332.0,
+            "text": " I will see it fully  but when I will see it fully  and I have to maintain the aspect ratio  then from here  there will be space left"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 332.0,
+            "end": 342.0,
+            "text": " ok good  so I will say I don't like this place  let's revert back to  object fit cover  ok good"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 342.0,
+            "end": 352.0,
+            "text": " but I will say  I like this space  even if this portion was cut  but this one should not be cut  so you can tell"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 352.0,
+            "end": 362.0,
+            "text": " which portion you have to show  you have to show  top right  you have to show bottom right  you have to show"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 362.0,
+            "end": 372.0,
+            "text": " left or bottom left  or you can decide  so for that  property is  object position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 372.0,
+            "end": 382.0,
+            "text": " so I will say object position  you do top right  so I will do top right  you see it showed me the top right portion  and it cut here"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 382.0,
+            "end": 392.0,
+            "text": " if I say bottom right  then I will see bottom right  this is very simple  bottom is showing, right is showing  and the rest you have to cut the image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 392.0,
+            "end": 402.0,
+            "text": " only then you can show the image  it is very simple  simple property  no problem  and if you learn"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 402.0,
+            "end": 412.0,
+            "text": " about object fit  sorry object position  and object fit  your life will be so easy  when you see how much we will use"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 412.0,
+            "end": 422.0,
+            "text": " when we make projects  your life will be so easy  if you learn this much  now I will move ahead and tell you more  so the object fit by default property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 422.0,
+            "end": 432.0,
+            "text": " if I fill it  okay  fill it  so it will look like this  because the width and height"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 432.0,
+            "end": 442.0,
+            "text": " will be on the image  so it will look like this  but it will look distorted  after this one property  one value of object fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 442.0,
+            "end": 452.0,
+            "text": " I will show you  scale down, so if I scale down  it will be small, okay scale down  our image  so we use our object fit"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 452.0,
+            "end": 462.0,
+            "text": " contain and cover  if you want to reset  you can do none, so it will be reset  I have put object position  because of that it looks like this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 462.0,
+            "end": 472.0,
+            "text": " but if I scale down  I will remove it  see this  it will look like this  I hope you understood this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 472.0,
+            "end": 482.0,
+            "text": " and you understood object fit  and object position property  you can specify in object fit property  if you want to see the image  so if I don't write object position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 482.0,
+            "end": 492.0,
+            "text": " like this  I want 10 pixels  and from here  say 20 pixels  so it will be open"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 492.0,
+            "end": 502.0,
+            "text": " okay I will show you, I will cover it  so I will cover it  so see this is the distance  after covering it  I will say"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 502.0,
+            "end": 512.0,
+            "text": " if I say contain  if I say contain  then I will shift the image  so you can change  the object position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 512.0,
+            "end": 522.0,
+            "text": " by using it  you can easily bring it  to the image  so see this you can do this way  as you want you can use"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 522.0,
+            "end": 532.0,
+            "text": " the object position and percentage value  if I do 50%  and do 50%  then it will look like this  and if I do"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 532.0,
+            "end": 542.0,
+            "text": " object fit  then see this  50% means this is the center portion  okay I hope it is clear  and we will use it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 542.0,
+            "end": 552.0,
+            "text": " in future videos  now I want to tell you about background  one way is to  keep an image element  but another way is"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 552.0,
+            "end": 562.0,
+            "text": " by using this image in URL  you can give background to this container  so I commented this  and I didn't even exist  I commented this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 562.0,
+            "end": 572.0,
+            "text": " so what I will do on this container  instead of giving background color  I will say  I want to give a background  and I will give background image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 572.0,
+            "end": 582.0,
+            "text": " and I will use  URL and I will put this URL in double quotes  so I will say  set this background in this container  now here this is all is equal to"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 582.0,
+            "end": 592.0,
+            "text": " I guess I have done something wrong  I have done it wrong in the time of commenting  which is fine  now here it looks right  I will do this and put it here"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 592.0,
+            "end": 602.0,
+            "text": " now okay  so you see here  when I will do background image in URL  then this is not an element but a background  now I want to see the center portion"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 602.0,
+            "end": 612.0,
+            "text": " of this image  so I want this container to have background  such that I see the center part of the image  or let us say top right part of the image  so what can I do"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 612.0,
+            "end": 622.0,
+            "text": " I can use background position property  so I called it top right  so I will see the top right portion  I have done 50%  or I can call it center"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 622.0,
+            "end": 632.0,
+            "text": " center center  so you see the center portion  change the aspect ratio of the image  okay now this is not an image  this is a background"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 632.0,
+            "end": 642.0,
+            "text": " sometimes many people want  that their images cannot be downloaded  by inspecting and noobs can download their images  so they put background  but they also download from here"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 642.0,
+            "end": 652.0,
+            "text": " so everyone can do it  but I am just telling you  that they put background  so that the image is not downloaded  so I hope that even if you do it right"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 652.0,
+            "end": 662.0,
+            "text": " open image does not come in new tab  when you put background then there is no option  of open image in new tab  so you have to save the image  from noobs"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 662.0,
+            "end": 672.0,
+            "text": " you can save it from script kids  so you can save it  so this was about background  now here you have background  position I told you"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 672.0,
+            "end": 682.0,
+            "text": " background image I told you  once you put a small image  in background  I did not put background position  and I put a small image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 682.0,
+            "end": 692.0,
+            "text": " so let me give you an example  of a small image  I just want a small image  I will open it on the website  I don't know which website is opening"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 692.0,
+            "end": 702.0,
+            "text": " I will open this  and I just want a small image  open image in new tab  now see they have put background  here is their image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 702.0,
+            "end": 712.0,
+            "text": " let's copy this and paste it  here you see  after pasting  I just want to show you that  this is a repeat image"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 712.0,
+            "end": 722.0,
+            "text": " if this is small in X  then it is a repeat image  so if you put background  then it is a wide world repeat  to remove this repeat property"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 722.0,
+            "end": 732.0,
+            "text": " you use background repeat  if you write no repeat then it will be in X  if you write repeat X  then if it is small  if the width of background image is small"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 732.0,
+            "end": 742.0,
+            "text": " then  it will be in X  it will not be in Y  so it will be in X  it will not be in Y"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 742.0,
+            "end": 752.0,
+            "text": " it doesn't need to be in X  it is being repeated  let me zoom it  it is almost covered  so if you want"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 752.0,
+            "end": 762.0,
+            "text": " you can write no repeat  in most of the cases you will use no repeat  and if you do no repeat then it will look like this  so if it is in X  then you can use background position"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 762.0,
+            "end": 772.0,
+            "text": " so this is the background  you will get in X  sometimes it happens that  our background image is quite big  and if you want to show only the center part"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 772.0,
+            "end": 782.0,
+            "text": " or top right part or top left part  then you can use these properties  so these were some background  related properties  I hope you have understood"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 782.0,
+            "end": 792.0,
+            "text": " then we have here  background repeat  you can write border box  or padding box  I will show you the meaning of this"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 792.0,
+            "end": 802.0,
+            "text": " by going to MDN reference  you will understand it clearly  so when you say that  background clip is border box  then this is your content"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 802.0,
+            "end": 812.0,
+            "text": " if you do padding box then you can remove padding  if you do content box  then your content is inside  and padding is not in the count  it is quite few use to be very honest"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 812.0,
+            "end": 822.0,
+            "text": " background clip property  so I will show you many properties in this video  which you will explore  but what I am teaching in this course  99.9%"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 822.0,
+            "end": 832.0,
+            "text": " I have told you everything  and through projects it will be covered  so you don't need to take tension  so these are all the properties  I hope you liked it"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 832.0,
+            "end": 842.0,
+            "text": " I will put the code on the github  it is getting updated  if you haven't done playlist access  then click here and save  and a request to you in this video"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 842.0,
+            "end": 852.0,
+            "text": " go to the first video and review this course  how many of you want to give this free course  from 5 of you  please tell me in the comment  so that those who are understanding"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 852.0,
+            "end": 862.0,
+            "text": " this course is getting very light  and I will tell you  that I have put all the things in this course  I will say  that no one gives any kind of paid course"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 862.0,
+            "end": 872.0,
+            "text": " I will not say that I can't give  I don't talk like this  look everyone can do everything  and any of you can make a good course  so I don't talk about capabilities"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 872.0,
+            "end": 882.0,
+            "text": " and no one can do this  but till now  this is the best course of web development  I want you to access this  I want you to access it more"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 882.0,
+            "end": 892.0,
+            "text": " because I have put so much effort  go to the first video and tell  how much knowledge is there in this course  what kind of teachings and learnings  and now the best is yet to come"
+        },
+        {
+            "number": "49",
+            "title": "CSS Object fit and Object cover",
+            "start": 892.0,
+            "end": 902.0,
+            "text": " we are going to make very good projects  so my request to you is  that you go to the first video  thank you so much guys for watching this video  and I will see you next time"
+        }
+    ],
+    "text": " Today we will talk about Object Fit and Object Position properties Sometimes we have to keep the image in this way in the container so that it covers the whole width or it comes in the whole box maintaining its aspect ratio We use Object Fit property to do this I will also cover Object Cover property in detail Do like this video and write a sigma patch in the comment section Let's roll the intro Let's start Object Fit property and Object Position property solve a big problem in CSS and in web development Let me show you what happens First of all, I have made index.html in video 49 I will add boilerplate template and I will tell you about CSS Object Fit and position and then we will talk about background position I will make a container I have made a container I will write some styles and I will write in style that the height of the container is 34 pixels and the width is 88 pixels and here I will add a border I will add a solid black border to it and I will add a background color and this time I will add color so this is a container I have made a container after making this container I will add an image and I will write image and I will get an image I will tap Open Image New and here I have got an image I will copy it and after copying I will add it here using IMG tech and I will quickly add word wrap and also I will do toggle screen cast mode so you can see what I am doing I will show you its preview so you can see how it looks so this image is coming out from this container because the image is big and the container is small as simple as that there is no rocket science in it so what can I do? I can give width to this image let's do one thing it is simple let's give width I will give width 66 pixels I have given width of height of height of my mind but you know what? this image is broken so I have searched for its aspect ratio and I am worried what can I do? I have done 466 pixels and 488 pixels this image is a little bit scratched its aspect ratio is not maintained listen carefully what can I do to fix it either I will search for its aspect ratio and I will calculate its height its width so I will calculate its width so I don't want to read all that I will use only one property which CSS has provided me and I respect that property and that is object fit property I will put object fit in it and listen carefully I am showing you by my finger because you won't understand if I write object fit here I will say cover this box not this box I am talking about this width and height I have written width and height in this image cover this position that is 466 pixels and 488 pixels because you won't be able to fit the image so I am saying this from the image look at the image this box is not fit because your aspect ratio is also getting damaged so why don't you cover this box because your aspect ratio is maintained so I have covered this box and height was 466 pixels so here you will see that this portion has been covered by maintaining the aspect ratio now how will I know that it has covered this aspect ratio so I will do one thing I will do the same with the parent look at the parent there is no point in this container the height I have given will be covered so if you cover object fit then I will do the same with the parent and height 488 so 488 and now you will see what is the cover it has covered this if I show you by inspecting then you will see that this container it has covered this container and this image has kept this image covered if I show this image but it has only shown this portion now I want you to cut this image this portion has been cut this portion has been cut so the CSS will say or the browser will say you said you should cover this box I had to cover this box I will have to cut it from somewhere yes I will have to cut it only then you can cover this box ok no problem I will say do one thing and let the space be left so we will use object fit container so if I will contain this then this object will contain this image will contain I will see it fully but when I will see it fully and I have to maintain the aspect ratio then from here there will be space left ok good so I will say I don't like this place let's revert back to object fit cover ok good but I will say I like this space even if this portion was cut but this one should not be cut so you can tell which portion you have to show you have to show top right you have to show bottom right you have to show left or bottom left or you can decide so for that property is object position so I will say object position you do top right so I will do top right you see it showed me the top right portion and it cut here if I say bottom right then I will see bottom right this is very simple bottom is showing, right is showing and the rest you have to cut the image only then you can show the image it is very simple simple property no problem and if you learn about object fit sorry object position and object fit your life will be so easy when you see how much we will use when we make projects your life will be so easy if you learn this much now I will move ahead and tell you more so the object fit by default property if I fill it okay fill it so it will look like this because the width and height will be on the image so it will look like this but it will look distorted after this one property one value of object fit I will show you scale down, so if I scale down it will be small, okay scale down our image so we use our object fit contain and cover if you want to reset you can do none, so it will be reset I have put object position because of that it looks like this but if I scale down I will remove it see this it will look like this I hope you understood this and you understood object fit and object position property you can specify in object fit property if you want to see the image so if I don't write object position like this I want 10 pixels and from here say 20 pixels so it will be open okay I will show you, I will cover it so I will cover it so see this is the distance after covering it I will say if I say contain if I say contain then I will shift the image so you can change the object position by using it you can easily bring it to the image so see this you can do this way as you want you can use the object position and percentage value if I do 50% and do 50% then it will look like this and if I do object fit then see this 50% means this is the center portion okay I hope it is clear and we will use it in future videos now I want to tell you about background one way is to keep an image element but another way is by using this image in URL you can give background to this container so I commented this and I didn't even exist I commented this so what I will do on this container instead of giving background color I will say I want to give a background and I will give background image and I will use URL and I will put this URL in double quotes so I will say set this background in this container now here this is all is equal to I guess I have done something wrong I have done it wrong in the time of commenting which is fine now here it looks right I will do this and put it here now okay so you see here when I will do background image in URL then this is not an element but a background now I want to see the center portion of this image so I want this container to have background such that I see the center part of the image or let us say top right part of the image so what can I do I can use background position property so I called it top right so I will see the top right portion I have done 50% or I can call it center center center so you see the center portion change the aspect ratio of the image okay now this is not an image this is a background sometimes many people want that their images cannot be downloaded by inspecting and noobs can download their images so they put background but they also download from here so everyone can do it but I am just telling you that they put background so that the image is not downloaded so I hope that even if you do it right open image does not come in new tab when you put background then there is no option of open image in new tab so you have to save the image from noobs you can save it from script kids so you can save it so this was about background now here you have background position I told you background image I told you once you put a small image in background I did not put background position and I put a small image so let me give you an example of a small image I just want a small image I will open it on the website I don't know which website is opening I will open this and I just want a small image open image in new tab now see they have put background here is their image let's copy this and paste it here you see after pasting I just want to show you that this is a repeat image if this is small in X then it is a repeat image so if you put background then it is a wide world repeat to remove this repeat property you use background repeat if you write no repeat then it will be in X if you write repeat X then if it is small if the width of background image is small then it will be in X it will not be in Y so it will be in X it will not be in Y it doesn't need to be in X it is being repeated let me zoom it it is almost covered so if you want you can write no repeat in most of the cases you will use no repeat and if you do no repeat then it will look like this so if it is in X then you can use background position so this is the background you will get in X sometimes it happens that our background image is quite big and if you want to show only the center part or top right part or top left part then you can use these properties so these were some background related properties I hope you have understood then we have here background repeat you can write border box or padding box I will show you the meaning of this by going to MDN reference you will understand it clearly so when you say that background clip is border box then this is your content if you do padding box then you can remove padding if you do content box then your content is inside and padding is not in the count it is quite few use to be very honest background clip property so I will show you many properties in this video which you will explore but what I am teaching in this course 99.9% I have told you everything and through projects it will be covered so you don't need to take tension so these are all the properties I hope you liked it I will put the code on the github it is getting updated if you haven't done playlist access then click here and save and a request to you in this video go to the first video and review this course how many of you want to give this free course from 5 of you please tell me in the comment so that those who are understanding this course is getting very light and I will tell you that I have put all the things in this course I will say that no one gives any kind of paid course I will not say that I can't give I don't talk like this look everyone can do everything and any of you can make a good course so I don't talk about capabilities and no one can do this but till now this is the best course of web development I want you to access this I want you to access it more because I have put so much effort go to the first video and tell how much knowledge is there in this course what kind of teachings and learnings and now the best is yet to come we are going to make very good projects so my request to you is that you go to the first video thank you so much guys for watching this video and I will see you next time"
+}

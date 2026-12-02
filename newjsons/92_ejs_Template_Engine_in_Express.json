@@ -1,0 +1,866 @@
+{
+    "chunks": [
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 0.0,
+            "end": 16.2,
+            "text": " In today's video, we will see how to use template engines in Express.  I will tell you everything step by step and how to use EJS.  Like this video and write your Javascript code in the comment section below.  Let's go to the computer screen.  Let's roll the intro."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 24.2,
+            "end": 39.2,
+            "text": " So in today's video, we will understand with a cool mind what is a template engine.  So I will make a video 92 here.  And I will make an Express app.  I will write the commands here if you don't understand.  So you guys access the playlists of Sigma."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 39.2,
+            "end": 54.2,
+            "text": " Because I will write NPM minute minus Y.  And after that I will write NPM I express.  And if you ask me why I don't know Express at the rate 4.  I don't know.  So you are better off going to this playlist and accessing it and watch it from the starting."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 54.2,
+            "end": 69.2,
+            "text": " Because it won't be like this.  Now I will make an app here.  I will make index.js or main.js.  And I will bring the boilerplate of Express.  So I will go to the site of express.js and copy the hello word of express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 69.2,
+            "end": 84.2,
+            "text": " I could have copied all this but again, some basic things are good if they are again and again.  Because repetition is the mother of learning.  So we should repeat something.  Many people ask why are you repeating all this.  Repetition is the mother of learning."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 84.2,
+            "end": 98.2,
+            "text": " So you won't have time to do it.  Because the new NPM will be remembered by seeing NPM minute minus Y.  So look at the local OZ 3000 but the hello word is here.  But the reason for today's hello word is that  How do I make it?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 98.2,
+            "end": 108.2,
+            "text": " Yes, there is a lot of hello word.  Now I have to make a good website.  So if you go to getbootstrap.com  Getbootstrap.com  So if you find it cheap"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 108.2,
+            "end": 117.2,
+            "text": " It shouldn't be cheap.  It will be too much.  I will say according to the time.  According to your time investment  Make a cheap website."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 117.2,
+            "end": 129.2,
+            "text": " That you don't know what is going on.  You have installed bootstrap.  And you have to use it.  So what to do?  We should do NPM 5.3."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 129.2,
+            "end": 141.2,
+            "text": " You can understand in its docs how to install it.  But I recommend  Because if you don't use it for a long time.  You can do it.  This is a good thing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 141.2,
+            "end": 151.2,
+            "text": " I am using bootstrap today.  Now go to the website of bootstrap.  Click on docs.  What you have to do is  Copy this code."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 151.2,
+            "end": 161.2,
+            "text": " In which there is CSS of bootstrap  And Java of bootstrap.  These are the two things.  I will make a folder called template.  And what I will do in it"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 161.2,
+            "end": 171.2,
+            "text": " I will make a file.  And I will name it index.html.  So here I will paste this HTML.  And if I want to preview this HTML.  So see my preview is showing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 171.2,
+            "end": 181.2,
+            "text": " And it is showing this way.  Slash template slash HTML.  Means this font you are seeing.  Means my bootstrap is going on.  Now I will tell you the details of bootstrap."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 181.2,
+            "end": 191.2,
+            "text": " By the way this is the second server.  I don't know if it is an express server.  I have done the extension preview.  Live preview.  I will stop it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 191.2,
+            "end": 201.2,
+            "text": " It is automatically starting to use it.  But I want to tell you that  You can go to its components.  You can go to buttons.  There are different components."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 201.2,
+            "end": 211.2,
+            "text": " Accordian, alerts, batch.  Means navbar is also there.  Navbar, navbar, here is navbar.  So I want to use navbar.  So I can copy this code."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 211.2,
+            "end": 221.2,
+            "text": " And I will get navbar.  So by copying it you can make a good website.  With the help of bootstrap.  I don't recommend in long term.  If you are a web developer and we have learned so much."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 221.2,
+            "end": 231.2,
+            "text": " If you want that  You can do it this way.  We will learn more technology.  But as per copy paste.  If you copied navbar code."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 231.2,
+            "end": 241.2,
+            "text": " I will reset it.  You got navbar.  We didn't write CSS, code.  We got all functionalities.  So a basic website for making bootstrap."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 241.2,
+            "end": 251.2,
+            "text": " I will tell you.  I will use it.  I have taken its HTML.  And it is taking it from its JavaScript.  It is doing it itself."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 251.2,
+            "end": 261.2,
+            "text": " I have put it in the folder.  Now I want to go to index.js  When I go to slash.  Hello word no.  And hello word no."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 261.2,
+            "end": 271.2,
+            "text": " And along with that.  This is hello word.  That too from my index.  I don't understand.  Now we can see our folder structure."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 271.2,
+            "end": 281.2,
+            "text": " It is a node module.  Package.json.  You know what is that.  Index.js.  I have put index.html."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 281.2,
+            "end": 291.2,
+            "text": " Now what we are doing.  When you go to index.js.  Then what will you serve.  If I tell you send file.  And I tell you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 291.2,
+            "end": 301.2,
+            "text": " Templates.  Templates.  I have written the spelling of templates.  Slash index.html.  Okay."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 301.2,
+            "end": 311.2,
+            "text": " What will happen if I do this.  I will reload it.  And why I am not using nodemon.  I have to use nodemon.  What will happen to nodemon."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 311.2,
+            "end": 321.2,
+            "text": " That server will automatically reload.  What will happen if I reload it.  Because it is saying.  Specify the root.  Where will you specify the root."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 321.2,
+            "end": 331.2,
+            "text": " I will tell you.  What is root.  I will do this.  I will reload it.  This is a bootstrap demo file."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 331.2,
+            "end": 341.2,
+            "text": " This is a res.send file.  Now I want a variable.  I have done some query.  I have taken something from the database.  I will tell you in the coming time."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 341.2,
+            "end": 351.2,
+            "text": " But for now I have taken something from the database.  And here I have it.  What I have.  I have a site name.  I have the database."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 351.2,
+            "end": 361.2,
+            "text": " I write site name.  S-I-T-E-N-A-M-E is equal to.  I write its name.  Added us.  I have my site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 361.2,
+            "end": 371.2,
+            "text": " Then I have.  Search text.  Search text is equal to.  And I have search text.  Search now."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 371.2,
+            "end": 381.2,
+            "text": " Search now.  I have taken these two values from the database.  I have taken these two values from the database.  How should I put it in this template.  Because I can fetch"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 381.2,
+            "end": 391.2,
+            "text": " different things for every route.  You can leave this example.  You can take the example of block.  I am making the same endpoint.  I told you"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 391.2,
+            "end": 401.2,
+            "text": " how to write a slug.  I will say it.  Slug.  And then you write the slug corresponding to the block title.  And block content."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 401.2,
+            "end": 411.2,
+            "text": " I will take the block content from the database.  I will take the block content from the database.  The block title.  Added us.  Y and when."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 411.2,
+            "end": 421.2,
+            "text": " And this is the text.  It is a very good brand.  I am writing the brand name.  How to  write the block title."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 421.2,
+            "end": 431.2,
+            "text": " In this file.  We have a file named blogpost.html.  How to write the variables.  And I want the block title and content.  To have different slugs."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 431.2,
+            "end": 441.2,
+            "text": " If I want to read a block.  The title and content of this block.  And it goes into the template.  Try to understand the problem.  Try to solve it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 441.2,
+            "end": 451.2,
+            "text": " We want to enter these variables in this template.  How to enter them.  I will not make a different index.html.  I will make a different block post.html.  For each block."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 451.2,
+            "end": 461.2,
+            "text": " I will not make a single block file.  How to do it.  The solution is  Template engine.  And with this comes the name of EJS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 461.2,
+            "end": 471.2,
+            "text": " EJS is a template engine.  To use EJS.  To use EJS.  You have to install NPM.  It is easy to see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 471.2,
+            "end": 481.2,
+            "text": " Come on.  I will do it.  I will install EJS.  It will come in the package.  Wow."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 481.2,
+            "end": 491.2,
+            "text": " It is ready.  Now you will get confused.  We are using it with Express.  Search Express.  And here you can see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 491.2,
+            "end": 501.2,
+            "text": " Using EJS with Express.  This wiki page.  Various ways of passing EJS options to express.  We will open it.  And here it is told."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 501.2,
+            "end": 511.2,
+            "text": " How to use with Express.  We will not have to work hard.  I will put it here.  Just for your reference.  Now we will do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 511.2,
+            "end": 521.2,
+            "text": " This is our  template.  We will pass a variable.  First we will set the view engine.  We can set the view engine."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 521.2,
+            "end": 531.2,
+            "text": " I am saying  I want to use EJS template engine.  EJS is a template engine.  We will see its syntax.  Why we use template engines."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 531.2,
+            "end": 541.2,
+            "text": " How to do this.  How to do this.  This is to put the variables in the template.  This is pretty much the way it works.  Now you see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 541.2,
+            "end": 551.2,
+            "text": " I will start my server.  Nodemon.  Where are you?  It is good.  I want these variables to go."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 551.2,
+            "end": 561.2,
+            "text": " In index.html.  How will they go?  This is what we are saying.  First set the view engine as EJS.  We have the view engines."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 561.2,
+            "end": 571.2,
+            "text": " Which ones?  One is the bug.  Pug.  One is our template engine.  Handle bars."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 571.2,
+            "end": 581.2,
+            "text": " But EJS.  I have selected it.  Because I think your concepts will be clear.  Because we will read the reactor.  You can trust me."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 581.2,
+            "end": 591.2,
+            "text": " And learn EJS.  Now what we are doing.  After res.render.  Second argument.  If we send this."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 591.2,
+            "end": 601.2,
+            "text": " I just sent a send file.  But we will render it.  If you remember.  I gave you a screenshot.  Which screenshot."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 601.2,
+            "end": 611.2,
+            "text": " Which one.  Let me tell you.  Where is my screenshot.  ResponseMethods.png.  You render a view template from res.render."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 611.2,
+            "end": 621.2,
+            "text": " Send file 6.  But we will use res.render.  We will use res.render.  We will not use send file.  So first change."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 621.2,
+            "end": 631.2,
+            "text": " Second change.  We will pass the variable.  We will say pass the block title as block title.  And pass the block content as block content.  Ok."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 631.2,
+            "end": 641.2,
+            "text": " What does it mean?  It means.  I passed an object.  And I said that block title.  Will be uploaded as block title."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 641.2,
+            "end": 651.2,
+            "text": " Send it.  So I have sent the same name.  I can change.  And it will be uploaded with another name.  But I don't want to confuse you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 651.2,
+            "end": 661.2,
+            "text": " I have used the same name.  Now I want to use it.  Ok. It passed.  Now how to use it in this template.  I want to use the block title."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 661.2,
+            "end": 671.2,
+            "text": " Ok.  In fact let's do one thing.  Why not we.  Use res.render.  First let's do it on index page."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 671.2,
+            "end": 681.2,
+            "text": " And what we will do here.  Pass the site name.  First site name.  And search text.  What will be search text?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 681.2,
+            "end": 691.2,
+            "text": " Search text.  And I know that I can write  site name, search text as well.  To write this object.  But I want to keep some clarity."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 691.2,
+            "end": 701.2,
+            "text": " Because you are reading it for the first time.  I am assuming that you are reading it for the first time.  So I want to do  the things that are clear.  I want to do it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 701.2,
+            "end": 711.2,
+            "text": " I can write it as a comma.  I can write it as a site name.  But no.  Now I want to upload my site name.  Ok."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 711.2,
+            "end": 721.2,
+            "text": " How to upload it.  I want to upload the site name.  So I will write the site name.  It passed.  It came here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 721.2,
+            "end": 731.2,
+            "text": " I wrote the site name.  I got it.  So if I write the site name here.  And I am writing here.  And this error is basically saying"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 731.2,
+            "end": 741.2,
+            "text": " that you put EJS here.  Save it from EJS extension.  This is not HTML.  This is EJS.  And basically this folder name is not template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 741.2,
+            "end": 751.2,
+            "text": " It is called views.  So I will correct it.  And I will use this name.  And it is very normal that you will not remember  everything."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 751.2,
+            "end": 761.2,
+            "text": " That is totally normal.  And I reloaded it.  I restart it.  And after that I will have to remove these templates.  I can write it directly."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 761.2,
+            "end": 771.2,
+            "text": " Like this.  Index and block post.  I don't need to use .ejs.  So these views are index.ejs.  As you can see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 771.2,
+            "end": 781.2,
+            "text": " And after index.ejs.  I have written the name of the case.  And I will reload it.  As you can see.  You have noticed one thing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 781.2,
+            "end": 791.2,
+            "text": " The site name came here.  I want to search it.  I want to value the variable.  I want to pass it in the variable.  How will I pass the variable?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 791.2,
+            "end": 801.2,
+            "text": " I will simply use the search text.  So instead of saying  site name.  This site name.  This site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 801.2,
+            "end": 811.2,
+            "text": " I should have added it.  See this.  I can write the site name.  I have written the site name.  This site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 811.2,
+            "end": 821.2,
+            "text": " I didn't get the value.  I am tired.  How will I get the value?  If you ask ejs.ejs.  Why didn't you get the value?"
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 821.2,
+            "end": 831.2,
+            "text": " I don't know.  You want the value of the site name.  So tell me.  What do we do to tell ejs.ejs.  We use this index."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 831.2,
+            "end": 841.2,
+            "text": " We use this index.  We write the name of the variable.  I will write the site name.  And what will happen now.  The value of the site name will be added."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 841.2,
+            "end": 851.2,
+            "text": " So here I am writing.  Less than percent equals to.  The name of the variable.  Then percent greater than.  I am writing."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 851.2,
+            "end": 861.2,
+            "text": " The name of the variable.  The value of the site name.  I will put it here.  The value of the site name.  I hope you understood."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 861.2,
+            "end": 871.2,
+            "text": " I want to write.  The search text.  What should I write?  Write.  Here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 871.2,
+            "end": 881.2,
+            "text": " The value of this variable.  I will copy the name of this variable.  And I will bring it here.  I don't want the search text.  I want the value of the search text."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 881.2,
+            "end": 891.2,
+            "text": " Because search is now.  I will reload.  It doesn't look good.  I want it to be search.  I will leave it to be search."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 891.2,
+            "end": 901.2,
+            "text": " And the placeholder.  I will put the search text.  And you can see.  So I can put variables.  Basically I can put them in templates."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 901.2,
+            "end": 911.2,
+            "text": " This is the work of our.  In EGS templates.  In fact I will say.  This is the work of VU engine.  That you can bring variables."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 911.2,
+            "end": 921.2,
+            "text": " You can render the variables.  In the template.  If you have ever learnt flasks.  Flask.  This is the work."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 921.2,
+            "end": 931.2,
+            "text": " The frame of python.  But if you have learnt python flasks.  You can use some concepts.  But.  In express."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 931.2,
+            "end": 941.2,
+            "text": " I hope you understood.  I hope it is clear.  I can pass the array.  I can pass the object.  And for that."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 941.2,
+            "end": 951.2,
+            "text": " In EGS.  I will show you.  In EGS.  How you will use for loop.  How you will use custom."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 951.2,
+            "end": 961.2,
+            "text": " How you can do caching.  I mean.  I have a loop.  And I have an array.  I make an array with the name of ARR."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 961.2,
+            "end": 971.2,
+            "text": " And there are some numbers.  15465.  And I want to pass the ARR.  I can also pass the ARR.  This is not a specific syntax of EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 971.2,
+            "end": 981.2,
+            "text": " This is the syntax of the object.  I have used.  If I write the key of the object.  And the key value is same.  The ARR is made."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 981.2,
+            "end": 991.2,
+            "text": " I have already told you.  So what I will do is.  I will pass the ARR.  And I want to pass the drop down.  The values of the array."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 991.2,
+            "end": 1001.2,
+            "text": " Now you will say.  What is the meaning of this.  I will.  I will see the extension of EGS.  I will install some extension."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1001.2,
+            "end": 1011.2,
+            "text": " With which.  Here.  I will install this.  EGS language support.  What can we do here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1011.2,
+            "end": 1021.2,
+            "text": " We can use snippets.  And here we have to install EGS HTML in the emit.  But again.  If I write EGS here.  Is it giving me."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1021.2,
+            "end": 1031.2,
+            "text": " If I write EGS.  Then I will get an opening closing tag.  So it will be easier for me.  If I write ARR 0.  If I write ARR 0."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1031.2,
+            "end": 1041.2,
+            "text": " Will I get the value of ARR 0.  If I want to render.  Because if you read the documentation of EGS.  Then here.  It is written clearly."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1041.2,
+            "end": 1051.2,
+            "text": " If you write equals.  Then it will output value into the template.  So here.  You have to remember things.  With syntax of EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1051.2,
+            "end": 1061.2,
+            "text": " And now I will reload it.  So I will reload it.  So I have named the value as.  And if I do this.  Then I will get the value of ARR 0."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1061.2,
+            "end": 1071.2,
+            "text": " So value is A.  I have made it 64.  I have made it 65.  So basically.  In EGS."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1071.2,
+            "end": 1081.2,
+            "text": " There is a JavaScript variable.  Now it is here.  That's it.  And there is a little advanced syntax.  Because you can see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1081.2,
+            "end": 1091.2,
+            "text": " So you can see.  And that's it.  I will not tell more about EGS.  Read this page.  There are all examples."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1091.2,
+            "end": 1101.2,
+            "text": " It is very easy.  And there is a concept of Partials.  I will tell you the concept of Partials.  If I want to include.  Any template."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1101.2,
+            "end": 1111.2,
+            "text": " Suppose I have made a header.  Now as I have made this header.  I want to make a component of this navbar.  And I want to do this navbar.  I want to do navbar.egs."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1111.2,
+            "end": 1121.2,
+            "text": " I want to separate it.  So I can separate this navbar.  And then I can use it on every page.  So how I will use it.  I will say."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1121.2,
+            "end": 1131.2,
+            "text": " See.  Include the navbar.  So I said.  Include navbar.  And if I reload it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1131.2,
+            "end": 1141.2,
+            "text": " Then navbar is here.  If I remove it.  If it is not here.  So if this navbar show.  This navbar show is not here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1141.2,
+            "end": 1151.2,
+            "text": " So you can see.  This navbar show is happening.  Because I have included it.  Suppose I want to customize this site name.  I want to customize this site name."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1151.2,
+            "end": 1161.2,
+            "text": " I want to send something else on this site name.  So I can override this site name.  Suppose I.  I will do this site name.  I will brand it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1161.2,
+            "end": 1171.2,
+            "text": " So I can send brand variable from here.  So I can say.  Include navbar.  And brand will be here.  If I reload it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1171.2,
+            "end": 1181.2,
+            "text": " Then here will be here.  So I can send my variables.  So if I write site name.  And I try to override it.  I will show you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1181.2,
+            "end": 1191.2,
+            "text": " Site name was adidas.  But I had it.  But if I don't override it.  Then what will happen?  Then adidas will come here."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1191.2,
+            "end": 1201.2,
+            "text": " So you have to do this.  You will not understand.  If you are watching on the late.  Or if you are watching at home.  Then you will not see."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1201.2,
+            "end": 1211.2,
+            "text": " You will have to do this code.  This is not the case.  So until you are not taking it.  You will not do it.  I guarantee you."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1211.2,
+            "end": 1221.2,
+            "text": " You will not understand.  You will have to do it.  You will have to react.  If you will do it.  So you can put a lot of such partials."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1221.2,
+            "end": 1231.2,
+            "text": " Now I will include this navbar and footer.  That is why I can make footer.  I can make this navbar and footer on every page.  Like my home page.  About page."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1231.2,
+            "end": 1241.2,
+            "text": " I can include all of it.  This is the idea of EJS.  You can do it.  Learn to do Stack Overflow.  Ask 4GPD."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1241.2,
+            "end": 1251.2,
+            "text": " Why don't you use chat?  Ask 4GPD.  If you ask 4GPD.  You will get to know a lot.  And you will enjoy it."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1251.2,
+            "end": 1261.2,
+            "text": " Read it.  Google it.  Everything is written here.  EJS is very basic.  That is all for now."
+        },
+        {
+            "number": "92",
+            "title": "ejs Template Engine in Express",
+            "start": 1261.2,
+            "end": 1265.2,
+            "text": " Thank you so much for watching this video.  And I will see you next time."
+        }
+    ],
+    "text": " In today's video, we will see how to use template engines in Express. I will tell you everything step by step and how to use EJS. Like this video and write your Javascript code in the comment section below. Let's go to the computer screen. Let's roll the intro. So in today's video, we will understand with a cool mind what is a template engine. So I will make a video 92 here. And I will make an Express app. I will write the commands here if you don't understand. So you guys access the playlists of Sigma. Because I will write NPM minute minus Y. And after that I will write NPM I express. And if you ask me why I don't know Express at the rate 4. I don't know. So you are better off going to this playlist and accessing it and watch it from the starting. Because it won't be like this. Now I will make an app here. I will make index.js or main.js. And I will bring the boilerplate of Express. So I will go to the site of express.js and copy the hello word of express. I could have copied all this but again, some basic things are good if they are again and again. Because repetition is the mother of learning. So we should repeat something. Many people ask why are you repeating all this. Repetition is the mother of learning. So you won't have time to do it. Because the new NPM will be remembered by seeing NPM minute minus Y. So look at the local OZ 3000 but the hello word is here. But the reason for today's hello word is that How do I make it? Yes, there is a lot of hello word. Now I have to make a good website. So if you go to getbootstrap.com Getbootstrap.com So if you find it cheap It shouldn't be cheap. It will be too much. I will say according to the time. According to your time investment Make a cheap website. That you don't know what is going on. You have installed bootstrap. And you have to use it. So what to do? We should do NPM 5.3. You can understand in its docs how to install it. But I recommend Because if you don't use it for a long time. You can do it. This is a good thing. I am using bootstrap today. Now go to the website of bootstrap. Click on docs. What you have to do is Copy this code. In which there is CSS of bootstrap And Java of bootstrap. These are the two things. I will make a folder called template. And what I will do in it I will make a file. And I will name it index.html. So here I will paste this HTML. And if I want to preview this HTML. So see my preview is showing. And it is showing this way. Slash template slash HTML. Means this font you are seeing. Means my bootstrap is going on. Now I will tell you the details of bootstrap. By the way this is the second server. I don't know if it is an express server. I have done the extension preview. Live preview. I will stop it. It is automatically starting to use it. But I want to tell you that You can go to its components. You can go to buttons. There are different components. Accordian, alerts, batch. Means navbar is also there. Navbar, navbar, here is navbar. So I want to use navbar. So I can copy this code. And I will get navbar. So by copying it you can make a good website. With the help of bootstrap. I don't recommend in long term. If you are a web developer and we have learned so much. If you want that You can do it this way. We will learn more technology. But as per copy paste. If you copied navbar code. I will reset it. You got navbar. We didn't write CSS, code. We got all functionalities. So a basic website for making bootstrap. I will tell you. I will use it. I have taken its HTML. And it is taking it from its JavaScript. It is doing it itself. I have put it in the folder. Now I want to go to index.js When I go to slash. Hello word no. And hello word no. And along with that. This is hello word. That too from my index. I don't understand. Now we can see our folder structure. It is a node module. Package.json. You know what is that. Index.js. I have put index.html. Now what we are doing. When you go to index.js. Then what will you serve. If I tell you send file. And I tell you. Templates. Templates. I have written the spelling of templates. Slash index.html. Okay. What will happen if I do this. I will reload it. And why I am not using nodemon. I have to use nodemon. What will happen to nodemon. That server will automatically reload. What will happen if I reload it. Because it is saying. Specify the root. Where will you specify the root. I will tell you. What is root. I will do this. I will reload it. This is a bootstrap demo file. This is a res.send file. Now I want a variable. I have done some query. I have taken something from the database. I will tell you in the coming time. But for now I have taken something from the database. And here I have it. What I have. I have a site name. I have the database. I write site name. S-I-T-E-N-A-M-E is equal to. I write its name. Added us. I have my site name. Then I have. Search text. Search text is equal to. And I have search text. Search now. Search now. I have taken these two values from the database. I have taken these two values from the database. How should I put it in this template. Because I can fetch different things for every route. You can leave this example. You can take the example of block. I am making the same endpoint. I told you how to write a slug. I will say it. Slug. And then you write the slug corresponding to the block title. And block content. I will take the block content from the database. I will take the block content from the database. The block title. Added us. Y and when. And this is the text. It is a very good brand. I am writing the brand name. How to write the block title. In this file. We have a file named blogpost.html. How to write the variables. And I want the block title and content. To have different slugs. If I want to read a block. The title and content of this block. And it goes into the template. Try to understand the problem. Try to solve it. We want to enter these variables in this template. How to enter them. I will not make a different index.html. I will make a different block post.html. For each block. I will not make a single block file. How to do it. The solution is Template engine. And with this comes the name of EJS. EJS is a template engine. To use EJS. To use EJS. You have to install NPM. It is easy to see. Come on. I will do it. I will install EJS. It will come in the package. Wow. It is ready. Now you will get confused. We are using it with Express. Search Express. And here you can see. Using EJS with Express. This wiki page. Various ways of passing EJS options to express. We will open it. And here it is told. How to use with Express. We will not have to work hard. I will put it here. Just for your reference. Now we will do it. This is our template. We will pass a variable. First we will set the view engine. We can set the view engine. I am saying I want to use EJS template engine. EJS is a template engine. We will see its syntax. Why we use template engines. How to do this. How to do this. This is to put the variables in the template. This is pretty much the way it works. Now you see. I will start my server. Nodemon. Where are you? It is good. I want these variables to go. In index.html. How will they go? This is what we are saying. First set the view engine as EJS. We have the view engines. Which ones? One is the bug. Pug. One is our template engine. Handle bars. But EJS. I have selected it. Because I think your concepts will be clear. Because we will read the reactor. You can trust me. And learn EJS. Now what we are doing. After res.render. Second argument. If we send this. I just sent a send file. But we will render it. If you remember. I gave you a screenshot. Which screenshot. Which one. Let me tell you. Where is my screenshot. ResponseMethods.png. You render a view template from res.render. Send file 6. But we will use res.render. We will use res.render. We will not use send file. So first change. Second change. We will pass the variable. We will say pass the block title as block title. And pass the block content as block content. Ok. What does it mean? It means. I passed an object. And I said that block title. Will be uploaded as block title. Send it. So I have sent the same name. I can change. And it will be uploaded with another name. But I don't want to confuse you. I have used the same name. Now I want to use it. Ok. It passed. Now how to use it in this template. I want to use the block title. Ok. In fact let's do one thing. Why not we. Use res.render. First let's do it on index page. And what we will do here. Pass the site name. First site name. And search text. What will be search text? Search text. And I know that I can write site name, search text as well. To write this object. But I want to keep some clarity. Because you are reading it for the first time. I am assuming that you are reading it for the first time. So I want to do the things that are clear. I want to do it. I can write it as a comma. I can write it as a site name. But no. Now I want to upload my site name. Ok. How to upload it. I want to upload the site name. So I will write the site name. It passed. It came here. I wrote the site name. I got it. So if I write the site name here. And I am writing here. And this error is basically saying that you put EJS here. Save it from EJS extension. This is not HTML. This is EJS. And basically this folder name is not template. It is called views. So I will correct it. And I will use this name. And it is very normal that you will not remember everything. That is totally normal. And I reloaded it. I restart it. And after that I will have to remove these templates. I can write it directly. Like this. Index and block post. I don't need to use .ejs. So these views are index.ejs. As you can see. And after index.ejs. I have written the name of the case. And I will reload it. As you can see. You have noticed one thing. The site name came here. I want to search it. I want to value the variable. I want to pass it in the variable. How will I pass the variable? I will simply use the search text. So instead of saying site name. This site name. This site name. I should have added it. See this. I can write the site name. I have written the site name. This site name. I didn't get the value. I am tired. How will I get the value? If you ask ejs.ejs. Why didn't you get the value? I don't know. You want the value of the site name. So tell me. What do we do to tell ejs.ejs. We use this index. We use this index. We write the name of the variable. I will write the site name. And what will happen now. The value of the site name will be added. So here I am writing. Less than percent equals to. The name of the variable. Then percent greater than. I am writing. The name of the variable. The value of the site name. I will put it here. The value of the site name. I hope you understood. I want to write. The search text. What should I write? Write. Here. The value of this variable. I will copy the name of this variable. And I will bring it here. I don't want the search text. I want the value of the search text. Because search is now. I will reload. It doesn't look good. I want it to be search. I will leave it to be search. And the placeholder. I will put the search text. And you can see. So I can put variables. Basically I can put them in templates. This is the work of our. In EGS templates. In fact I will say. This is the work of VU engine. That you can bring variables. You can render the variables. In the template. If you have ever learnt flasks. Flask. This is the work. The frame of python. But if you have learnt python flasks. You can use some concepts. But. In express. I hope you understood. I hope it is clear. I can pass the array. I can pass the object. And for that. In EGS. I will show you. In EGS. How you will use for loop. How you will use custom. How you can do caching. I mean. I have a loop. And I have an array. I make an array with the name of ARR. And there are some numbers. 15465. And I want to pass the ARR. I can also pass the ARR. This is not a specific syntax of EGS. This is the syntax of the object. I have used. If I write the key of the object. And the key value is same. The ARR is made. I have already told you. So what I will do is. I will pass the ARR. And I want to pass the drop down. The values of the array. Now you will say. What is the meaning of this. I will. I will see the extension of EGS. I will install some extension. With which. Here. I will install this. EGS language support. What can we do here. We can use snippets. And here we have to install EGS HTML in the emit. But again. If I write EGS here. Is it giving me. If I write EGS. Then I will get an opening closing tag. So it will be easier for me. If I write ARR 0. If I write ARR 0. Will I get the value of ARR 0. If I want to render. Because if you read the documentation of EGS. Then here. It is written clearly. If you write equals. Then it will output value into the template. So here. You have to remember things. With syntax of EGS. And now I will reload it. So I will reload it. So I have named the value as. And if I do this. Then I will get the value of ARR 0. So value is A. I have made it 64. I have made it 65. So basically. In EGS. There is a JavaScript variable. Now it is here. That's it. And there is a little advanced syntax. Because you can see. So you can see. And that's it. I will not tell more about EGS. Read this page. There are all examples. It is very easy. And there is a concept of Partials. I will tell you the concept of Partials. If I want to include. Any template. Suppose I have made a header. Now as I have made this header. I want to make a component of this navbar. And I want to do this navbar. I want to do navbar.egs. I want to separate it. So I can separate this navbar. And then I can use it on every page. So how I will use it. I will say. See. Include the navbar. So I said. Include navbar. And if I reload it. Then navbar is here. If I remove it. If it is not here. So if this navbar show. This navbar show is not here. So you can see. This navbar show is happening. Because I have included it. Suppose I want to customize this site name. I want to customize this site name. I want to send something else on this site name. So I can override this site name. Suppose I. I will do this site name. I will brand it. So I can send brand variable from here. So I can say. Include navbar. And brand will be here. If I reload it. Then here will be here. So I can send my variables. So if I write site name. And I try to override it. I will show you. Site name was adidas. But I had it. But if I don't override it. Then what will happen? Then adidas will come here. So you have to do this. You will not understand. If you are watching on the late. Or if you are watching at home. Then you will not see. You will have to do this code. This is not the case. So until you are not taking it. You will not do it. I guarantee you. You will not understand. You will have to do it. You will have to react. If you will do it. So you can put a lot of such partials. Now I will include this navbar and footer. That is why I can make footer. I can make this navbar and footer on every page. Like my home page. About page. I can include all of it. This is the idea of EJS. You can do it. Learn to do Stack Overflow. Ask 4GPD. Why don't you use chat? Ask 4GPD. If you ask 4GPD. You will get to know a lot. And you will enjoy it. Read it. Google it. Everything is written here. EJS is very basic. That is all for now. Thank you so much for watching this video. And I will see you next time."
+}

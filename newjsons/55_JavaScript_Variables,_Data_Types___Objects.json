@@ -1,0 +1,775 @@
+{
+    "chunks": [
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 0.0,
+            "end": 14.0,
+            "text": " In today's video, we are going to look at the Javascript variables.  What are the benefits of variables in Javascript?  They are like containers from which you can store any data.  We will look at the data types of Javascript in this video.  And we will look at the LED, VAR and CONST to see how they are used."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 14.0,
+            "end": 42.0,
+            "text": " After that, we will look at the Rapples of Node.js which stands for Read, Evaluate, Print, Loop.  If you like this video and write Javascript in the comment section below,  then we are going to create a great project in this course.  Let's go to the computer screen.  So guys, I have come to the computer screen."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 42.0,
+            "end": 59.0,
+            "text": " You can grab your Javascript copy of your Node.js or you can click on the PDF Nodes.  After clicking on the link given in the description, you will get the Javascript Nodes.  Absolutely free of cost. I am not charging anything.  You can download it.  I have told you from the beginning that what are Javascripts of course."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 59.0,
+            "end": 78.0,
+            "text": " And following this, I will tell you in the Sigma Web Development course.  We have met in the upcoming videos, we have made great projects.  And we have met in the future, which is actually in the industry.  So here I have told you how to teach programming to the computer.  What to do, computer is a dumb machine."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 78.0,
+            "end": 97.0,
+            "text": " You can't tell the computer to do this or that.  You have to give it exact instructions and you can do that with the help of programming.  So what is the standard of Javascript?  Which helps the creators of Javascript to maintain Javascript.  So Javascript has new features added."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 97.0,
+            "end": 115.0,
+            "text": " So the standard of Javascript is also new.  New updates are also coming.  And according to the updates, there are new features.  And the decent version of the Sigma script is very good.  You can go to the Wiki video and read about which version is coming."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 115.0,
+            "end": 129.0,
+            "text": " At that time, when you are watching this video.  But again, most of the modern Javascript features have been implemented.  I have already told you how to execute the Javascript.  You can do it in your browser.  So I will make a folder named video55."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 129.0,
+            "end": 155.0,
+            "text": " VideoPatchpan and videoPatchpan.  I will first turn on video54 and open video55 in the VS code.  As you can see here, I will put index.html here.  Here I will put boilerplate template and here I will write Javascript variables.  So I will tell you about Javascript variables and data types."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 155.0,
+            "end": 170.0,
+            "text": " So what is the variable?  The variable is basically a container which stores the value.  It can be a number, it can be a string, it can be a floating point number.  It can be a decimal number.  And it can be a Javascript object."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 170.0,
+            "end": 189.0,
+            "text": " But I want to tell you how you will use a variable.  So I will make script.js here and include script.js here.  So here I will write script.js.  And I will write the script here.  It will be shown here in my console."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 189.0,
+            "end": 203.0,
+            "text": " So when I will preview this in index.html and let me show you the console by right-licking.  So as I will right-click here, this console will be shown.  So I have written console.log here.  So you will see.  So we already talked about this in the last video."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 203.0,
+            "end": 221.0,
+            "text": " Hey, this is tutorial 2 of JS.  In fact, I should write tutorial 55.  Okay, tutorial 55 because this is part of the Sigma Web Development course.  If you don't know, this is part of Sigma Web Development course.  If you have searched somewhere and come here, I want to tell you."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 221.0,
+            "end": 230.0,
+            "text": " Access it, there are many dangerous things to make.  We have made a lot of things so far.  So let's come here.  Back to Javascript variable.  So look, hey, this is tutorial 55."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 230.0,
+            "end": 241.0,
+            "text": " It has been written here.  Why did it come?  Because I have written console.log here.  So I got to see the output here.  Now I will tell you how I will make a variable."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 241.0,
+            "end": 254.0,
+            "text": " First of all, I will write the var using var a is equal to 5.  Then I will write var b is equal to 6.  And I will terminate the statement by putting semicolon here.  I have written a value 5.  So I will write b value 6."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 254.0,
+            "end": 261.0,
+            "text": " Then I will lock console.log and do a plus b.  What will I get?  Will I get 11?  Yes, you will get 11.  Okay, so you will see."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 261.0,
+            "end": 273.0,
+            "text": " I will get 11 here.  I got 11 to see.  Now I can add more numbers in this 11.  If I get a plus b plus 8, then I will get 19 to see.  So it is possible with basic arithmetic Javascript."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 273.0,
+            "end": 287.0,
+            "text": " And this is our number.  It is automatically Javascript.  I found out that its data type is number.  If I had written something like this, where c is equal to Harry,  I automatically found out that it is written in double code."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 287.0,
+            "end": 301.0,
+            "text": " This means it is a string.  String means collection of characters.  So this is our data type.  That is string type.  And to find out the type of variable, we can use a type of operator."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 301.0,
+            "end": 315.0,
+            "text": " So if I write console.log and I write type of a,  then after that I will print comma and type of b.  Then I will print comma and type of c.  So there will be a, b and c types.  So a number, b number, c string."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 315.0,
+            "end": 326.0,
+            "text": " So this can be very easily.  And I don't think you are also surprised by this.  Because this is a very basic thing.  The best thing is the Javascript notes.  In which I have made things very easy for you."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 326.0,
+            "end": 339.0,
+            "text": " And if you have not even talked about it,  but if you have not accessed the notes of HTML and CSS,  then do that too.  Because I have packed these things in one place.  So I don't think it is possible to refer to good people."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 339.0,
+            "end": 350.0,
+            "text": " And it is written very short to the point.  The things you want to make a big project,  only write that much.  Now it is not that I write anything here,  I write anything in one place."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 350.0,
+            "end": 360.0,
+            "text": " These names are the rules to choose from.  For example, when you are younger,  your mom would have kept your name,  Raul would have kept it, Shubham would have kept it.  Whatever name you have,"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 360.0,
+            "end": 369.0,
+            "text": " if you consider your name,  they keep something like this,  underscore, underscore, ampersand, dollar, semicolon.  So how do you feel?  Tell me in the comments below."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 369.0,
+            "end": 376.0,
+            "text": " I feel like this.  You don't feel good.  And then you are trolled too.  What is underscore, underscore, dollar, semicolon?  What is underscore?"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 376.0,
+            "end": 386.0,
+            "text": " You understand, you get worried.  So that's why the rules are made.  The name should be like this,  that it is fun to take.  The name should be like this,"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 386.0,
+            "end": 396.0,
+            "text": " that if someone says it,  then it won't feel like this.  I don't know which language is speaking in front.  So the names are the rules in JavaScript.  You can use the letter,"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 396.0,
+            "end": 405.0,
+            "text": " digit, underscore, dollar sign.  But your name should start  from a dollar, underscore,  or letter.  It can't start from numbers."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 405.0,
+            "end": 411.0,
+            "text": " So underscore, A is equal to,  suppose,  Shubham,  so it will work.  But if I write,"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 411.0,
+            "end": 417.0,
+            "text": " where,  55A is equal to,  Rohan,  then it won't work.  Why won't it work?"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 417.0,
+            "end": 428.0,
+            "text": " Because you can't start from numbers.  We don't use the word where in JavaScript.  I will tell you why we should use the letter.  In most of the cases.  But for now, I will tell you that it is invalid."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 428.0,
+            "end": 436.0,
+            "text": " Because we started from numbers.  So these are the rules.  And another rule is,  the variable names of JavaScript are  case sensitive."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 436.0,
+            "end": 442.0,
+            "text": " If you write this Harry,  I will zoom it out.  This Harry is written.  This Harry is written.  Both are different."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 442.0,
+            "end": 451.0,
+            "text": " Because it has H capital.  It has H small.  So the cases are important.  So this should be the case.  Now here,"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 451.0,
+            "end": 459.0,
+            "text": " where versus let in JavaScript,  what is it?  Where is globally scoped.  Let and const are block scoped.  What does it mean?"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 459.0,
+            "end": 468.0,
+            "text": " Let, you have used it anywhere.  So the block you have used,  it will be there.  If you have used the letter outside,  then it will be globally available here."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 468.0,
+            "end": 482.0,
+            "text": " Let me tell you a little more about it.  Whenever we go into any if statement,  and use the letter after that,  then you give the value in that block.  We have a very good use of const."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 482.0,
+            "end": 494.0,
+            "text": " If I have written const a is equal to 6.  A1 is equal to 6.  After this, I can't change it again.  A1 is equal to A1 plus 1.  Otherwise, I can do A is equal to A plus 1."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 494.0,
+            "end": 504.0,
+            "text": " This is allowed.  But it is not allowed because it is constant.  So constant means you can't change its value.  Why is it necessary?  Sometimes we want our variable"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 504.0,
+            "end": 515.0,
+            "text": " to not change from mistake to our own.  And you will ask, why would it be wrong?  There is a big mistake in codebase.  And you will want that something never changes.  Now you will try to change it here."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 515.0,
+            "end": 524.0,
+            "text": " You will get a error.  And you will get that error in your console.  And that error will show something like  Assignment to constant variable is not allowed.  If you want the assignment to be allowed"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 524.0,
+            "end": 534.0,
+            "text": " not constant variable,  then you can do it like this.  So const a1 is equal to 6.  A1 is equal to A1 plus 1.  This is not allowed."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 534.0,
+            "end": 544.0,
+            "text": " Let me write here not allowed.  So that you know.  And here also let me write not allowed.  So that you know.  This is not allowed."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 544.0,
+            "end": 556.0,
+            "text": " Because A1 is constant.  Okay.  So whenever you write  a modern JavaScript code,  then you should always use let."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 556.0,
+            "end": 566.0,
+            "text": " I will replace var with let.  And we will use let because  I have taken let outside,  it has become a global variable.  Now I will make any block"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 566.0,
+            "end": 576.0,
+            "text": " like if I go in,  or loops will read.  Or if I make a block like this,  then I will do console.log a.  I will do a."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 576.0,
+            "end": 586.0,
+            "text": " I will delete these two console logs.  If I do console.log a,  then you will get 6.  Why you will get 6?  Because it has taken this global Jota."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 586.0,
+            "end": 596.0,
+            "text": " And here because I have done a plus 1 after 5,  so the value of a has become 6.  If I comment this out,  then A will show me 5.  Like you can see here,"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 596.0,
+            "end": 606.0,
+            "text": " A is showing me 5.  But if I have made  this block like this,  then I will do console.log a.  I will not show this 66 because"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 606.0,
+            "end": 616.0,
+            "text": " let is block scoped.  This is the scope of this block.  So A will refer to it.  So my output will be 66  and then 5."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 616.0,
+            "end": 626.0,
+            "text": " You can see here.  Because let is block scoped.  If I had done this with var,  if I had done this with var,  let me show you what would have been."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 626.0,
+            "end": 636.0,
+            "text": " I will do var here and  var here.  Then I will print A here.  So see, both places will get 66.  Because var is globally scoped."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 636.0,
+            "end": 646.0,
+            "text": " Its block is not scoped.  When I am doing A here 66  and then A here 5,  then A will get 66  globally. And when I print it here,"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 646.0,
+            "end": 656.0,
+            "text": " then it will also be 66 and here it will be 66.  So we will want to  always use lead.  So that we keep the variables of our block  within this block"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 656.0,
+            "end": 666.0,
+            "text": " and keep their scope inside.  And use them here.  And it is better if we do not interfere with our global variables.  If this does not exist in the block  66, then it will be"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 666.0,
+            "end": 676.0,
+            "text": " on global scope.  Which is 5 here.  So you will get the output 5 and 5.  As you can see on your screen.  So this is the rule"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 676.0,
+            "end": 686.0,
+            "text": " of initializing the variables of our JavaScript.  There are some more caveats.  Which I have written here.  Read it. I want to save as much as possible.  So here the"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 686.0,
+            "end": 696.0,
+            "text": " where and let interview questions  will come out of this.  Read these 6 points.  Go to codewithery.com and click on the notes.  You can access these notes from here."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 696.0,
+            "end": 706.0,
+            "text": " So now everyone do one thing.  Keep your copy notes.  And if possible, print me too.  I have no benefit in this.  I am freely available at codewithery.com."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 706.0,
+            "end": 716.0,
+            "text": " You can print it from your local Zerox shop.  I have no benefit in this.  But I will push you to print these notes.  You will benefit a lot.  When you will be sitting on your table."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 716.0,
+            "end": 726.0,
+            "text": " You will get a lot of notes.  If you will make it spiral binding.  This is what I am telling you.  If you make HTML, CSS, CSS, it is not a problem.  You will help in your lifetime."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 726.0,
+            "end": 736.0,
+            "text": " Now I will tell you in the next video.  What are the primitive data types?  There are two types of data types in JavaScript.  Primitive data type and object.  You can call object as"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 736.0,
+            "end": 746.0,
+            "text": " user defined data type.  And your favorite data type.  You can make it from this.  What are the primitive data types?  There are some basic data types in JavaScript."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 746.0,
+            "end": 756.0,
+            "text": " Which are basic data types.  There are null, number, string, symbol,  and defined, boolean and big int.  These are the 7 primitive data types.  Null is"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 756.0,
+            "end": 766.0,
+            "text": " you can write it as n u double l.  Which means nothing.  And we have number.  Number means any number.  Like 6.66 you have written."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 766.0,
+            "end": 776.0,
+            "text": " 6 is a number. 10 is a number.  And you can write it as a string.  I will tell you about symbol.  If you skip symbol as a beginner developer,  that should be fine."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 776.0,
+            "end": 786.0,
+            "text": " But I will tell you what is symbol in this course.  You can take it with a pinch of salt.  But the definition means  that you have declared any variable.  There is no value in it."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 786.0,
+            "end": 796.0,
+            "text": " So it is one defined.  And boolean is two values.  True and false.  And then big int.  So let's see all these data types."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 796.0,
+            "end": 806.0,
+            "text": " I have told you about block scope.  Now I will write  let x is equal to  and write here.  And after that I will write"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 806.0,
+            "end": 816.0,
+            "text": " semicolon and write  let y is equal to 22.  Then I will write let z is equal to  and I will write 3.55.  And I will write here semicolon."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 816.0,
+            "end": 826.0,
+            "text": " After that I will write  const and I will write const.  I will write c is equal to  true. This means  that you can't change it."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 826.0,
+            "end": 836.0,
+            "text": " Actually I have used c.  That is why there is a red color line here.  Why are you defining c again and again?  When it is let, you can't  redefine it as a constant."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 836.0,
+            "end": 846.0,
+            "text": " I was getting a warning.  The good thing about this browser is that  you are doing this wrong.  I like this a lot.  This is called linting."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 846.0,
+            "end": 856.0,
+            "text": " JavaScript is linter in vspot.  Which tells you where you are doing wrong.  Now const p is equal to true.  You can change this to boolean variable.  After that I will write"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 856.0,
+            "end": 866.0,
+            "text": " let q is equal to  undefined.  And I will write let r is equal to  null.  And if I"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 866.0,
+            "end": 876.0,
+            "text": " log console.  I will write x, y, z.  And after that I will write p,  p, q, r.  I will do this."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 876.0,
+            "end": 886.0,
+            "text": " And along with that I will print  all these types.  I will make multiple cursors.  If you don't know this multi-cursor trick.  You will press on your keyboard and"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 886.0,
+            "end": 896.0,
+            "text": " click wherever you want.  You will get multiple cursors there.  And if you type of write space.  You will get x, y, z, p, q, r.  You will get these types."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 896.0,
+            "end": 906.0,
+            "text": " Now see here.  Harry, who had a string.  He got 22, 3.55 true.  These are all printed.  And after that the type of string."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 906.0,
+            "end": 916.0,
+            "text": " Number, number, boolean, undefined.  And the type of string.  But the type of string.  It shows the JavaScript object.  I will give you a stack overflow link in the"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 916.0,
+            "end": 926.0,
+            "text": " back of it.  And if you search.  Y is  null type of null.  And this is a big question."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 926.0,
+            "end": 936.0,
+            "text": " And it has a stack overflow answer.  Which is very old and very popular.  You can read it.  It is written here that the JavaScript  was used a long time ago."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 936.0,
+            "end": 946.0,
+            "text": " And it was first written  type of null object.  And many JavaScript experts  believe this is wrong.  But just say that because the"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 946.0,
+            "end": 956.0,
+            "text": " spec is very old and it is written in  the spec that type of null object  and it relies on many old codes.  So we cannot change it.  We cannot do null to type of null."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 956.0,
+            "end": 966.0,
+            "text": " We will do object.  So this is a question.  You can keep it in your mind.  It is a type of null object.  What is null?"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 966.0,
+            "end": 976.0,
+            "text": " It is a primitive type.  It is wrong because  it is a type of null object.  So this is the question.  And after that we will"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 976.0,
+            "end": 986.0,
+            "text": " talk about the object.  What is object?  It is the combination of key value pairs  in JavaScript.  You can write"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 986.0,
+            "end": 996.0,
+            "text": " let o is equal to  and you can write  the name Harry  and you can write the name in  double code if there is space in it."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 996.0,
+            "end": 1006.0,
+            "text": " Because there is no space in it.  I am not going to put double code in it.  Now if I write here  double code job role.  Because there is space in job role."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1006.0,
+            "end": 1016.0,
+            "text": " So I am writing in double code.  You have to keep this in mind.  I can write the name in double code if I want  to make it consistent.  But it is equal."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1016.0,
+            "end": 1026.0,
+            "text": " I can write the name in double code.  I can write the name in double code.  Because there is space in it.  So I have to put it in double code.  So this is key."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1026.0,
+            "end": 1036.0,
+            "text": " It can be any value.  I write job role.  And I write  job code 5600.  And if I write console.log o"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1036.0,
+            "end": 1046.0,
+            "text": " then this object will be printed.  As you can see.  Object means many things  about someone or about an entity.  So we can store it."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1046.0,
+            "end": 1056.0,
+            "text": " The name is Harry.  The code is this.  You can write all the things about Harry.  Now if I want to change or add  something."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1056.0,
+            "end": 1066.0,
+            "text": " I will write o.  And I will write salary is equal to  100 crores.  And after that I will do console.log o.  So you will see"
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1066.0,
+            "end": 1076.0,
+            "text": " that by doing console.log o  100 crores  is also added in salary.  So you can  alter it."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1076.0,
+            "end": 1086.0,
+            "text": " Now if I want to add  salary to it.  So this will be 500 crores.  And now I will print console.log  object."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1086.0,
+            "end": 1096.0,
+            "text": " So I wish  I had salary.  So here you see.  500 crores is added.  In fact it has changed."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1096.0,
+            "end": 1106.0,
+            "text": " So you can change  an object like this.  And you can add more keys.  Now after this I want to add  a key."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1106.0,
+            "end": 1116.0,
+            "text": " So I want to add a key.  So it will be true.  And I can do false and true.  So now you will see the object.  So it has become true."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1116.0,
+            "end": 1126.0,
+            "text": " So I can add boolean values.  So I want to add more key  value pairs in this object.  That will be my wish.  So you can see here."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1126.0,
+            "end": 1136.0,
+            "text": " You can add key value pairs.  And the value of key value pairs  can be any primitive.  So this can be an object.  We will see here."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1136.0,
+            "end": 1146.0,
+            "text": " It can be a function.  You can add a name and a function.  But we will take it easy.  And you see here.  It looks like a basic object."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1146.0,
+            "end": 1156.0,
+            "text": " Digest it.  And you can choose the name of this object.  You can choose OB.  You can choose OBJ.  That will be your wish."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1156.0,
+            "end": 1166.0,
+            "text": " I am following the rules of our variables.  You have to keep this in mind.  I have given you one quiz.  You can read these notes and follow the practice set.  I am doing it in the Sigma Web Development course."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1166.0,
+            "end": 1176.0,
+            "text": " But you can follow the questions.  And do the same questions.  You will get a lot of help.  So I hope you have enjoyed this video.  If you haven't done the play list of Sigma Web Development course yet."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1176.0,
+            "end": 1186.0,
+            "text": " You can access it quickly.  And also write in the comment section below.  This course is looking like a wow.  If you have watched this video.  If you know that you are enjoying it."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1186.0,
+            "end": 1196.0,
+            "text": " Just write it in the comment section.  And you will get a lot of help.  So that's all for this video.  Thank you so much for watching this video.  And I will see you next time."
+        },
+        {
+            "number": "55",
+            "title": "JavaScript Variables, Data Types & Objects",
+            "start": 1218.0,
+            "end": 1220.0,
+            "text": " Thank you."
+        }
+    ],
+    "text": " In today's video, we are going to look at the Javascript variables. What are the benefits of variables in Javascript? They are like containers from which you can store any data. We will look at the data types of Javascript in this video. And we will look at the LED, VAR and CONST to see how they are used. After that, we will look at the Rapples of Node.js which stands for Read, Evaluate, Print, Loop. If you like this video and write Javascript in the comment section below, then we are going to create a great project in this course. Let's go to the computer screen. So guys, I have come to the computer screen. You can grab your Javascript copy of your Node.js or you can click on the PDF Nodes. After clicking on the link given in the description, you will get the Javascript Nodes. Absolutely free of cost. I am not charging anything. You can download it. I have told you from the beginning that what are Javascripts of course. And following this, I will tell you in the Sigma Web Development course. We have met in the upcoming videos, we have made great projects. And we have met in the future, which is actually in the industry. So here I have told you how to teach programming to the computer. What to do, computer is a dumb machine. You can't tell the computer to do this or that. You have to give it exact instructions and you can do that with the help of programming. So what is the standard of Javascript? Which helps the creators of Javascript to maintain Javascript. So Javascript has new features added. So the standard of Javascript is also new. New updates are also coming. And according to the updates, there are new features. And the decent version of the Sigma script is very good. You can go to the Wiki video and read about which version is coming. At that time, when you are watching this video. But again, most of the modern Javascript features have been implemented. I have already told you how to execute the Javascript. You can do it in your browser. So I will make a folder named video55. VideoPatchpan and videoPatchpan. I will first turn on video54 and open video55 in the VS code. As you can see here, I will put index.html here. Here I will put boilerplate template and here I will write Javascript variables. So I will tell you about Javascript variables and data types. So what is the variable? The variable is basically a container which stores the value. It can be a number, it can be a string, it can be a floating point number. It can be a decimal number. And it can be a Javascript object. But I want to tell you how you will use a variable. So I will make script.js here and include script.js here. So here I will write script.js. And I will write the script here. It will be shown here in my console. So when I will preview this in index.html and let me show you the console by right-licking. So as I will right-click here, this console will be shown. So I have written console.log here. So you will see. So we already talked about this in the last video. Hey, this is tutorial 2 of JS. In fact, I should write tutorial 55. Okay, tutorial 55 because this is part of the Sigma Web Development course. If you don't know, this is part of Sigma Web Development course. If you have searched somewhere and come here, I want to tell you. Access it, there are many dangerous things to make. We have made a lot of things so far. So let's come here. Back to Javascript variable. So look, hey, this is tutorial 55. It has been written here. Why did it come? Because I have written console.log here. So I got to see the output here. Now I will tell you how I will make a variable. First of all, I will write the var using var a is equal to 5. Then I will write var b is equal to 6. And I will terminate the statement by putting semicolon here. I have written a value 5. So I will write b value 6. Then I will lock console.log and do a plus b. What will I get? Will I get 11? Yes, you will get 11. Okay, so you will see. I will get 11 here. I got 11 to see. Now I can add more numbers in this 11. If I get a plus b plus 8, then I will get 19 to see. So it is possible with basic arithmetic Javascript. And this is our number. It is automatically Javascript. I found out that its data type is number. If I had written something like this, where c is equal to Harry, I automatically found out that it is written in double code. This means it is a string. String means collection of characters. So this is our data type. That is string type. And to find out the type of variable, we can use a type of operator. So if I write console.log and I write type of a, then after that I will print comma and type of b. Then I will print comma and type of c. So there will be a, b and c types. So a number, b number, c string. So this can be very easily. And I don't think you are also surprised by this. Because this is a very basic thing. The best thing is the Javascript notes. In which I have made things very easy for you. And if you have not even talked about it, but if you have not accessed the notes of HTML and CSS, then do that too. Because I have packed these things in one place. So I don't think it is possible to refer to good people. And it is written very short to the point. The things you want to make a big project, only write that much. Now it is not that I write anything here, I write anything in one place. These names are the rules to choose from. For example, when you are younger, your mom would have kept your name, Raul would have kept it, Shubham would have kept it. Whatever name you have, if you consider your name, they keep something like this, underscore, underscore, ampersand, dollar, semicolon. So how do you feel? Tell me in the comments below. I feel like this. You don't feel good. And then you are trolled too. What is underscore, underscore, dollar, semicolon? What is underscore? You understand, you get worried. So that's why the rules are made. The name should be like this, that it is fun to take. The name should be like this, that if someone says it, then it won't feel like this. I don't know which language is speaking in front. So the names are the rules in JavaScript. You can use the letter, digit, underscore, dollar sign. But your name should start from a dollar, underscore, or letter. It can't start from numbers. So underscore, A is equal to, suppose, Shubham, so it will work. But if I write, where, 55A is equal to, Rohan, then it won't work. Why won't it work? Because you can't start from numbers. We don't use the word where in JavaScript. I will tell you why we should use the letter. In most of the cases. But for now, I will tell you that it is invalid. Because we started from numbers. So these are the rules. And another rule is, the variable names of JavaScript are case sensitive. If you write this Harry, I will zoom it out. This Harry is written. This Harry is written. Both are different. Because it has H capital. It has H small. So the cases are important. So this should be the case. Now here, where versus let in JavaScript, what is it? Where is globally scoped. Let and const are block scoped. What does it mean? Let, you have used it anywhere. So the block you have used, it will be there. If you have used the letter outside, then it will be globally available here. Let me tell you a little more about it. Whenever we go into any if statement, and use the letter after that, then you give the value in that block. We have a very good use of const. If I have written const a is equal to 6. A1 is equal to 6. After this, I can't change it again. A1 is equal to A1 plus 1. Otherwise, I can do A is equal to A plus 1. This is allowed. But it is not allowed because it is constant. So constant means you can't change its value. Why is it necessary? Sometimes we want our variable to not change from mistake to our own. And you will ask, why would it be wrong? There is a big mistake in codebase. And you will want that something never changes. Now you will try to change it here. You will get a error. And you will get that error in your console. And that error will show something like Assignment to constant variable is not allowed. If you want the assignment to be allowed not constant variable, then you can do it like this. So const a1 is equal to 6. A1 is equal to A1 plus 1. This is not allowed. Let me write here not allowed. So that you know. And here also let me write not allowed. So that you know. This is not allowed. Because A1 is constant. Okay. So whenever you write a modern JavaScript code, then you should always use let. I will replace var with let. And we will use let because I have taken let outside, it has become a global variable. Now I will make any block like if I go in, or loops will read. Or if I make a block like this, then I will do console.log a. I will do a. I will delete these two console logs. If I do console.log a, then you will get 6. Why you will get 6? Because it has taken this global Jota. And here because I have done a plus 1 after 5, so the value of a has become 6. If I comment this out, then A will show me 5. Like you can see here, A is showing me 5. But if I have made this block like this, then I will do console.log a. I will not show this 66 because let is block scoped. This is the scope of this block. So A will refer to it. So my output will be 66 and then 5. You can see here. Because let is block scoped. If I had done this with var, if I had done this with var, let me show you what would have been. I will do var here and var here. Then I will print A here. So see, both places will get 66. Because var is globally scoped. Its block is not scoped. When I am doing A here 66 and then A here 5, then A will get 66 globally. And when I print it here, then it will also be 66 and here it will be 66. So we will want to always use lead. So that we keep the variables of our block within this block and keep their scope inside. And use them here. And it is better if we do not interfere with our global variables. If this does not exist in the block 66, then it will be on global scope. Which is 5 here. So you will get the output 5 and 5. As you can see on your screen. So this is the rule of initializing the variables of our JavaScript. There are some more caveats. Which I have written here. Read it. I want to save as much as possible. So here the where and let interview questions will come out of this. Read these 6 points. Go to codewithery.com and click on the notes. You can access these notes from here. So now everyone do one thing. Keep your copy notes. And if possible, print me too. I have no benefit in this. I am freely available at codewithery.com. You can print it from your local Zerox shop. I have no benefit in this. But I will push you to print these notes. You will benefit a lot. When you will be sitting on your table. You will get a lot of notes. If you will make it spiral binding. This is what I am telling you. If you make HTML, CSS, CSS, it is not a problem. You will help in your lifetime. Now I will tell you in the next video. What are the primitive data types? There are two types of data types in JavaScript. Primitive data type and object. You can call object as user defined data type. And your favorite data type. You can make it from this. What are the primitive data types? There are some basic data types in JavaScript. Which are basic data types. There are null, number, string, symbol, and defined, boolean and big int. These are the 7 primitive data types. Null is you can write it as n u double l. Which means nothing. And we have number. Number means any number. Like 6.66 you have written. 6 is a number. 10 is a number. And you can write it as a string. I will tell you about symbol. If you skip symbol as a beginner developer, that should be fine. But I will tell you what is symbol in this course. You can take it with a pinch of salt. But the definition means that you have declared any variable. There is no value in it. So it is one defined. And boolean is two values. True and false. And then big int. So let's see all these data types. I have told you about block scope. Now I will write let x is equal to and write here. And after that I will write semicolon and write let y is equal to 22. Then I will write let z is equal to and I will write 3.55. And I will write here semicolon. After that I will write const and I will write const. I will write c is equal to true. This means that you can't change it. Actually I have used c. That is why there is a red color line here. Why are you defining c again and again? When it is let, you can't redefine it as a constant. I was getting a warning. The good thing about this browser is that you are doing this wrong. I like this a lot. This is called linting. JavaScript is linter in vspot. Which tells you where you are doing wrong. Now const p is equal to true. You can change this to boolean variable. After that I will write let q is equal to undefined. And I will write let r is equal to null. And if I log console. I will write x, y, z. And after that I will write p, p, q, r. I will do this. And along with that I will print all these types. I will make multiple cursors. If you don't know this multi-cursor trick. You will press on your keyboard and click wherever you want. You will get multiple cursors there. And if you type of write space. You will get x, y, z, p, q, r. You will get these types. Now see here. Harry, who had a string. He got 22, 3.55 true. These are all printed. And after that the type of string. Number, number, boolean, undefined. And the type of string. But the type of string. It shows the JavaScript object. I will give you a stack overflow link in the back of it. And if you search. Y is null type of null. And this is a big question. And it has a stack overflow answer. Which is very old and very popular. You can read it. It is written here that the JavaScript was used a long time ago. And it was first written type of null object. And many JavaScript experts believe this is wrong. But just say that because the spec is very old and it is written in the spec that type of null object and it relies on many old codes. So we cannot change it. We cannot do null to type of null. We will do object. So this is a question. You can keep it in your mind. It is a type of null object. What is null? It is a primitive type. It is wrong because it is a type of null object. So this is the question. And after that we will talk about the object. What is object? It is the combination of key value pairs in JavaScript. You can write let o is equal to and you can write the name Harry and you can write the name in double code if there is space in it. Because there is no space in it. I am not going to put double code in it. Now if I write here double code job role. Because there is space in job role. So I am writing in double code. You have to keep this in mind. I can write the name in double code if I want to make it consistent. But it is equal. I can write the name in double code. I can write the name in double code. Because there is space in it. So I have to put it in double code. So this is key. It can be any value. I write job role. And I write job code 5600. And if I write console.log o then this object will be printed. As you can see. Object means many things about someone or about an entity. So we can store it. The name is Harry. The code is this. You can write all the things about Harry. Now if I want to change or add something. I will write o. And I will write salary is equal to 100 crores. And after that I will do console.log o. So you will see that by doing console.log o 100 crores is also added in salary. So you can alter it. Now if I want to add salary to it. So this will be 500 crores. And now I will print console.log object. So I wish I had salary. So here you see. 500 crores is added. In fact it has changed. So you can change an object like this. And you can add more keys. Now after this I want to add a key. So I want to add a key. So it will be true. And I can do false and true. So now you will see the object. So it has become true. So I can add boolean values. So I want to add more key value pairs in this object. That will be my wish. So you can see here. You can add key value pairs. And the value of key value pairs can be any primitive. So this can be an object. We will see here. It can be a function. You can add a name and a function. But we will take it easy. And you see here. It looks like a basic object. Digest it. And you can choose the name of this object. You can choose OB. You can choose OBJ. That will be your wish. I am following the rules of our variables. You have to keep this in mind. I have given you one quiz. You can read these notes and follow the practice set. I am doing it in the Sigma Web Development course. But you can follow the questions. And do the same questions. You will get a lot of help. So I hope you have enjoyed this video. If you haven't done the play list of Sigma Web Development course yet. You can access it quickly. And also write in the comment section below. This course is looking like a wow. If you have watched this video. If you know that you are enjoying it. Just write it in the comment section. And you will get a lot of help. So that's all for this video. Thank you so much for watching this video. And I will see you next time. Thank you."
+}

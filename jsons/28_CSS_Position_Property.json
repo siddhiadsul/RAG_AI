@@ -1,0 +1,4681 @@
+{
+    "chunks": [
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 0.0,
+            "end": 3.1,
+            "text": " In CSS, there is a very important property, Position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 3.1,
+            "end": 7.0,
+            "text": " Suppose you want to lower an element from its old place."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 7.0,
+            "end": 10.9,
+            "text": " So you can position it relative to the top 3 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 10.9,
+            "end": 12.3,
+            "text": " And that 3 pixels will come down."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 12.3,
+            "end": 16.1,
+            "text": " Similarly, using the position property and z-index,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 16.1,
+            "end": 18.7,
+            "text": " you can keep the elements on one."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 18.7,
+            "end": 21.3,
+            "text": " How all these things are done in CSS."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 21.3,
+            "end": 23.2,
+            "text": " In this video, we are going to understand."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 23.2,
+            "end": 26.2,
+            "text": " Write down the sigma batch in the comments section."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 26.2,
+            "end": 28.2,
+            "text": " And keep this high energy in the bucket."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 28.2,
+            "end": 29.6,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 29.6,
+            "end": 31.6,
+            "text": " Let's roll in the car."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 39.6,
+            "end": 42.6,
+            "text": " In CSS, position property is very important."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 42.6,
+            "end": 46.6,
+            "text": " So I will show you a folder named Video28."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 46.6,
+            "end": 49.6,
+            "text": " Let's name it Video28."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 49.6,
+            "end": 53.6,
+            "text": " And after that you will know how important position property is."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 53.6,
+            "end": 55.6,
+            "text": " And what can be done with it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 55.6,
+            "end": 60.6,
+            "text": " So, as always, I will make a boilerplate template here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 60.6,
+            "end": 63.6,
+            "text": " And after making a boilerplate template,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 63.6,
+            "end": 67.6,
+            "text": " I will simply write down the position of CSS."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 67.6,
+            "end": 71.6,
+            "text": " Here I will put the style tag so that I can style the elements."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 71.6,
+            "end": 74.6,
+            "text": " And I will put 3 boxes here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 74.6,
+            "end": 75.6,
+            "text": " I will put 4 boxes."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 75.6,
+            "end": 76.6,
+            "text": " Box 1."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 76.6,
+            "end": 77.6,
+            "text": " I have given 1 class."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 77.6,
+            "end": 78.6,
+            "text": " I will give 1 class."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 78.6,
+            "end": 79.6,
+            "text": " I will give 1 class."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 79.6,
+            "end": 80.6,
+            "text": " I will give 1 class."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 80.6,
+            "end": 81.6,
+            "text": " I will give 1 class."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 81.6,
+            "end": 82.6,
+            "text": " I will give 1 class."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 82.6,
+            "end": 84.6,
+            "text": " And I will give 1 box class to everyone."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 84.6,
+            "end": 87.6,
+            "text": " So that I can do anything with all the boxes."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 87.6,
+            "end": 89.6,
+            "text": " So I can do that by doing dot box."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 89.6,
+            "end": 91.6,
+            "text": " So by doing dot box, I will simply say,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 91.6,
+            "end": 96.6,
+            "text": " border, border, 2 pixels, solid black."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 96.6,
+            "end": 101.6,
+            "text": " And on universal selector, I will put margin 0, padding 0 and reset the CSS."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 101.6,
+            "end": 102.6,
+            "text": " You must know this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 102.6,
+            "end": 104.6,
+            "text": " If you know me, you know me a little."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 104.6,
+            "end": 105.6,
+            "text": " This is my habit."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 105.6,
+            "end": 109.6,
+            "text": " I select universal selector and do margin 0, padding 0."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 109.6,
+            "end": 112.6,
+            "text": " So if I look at it now, I did not see it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 112.6,
+            "end": 114.6,
+            "text": " And I want to know the reason for it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 114.6,
+            "end": 117.6,
+            "text": " The reason for this is that we did not give the height width of each box."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 117.6,
+            "end": 119.6,
+            "text": " So let's give it height width."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 119.6,
+            "end": 121.6,
+            "text": " Let's give it the height of 133 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 121.6,
+            "end": 123.6,
+            "text": " And let's give it width."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 123.6,
+            "end": 126.6,
+            "text": " And the width I am going to give it is ATVW."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 126.6,
+            "end": 130.6,
+            "text": " Now that we know how our sizing units work."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 130.6,
+            "end": 133.6,
+            "text": " Along with that, I want to give padding to all the boxes."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 133.6,
+            "end": 136.6,
+            "text": " And I will give padding from all the four sides."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 136.6,
+            "end": 138.6,
+            "text": " And I will give margin from all the four sides."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 138.6,
+            "end": 141.6,
+            "text": " So you will see these boxes in this way."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 141.6,
+            "end": 146.6,
+            "text": " Now I will be able to individually target box 1, box 2, box 3, box 4."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 146.6,
+            "end": 147.6,
+            "text": " But let's do one thing."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 147.6,
+            "end": 150.6,
+            "text": " First of all, I will make you guys access a playlist by clicking on book,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 150.6,
+            "end": 153.6,
+            "text": " or by clicking on save, which you have just done."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 153.6,
+            "end": 157.6,
+            "text": " And along with that, I want you to open it in browser."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 157.6,
+            "end": 160.6,
+            "text": " As you saw here, our browser has done margin, padding,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 160.6,
+            "end": 162.6,
+            "text": " and all our four boxes are ready."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 162.6,
+            "end": 165.6,
+            "text": " You can do box 1, box 2, but you can write it here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 165.6,
+            "end": 167.6,
+            "text": " But I think that's fine."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 167.6,
+            "end": 169.6,
+            "text": " Let's keep it like this for now."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 169.6,
+            "end": 172.6,
+            "text": " I will write dot box 1 here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 172.6,
+            "end": 174.6,
+            "text": " And I will add some CSS in it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 174.6,
+            "end": 179.6,
+            "text": " And I will say this in this work for box 2, box 3, box 4."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 179.6,
+            "end": 182.6,
+            "text": " I will add the background color in box 1."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 182.6,
+            "end": 185.6,
+            "text": " Similarly, we will add a background color in box 2."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 185.6,
+            "end": 186.6,
+            "text": " Any random color."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 186.6,
+            "end": 189.6,
+            "text": " And the background color of box 3."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 189.6,
+            "end": 193.6,
+            "text": " We will add background color from this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 193.6,
+            "end": 197.6,
+            "text": " And I will add the background color in it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 197.6,
+            "end": 201.6,
+            "text": " So you saw that we have four boxes here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 201.6,
+            "end": 203.6,
+            "text": " Now what is by default?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 203.6,
+            "end": 205.6,
+            "text": " The position of four boxes is static."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 205.6,
+            "end": 209.6,
+            "text": " Position is a property in CSS, which is by default static."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 209.6,
+            "end": 216.6,
+            "text": " And static position means that it cannot be used as top, bottom, left, right, etc."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 216.6,
+            "end": 218.6,
+            "text": " Now you will say what is top, bottom, left, right?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 218.6,
+            "end": 222.6,
+            "text": " Now if you believe me, I will put top 2px on it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 222.6,
+            "end": 224.6,
+            "text": " So this is what Chrome is saying to me."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 224.6,
+            "end": 228.6,
+            "text": " Position static property prevents stop from having an effect."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 228.6,
+            "end": 233.6,
+            "text": " If you keep any other position, then you can enjoy this property."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 233.6,
+            "end": 235.6,
+            "text": " So how to enjoy this property?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 235.6,
+            "end": 237.6,
+            "text": " I want to tell you this now."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 237.6,
+            "end": 241.6,
+            "text": " If you believe that I am not using position property in this,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 241.6,
+            "end": 243.6,
+            "text": " meaning that its by default position is static,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 243.6,
+            "end": 244.6,
+            "text": " then what will be the behavior?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 244.6,
+            "end": 247.6,
+            "text": " First the top box will come, then this box will come,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 247.6,
+            "end": 249.6,
+            "text": " then this box will come, the bottom box will come,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 249.6,
+            "end": 251.6,
+            "text": " and then the last box will come."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 251.6,
+            "end": 254.6,
+            "text": " Typical CSS behavior, which I will expect."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 254.6,
+            "end": 257.6,
+            "text": " Let us say that the box below,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 257.6,
+            "end": 260.6,
+            "text": " let me put the position of it in it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 260.6,
+            "end": 263.6,
+            "text": " So you understood the position static."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 263.6,
+            "end": 270.6,
+            "text": " Position static means that it will not have any effect where it was."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 270.6,
+            "end": 272.6,
+            "text": " Now there is an absolute position, a relative position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 272.6,
+            "end": 275.6,
+            "text": " Before absolute, I will tell you the relative position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 275.6,
+            "end": 278.6,
+            "text": " Now believe me, I will tell the box 2,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 278.6,
+            "end": 281.6,
+            "text": " I will tell the box 2 to position relative."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 281.6,
+            "end": 283.6,
+            "text": " What to do relative?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 283.6,
+            "end": 285.6,
+            "text": " Relative means there is no relative here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 285.6,
+            "end": 288.6,
+            "text": " Relative means that the place where it was,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 288.6,
+            "end": 291.6,
+            "text": " from there I can put top-bottom properties."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 291.6,
+            "end": 293.6,
+            "text": " If I say top 3px,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 293.6,
+            "end": 296.6,
+            "text": " the higher I will increase, the lower it will go."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 296.6,
+            "end": 298.6,
+            "text": " See it came up."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 298.6,
+            "end": 300.6,
+            "text": " The higher I will increase, the more it will go."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 300.6,
+            "end": 302.6,
+            "text": " It will not matter to the rest of the elements."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 302.6,
+            "end": 304.6,
+            "text": " I can move this element from its place."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 304.6,
+            "end": 306.6,
+            "text": " So if I want it to go up a little,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 306.6,
+            "end": 308.6,
+            "text": " if I want it to go to the left,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 308.6,
+            "end": 310.6,
+            "text": " I say left 34px,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 310.6,
+            "end": 312.6,
+            "text": " then from left it will reach the distance of 34px."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 312.6,
+            "end": 314.6,
+            "text": " And I will increase it as much as I want."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 314.6,
+            "end": 316.6,
+            "text": " I will increase it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 316.6,
+            "end": 319.6,
+            "text": " So what happened is, it was stacked up on this box."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 319.6,
+            "end": 322.6,
+            "text": " This is our Cn box."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 322.6,
+            "end": 324.6,
+            "text": " It has been stacked up on it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 324.6,
+            "end": 327.6,
+            "text": " Its color is Cn, I guess its color is aqua."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 327.6,
+            "end": 330.6,
+            "text": " So it came up on the aqua box."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 330.6,
+            "end": 332.6,
+            "text": " Now believe me for some reason,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 332.6,
+            "end": 334.6,
+            "text": " my aqua box should not be below,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 334.6,
+            "end": 336.6,
+            "text": " but this one should be above."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 336.6,
+            "end": 338.6,
+            "text": " This one should be behind it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 338.6,
+            "end": 340.6,
+            "text": " So we can set the value of Zindex."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 340.6,
+            "end": 342.6,
+            "text": " If I set the value of Zindex,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 342.6,
+            "end": 344.6,
+            "text": " then it will not matter to me."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 344.6,
+            "end": 346.6,
+            "text": " So what I will have to do?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 346.6,
+            "end": 348.6,
+            "text": " I will have to set the position relative."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 348.6,
+            "end": 350.6,
+            "text": " Then Zindex will work."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 350.6,
+            "end": 352.6,
+            "text": " I will come later on this,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 352.6,
+            "end": 354.6,
+            "text": " why did I set the position relative here?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 354.6,
+            "end": 356.6,
+            "text": " But as soon as I set the position relative here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 356.6,
+            "end": 358.6,
+            "text": " then I can set the Zindex."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 358.6,
+            "end": 360.6,
+            "text": " If I set it to 1,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 360.6,
+            "end": 362.6,
+            "text": " it should not be 0, it should be 1."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 362.6,
+            "end": 364.6,
+            "text": " If it is more than this, then it will be above."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 364.6,
+            "end": 366.6,
+            "text": " Now position relative,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 366.6,
+            "end": 368.6,
+            "text": " we have set it that if you want to use Zindex,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 368.6,
+            "end": 370.6,
+            "text": " then you have to remove the position property,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 370.6,
+            "end": 372.6,
+            "text": " and give it a position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 372.6,
+            "end": 374.6,
+            "text": " This is the rule."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 374.6,
+            "end": 376.6,
+            "text": " To set the Zindex."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 376.6,
+            "end": 378.6,
+            "text": " We have not used the top bottom,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 378.6,
+            "end": 380.6,
+            "text": " so it will not matter to me to set the position relative."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 380.6,
+            "end": 382.6,
+            "text": " It will just set its position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 382.6,
+            "end": 384.6,
+            "text": " And its position is set,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 384.6,
+            "end": 386.6,
+            "text": " means if it is a different position,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 386.6,
+            "end": 388.6,
+            "text": " then I can set the Zindex."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 388.6,
+            "end": 390.6,
+            "text": " If I remove the Zindex, then it will go back."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 390.6,
+            "end": 392.6,
+            "text": " So the position of the static is by default property."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 392.6,
+            "end": 394.6,
+            "text": " You know that."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 394.6,
+            "end": 396.6,
+            "text": " Position static is sometimes written in your CSS."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 396.6,
+            "end": 398.6,
+            "text": " Sometimes we use it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 398.6,
+            "end": 400.6,
+            "text": " Suppose I want to reset its position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 400.6,
+            "end": 402.6,
+            "text": " I want it to be relative."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 402.6,
+            "end": 404.6,
+            "text": " So reset it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 404.6,
+            "end": 406.6,
+            "text": " You can come on a media query,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 406.6,
+            "end": 408.6,
+            "text": " or you can resize it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 408.6,
+            "end": 410.6,
+            "text": " I will tell you in the videos coming in media query."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 410.6,
+            "end": 412.6,
+            "text": " But the position static is sometimes"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 412.6,
+            "end": 414.6,
+            "text": " set by writing JavaScript."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 414.6,
+            "end": 416.6,
+            "text": " But we forget all those things."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 416.6,
+            "end": 418.6,
+            "text": " We come to the topic."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 418.6,
+            "end": 420.6,
+            "text": " We saw the position relative."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 420.6,
+            "end": 422.6,
+            "text": " You can use the top bottom left right."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 422.6,
+            "end": 424.6,
+            "text": " If you have set the position relative."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 424.6,
+            "end": 426.6,
+            "text": " So I will reload it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 426.6,
+            "end": 428.6,
+            "text": " Because we were writing all these CSS here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 428.6,
+            "end": 430.6,
+            "text": " Because it goes to refresh."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 430.6,
+            "end": 432.6,
+            "text": " So here I write it quickly."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 432.6,
+            "end": 434.6,
+            "text": " Top 34 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 434.6,
+            "end": 436.6,
+            "text": " And bottom, let us say"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 436.6,
+            "end": 438.6,
+            "text": " 56 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 438.6,
+            "end": 440.6,
+            "text": " And you see,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 440.6,
+            "end": 442.6,
+            "text": " from top and"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 442.6,
+            "end": 444.6,
+            "text": " in fact bottom, I will have to write left here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 444.6,
+            "end": 446.6,
+            "text": " Left here, right. Either I will set the top or bottom."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 446.6,
+            "end": 448.6,
+            "text": " I will do one of them."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 448.6,
+            "end": 450.6,
+            "text": " Top 34 pixels, left 56 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 450.6,
+            "end": 452.6,
+            "text": " I have given it from top and left."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 452.6,
+            "end": 454.6,
+            "text": " So I hope you understood this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 454.6,
+            "end": 456.6,
+            "text": " If I want to set the second or box's Z index."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 456.6,
+            "end": 458.6,
+            "text": " I will have to put the position in it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 458.6,
+            "end": 460.6,
+            "text": " But I will leave it like this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 460.6,
+            "end": 462.6,
+            "text": " So this is the box."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 462.6,
+            "end": 464.6,
+            "text": " So this was the position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 464.6,
+            "end": 466.6,
+            "text": " Now I want to tell you what is the"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 466.6,
+            "end": 468.6,
+            "text": " position absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 468.6,
+            "end": 470.6,
+            "text": " So what I will do is,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 470.6,
+            "end": 472.6,
+            "text": " first of all, I will give parent to the four boxes."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 472.6,
+            "end": 474.6,
+            "text": " So all these will come in a parent div."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 474.6,
+            "end": 476.6,
+            "text": " So here I have given"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 476.6,
+            "end": 478.6,
+            "text": " parent div by parent equal to parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 478.6,
+            "end": 480.6,
+            "text": " Let us say in parent div,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 480.6,
+            "end": 482.6,
+            "text": " I want to write some styles."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 482.6,
+            "end": 484.6,
+            "text": " ."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 484.6,
+            "end": 486.6,
+            "text": " And I want to give some padding in it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 486.6,
+            "end": 488.6,
+            "text": " Let us say 3 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 488.6,
+            "end": 490.6,
+            "text": " And I want to give margin."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 490.6,
+            "end": 492.6,
+            "text": " Let us say 34 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 492.6,
+            "end": 494.6,
+            "text": " And I will do this 43 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 494.6,
+            "end": 496.6,
+            "text": " And here I will give"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 496.6,
+            "end": 498.6,
+            "text": " border to pixels"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 498.6,
+            "end": 500.6,
+            "text": " solid purple."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 500.6,
+            "end": 502.6,
+            "text": " Let us keep it like this for now."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 502.6,
+            "end": 504.6,
+            "text": " So this is a parent box."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 504.6,
+            "end": 506.6,
+            "text": " In which all the other boxes are kept."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 506.6,
+            "end": 508.6,
+            "text": " So now what I will do is,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 508.6,
+            "end": 510.6,
+            "text": " I will give it a position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 510.6,
+            "end": 512.6,
+            "text": " Which is our box."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 512.6,
+            "end": 514.6,
+            "text": " I will give it a position absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 514.6,
+            "end": 516.6,
+            "text": " What will be the position absolute?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 516.6,
+            "end": 518.6,
+            "text": " By giving position absolute,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 518.6,
+            "end": 520.6,
+            "text": " something will be there."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 520.6,
+            "end": 522.6,
+            "text": " That this element,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 522.6,
+            "end": 524.6,
+            "text": " as I gave it a position absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 524.6,
+            "end": 526.6,
+            "text": " It has become that this element"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 526.6,
+            "end": 528.6,
+            "text": " is not in normal document flow."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 528.6,
+            "end": 530.6,
+            "text": " So this was my box 2."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 530.6,
+            "end": 532.6,
+            "text": " I gave it a position relative."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 532.6,
+            "end": 534.6,
+            "text": " And I gave it a position relative."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 534.6,
+            "end": 536.6,
+            "text": " I want to finish it's position relative."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 536.6,
+            "end": 538.6,
+            "text": " To explain to you what is the position absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 538.6,
+            "end": 540.6,
+            "text": " So now you have to understand this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 540.6,
+            "end": 542.6,
+            "text": " When I will give any position absolute,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 542.6,
+            "end": 544.6,
+            "text": " what will happen?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 544.6,
+            "end": 546.6,
+            "text": " When I give it a position absolute,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 546.6,
+            "end": 548.6,
+            "text": " what will it do?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 548.6,
+            "end": 550.6,
+            "text": " I gave it a position absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 550.6,
+            "end": 552.6,
+            "text": " Then nothing will do."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 552.6,
+            "end": 554.6,
+            "text": " But as I said, the position absolute is top 0 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 554.6,
+            "end": 556.6,
+            "text": " Now you see what it will do."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 556.6,
+            "end": 558.6,
+            "text": " It went up the highest in the viewport."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 558.6,
+            "end": 560.6,
+            "text": " What will it do?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 560.6,
+            "end": 562.6,
+            "text": " It will find its parent"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 562.6,
+            "end": 564.6,
+            "text": " and say parent, do you have a position element?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 564.6,
+            "end": 566.6,
+            "text": " Understand this carefully."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 566.6,
+            "end": 568.6,
+            "text": " What did I say?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 568.6,
+            "end": 570.6,
+            "text": " I heard it carefully."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 570.6,
+            "end": 572.6,
+            "text": " Whatever you are thinking, look carefully at the screen."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 572.6,
+            "end": 574.6,
+            "text": " Div, which is box 1,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 574.6,
+            "end": 576.6,
+            "text": " I gave it a position absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 576.6,
+            "end": 578.6,
+            "text": " As the position absolute"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 578.6,
+            "end": 580.6,
+            "text": " has reached, and the top 0 pixel has reached."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 580.6,
+            "end": 582.6,
+            "text": " Now it will try to find out"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 582.6,
+            "end": 584.6,
+            "text": " whose relative is 0 pixel."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 584.6,
+            "end": 586.6,
+            "text": " So what will it do?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 586.6,
+            "end": 588.6,
+            "text": " It will ask its parent,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 588.6,
+            "end": 590.6,
+            "text": " do you have a position element?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 590.6,
+            "end": 592.6,
+            "text": " His parents will say, wait, I will see."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 592.6,
+            "end": 594.6,
+            "text": " You will see, it is not written in my class."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 594.6,
+            "end": 596.6,
+            "text": " It is a position like my position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 596.6,
+            "end": 598.6,
+            "text": " It will say, bye, then."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 598.6,
+            "end": 600.6,
+            "text": " Then it will say, who is his grandfather?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 600.6,
+            "end": 602.6,
+            "text": " Body."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 602.6,
+            "end": 604.6,
+            "text": " Will it say grandfather, what position is it?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 604.6,
+            "end": 606.6,
+            "text": " It will also go to his father."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 606.6,
+            "end": 608.6,
+            "text": " It will say, but grandfather,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 608.6,
+            "end": 610.6,
+            "text": " do you have a position element?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 610.6,
+            "end": 612.6,
+            "text": " It will say, I am not a position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 612.6,
+            "end": 614.6,
+            "text": " But no one above me."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 614.6,
+            "end": 616.6,
+            "text": " So you are relative to me."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 616.6,
+            "end": 618.6,
+            "text": " It will say, okay."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 618.6,
+            "end": 620.6,
+            "text": " So it will be relative to its top 0 pixel."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 620.6,
+            "end": 622.6,
+            "text": " So whose relative is it?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 622.6,
+            "end": 624.6,
+            "text": " Nearest, position"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 624.6,
+            "end": 626.6,
+            "text": " ancestor."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 626.6,
+            "end": 628.6,
+            "text": " Nearest, position"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 628.6,
+            "end": 630.6,
+            "text": " ancestor."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 630.6,
+            "end": 632.6,
+            "text": " So what does position mean?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 632.6,
+            "end": 634.6,
+            "text": " That position is static, now something else."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 634.6,
+            "end": 636.6,
+            "text": " Now here you see, if my parent doesn't understand,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 636.6,
+            "end": 638.6,
+            "text": " then listen again."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 638.6,
+            "end": 640.6,
+            "text": " Here I have made the position absolute top 0 pixel."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 640.6,
+            "end": 642.6,
+            "text": " If I increase the top, then look, it came like this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 642.6,
+            "end": 644.6,
+            "text": " I will add one more."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 644.6,
+            "end": 646.6,
+            "text": " If I say, the left is also 0."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 646.6,
+            "end": 648.6,
+            "text": " So here the left is relative to HTML."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 648.6,
+            "end": 650.6,
+            "text": " So here you can see that the left is 0."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 650.6,
+            "end": 652.6,
+            "text": " Now,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 652.6,
+            "end": 654.6,
+            "text": " what will I do?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 654.6,
+            "end": 656.6,
+            "text": " As soon as I increase the left,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 656.6,
+            "end": 658.6,
+            "text": " I will increase it like this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 658.6,
+            "end": 660.6,
+            "text": " So here you can see,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 660.6,
+            "end": 662.6,
+            "text": " that it is going here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 662.6,
+            "end": 664.6,
+            "text": " Because the distance of 144 pixels is this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 664.6,
+            "end": 666.6,
+            "text": " And the top 8 pixel means,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 666.6,
+            "end": 668.6,
+            "text": " this is 8 pixels from here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 668.6,
+            "end": 670.6,
+            "text": " So the top 8 pixel is left."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 670.6,
+            "end": 672.6,
+            "text": " I hope you understood what I am saying."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 672.6,
+            "end": 674.6,
+            "text": " When I did the position absolute,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 674.6,
+            "end": 676.6,
+            "text": " then I will do 8 pixels from the top."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 676.6,
+            "end": 678.6,
+            "text": " Because it has decided that the relative of HTML will move."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 678.6,
+            "end": 680.6,
+            "text": " So the top 8 pixel is relative to HTML."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 680.6,
+            "end": 682.6,
+            "text": " And here 144 pixel is relative to HTML."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 682.6,
+            "end": 684.6,
+            "text": " But what would have happened?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 684.6,
+            "end": 686.6,
+            "text": " What would have happened?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 686.6,
+            "end": 688.6,
+            "text": " If its parent was there,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 688.6,
+            "end": 690.6,
+            "text": " I would have positioned it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 690.6,
+            "end": 692.6,
+            "text": " That is, its parent, the dot parent class,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 692.6,
+            "end": 694.6,
+            "text": " I will document the format."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 694.6,
+            "end": 696.6,
+            "text": " If I put the dot parent class,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 696.6,
+            "end": 698.6,
+            "text": " position,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 698.6,
+            "end": 700.6,
+            "text": " I will put the dot parent class."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 700.6,
+            "end": 702.6,
+            "text": " If I have not set the top bottom,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 702.6,
+            "end": 704.6,
+            "text": " then the parent will not move."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 704.6,
+            "end": 706.6,
+            "text": " But the position is absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 706.6,
+            "end": 708.6,
+            "text": " That is, the parent's position is set."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 708.6,
+            "end": 710.6,
+            "text": " That is the change."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 710.6,
+            "end": 712.6,
+            "text": " Now when it asks,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 712.6,
+            "end": 714.6,
+            "text": " what is the position of the father?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 714.6,
+            "end": 716.6,
+            "text": " So its father will say, yes, I am the position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 716.6,
+            "end": 718.6,
+            "text": " So my relative is also there."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 718.6,
+            "end": 720.6,
+            "text": " So now the box 1 is,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 720.6,
+            "end": 722.6,
+            "text": " which is the relative of the top 0 pixel?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 722.6,
+            "end": 724.6,
+            "text": " The relative of the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 724.6,
+            "end": 726.6,
+            "text": " Look,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 726.6,
+            "end": 728.6,
+            "text": " if I increase it,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 728.6,
+            "end": 730.6,
+            "text": " then it will go relative to the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 730.6,
+            "end": 732.6,
+            "text": " It will not go relative to HTML."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 732.6,
+            "end": 734.6,
+            "text": " You have seen this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 734.6,
+            "end": 736.6,
+            "text": " And if I put the left here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 736.6,
+            "end": 738.6,
+            "text": " so that the left is 3 pixels,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 738.6,
+            "end": 740.6,
+            "text": " then you can see here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 740.6,
+            "end": 742.6,
+            "text": " that by doing left 3 pixels,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 742.6,
+            "end": 744.6,
+            "text": " and if I increase left 3 pixels,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 744.6,
+            "end": 746.6,
+            "text": " then you can see here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 746.6,
+            "end": 748.6,
+            "text": " that this is something like this,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 748.6,
+            "end": 750.6,
+            "text": " relative to the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 750.6,
+            "end": 752.6,
+            "text": " So the position is absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 752.6,
+            "end": 754.6,
+            "text": " What does it do? It finds its nearest parent,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 754.6,
+            "end": 756.6,
+            "text": " and once it finds its nearest"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 756.6,
+            "end": 758.6,
+            "text": " position element,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 758.6,
+            "end": 760.6,
+            "text": " its relative, that top left"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 760.6,
+            "end": 762.6,
+            "text": " or bottom right,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 762.6,
+            "end": 764.6,
+            "text": " bottom left, whatever is the set,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 764.6,
+            "end": 766.6,
+            "text": " it puts its position according to it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 766.6,
+            "end": 768.6,
+            "text": " I hope you understood this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 768.6,
+            "end": 770.6,
+            "text": " Write it in the comment."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 770.6,
+            "end": 772.6,
+            "text": " Now we have another property, fixed."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 772.6,
+            "end": 774.6,
+            "text": " I will reset it again."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 774.6,
+            "end": 776.6,
+            "text": " And as we had 4 boxes,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 776.6,
+            "end": 778.6,
+            "text": " they will come here as well."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 778.6,
+            "end": 780.6,
+            "text": " I also removed the position"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 780.6,
+            "end": 782.6,
+            "text": " given in the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 782.6,
+            "end": 784.6,
+            "text": " So you can see here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 784.6,
+            "end": 786.6,
+            "text": " that our 4 boxes came here as well."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 786.6,
+            "end": 788.6,
+            "text": " Now if you assume that I fixed the position,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 788.6,
+            "end": 790.6,
+            "text": " let us say this is the third box,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 790.6,
+            "end": 792.6,
+            "text": " that is, this is the box 3,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 792.6,
+            "end": 794.6,
+            "text": " I say the position, that I want to fix it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 794.6,
+            "end": 796.6,
+            "text": " So if I write here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 796.6,
+            "end": 798.6,
+            "text": " position and I write fixed,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 798.6,
+            "end": 800.6,
+            "text": " then you can see the position fixed,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 800.6,
+            "end": 802.6,
+            "text": " and I will do the top, or bottom."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 802.6,
+            "end": 804.6,
+            "text": " Bottom 0 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 804.6,
+            "end": 806.6,
+            "text": " And I will do left,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 806.6,
+            "end": 808.6,
+            "text": " let us say 25BW."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 808.6,
+            "end": 810.6,
+            "text": " Okay, I will do something like this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 810.6,
+            "end": 812.6,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 812.6,
+            "end": 814.6,
+            "text": " See here it came, 25BW shifted."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 814.6,
+            "end": 816.6,
+            "text": " Now I want to show you one thing here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 816.6,
+            "end": 818.6,
+            "text": " And that thing, you know what is it?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 818.6,
+            "end": 820.6,
+            "text": " The thing is that it will be fixed here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 820.6,
+            "end": 822.6,
+            "text": " no matter I scroll this page."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 822.6,
+            "end": 824.6,
+            "text": " Now I can scroll this page without any content."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 824.6,
+            "end": 826.6,
+            "text": " But I can always fix that by increasing the height of the box."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 826.6,
+            "end": 828.6,
+            "text": " So where the height was 133,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 828.6,
+            "end": 830.6,
+            "text": " I will do it at 433."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 830.6,
+            "end": 832.6,
+            "text": " So you see,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 832.6,
+            "end": 834.6,
+            "text": " that now I am scrolling it,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 834.6,
+            "end": 836.6,
+            "text": " so this box is set here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 836.6,
+            "end": 838.6,
+            "text": " See, if I do anything,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 838.6,
+            "end": 840.6,
+            "text": " you will see that there are many sites where"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 840.6,
+            "end": 842.6,
+            "text": " if you scroll once,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 842.6,
+            "end": 844.6,
+            "text": " then there is a static add or something else."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 844.6,
+            "end": 846.6,
+            "text": " Now I will fix it a little."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 846.6,
+            "end": 848.6,
+            "text": " I will bring it to the center of the box."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 848.6,
+            "end": 850.6,
+            "text": " So what I have left here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 850.6,
+            "end": 852.6,
+            "text": " 25BW,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 852.6,
+            "end": 854.6,
+            "text": " I will reduce it a little."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 854.6,
+            "end": 856.6,
+            "text": " To make it center."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 856.6,
+            "end": 858.6,
+            "text": " I will do something like this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 858.6,
+            "end": 860.6,
+            "text": " And I will do left 8BW."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 860.6,
+            "end": 862.6,
+            "text": " And here I will do left 8BW."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 862.6,
+            "end": 864.6,
+            "text": " Where did you go left?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 864.6,
+            "end": 866.6,
+            "text": " Here is 8BW."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 866.6,
+            "end": 868.6,
+            "text": " I will do 8BW here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 868.6,
+            "end": 870.6,
+            "text": " And I will refresh it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 870.6,
+            "end": 872.6,
+            "text": " So this will be here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 872.6,
+            "end": 874.6,
+            "text": " It is a respective of my other websites."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 874.6,
+            "end": 876.6,
+            "text": " And if I want to set the height of it,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 876.6,
+            "end": 878.6,
+            "text": " I will do 111 pixels"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 878.6,
+            "end": 880.6,
+            "text": " with the height of it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 880.6,
+            "end": 882.6,
+            "text": " So you see here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 882.6,
+            "end": 884.6,
+            "text": " I will have to do important because"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 884.6,
+            "end": 886.6,
+            "text": " I have written the box below."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 886.6,
+            "end": 888.6,
+            "text": " I will put the box here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 888.6,
+            "end": 890.6,
+            "text": " I will put its definition on it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 890.6,
+            "end": 892.6,
+            "text": " And now see its height has changed."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 892.6,
+            "end": 894.6,
+            "text": " You can see here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 894.6,
+            "end": 896.6,
+            "text": " the position I have fixed on the box,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 896.6,
+            "end": 898.6,
+            "text": " it has been fixed."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 898.6,
+            "end": 900.6,
+            "text": " So box 3 has been fixed."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 900.6,
+            "end": 902.6,
+            "text": " And as per this,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 902.6,
+            "end": 904.6,
+            "text": " I am scrolling the page."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 904.6,
+            "end": 906.6,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 906.6,
+            "end": 908.6,
+            "text": " Now I will tell you about the position sticky."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 908.6,
+            "end": 910.6,
+            "text": " And for this, I will take a better example."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 910.6,
+            "end": 912.6,
+            "text": " So I will show you one thing here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 912.6,
+            "end": 914.6,
+            "text": " The position I have put here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 914.6,
+            "end": 916.6,
+            "text": " in box 3, I will comment it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 916.6,
+            "end": 918.6,
+            "text": " And I will make box 1"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 918.6,
+            "end": 920.6,
+            "text": " sticky."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 920.6,
+            "end": 922.6,
+            "text": " And I will say the position is sticky."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 922.6,
+            "end": 924.6,
+            "text": " Okay."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 924.6,
+            "end": 926.6,
+            "text": " As soon as I will stick its position,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 926.6,
+            "end": 928.6,
+            "text": " you will see here, I will do top 0."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 928.6,
+            "end": 930.6,
+            "text": " I will have to do top 0."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 930.6,
+            "end": 932.6,
+            "text": " Top has done 0 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 932.6,
+            "end": 934.6,
+            "text": " I will say, I will do top 0 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 934.6,
+            "end": 936.6,
+            "text": " As soon as I will do this, it has been fixed."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 936.6,
+            "end": 938.6,
+            "text": " And when does this work?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 938.6,
+            "end": 940.6,
+            "text": " I will tell you."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 940.6,
+            "end": 942.6,
+            "text": " Suppose this box is a new one."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 942.6,
+            "end": 944.6,
+            "text": " And its height is 111 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 944.6,
+            "end": 946.6,
+            "text": " And its width is"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 946.6,
+            "end": 948.6,
+            "text": " 100%"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 948.6,
+            "end": 950.6,
+            "text": " and its"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 950.6,
+            "end": 952.6,
+            "text": " margin is 0."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 952.6,
+            "end": 954.6,
+            "text": " And padding is 0."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 954.6,
+            "end": 956.6,
+            "text": " I will also want to do 0 for padding."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 956.6,
+            "end": 958.6,
+            "text": " And you will see,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 958.6,
+            "end": 960.6,
+            "text": " by doing margin 0, padding 0,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 960.6,
+            "end": 962.6,
+            "text": " it has become something like this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 962.6,
+            "end": 964.6,
+            "text": " But as soon as I will scroll it,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 964.6,
+            "end": 966.6,
+            "text": " everything is scrolling about it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 966.6,
+            "end": 968.6,
+            "text": " Suppose this is my new website."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 968.6,
+            "end": 970.6,
+            "text": " I know this is not a good one."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 970.6,
+            "end": 972.6,
+            "text": " And we are going to make it better."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 972.6,
+            "end": 974.6,
+            "text": " This is just a start."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 974.6,
+            "end": 976.6,
+            "text": " I will tell you, many people were commenting."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 976.6,
+            "end": 978.6,
+            "text": " When will we make good websites?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 978.6,
+            "end": 980.6,
+            "text": " I will tell you,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 980.6,
+            "end": 982.6,
+            "text": " this is a website"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 982.6,
+            "end": 984.6,
+            "text": " that we will go up."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 984.6,
+            "end": 986.6,
+            "text": " We raised it a bit."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 986.6,
+            "end": 988.6,
+            "text": " And I will teach you to make"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 988.6,
+            "end": 990.6,
+            "text": " these target websites."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 990.6,
+            "end": 992.6,
+            "text": " But I want to tell you some basics."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 992.6,
+            "end": 994.6,
+            "text": " This is the stickie."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 994.6,
+            "end": 996.6,
+            "text": " Stickie means"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 996.6,
+            "end": 998.6,
+            "text": " something that will go secretly."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 998.6,
+            "end": 1000.6,
+            "text": " The thing that will go secretly"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1000.6,
+            "end": 1002.6,
+            "text": " will be hidden on the wall."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1002.6,
+            "end": 1004.6,
+            "text": " As I will scroll it, it will be hidden."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1004.6,
+            "end": 1006.6,
+            "text": " And if I come here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1006.6,
+            "end": 1008.6,
+            "text": " it will be hidden."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1008.6,
+            "end": 1010.6,
+            "text": " Until you scroll it,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1010.6,
+            "end": 1012.6,
+            "text": " it will not be hidden."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1012.6,
+            "end": 1014.6,
+            "text": " Until you scroll it,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1014.6,
+            "end": 1016.6,
+            "text": " it will behave like a position static."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1016.6,
+            "end": 1018.6,
+            "text": " But as soon as you scroll it,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1018.6,
+            "end": 1020.6,
+            "text": " as soon as you scroll it,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1020.6,
+            "end": 1022.6,
+            "text": " you can see the position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1022.6,
+            "end": 1024.6,
+            "text": " You should stick it here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1024.6,
+            "end": 1026.6,
+            "text": " So this is the position stickie."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1026.6,
+            "end": 1028.6,
+            "text": " There is a lot of difference in fixed or stickie."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1028.6,
+            "end": 1030.6,
+            "text": " I don't know why people say that"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1030.6,
+            "end": 1032.6,
+            "text": " we get confused in fixed or stickie."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1032.6,
+            "end": 1034.6,
+            "text": " I think the stickie is different."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1034.6,
+            "end": 1036.6,
+            "text": " I have asked a lot of questions."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1036.6,
+            "end": 1038.6,
+            "text": " You can check the stack over there."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1038.6,
+            "end": 1040.6,
+            "text": " You will find that I am confused between"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1040.6,
+            "end": 1042.6,
+            "text": " fixed and stickie."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1042.6,
+            "end": 1044.6,
+            "text": " But I don't think it is fixed or stickie."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1044.6,
+            "end": 1046.6,
+            "text": " I am very confused."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1046.6,
+            "end": 1048.6,
+            "text": " Fixed means"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1048.6,
+            "end": 1050.6,
+            "text": " you can fix it in one place."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1050.6,
+            "end": 1052.6,
+            "text": " You have taken 4 pages and"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1052.6,
+            "end": 1054.6,
+            "text": " you have hidden the box."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1054.6,
+            "end": 1056.6,
+            "text": " It is not moving from here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1056.6,
+            "end": 1058.6,
+            "text": " It is hidden here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1058.6,
+            "end": 1060.6,
+            "text": " Fix it on the wall."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1060.6,
+            "end": 1062.6,
+            "text": " And stickie means"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1062.6,
+            "end": 1064.6,
+            "text": " don't scroll it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1064.6,
+            "end": 1066.6,
+            "text": " As soon as you scroll it,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1066.6,
+            "end": 1068.6,
+            "text": " it will stick on the wall."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1068.6,
+            "end": 1070.6,
+            "text": " As you can see."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1070.6,
+            "end": 1072.6,
+            "text": " This is our stickie."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1072.6,
+            "end": 1074.6,
+            "text": " The position we have given"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1074.6,
+            "end": 1076.6,
+            "text": " is the stickie."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1076.6,
+            "end": 1078.6,
+            "text": " I hope you understood all the properties."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1078.6,
+            "end": 1080.6,
+            "text": " Now I want to do a tip-tip about the position absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1080.6,
+            "end": 1082.6,
+            "text": " Before doing that tip-tip,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1082.6,
+            "end": 1084.6,
+            "text": " I will remove the position"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1084.6,
+            "end": 1086.6,
+            "text": " stickie and top."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1086.6,
+            "end": 1088.6,
+            "text": " After removing this,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1088.6,
+            "end": 1090.6,
+            "text": " I will revert it to position absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1090.6,
+            "end": 1092.6,
+            "text": " When you see box 1,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1092.6,
+            "end": 1094.6,
+            "text": " the position of it is absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1094.6,
+            "end": 1096.6,
+            "text": " And this is relative to our"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1096.6,
+            "end": 1098.6,
+            "text": " HTML."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1098.6,
+            "end": 1100.6,
+            "text": " As I told you,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1100.6,
+            "end": 1102.6,
+            "text": " the box 1 will check the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1102.6,
+            "end": 1104.6,
+            "text": " If the position is on it,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1104.6,
+            "end": 1106.6,
+            "text": " it will be relative to the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1106.6,
+            "end": 1108.6,
+            "text": " As you can see,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1108.6,
+            "end": 1110.6,
+            "text": " the body will not be relative to the HTML."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1110.6,
+            "end": 1112.6,
+            "text": " If I have fixed the position"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1112.6,
+            "end": 1114.6,
+            "text": " then its position will be also fixed."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1114.6,
+            "end": 1116.6,
+            "text": " And you see here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1116.6,
+            "end": 1118.6,
+            "text": " this will be relative to the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1118.6,
+            "end": 1120.6,
+            "text": " So, we have stickied the parent's position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1120.6,
+            "end": 1122.6,
+            "text": " And what did we do with the child's position?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1122.6,
+            "end": 1124.6,
+            "text": " We have absolute."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1124.6,
+            "end": 1126.6,
+            "text": " So, the child"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1126.6,
+            "end": 1128.6,
+            "text": " will position himself"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1128.6,
+            "end": 1130.6,
+            "text": " relative to his parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1130.6,
+            "end": 1132.6,
+            "text": " As we can see in box 1."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1132.6,
+            "end": 1134.6,
+            "text": " We have put top 0 left 3 in box 1."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1134.6,
+            "end": 1136.6,
+            "text": " So, top 0 left 3 will be relative"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1136.6,
+            "end": 1138.6,
+            "text": " to the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1138.6,
+            "end": 1140.6,
+            "text": " Because parent is positioned."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1140.6,
+            "end": 1142.6,
+            "text": " Whether it is fixed or stickies,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1142.6,
+            "end": 1144.6,
+            "text": " whether it is absolute or"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1144.6,
+            "end": 1146.6,
+            "text": " relative to the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1146.6,
+            "end": 1148.6,
+            "text": " If it is positioned from the parent's position,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1148.6,
+            "end": 1150.6,
+            "text": " then it will work relative to the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1150.6,
+            "end": 1152.6,
+            "text": " But there is one exception."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1152.6,
+            "end": 1154.6,
+            "text": " And it can be introduced in your code"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1154.6,
+            "end": 1156.6,
+            "text": " in some weird bugs."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1156.6,
+            "end": 1158.6,
+            "text": " If you don't know."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1158.6,
+            "end": 1160.6,
+            "text": " Transform, filter,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1160.6,
+            "end": 1162.6,
+            "text": " or prospective properties"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1162.6,
+            "end": 1164.6,
+            "text": " can also make"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1164.6,
+            "end": 1166.6,
+            "text": " an element"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1166.6,
+            "end": 1168.6,
+            "text": " appear as positioned."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1168.6,
+            "end": 1170.6,
+            "text": " Okay."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1170.6,
+            "end": 1172.6,
+            "text": " Transform, filter, perspective property"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1172.6,
+            "end": 1174.6,
+            "text": " if I set it,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1174.6,
+            "end": 1176.6,
+            "text": " positioned,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1176.6,
+            "end": 1178.6,
+            "text": " parent,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1178.6,
+            "end": 1180.6,
+            "text": " and what is this weird thing?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1180.6,
+            "end": 1182.6,
+            "text": " I didn't position it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1182.6,
+            "end": 1184.6,
+            "text": " I didn't put it in position relative."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1184.6,
+            "end": 1186.6,
+            "text": " It has an absolute position in the child."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1186.6,
+            "end": 1188.6,
+            "text": " If you don't listen carefully,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1188.6,
+            "end": 1190.6,
+            "text": " then you won't understand."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1190.6,
+            "end": 1192.6,
+            "text": " Before you say, I don't understand."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1192.6,
+            "end": 1194.6,
+            "text": " Because these things are going to be heard."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1194.6,
+            "end": 1196.6,
+            "text": " I have said that"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1196.6,
+            "end": 1198.6,
+            "text": " I haven't used any kind of positioning."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1198.6,
+            "end": 1200.6,
+            "text": " So, it will set itself"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1200.6,
+            "end": 1202.6,
+            "text": " relative to the body."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1202.6,
+            "end": 1204.6,
+            "text": " Okay."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1204.6,
+            "end": 1206.6,
+            "text": " So, it will go to the top of the document"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1206.6,
+            "end": 1208.6,
+            "text": " relative to the body."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1208.6,
+            "end": 1210.6,
+            "text": " According to that, it will follow"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1210.6,
+            "end": 1212.6,
+            "text": " top 0 and left 3 pixels."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1212.6,
+            "end": 1214.6,
+            "text": " But if I set it as position relative,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1214.6,
+            "end": 1216.6,
+            "text": " then what will happen?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1216.6,
+            "end": 1218.6,
+            "text": " So, it will be relative to the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1218.6,
+            "end": 1220.6,
+            "text": " But there is another exception."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1220.6,
+            "end": 1222.6,
+            "text": " When it will be relative to the parent,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1222.6,
+            "end": 1224.6,
+            "text": " I have set it as transform property."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1224.6,
+            "end": 1226.6,
+            "text": " I have not told you about it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1226.6,
+            "end": 1228.6,
+            "text": " I know that. I have not told you about transform property."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1228.6,
+            "end": 1230.6,
+            "text": " So, what I will do is"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1230.6,
+            "end": 1232.6,
+            "text": " I will do the translate 0."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1232.6,
+            "end": 1234.6,
+            "text": " I will tell you about"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1234.6,
+            "end": 1236.6,
+            "text": " transform properties."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1236.6,
+            "end": 1238.6,
+            "text": " But for now, you will believe that it is a property."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1238.6,
+            "end": 1240.6,
+            "text": " If this property is set, then also see what happened."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1240.6,
+            "end": 1242.6,
+            "text": " It is also being positioned relative to the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1242.6,
+            "end": 1244.6,
+            "text": " So,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1244.6,
+            "end": 1246.6,
+            "text": " here are the three"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1246.6,
+            "end": 1248.6,
+            "text": " exceptions of properties."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1248.6,
+            "end": 1250.6,
+            "text": " Which very few people tell."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1250.6,
+            "end": 1252.6,
+            "text": " I have seen this thing somewhere."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1252.6,
+            "end": 1254.6,
+            "text": " I have felt it myself."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1254.6,
+            "end": 1256.6,
+            "text": " I saw it in my code."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1256.6,
+            "end": 1258.6,
+            "text": " I saw it here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1258.6,
+            "end": 1260.6,
+            "text": " I will tell you about it a long time ago."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1260.6,
+            "end": 1262.6,
+            "text": " And if you have filter property,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1262.6,
+            "end": 1264.6,
+            "text": " like a filter property,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1264.6,
+            "end": 1266.6,
+            "text": " filter and invert."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1266.6,
+            "end": 1268.6,
+            "text": " Suppose I put invert filter."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1268.6,
+            "end": 1270.6,
+            "text": " And you see here, if you invert filter,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1270.6,
+            "end": 1272.6,
+            "text": " then color will be inverted."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1272.6,
+            "end": 1274.6,
+            "text": " But if you invert filter,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1274.6,
+            "end": 1276.6,
+            "text": " then it will not be anything."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1276.6,
+            "end": 1278.6,
+            "text": " So, here you see,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1278.6,
+            "end": 1280.6,
+            "text": " as I have inverted filter 0,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1280.6,
+            "end": 1282.6,
+            "text": " then this box"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1282.6,
+            "end": 1284.6,
+            "text": " will be relative to the parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1284.6,
+            "end": 1286.6,
+            "text": " But if we do not know"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1286.6,
+            "end": 1288.6,
+            "text": " that these three properties"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1288.6,
+            "end": 1290.6,
+            "text": " can also be positioned"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1290.6,
+            "end": 1292.6,
+            "text": " as an element, then"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1292.6,
+            "end": 1294.6,
+            "text": " we may be deceived."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1294.6,
+            "end": 1296.6,
+            "text": " And interviewers also ask this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1296.6,
+            "end": 1298.6,
+            "text": " That you will invert filter on your parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1298.6,
+            "end": 1300.6,
+            "text": " Or any other type of filter."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1300.6,
+            "end": 1302.6,
+            "text": " And you will ask,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1302.6,
+            "end": 1304.6,
+            "text": " tell me which relative will this box position itself."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1304.6,
+            "end": 1306.6,
+            "text": " Topmost, relative to HTML"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1306.6,
+            "end": 1308.6,
+            "text": " or relative to this parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1308.6,
+            "end": 1310.6,
+            "text": " And your answer,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1310.6,
+            "end": 1312.6,
+            "text": " if you do not know all this, then it may be that"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1312.6,
+            "end": 1314.6,
+            "text": " this will be relative to HTML."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1314.6,
+            "end": 1316.6,
+            "text": " So, if you do not know all this, then it will not be"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1316.6,
+            "end": 1318.6,
+            "text": " a position. But if you put filter,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1318.6,
+            "end": 1320.6,
+            "text": " then it will position itself"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1320.6,
+            "end": 1322.6,
+            "text": " as a relative to this parent."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1322.6,
+            "end": 1324.6,
+            "text": " I hope you understand this."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1324.6,
+            "end": 1326.6,
+            "text": " Same goes for"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1326.6,
+            "end": 1328.6,
+            "text": " perspective property also."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1328.6,
+            "end": 1330.6,
+            "text": " If I set perspective property here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1330.6,
+            "end": 1332.6,
+            "text": " So, I have just done perspective 0M."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1332.6,
+            "end": 1334.6,
+            "text": " And you see here, this is a parent's"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1334.6,
+            "end": 1336.6,
+            "text": " relative position."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1336.6,
+            "end": 1338.6,
+            "text": " Which means these three properties"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1338.6,
+            "end": 1340.6,
+            "text": " can also be positioned as an element."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1340.6,
+            "end": 1342.6,
+            "text": " I hope that makes sense."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1342.6,
+            "end": 1344.6,
+            "text": " But these three properties,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1344.6,
+            "end": 1346.6,
+            "text": " you have to keep in mind. I will put it up."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1346.6,
+            "end": 1348.6,
+            "text": " And this is an exception here."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1348.6,
+            "end": 1350.6,
+            "text": " And I want to write it as an exception."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1350.6,
+            "end": 1352.6,
+            "text": " It is a very important exception."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1352.6,
+            "end": 1354.6,
+            "text": " And with this, our position property"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1354.6,
+            "end": 1356.6,
+            "text": " is over."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1356.6,
+            "end": 1358.6,
+            "text": " I hope that you have enjoyed it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1358.6,
+            "end": 1360.6,
+            "text": " And along with that, you also said"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1360.6,
+            "end": 1362.6,
+            "text": " that it was fun to listen to all these properties."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1362.6,
+            "end": 1364.6,
+            "text": " Because by using position"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1364.6,
+            "end": 1366.6,
+            "text": " and using z index,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1366.6,
+            "end": 1368.6,
+            "text": " you can make your element"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1368.6,
+            "end": 1370.6,
+            "text": " appear anywhere."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1370.6,
+            "end": 1372.6,
+            "text": " You want to make one element"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1372.6,
+            "end": 1374.6,
+            "text": " appear above all, then increase the z index."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1374.6,
+            "end": 1376.6,
+            "text": " You want one element"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1376.6,
+            "end": 1378.6,
+            "text": " to be below one and above another."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1378.6,
+            "end": 1380.6,
+            "text": " So, you set the value of z index"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1380.6,
+            "end": 1382.6,
+            "text": " as it is."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1382.6,
+            "end": 1384.6,
+            "text": " The value in z index"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1384.6,
+            "end": 1386.6,
+            "text": " will be above all."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1386.6,
+            "end": 1388.6,
+            "text": " And the lowest value will be below all."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1388.6,
+            "end": 1390.6,
+            "text": " So, play around with z index"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1390.6,
+            "end": 1392.6,
+            "text": " in this course."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1392.6,
+            "end": 1394.6,
+            "text": " And I hope that you have enjoyed it."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1394.6,
+            "end": 1396.6,
+            "text": " If you haven't access to this yet,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1396.6,
+            "end": 1398.6,
+            "text": " then do the playlist. And I am updating"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1398.6,
+            "end": 1400.6,
+            "text": " it daily."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1400.6,
+            "end": 1402.6,
+            "text": " And by doing 0.1 here,"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1402.6,
+            "end": 1404.6,
+            "text": " you can see how beautiful it is."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1404.6,
+            "end": 1406.6,
+            "text": " Do you agree or not?"
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1406.6,
+            "end": 1408.6,
+            "text": " Tell me in the comment section."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1408.6,
+            "end": 1410.6,
+            "text": " That's all for now."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1410.6,
+            "end": 1412.6,
+            "text": " Access the playlist."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1412.6,
+            "end": 1414.6,
+            "text": " And like the video."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1414.6,
+            "end": 1416.6,
+            "text": " Subscribe to the channel."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1416.6,
+            "end": 1418.6,
+            "text": " You have also accessed the GitHub code."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1418.6,
+            "end": 1420.6,
+            "text": " And send your village and the land to me."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1420.6,
+            "end": 1422.6,
+            "text": " If you haven't done it yet, then send it on the papers."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1422.6,
+            "end": 1424.6,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1424.6,
+            "end": 1426.6,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "28",
+            "title": "CSS Position Property",
+            "start": 1428.6,
+            "end": 1430.6,
+            "text": " Bye."
+        }
+    ],
+    "text": " In CSS, there is a very important property, Position. Suppose you want to lower an element from its old place. So you can position it relative to the top 3 pixels. And that 3 pixels will come down. Similarly, using the position property and z-index, you can keep the elements on one. How all these things are done in CSS. In this video, we are going to understand. Write down the sigma batch in the comments section. And keep this high energy in the bucket. Let's go to the computer screen. Let's roll in the car. In CSS, position property is very important. So I will show you a folder named Video28. Let's name it Video28. And after that you will know how important position property is. And what can be done with it. So, as always, I will make a boilerplate template here. And after making a boilerplate template, I will simply write down the position of CSS. Here I will put the style tag so that I can style the elements. And I will put 3 boxes here. I will put 4 boxes. Box 1. I have given 1 class. I will give 1 class. I will give 1 class. I will give 1 class. I will give 1 class. I will give 1 class. And I will give 1 box class to everyone. So that I can do anything with all the boxes. So I can do that by doing dot box. So by doing dot box, I will simply say, border, border, 2 pixels, solid black. And on universal selector, I will put margin 0, padding 0 and reset the CSS. You must know this. If you know me, you know me a little. This is my habit. I select universal selector and do margin 0, padding 0. So if I look at it now, I did not see it. And I want to know the reason for it. The reason for this is that we did not give the height width of each box. So let's give it height width. Let's give it the height of 133 pixels. And let's give it width. And the width I am going to give it is ATVW. Now that we know how our sizing units work. Along with that, I want to give padding to all the boxes. And I will give padding from all the four sides. And I will give margin from all the four sides. So you will see these boxes in this way. Now I will be able to individually target box 1, box 2, box 3, box 4. But let's do one thing. First of all, I will make you guys access a playlist by clicking on book, or by clicking on save, which you have just done. And along with that, I want you to open it in browser. As you saw here, our browser has done margin, padding, and all our four boxes are ready. You can do box 1, box 2, but you can write it here. But I think that's fine. Let's keep it like this for now. I will write dot box 1 here. And I will add some CSS in it. And I will say this in this work for box 2, box 3, box 4. I will add the background color in box 1. Similarly, we will add a background color in box 2. Any random color. And the background color of box 3. We will add background color from this. And I will add the background color in it. So you saw that we have four boxes here. Now what is by default? The position of four boxes is static. Position is a property in CSS, which is by default static. And static position means that it cannot be used as top, bottom, left, right, etc. Now you will say what is top, bottom, left, right? Now if you believe me, I will put top 2px on it. So this is what Chrome is saying to me. Position static property prevents stop from having an effect. If you keep any other position, then you can enjoy this property. So how to enjoy this property? I want to tell you this now. If you believe that I am not using position property in this, meaning that its by default position is static, then what will be the behavior? First the top box will come, then this box will come, then this box will come, the bottom box will come, and then the last box will come. Typical CSS behavior, which I will expect. Let us say that the box below, let me put the position of it in it. So you understood the position static. Position static means that it will not have any effect where it was. Now there is an absolute position, a relative position. Before absolute, I will tell you the relative position. Now believe me, I will tell the box 2, I will tell the box 2 to position relative. What to do relative? Relative means there is no relative here. Relative means that the place where it was, from there I can put top-bottom properties. If I say top 3px, the higher I will increase, the lower it will go. See it came up. The higher I will increase, the more it will go. It will not matter to the rest of the elements. I can move this element from its place. So if I want it to go up a little, if I want it to go to the left, I say left 34px, then from left it will reach the distance of 34px. And I will increase it as much as I want. I will increase it. So what happened is, it was stacked up on this box. This is our Cn box. It has been stacked up on it. Its color is Cn, I guess its color is aqua. So it came up on the aqua box. Now believe me for some reason, my aqua box should not be below, but this one should be above. This one should be behind it. So we can set the value of Zindex. If I set the value of Zindex, then it will not matter to me. So what I will have to do? I will have to set the position relative. Then Zindex will work. I will come later on this, why did I set the position relative here? But as soon as I set the position relative here, then I can set the Zindex. If I set it to 1, it should not be 0, it should be 1. If it is more than this, then it will be above. Now position relative, we have set it that if you want to use Zindex, then you have to remove the position property, and give it a position. This is the rule. To set the Zindex. We have not used the top bottom, so it will not matter to me to set the position relative. It will just set its position. And its position is set, means if it is a different position, then I can set the Zindex. If I remove the Zindex, then it will go back. So the position of the static is by default property. You know that. Position static is sometimes written in your CSS. Sometimes we use it. Suppose I want to reset its position. I want it to be relative. So reset it. You can come on a media query, or you can resize it. I will tell you in the videos coming in media query. But the position static is sometimes set by writing JavaScript. But we forget all those things. We come to the topic. We saw the position relative. You can use the top bottom left right. If you have set the position relative. So I will reload it. Because we were writing all these CSS here. Because it goes to refresh. So here I write it quickly. Top 34 pixels. And bottom, let us say 56 pixels. And you see, from top and in fact bottom, I will have to write left here. Left here, right. Either I will set the top or bottom. I will do one of them. Top 34 pixels, left 56 pixels. I have given it from top and left. So I hope you understood this. If I want to set the second or box's Z index. I will have to put the position in it. But I will leave it like this. So this is the box. So this was the position. Now I want to tell you what is the position absolute. So what I will do is, first of all, I will give parent to the four boxes. So all these will come in a parent div. So here I have given parent div by parent equal to parent. Let us say in parent div, I want to write some styles. . And I want to give some padding in it. Let us say 3 pixels. And I want to give margin. Let us say 34 pixels. And I will do this 43 pixels. And here I will give border to pixels solid purple. Let us keep it like this for now. So this is a parent box. In which all the other boxes are kept. So now what I will do is, I will give it a position. Which is our box. I will give it a position absolute. What will be the position absolute? By giving position absolute, something will be there. That this element, as I gave it a position absolute. It has become that this element is not in normal document flow. So this was my box 2. I gave it a position relative. And I gave it a position relative. I want to finish it's position relative. To explain to you what is the position absolute. So now you have to understand this. When I will give any position absolute, what will happen? When I give it a position absolute, what will it do? I gave it a position absolute. Then nothing will do. But as I said, the position absolute is top 0 pixels. Now you see what it will do. It went up the highest in the viewport. What will it do? It will find its parent and say parent, do you have a position element? Understand this carefully. What did I say? I heard it carefully. Whatever you are thinking, look carefully at the screen. Div, which is box 1, I gave it a position absolute. As the position absolute has reached, and the top 0 pixel has reached. Now it will try to find out whose relative is 0 pixel. So what will it do? It will ask its parent, do you have a position element? His parents will say, wait, I will see. You will see, it is not written in my class. It is a position like my position. It will say, bye, then. Then it will say, who is his grandfather? Body. Will it say grandfather, what position is it? It will also go to his father. It will say, but grandfather, do you have a position element? It will say, I am not a position. But no one above me. So you are relative to me. It will say, okay. So it will be relative to its top 0 pixel. So whose relative is it? Nearest, position ancestor. Nearest, position ancestor. So what does position mean? That position is static, now something else. Now here you see, if my parent doesn't understand, then listen again. Here I have made the position absolute top 0 pixel. If I increase the top, then look, it came like this. I will add one more. If I say, the left is also 0. So here the left is relative to HTML. So here you can see that the left is 0. Now, what will I do? As soon as I increase the left, I will increase it like this. So here you can see, that it is going here. Because the distance of 144 pixels is this. And the top 8 pixel means, this is 8 pixels from here. So the top 8 pixel is left. I hope you understood what I am saying. When I did the position absolute, then I will do 8 pixels from the top. Because it has decided that the relative of HTML will move. So the top 8 pixel is relative to HTML. And here 144 pixel is relative to HTML. But what would have happened? What would have happened? If its parent was there, I would have positioned it. That is, its parent, the dot parent class, I will document the format. If I put the dot parent class, position, I will put the dot parent class. If I have not set the top bottom, then the parent will not move. But the position is absolute. That is, the parent's position is set. That is the change. Now when it asks, what is the position of the father? So its father will say, yes, I am the position. So my relative is also there. So now the box 1 is, which is the relative of the top 0 pixel? The relative of the parent. Look, if I increase it, then it will go relative to the parent. It will not go relative to HTML. You have seen this. And if I put the left here, so that the left is 3 pixels, then you can see here, that by doing left 3 pixels, and if I increase left 3 pixels, then you can see here, that this is something like this, relative to the parent. So the position is absolute. What does it do? It finds its nearest parent, and once it finds its nearest position element, its relative, that top left or bottom right, bottom left, whatever is the set, it puts its position according to it. I hope you understood this. Write it in the comment. Now we have another property, fixed. I will reset it again. And as we had 4 boxes, they will come here as well. I also removed the position given in the parent. So you can see here, that our 4 boxes came here as well. Now if you assume that I fixed the position, let us say this is the third box, that is, this is the box 3, I say the position, that I want to fix it. So if I write here, position and I write fixed, then you can see the position fixed, and I will do the top, or bottom. Bottom 0 pixels. And I will do left, let us say 25BW. Okay, I will do something like this. So what will happen? See here it came, 25BW shifted. Now I want to show you one thing here. And that thing, you know what is it? The thing is that it will be fixed here, no matter I scroll this page. Now I can scroll this page without any content. But I can always fix that by increasing the height of the box. So where the height was 133, I will do it at 433. So you see, that now I am scrolling it, so this box is set here. See, if I do anything, you will see that there are many sites where if you scroll once, then there is a static add or something else. Now I will fix it a little. I will bring it to the center of the box. So what I have left here, 25BW, I will reduce it a little. To make it center. I will do something like this. And I will do left 8BW. And here I will do left 8BW. Where did you go left? Here is 8BW. I will do 8BW here. And I will refresh it. So this will be here. It is a respective of my other websites. And if I want to set the height of it, I will do 111 pixels with the height of it. So you see here, I will have to do important because I have written the box below. I will put the box here. I will put its definition on it. And now see its height has changed. You can see here, the position I have fixed on the box, it has been fixed. So box 3 has been fixed. And as per this, I am scrolling the page. I hope you understood. Now I will tell you about the position sticky. And for this, I will take a better example. So I will show you one thing here. The position I have put here, in box 3, I will comment it. And I will make box 1 sticky. And I will say the position is sticky. Okay. As soon as I will stick its position, you will see here, I will do top 0. I will have to do top 0. Top has done 0 pixels. I will say, I will do top 0 pixels. As soon as I will do this, it has been fixed. And when does this work? I will tell you. Suppose this box is a new one. And its height is 111 pixels. And its width is 100% and its margin is 0. And padding is 0. I will also want to do 0 for padding. And you will see, by doing margin 0, padding 0, it has become something like this. But as soon as I will scroll it, everything is scrolling about it. Suppose this is my new website. I know this is not a good one. And we are going to make it better. This is just a start. I will tell you, many people were commenting. When will we make good websites? I will tell you, this is a website that we will go up. We raised it a bit. And I will teach you to make these target websites. But I want to tell you some basics. This is the stickie. Stickie means something that will go secretly. The thing that will go secretly will be hidden on the wall. As I will scroll it, it will be hidden. And if I come here, it will be hidden. Until you scroll it, it will not be hidden. Until you scroll it, it will behave like a position static. But as soon as you scroll it, as soon as you scroll it, you can see the position. You should stick it here. So this is the position stickie. There is a lot of difference in fixed or stickie. I don't know why people say that we get confused in fixed or stickie. I think the stickie is different. I have asked a lot of questions. You can check the stack over there. You will find that I am confused between fixed and stickie. But I don't think it is fixed or stickie. I am very confused. Fixed means you can fix it in one place. You have taken 4 pages and you have hidden the box. It is not moving from here. It is hidden here. Fix it on the wall. And stickie means don't scroll it. As soon as you scroll it, it will stick on the wall. As you can see. This is our stickie. The position we have given is the stickie. I hope you understood all the properties. Now I want to do a tip-tip about the position absolute. Before doing that tip-tip, I will remove the position stickie and top. After removing this, I will revert it to position absolute. When you see box 1, the position of it is absolute. And this is relative to our HTML. As I told you, the box 1 will check the parent. If the position is on it, it will be relative to the parent. As you can see, the body will not be relative to the HTML. If I have fixed the position then its position will be also fixed. And you see here, this will be relative to the parent. So, we have stickied the parent's position. And what did we do with the child's position? We have absolute. So, the child will position himself relative to his parent. As we can see in box 1. We have put top 0 left 3 in box 1. So, top 0 left 3 will be relative to the parent. Because parent is positioned. Whether it is fixed or stickies, whether it is absolute or relative to the parent. If it is positioned from the parent's position, then it will work relative to the parent. But there is one exception. And it can be introduced in your code in some weird bugs. If you don't know. Transform, filter, or prospective properties can also make an element appear as positioned. Okay. Transform, filter, perspective property if I set it, positioned, parent, and what is this weird thing? I didn't position it. I didn't put it in position relative. It has an absolute position in the child. If you don't listen carefully, then you won't understand. Before you say, I don't understand. Because these things are going to be heard. I have said that I haven't used any kind of positioning. So, it will set itself relative to the body. Okay. So, it will go to the top of the document relative to the body. According to that, it will follow top 0 and left 3 pixels. But if I set it as position relative, then what will happen? So, it will be relative to the parent. But there is another exception. When it will be relative to the parent, I have set it as transform property. I have not told you about it. I know that. I have not told you about transform property. So, what I will do is I will do the translate 0. I will tell you about transform properties. But for now, you will believe that it is a property. If this property is set, then also see what happened. It is also being positioned relative to the parent. So, here are the three exceptions of properties. Which very few people tell. I have seen this thing somewhere. I have felt it myself. I saw it in my code. I saw it here. I will tell you about it a long time ago. And if you have filter property, like a filter property, filter and invert. Suppose I put invert filter. And you see here, if you invert filter, then color will be inverted. But if you invert filter, then it will not be anything. So, here you see, as I have inverted filter 0, then this box will be relative to the parent. But if we do not know that these three properties can also be positioned as an element, then we may be deceived. And interviewers also ask this. That you will invert filter on your parent. Or any other type of filter. And you will ask, tell me which relative will this box position itself. Topmost, relative to HTML or relative to this parent. And your answer, if you do not know all this, then it may be that this will be relative to HTML. So, if you do not know all this, then it will not be a position. But if you put filter, then it will position itself as a relative to this parent. I hope you understand this. Same goes for perspective property also. If I set perspective property here. So, I have just done perspective 0M. And you see here, this is a parent's relative position. Which means these three properties can also be positioned as an element. I hope that makes sense. But these three properties, you have to keep in mind. I will put it up. And this is an exception here. And I want to write it as an exception. It is a very important exception. And with this, our position property is over. I hope that you have enjoyed it. And along with that, you also said that it was fun to listen to all these properties. Because by using position and using z index, you can make your element appear anywhere. You want to make one element appear above all, then increase the z index. You want one element to be below one and above another. So, you set the value of z index as it is. The value in z index will be above all. And the lowest value will be below all. So, play around with z index in this course. And I hope that you have enjoyed it. If you haven't access to this yet, then do the playlist. And I am updating it daily. And by doing 0.1 here, you can see how beautiful it is. Do you agree or not? Tell me in the comment section. That's all for now. Access the playlist. And like the video. Subscribe to the channel. You have also accessed the GitHub code. And send your village and the land to me. If you haven't done it yet, then send it on the papers. Thank you so much for watching this video. And I will see you next time. Bye."
+}

@@ -1,0 +1,2399 @@
+{
+    "chunks": [
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 0.0,
+            "end": 5.5600000000000005,
+            "text": " If you remember, we saw in HTML that there are some inline elements and some block elements."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 5.5600000000000005,
+            "end": 9.24,
+            "text": " We talked about that we can change this property."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 9.24,
+            "end": 15.040000000000001,
+            "text": " In today's video, I will tell you how to change the display property with the help of CSS."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 15.040000000000001,
+            "end": 17.56,
+            "text": " And what is the display property in CSS?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 17.56,
+            "end": 20.8,
+            "text": " There are some default values of the elements, how to change them?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 20.8,
+            "end": 25.32,
+            "text": " And by changing them, how we will be able to see changes in their appearance?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 25.32,
+            "end": 28.72,
+            "text": " What is the inline? What is the inline block? What is the flex?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 28.72,
+            "end": 31.76,
+            "text": " I will tell you all these things in this video."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 31.76,
+            "end": 33.0,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 33.0,
+            "end": 35.120000000000005,
+            "text": " Do write in the comments, sigma batch OP."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 35.120000000000005,
+            "end": 36.72,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 45.120000000000005,
+            "end": 48.72,
+            "text": " So guys, I have come to my computer screen and today we will talk about the display property."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 48.72,
+            "end": 50.28,
+            "text": " It is a very important property."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 50.28,
+            "end": 54.68,
+            "text": " I already told you in the HTML tutorial that there are some elements inline"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 54.68,
+            "end": 56.48,
+            "text": " and some block elements."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 56.48,
+            "end": 58.88,
+            "text": " Now I will do some other things here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 58.88,
+            "end": 60.88,
+            "text": " There will be some open in this video."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 60.88,
+            "end": 62.879999999999995,
+            "text": " About the inline block property."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 62.879999999999995,
+            "end": 65.48,
+            "text": " And I will do some other things here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 65.48,
+            "end": 68.08,
+            "text": " Now I will make a folder here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 68.08,
+            "end": 70.28,
+            "text": " I will name it video23."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 70.28,
+            "end": 74.08,
+            "text": " After video23, I will try to click shift and open with code."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 74.08,
+            "end": 79.48,
+            "text": " And after opening with code, index.html, I will put my exclamation mark."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 79.48,
+            "end": 82.48,
+            "text": " And here I will write in the place of document."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 82.48,
+            "end": 85.48,
+            "text": " CSS display property."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 85.48,
+            "end": 89.48,
+            "text": " And if you ask me, I will turn on the screencast mode."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 89.48,
+            "end": 93.48,
+            "text": " So here we have to see about the CSS display property."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 93.48,
+            "end": 95.48,
+            "text": " I will make a style deck here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 95.48,
+            "end": 101.48,
+            "text": " And as I already told you, some elements are our inline elements."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 101.48,
+            "end": 106.48,
+            "text": " Like if I write a div in the box and then preview it and show it to you."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 106.48,
+            "end": 110.48,
+            "text": " Then you will know that the box display will be nothing new in that."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 110.48,
+            "end": 118.48,
+            "text": " But if I tell you that you can actually convert it to an inline element and this div will also be there."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 118.48,
+            "end": 120.48,
+            "text": " What does that even mean?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 120.48,
+            "end": 122.48,
+            "text": " Let's do one thing here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 122.48,
+            "end": 124.48,
+            "text": " I will do class equal to box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 124.48,
+            "end": 128.48000000000002,
+            "text": " And here I will put a CSS.box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 128.48000000000002,
+            "end": 130.48000000000002,
+            "text": " Now I will give you a prototype."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 130.48000000000002,
+            "end": 135.48000000000002,
+            "text": " Many people are worried that we can indent our code."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 135.48000000000002,
+            "end": 138.48000000000002,
+            "text": " I will say when you are coding, write it roughly."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 138.48,
+            "end": 140.48,
+            "text": " And indent it in the wrong place."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 140.48,
+            "end": 142.48,
+            "text": " Listen to me carefully."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 142.48,
+            "end": 144.48,
+            "text": " I am writing a box here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 144.48,
+            "end": 149.48,
+            "text": " And I am writing a border 2px solid blue."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 149.48,
+            "end": 151.48,
+            "text": " And you will write it and document the format."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 151.48,
+            "end": 156.48,
+            "text": " So automatically your code will be beautified by VS code."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 156.48,
+            "end": 159.48,
+            "text": " So your VS code is already working for you."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 159.48,
+            "end": 160.48,
+            "text": " So why are you doing it?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 160.48,
+            "end": 163.48,
+            "text": " So you see here content is only 5mo box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 163.48,
+            "end": 165.48,
+            "text": " But it took the whole width."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 165.48,
+            "end": 167.48,
+            "text": " I will also put a universal selector."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 167.48,
+            "end": 171.48,
+            "text": " And I will say that the margin should be 0."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 171.48,
+            "end": 174.48,
+            "text": " And the padding should be 0."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 174.48,
+            "end": 175.48,
+            "text": " Thank you."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 175.48,
+            "end": 176.48,
+            "text": " And it will go up."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 176.48,
+            "end": 180.48,
+            "text": " And it has given a border on all four sides of blue."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 180.48,
+            "end": 181.48,
+            "text": " Which I requested."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 181.48,
+            "end": 184.48,
+            "text": " Give a border of 2px of blue."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 184.48,
+            "end": 188.48,
+            "text": " Now I want to work like an inline element."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 188.48,
+            "end": 189.48,
+            "text": " Can I do it?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 189.48,
+            "end": 190.48,
+            "text": " Yes, I can."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 190.48,
+            "end": 191.48,
+            "text": " How will I tell you now?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 191.48,
+            "end": 192.48,
+            "text": " Suppose I have written a span."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 192.48,
+            "end": 193.48,
+            "text": " I am a good."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 193.48,
+            "end": 195.48,
+            "text": " Then I wrote another span."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 195.48,
+            "end": 196.48,
+            "text": " And then I wrote a boy."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 196.48,
+            "end": 199.48,
+            "text": " So the span is an inline element."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 199.48,
+            "end": 201.48,
+            "text": " It is a block level element."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 201.48,
+            "end": 202.48,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 202.48,
+            "end": 204.48,
+            "text": " It will come in the same line."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 204.48,
+            "end": 205.48,
+            "text": " Look at it this way."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 205.48,
+            "end": 206.48,
+            "text": " I am a good boy."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 206.48,
+            "end": 207.48,
+            "text": " It didn't break."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 207.48,
+            "end": 210.48,
+            "text": " But if I write another div after div."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 210.48,
+            "end": 213.48,
+            "text": " And also a nice box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 213.48,
+            "end": 216.48,
+            "text": " So you see also a nice box is not required."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 216.48,
+            "end": 218.48,
+            "text": " It didn't come in the same line."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 218.48,
+            "end": 221.48,
+            "text": " It took the whole width."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 221.48,
+            "end": 225.48,
+            "text": " Now I want this I am a box to be an inline element."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 225.48,
+            "end": 228.48,
+            "text": " So I can set the display property."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 228.48,
+            "end": 230.48,
+            "text": " I can say display inline."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 230.48,
+            "end": 232.48,
+            "text": " And as soon as I will do display inline."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 232.48,
+            "end": 233.48,
+            "text": " You see here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 233.48,
+            "end": 234.48,
+            "text": " This is an inline element."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 234.48,
+            "end": 237.48,
+            "text": " That is, if I put another box here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 237.48,
+            "end": 239.48,
+            "text": " I am a class equal to box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 239.48,
+            "end": 240.48,
+            "text": " This too."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 240.48,
+            "end": 241.48,
+            "text": " This will also be an inline element."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 241.48,
+            "end": 247.48,
+            "text": " Because I have set the display property inline in the class box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 247.48,
+            "end": 251.48,
+            "text": " Now because I have set it as an inline element."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 251.48,
+            "end": 254.48,
+            "text": " That is why this is something like this."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 254.48,
+            "end": 255.48,
+            "text": " This is an inline element."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 255.48,
+            "end": 256.48,
+            "text": " And this was an inline element."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 256.48,
+            "end": 259.48,
+            "text": " So these elements come from each other."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 259.48,
+            "end": 260.48,
+            "text": " Let's do one thing."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 260.48,
+            "end": 262.48,
+            "text": " Let's give padding inside."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 262.48,
+            "end": 263.48,
+            "text": " It will be fun."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 263.48,
+            "end": 264.48,
+            "text": " It will be fun."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 264.48,
+            "end": 265.48,
+            "text": " It will be fun."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 265.48,
+            "end": 266.48,
+            "text": " I will give padding."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 266.48,
+            "end": 267.48,
+            "text": " It will be awesome."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 267.48,
+            "end": 268.48,
+            "text": " My box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 268.48,
+            "end": 269.48,
+            "text": " I will give padding."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 269.48,
+            "end": 270.48,
+            "text": " How much padding?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 270.48,
+            "end": 271.48,
+            "text": " I will give padding."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 271.48,
+            "end": 272.48,
+            "text": " I will give it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 272.48,
+            "end": 273.48,
+            "text": " What kind of money is it?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 273.48,
+            "end": 274.48,
+            "text": " I will give padding."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 274.48,
+            "end": 275.48,
+            "text": " I will live with 45 pixels."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 275.48,
+            "end": 276.48,
+            "text": " Wow."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 276.48,
+            "end": 278.48,
+            "text": " It will be fun to have a big padding from all sides."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 278.48,
+            "end": 280.48,
+            "text": " Why is this not a top security padding?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 280.48,
+            "end": 281.48,
+            "text": " Is there any mistake?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 281.48,
+            "end": 282.48,
+            "text": " No, there is no mistake."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 282.48,
+            "end": 286.48,
+            "text": " Actually, padding top does not respect if your element is inline."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 286.48,
+            "end": 293.48,
+            "text": " So what you have to do is, if you add margin in this, it will behave in some way."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 293.48,
+            "end": 295.48,
+            "text": " Margin is 34 pixels."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 295.48,
+            "end": 298.48,
+            "text": " So margin is everywhere but not from the top."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 298.48,
+            "end": 299.48,
+            "text": " You can see."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 299.48,
+            "end": 302.48,
+            "text": " If you want this behavior to be okay, then you can block it inline."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 302.48,
+            "end": 305.48,
+            "text": " As you can see here, I blocked this inline block."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 305.48,
+            "end": 310.48,
+            "text": " Along with that, if I remove this inline block and try to set its width."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 310.48,
+            "end": 313.48,
+            "text": " I want to increase its width to 344 pixels."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 313.48,
+            "end": 315.48,
+            "text": " It does not make any difference."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 315.48,
+            "end": 317.48,
+            "text": " I will increase its width."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 317.48,
+            "end": 319.48,
+            "text": " I will increase its width."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 319.48,
+            "end": 321.48,
+            "text": " It does not make any difference."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 321.48,
+            "end": 323.48,
+            "text": " And here, I am saying Google Chrome."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 323.48,
+            "end": 325.48,
+            "text": " Google Chrome is saying,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 325.48,
+            "end": 329.48,
+            "text": " Displine inline block already prevents width from having an effect."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 329.48,
+            "end": 331.48,
+            "text": " So you cannot do this."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 331.48,
+            "end": 332.48,
+            "text": " Google Chrome."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 332.48,
+            "end": 334.48,
+            "text": " I will say, I want to set its width."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 334.48,
+            "end": 337.48,
+            "text": " I have promised my client that I will do its width here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 337.48,
+            "end": 341.48,
+            "text": " So you will have to use inline block time key property."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 341.48,
+            "end": 345.48,
+            "text": " If you want your width and margins to be very good in Obey,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 345.48,
+            "end": 347.48,
+            "text": " then you will have to do something like this."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 347.48,
+            "end": 348.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 348.48,
+            "end": 352.48,
+            "text": " And look here, I have set its width and its margin padding."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 352.48,
+            "end": 354.48,
+            "text": " So you can see here, look at its padding."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 354.48,
+            "end": 357.48,
+            "text": " The box is taking its width."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 357.48,
+            "end": 359.48,
+            "text": " And the padding is also set very well."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 359.48,
+            "end": 361.48,
+            "text": " I have given the border too."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 361.48,
+            "end": 363.48,
+            "text": " So everything is your pantheism."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 363.48,
+            "end": 364.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 364.48,
+            "end": 367.48,
+            "text": " So inline block property is useful for you."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 367.48,
+            "end": 371.48,
+            "text": " Now I will tell you about display none and display block."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 371.48,
+            "end": 372.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 372.48,
+            "end": 374.48,
+            "text": " If you believe that I will do one thing for this."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 374.48,
+            "end": 376.48,
+            "text": " I will go to my settings."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 376.48,
+            "end": 378.48,
+            "text": " And you will say, what are you doing?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 378.48,
+            "end": 379.48,
+            "text": " What are you doing?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 379.48,
+            "end": 380.48,
+            "text": " I will show you what I am doing."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 380.48,
+            "end": 382.48,
+            "text": " I will go to settings."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 382.48,
+            "end": 385.48,
+            "text": " And I have lost my little one so that you do not have any problem."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 385.48,
+            "end": 387.48,
+            "text": " And I will leave it here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 387.48,
+            "end": 389.48,
+            "text": " So that you do not have any problem."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 389.48,
+            "end": 391.48,
+            "text": " And I will do live preview."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 391.48,
+            "end": 392.48,
+            "text": " This is my setting."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 392.48,
+            "end": 394.48,
+            "text": " Live preview, open preview, target."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 394.48,
+            "end": 396.48,
+            "text": " I will do embedded preview."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 396.48,
+            "end": 398.48,
+            "text": " And after doing embedded preview,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 398.48,
+            "end": 400.48,
+            "text": " what I will do is I will do preview here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 400.48,
+            "end": 401.48,
+            "text": " And this will be the preview here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 401.48,
+            "end": 402.48,
+            "text": " You can see."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 402.48,
+            "end": 403.48,
+            "text": " I did it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 403.48,
+            "end": 405.48,
+            "text": " I want to tell you some properties."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 405.48,
+            "end": 406.48,
+            "text": " Now look here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 406.48,
+            "end": 408.48,
+            "text": " If I do not do the display and inline block,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 408.48,
+            "end": 410.48,
+            "text": " I will call its display."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 410.48,
+            "end": 411.48,
+            "text": " I will call its display."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 411.48,
+            "end": 413.48,
+            "text": " If I call its display, it will disappear from the box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 413.48,
+            "end": 414.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 414.48,
+            "end": 415.48,
+            "text": " And I will do one thing."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 415.48,
+            "end": 418.48,
+            "text": " This is my first box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 418.48,
+            "end": 421.48,
+            "text": " I will add another class in it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 421.48,
+            "end": 422.48,
+            "text": " Box 1."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 422.48,
+            "end": 424.48,
+            "text": " And after adding box 1,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 424.48,
+            "end": 426.48,
+            "text": " what I will do is here,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 426.48,
+            "end": 431.48,
+            "text": " I will do Todd box 1."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 431.48,
+            "end": 433.48,
+            "text": " And I will none its display."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 433.48,
+            "end": 434.48,
+            "text": " So as soon as I did none display,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 434.48,
+            "end": 436.48,
+            "text": " it also disappeared the space."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 436.48,
+            "end": 437.48,
+            "text": " And the box also disappeared."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 437.48,
+            "end": 438.48,
+            "text": " And if I remove it,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 438.48,
+            "end": 439.48,
+            "text": " what will be display none?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 439.48,
+            "end": 441.48,
+            "text": " So look, the IMO box came here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 441.48,
+            "end": 443.48,
+            "text": " So I did none display."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 443.48,
+            "end": 444.48,
+            "text": " I removed it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 444.48,
+            "end": 445.48,
+            "text": " I removed it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 445.48,
+            "end": 446.48,
+            "text": " I removed it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 446.48,
+            "end": 447.48,
+            "text": " So as soon as I do display none,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 447.48,
+            "end": 449.48,
+            "text": " the space which was giving this box will disappear."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 449.48,
+            "end": 451.48,
+            "text": " And this box will disappear."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 451.48,
+            "end": 453.48,
+            "text": " But there is a visibility property."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 453.48,
+            "end": 455.48,
+            "text": " If I do visibility,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 455.48,
+            "end": 457.48,
+            "text": " then the box will disappear."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 457.48,
+            "end": 459.48,
+            "text": " But its space will remain."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 459.48,
+            "end": 460.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 460.48,
+            "end": 461.48,
+            "text": " So visibility hidden,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 461.48,
+            "end": 463.48,
+            "text": " you do the preview when you want it to remain in place."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 463.48,
+            "end": 465.48,
+            "text": " And as soon as you put it,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 465.48,
+            "end": 467.48,
+            "text": " remove it, the space will remain intact."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 467.48,
+            "end": 469.48,
+            "text": " But if you put display none,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 469.48,
+            "end": 470.48,
+            "text": " remove it, then what will happen?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 470.48,
+            "end": 472.48,
+            "text": " The space which was taking it will also disappear."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 472.48,
+            "end": 473.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 473.48,
+            "end": 475.48,
+            "text": " So display none is used here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 475.48,
+            "end": 477.48,
+            "text": " I hope you understood something."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 477.48,
+            "end": 479.48,
+            "text": " Now if you want to remove display none,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 479.48,
+            "end": 481.48,
+            "text": " and set it again,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 481.48,
+            "end": 483.48,
+            "text": " then you can set the blocks of these lines."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 483.48,
+            "end": 484.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 484.48,
+            "end": 485.48,
+            "text": " Now in the flex box and grid,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 485.48,
+            "end": 487.48,
+            "text": " we will read what is display flex and"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 487.48,
+            "end": 488.48,
+            "text": " what is display grid."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 488.48,
+            "end": 491.48,
+            "text": " But I want to show you a great example of flex box here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 491.48,
+            "end": 493.48,
+            "text": " Suppose I want this is my box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 493.48,
+            "end": 494.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 494.48,
+            "end": 495.48,
+            "text": " This is the box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 495.48,
+            "end": 496.48,
+            "text": " In the flex box,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 496.48,
+            "end": 498.48,
+            "text": " you can make anything into a flex box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 498.48,
+            "end": 500.48,
+            "text": " And I will say that in the time of 70 to 80%"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 500.48,
+            "end": 503.48,
+            "text": " you will be using the flex box to center things."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 503.48,
+            "end": 505.48,
+            "text": " You will be using it to scratch the side."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 505.48,
+            "end": 506.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 506.48,
+            "end": 507.48,
+            "text": " So here you see that this is my box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 507.48,
+            "end": 509.48,
+            "text": " Here also a box is written."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 509.48,
+            "end": 512.48,
+            "text": " Suppose I want to center this box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 512.48,
+            "end": 515.48,
+            "text": " So I will say display flex,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 515.48,
+            "end": 516.48,
+            "text": " justify content center."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 516.48,
+            "end": 518.48,
+            "text": " You see this is the center."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 518.48,
+            "end": 520.48,
+            "text": " But I will tell you in the flex."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 520.48,
+            "end": 522.48,
+            "text": " Don't worry in the upcoming videos."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 522.48,
+            "end": 523.48,
+            "text": " I flexed the display,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 523.48,
+            "end": 524.48,
+            "text": " justify content center."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 524.48,
+            "end": 525.48,
+            "text": " See this is the center."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 525.48,
+            "end": 526.48,
+            "text": " You flexed it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 526.48,
+            "end": 527.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 527.48,
+            "end": 528.48,
+            "text": " So I hope you understand things."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 528.48,
+            "end": 530.48,
+            "text": " You can see everything is clear."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 530.48,
+            "end": 531.48,
+            "text": " And after this,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 531.48,
+            "end": 532.48,
+            "text": " inline flex."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 532.48,
+            "end": 533.48,
+            "text": " If I flex it inline,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 533.48,
+            "end": 534.48,
+            "text": " it will come in the same line."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 534.48,
+            "end": 535.48,
+            "text": " I will show you inline flex."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 535.48,
+            "end": 536.48,
+            "text": " So first,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 536.48,
+            "end": 537.48,
+            "text": " if I was flexing,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 537.48,
+            "end": 538.48,
+            "text": " then I did not go down the rest of the things."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 538.48,
+            "end": 539.48,
+            "text": " But by flexing inline,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 539.48,
+            "end": 542.48,
+            "text": " these things will not go down from the rest of the sides."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 542.48,
+            "end": 543.48,
+            "text": " I will tell you flex very well."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 543.48,
+            "end": 544.48,
+            "text": " I will tell you very well."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 544.48,
+            "end": 545.48,
+            "text": " Don't worry."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 545.48,
+            "end": 546.48,
+            "text": " After this,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 546.48,
+            "end": 547.48,
+            "text": " display grid is there."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 547.48,
+            "end": 548.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 548.48,
+            "end": 549.48,
+            "text": " After this display grid is there."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 549.48,
+            "end": 550.48,
+            "text": " And here,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 550.48,
+            "end": 551.48,
+            "text": " when you flex inline,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 551.48,
+            "end": 553.48,
+            "text": " you can change the direction of the flex here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 553.48,
+            "end": 554.48,
+            "text": " Then after that,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 554.48,
+            "end": 555.48,
+            "text": " you can flex here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 555.48,
+            "end": 557.48,
+            "text": " I will tell you all these things in the coming videos."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 557.48,
+            "end": 558.48,
+            "text": " Don't worry."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 558.48,
+            "end": 560.48,
+            "text": " If I grid the display like this,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 560.48,
+            "end": 563.48,
+            "text": " then it will tell you about the properties of grid."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 563.48,
+            "end": 565.48,
+            "text": " And I will tell you about the properties of grid in the coming videos."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 565.48,
+            "end": 566.48,
+            "text": " But for now,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 566.48,
+            "end": 569.48,
+            "text": " you can understand that grid is also a display property."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 569.48,
+            "end": 570.48,
+            "text": " We can do display grid."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 570.48,
+            "end": 571.48,
+            "text": " We can do inline grid."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 571.48,
+            "end": 575.48,
+            "text": " And I have curated the link of MDN."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 575.48,
+            "end": 577.48,
+            "text": " I copy it and paste it here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 577.48,
+            "end": 580.48,
+            "text": " In which you will be able to see all the properties."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 580.48,
+            "end": 581.48,
+            "text": " And you see here,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 581.48,
+            "end": 583.48,
+            "text": " he has told that this is inline block."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 583.48,
+            "end": 584.48,
+            "text": " This is gone from display none."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 584.48,
+            "end": 585.48,
+            "text": " This is gone from display flex."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 585.48,
+            "end": 586.48,
+            "text": " This is gone from display grid."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 586.48,
+            "end": 587.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 587.48,
+            "end": 590.48,
+            "text": " But I am telling you all these properties here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 590.48,
+            "end": 592.48,
+            "text": " Which you can use."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 592.48,
+            "end": 593.48,
+            "text": " But again,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 593.48,
+            "end": 596.48,
+            "text": " the most used one I have told you."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 596.48,
+            "end": 599.48,
+            "text": " 99% of the websites you will make from this."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 599.48,
+            "end": 600.48,
+            "text": " Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 600.48,
+            "end": 602.48,
+            "text": " So I will give you the link here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 602.48,
+            "end": 603.48,
+            "text": " I will close it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 603.48,
+            "end": 604.48,
+            "text": " And here,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 604.48,
+            "end": 607.48,
+            "text": " I will give you the link of exhaustive list."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 607.48,
+            "end": 610.48,
+            "text": " In case you want to know which other properties are there."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 610.48,
+            "end": 611.48,
+            "text": " You can pick it from here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 611.48,
+            "end": 612.48,
+            "text": " But again,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 612.48,
+            "end": 614.48,
+            "text": " we are going to learn that matters."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 614.48,
+            "end": 615.48,
+            "text": " And I have told you earlier."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 615.48,
+            "end": 617.48,
+            "text": " We will learn only what matters."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 617.48,
+            "end": 619.48,
+            "text": " Because if we read the exhaustive list,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 619.48,
+            "end": 621.48,
+            "text": " then our time is very limited."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 621.48,
+            "end": 623.48,
+            "text": " We have to learn things in very less time."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 623.48,
+            "end": 624.48,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 624.48,
+            "end": 626.48,
+            "text": " If you haven't accessed the playlist,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 626.48,
+            "end": 627.48,
+            "text": " then access it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 627.48,
+            "end": 628.48,
+            "text": " Quickly access it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 628.48,
+            "end": 629.48,
+            "text": " Click here to bookmark."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 629.48,
+            "end": 630.48,
+            "text": " Click here to save."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 630.48,
+            "end": 633.48,
+            "text": " And I would like to request you all."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 633.48,
+            "end": 635.48,
+            "text": " If you have seen the videos so far."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 635.48,
+            "end": 637.48,
+            "text": " So go to the first video."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 637.48,
+            "end": 638.48,
+            "text": " Please give me a review."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 638.48,
+            "end": 639.48,
+            "text": " A course review."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 639.48,
+            "end": 642.48,
+            "text": " So that those who are underestimating this free course."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 642.48,
+            "end": 643.48,
+            "text": " I have received a lot of comments."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 643.48,
+            "end": 645.48,
+            "text": " That your course is free."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 645.48,
+            "end": 646.48,
+            "text": " So what is this?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 646.48,
+            "end": 648.48,
+            "text": " Will it give you a good paid course?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 648.48,
+            "end": 653.48,
+            "text": " I want to tell you that I had thought of keeping this course as a paid course."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 653.48,
+            "end": 655.48,
+            "text": " But I have then freed it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 655.48,
+            "end": 656.48,
+            "text": " So that many people will know."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 656.48,
+            "end": 659.48,
+            "text": " I want you to go to the first video and tell me."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 659.48,
+            "end": 662.48,
+            "text": " Not based on what I am saying."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 662.48,
+            "end": 664.48,
+            "text": " And you all don't have to influence yourself."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 664.48,
+            "end": 665.48,
+            "text": " Based on your learnings."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 665.48,
+            "end": 667.48,
+            "text": " You all go to the first video and comment."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 667.48,
+            "end": 670.48,
+            "text": " That did this course help you?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 670.48,
+            "end": 673.48,
+            "text": " Did this course made you a better developer?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 673.48,
+            "end": 675.48,
+            "text": " And as you all have learned."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 675.48,
+            "end": 677.48,
+            "text": " I hope you have learned that after the upcoming videos."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 677.48,
+            "end": 679.48,
+            "text": " What kind of developers you will be."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 679.48,
+            "end": 683.48,
+            "text": " So I want you to give me 5 of the first video."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 683.48,
+            "end": 686.48,
+            "text": " To give me 5 of the first video."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 686.48,
+            "end": 687.48,
+            "text": " What kind of course is this?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 687.48,
+            "end": 689.48,
+            "text": " You all go to the first video."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 689.48,
+            "end": 690.48,
+            "text": " I will be happy."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 690.48,
+            "end": 691.48,
+            "text": " And you all will get a good comment."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 691.48,
+            "end": 692.48,
+            "text": " I will make it a day."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 692.48,
+            "end": 695.48,
+            "text": " I hope you all are liking this video."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 695.48,
+            "end": 698.48,
+            "text": " And all the source code and cheat sheets."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 698.48,
+            "end": 699.48,
+            "text": " I have given you the link."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 699.48,
+            "end": 700.48,
+            "text": " You have all that access."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 700.48,
+            "end": 702.48,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 702.48,
+            "end": 705.48,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 725.48,
+            "end": 726.48,
+            "text": " ."
+        }
+    ],
+    "text": " If you remember, we saw in HTML that there are some inline elements and some block elements. We talked about that we can change this property. In today's video, I will tell you how to change the display property with the help of CSS. And what is the display property in CSS? There are some default values of the elements, how to change them? And by changing them, how we will be able to see changes in their appearance? What is the inline? What is the inline block? What is the flex? I will tell you all these things in this video. Let's go to the computer screen. Do write in the comments, sigma batch OP. Let's roll the intro. So guys, I have come to my computer screen and today we will talk about the display property. It is a very important property. I already told you in the HTML tutorial that there are some elements inline and some block elements. Now I will do some other things here. There will be some open in this video. About the inline block property. And I will do some other things here. Now I will make a folder here. I will name it video23. After video23, I will try to click shift and open with code. And after opening with code, index.html, I will put my exclamation mark. And here I will write in the place of document. CSS display property. And if you ask me, I will turn on the screencast mode. So here we have to see about the CSS display property. I will make a style deck here. And as I already told you, some elements are our inline elements. Like if I write a div in the box and then preview it and show it to you. Then you will know that the box display will be nothing new in that. But if I tell you that you can actually convert it to an inline element and this div will also be there. What does that even mean? Let's do one thing here. I will do class equal to box. And here I will put a CSS.box. Now I will give you a prototype. Many people are worried that we can indent our code. I will say when you are coding, write it roughly. And indent it in the wrong place. Listen to me carefully. I am writing a box here. And I am writing a border 2px solid blue. And you will write it and document the format. So automatically your code will be beautified by VS code. So your VS code is already working for you. So why are you doing it? So you see here content is only 5mo box. But it took the whole width. I will also put a universal selector. And I will say that the margin should be 0. And the padding should be 0. Thank you. And it will go up. And it has given a border on all four sides of blue. Which I requested. Give a border of 2px of blue. Now I want to work like an inline element. Can I do it? Yes, I can. How will I tell you now? Suppose I have written a span. I am a good. Then I wrote another span. And then I wrote a boy. So the span is an inline element. It is a block level element. So what will happen? It will come in the same line. Look at it this way. I am a good boy. It didn't break. But if I write another div after div. And also a nice box. So you see also a nice box is not required. It didn't come in the same line. It took the whole width. Now I want this I am a box to be an inline element. So I can set the display property. I can say display inline. And as soon as I will do display inline. You see here. This is an inline element. That is, if I put another box here. I am a class equal to box. This too. This will also be an inline element. Because I have set the display property inline in the class box. Now because I have set it as an inline element. That is why this is something like this. This is an inline element. And this was an inline element. So these elements come from each other. Let's do one thing. Let's give padding inside. It will be fun. It will be fun. It will be fun. I will give padding. It will be awesome. My box. I will give padding. How much padding? I will give padding. I will give it. What kind of money is it? I will give padding. I will live with 45 pixels. Wow. It will be fun to have a big padding from all sides. Why is this not a top security padding? Is there any mistake? No, there is no mistake. Actually, padding top does not respect if your element is inline. So what you have to do is, if you add margin in this, it will behave in some way. Margin is 34 pixels. So margin is everywhere but not from the top. You can see. If you want this behavior to be okay, then you can block it inline. As you can see here, I blocked this inline block. Along with that, if I remove this inline block and try to set its width. I want to increase its width to 344 pixels. It does not make any difference. I will increase its width. I will increase its width. It does not make any difference. And here, I am saying Google Chrome. Google Chrome is saying, Displine inline block already prevents width from having an effect. So you cannot do this. Google Chrome. I will say, I want to set its width. I have promised my client that I will do its width here. So you will have to use inline block time key property. If you want your width and margins to be very good in Obey, then you will have to do something like this. Okay. And look here, I have set its width and its margin padding. So you can see here, look at its padding. The box is taking its width. And the padding is also set very well. I have given the border too. So everything is your pantheism. Okay. So inline block property is useful for you. Now I will tell you about display none and display block. Okay. If you believe that I will do one thing for this. I will go to my settings. And you will say, what are you doing? What are you doing? I will show you what I am doing. I will go to settings. And I have lost my little one so that you do not have any problem. And I will leave it here. So that you do not have any problem. And I will do live preview. This is my setting. Live preview, open preview, target. I will do embedded preview. And after doing embedded preview, what I will do is I will do preview here. And this will be the preview here. You can see. I did it. I want to tell you some properties. Now look here. If I do not do the display and inline block, I will call its display. I will call its display. If I call its display, it will disappear from the box. Okay. And I will do one thing. This is my first box. I will add another class in it. Box 1. And after adding box 1, what I will do is here, I will do Todd box 1. And I will none its display. So as soon as I did none display, it also disappeared the space. And the box also disappeared. And if I remove it, what will be display none? So look, the IMO box came here. So I did none display. I removed it. I removed it. I removed it. So as soon as I do display none, the space which was giving this box will disappear. And this box will disappear. But there is a visibility property. If I do visibility, then the box will disappear. But its space will remain. Okay. So visibility hidden, you do the preview when you want it to remain in place. And as soon as you put it, remove it, the space will remain intact. But if you put display none, remove it, then what will happen? The space which was taking it will also disappear. Okay. So display none is used here. I hope you understood something. Now if you want to remove display none, and set it again, then you can set the blocks of these lines. Okay. Now in the flex box and grid, we will read what is display flex and what is display grid. But I want to show you a great example of flex box here. Suppose I want this is my box. Okay. This is the box. In the flex box, you can make anything into a flex box. And I will say that in the time of 70 to 80% you will be using the flex box to center things. You will be using it to scratch the side. Okay. So here you see that this is my box. Here also a box is written. Suppose I want to center this box. So I will say display flex, justify content center. You see this is the center. But I will tell you in the flex. Don't worry in the upcoming videos. I flexed the display, justify content center. See this is the center. You flexed it. Okay. So I hope you understand things. You can see everything is clear. And after this, inline flex. If I flex it inline, it will come in the same line. I will show you inline flex. So first, if I was flexing, then I did not go down the rest of the things. But by flexing inline, these things will not go down from the rest of the sides. I will tell you flex very well. I will tell you very well. Don't worry. After this, display grid is there. Okay. After this display grid is there. And here, when you flex inline, you can change the direction of the flex here. Then after that, you can flex here. I will tell you all these things in the coming videos. Don't worry. If I grid the display like this, then it will tell you about the properties of grid. And I will tell you about the properties of grid in the coming videos. But for now, you can understand that grid is also a display property. We can do display grid. We can do inline grid. And I have curated the link of MDN. I copy it and paste it here. In which you will be able to see all the properties. And you see here, he has told that this is inline block. This is gone from display none. This is gone from display flex. This is gone from display grid. Okay. But I am telling you all these properties here. Which you can use. But again, the most used one I have told you. 99% of the websites you will make from this. Okay. So I will give you the link here. I will close it. And here, I will give you the link of exhaustive list. In case you want to know which other properties are there. You can pick it from here. But again, we are going to learn that matters. And I have told you earlier. We will learn only what matters. Because if we read the exhaustive list, then our time is very limited. We have to learn things in very less time. I hope you understood. If you haven't accessed the playlist, then access it. Quickly access it. Click here to bookmark. Click here to save. And I would like to request you all. If you have seen the videos so far. So go to the first video. Please give me a review. A course review. So that those who are underestimating this free course. I have received a lot of comments. That your course is free. So what is this? Will it give you a good paid course? I want to tell you that I had thought of keeping this course as a paid course. But I have then freed it. So that many people will know. I want you to go to the first video and tell me. Not based on what I am saying. And you all don't have to influence yourself. Based on your learnings. You all go to the first video and comment. That did this course help you? Did this course made you a better developer? And as you all have learned. I hope you have learned that after the upcoming videos. What kind of developers you will be. So I want you to give me 5 of the first video. To give me 5 of the first video. What kind of course is this? You all go to the first video. I will be happy. And you all will get a good comment. I will make it a day. I hope you all are liking this video. And all the source code and cheat sheets. I have given you the link. You have all that access. Thank you so much guys for watching this video. And I will see you next time. ."
+}

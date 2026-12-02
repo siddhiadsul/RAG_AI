@@ -1,0 +1,530 @@
+{
+    "chunks": [
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 13.0,
+            "text": " In the previous video, I gave you a question  in which I told you that you have to do a factorial calculation  Many of you have solved it  Now I will tell you the solution of it first  And after that, I will give a shoutout to all those who solved this question"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 13.0,
+            "end": 33.1,
+            "text": " Please like this video and write a sigma in the comment section  Let's go to the computer screen  Let's roll the intro  I have come to the computer screen  And I will do that which you all already know"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 33.1,
+            "end": 53.6,
+            "text": " But I will show you  And here we have reached the 69th video  And here we will make an index.html  And this problem is very easy  I already told you that how to calculate factorial"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 53.6,
+            "end": 71.1,
+            "text": " Now you can calculate factorial in two ways  And here I gave you a question  First of all, I will tell you how you can calculate factorial  There are many ways  Like here many people have used reduced method"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 71.1,
+            "end": 89.1,
+            "text": " You can also use an iterative approach  You can also use a recursive method  I am going to use a reduced method here  Like all the people who have already done the reduced method  I will show you how to calculate factorial"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 89.1,
+            "end": 106.1,
+            "text": " So how can you calculate factorial here?  First of all, I will make a script  And here I will write script src and script.js  And here I will make a file called script.js  I have written let a is equal to 6"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 106.1,
+            "end": 123.1,
+            "text": " Now how I will make this a function of factorial  And I will write number here  And what I am going to do is  I will calculate factorial with the number  Now here I will tell you"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 123.1,
+            "end": 138.1,
+            "text": " If you write array.from and you write array and number.keys  So this will return an array  And this will be an array from 1 to n  You can make it from for loop  But this is a shortcut and I want you to learn it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 138.1,
+            "end": 150.1,
+            "text": " So if I write console.logar  And then I will show this script  So you will get to see this array in console  And here it says not found  What is the problem?"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 150.1,
+            "end": 161.1,
+            "text": " I have included script.js  I have to run factorial  I will not run factorial  I have to run it  And why is this array empty?"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 161.1,
+            "end": 174.1,
+            "text": " I have written let a is equal to array.from  And here I have written number.keys  So keys is a function  So I will run it like this  And here I have got an array from 0 to 5"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 174.1,
+            "end": 187.1,
+            "text": " But I want my factorial calculation  To start from 1  So what I will do is  I have not written array.from  So I will write array.from"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 187.1,
+            "end": 201.1,
+            "text": " And here I will write  array.slice1,  So I will get from 1 to 6  Now I will write array.slice1,  And .reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 201.1,
+            "end": 215.1,
+            "text": " And here this function will return  a into b  Where a and b are two numbers  And finally I will write  Let c is equal to this"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 215.1,
+            "end": 228.1,
+            "text": " And console.log c  So here it says 720  If I write here  factorial 2  Then here it says 2"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 228.1,
+            "end": 234.1,
+            "text": " If I write here  factorial 4  Then here it says 24  And here it says multiply  How is this working?"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 234.1,
+            "end": 244.1,
+            "text": " If you think I have written it in air  I will tell you this  First of all I have written an array  In a shortcut method you have told  95% don't know how to write an array"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 244.1,
+            "end": 256.1,
+            "text": " But if we write array.from  That means we want to write an array  Then I will say array of these numbers  Write it from keys 0,1 to 3,4  So from 0 to 1"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 256.1,
+            "end": 264.1,
+            "text": " It becomes an array  But I have written it from 1 to 1  Because I want to start from 1  And I have switched off the 0 one  So what have I done till here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 264.1,
+            "end": 274.1,
+            "text": " That I have written an array  Which is going from 1 to this number  Then I have used the reduced method  And given a function which is multiplying  And returning it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 274.1,
+            "end": 282.1,
+            "text": " Done, it is equal  Write it in the comment  Ok, I have written it  Ok, listen ahead  Finally I have stored it in C"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 282.1,
+            "end": 288.1,
+            "text": " And that's it  I will remove these console logs  Because I don't want  I have these console logs in this function  I will write here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 288.1,
+            "end": 296.1,
+            "text": " Return a into b  Return c  That means the factorial function  Will return c  And the method in the reduced"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 296.1,
+            "end": 305.1,
+            "text": " It is returning a into b  You can write this function in this way  That return a,b  And return a star b  You can write it directly"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 305.1,
+            "end": 314.1,
+            "text": " You can write a star b here  You can do this  You can remove it from here  And write return a star b  That will also work"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 314.1,
+            "end": 322.1,
+            "text": " But this is a shortcut  You can use it if you want  Or you can't  This is the shortcut of the arrow function  That means you can remove this bracket"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 322.1,
+            "end": 330.1,
+            "text": " And you can write the single liner  And it will return automatically  You don't need to write return  Ok, good  So this is our factorial"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 330.1,
+            "end": 340.1,
+            "text": " Using reduce  Now I will make it in the name of factorial for loop  Factorial function  I will make it in the name of fact for  Function because"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 340.1,
+            "end": 347.1,
+            "text": " Function on  Ok  And what I will do here  I will write number  You will get the number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 347.1,
+            "end": 356.1,
+            "text": " And what I will do here  I will write for  And here I will use a traditional for loop  And here I will write  I is less than number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 356.1,
+            "end": 365.1,
+            "text": " And less than equal to number  And I will start from 1  So that it goes from 1 to number  Element is equal to number  Let fact is equal to 1"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 365.1,
+            "end": 376.1,
+            "text": " And here I will write  Fact is equal to  And I will write  Fact into index  Ok, return"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 376.1,
+            "end": 383.1,
+            "text": " Fact  That's it  It was very simple  And here I will write  Fact for"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 383.1,
+            "end": 391.1,
+            "text": " People say that you are studying very simple  Increase the level  You have to tell me in the comment section  Do tell me  Do you think this course is easy"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 391.1,
+            "end": 399.1,
+            "text": " Do you want the level to be high  Tell me in the comment section  Do you want the level to be high  Do you think this course is extremely easy  Tell me in the comment section"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 399.1,
+            "end": 407.1,
+            "text": " Because I have the target  To teach beginners  And to teach intermediate  For everyone's concept  And the level is going to increase"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 407.1,
+            "end": 413.1,
+            "text": " No doubt  Ok  So here you see  I will reload it  And I will lock it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 413.1,
+            "end": 423.1,
+            "text": " I will lock both  I will make a new cursor here by pressing Alt  First  I will put the console log like this  Ok"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 424.1,
+            "end": 436.1,
+            "text": " And here like this  And  Ok  So see both values are the same  If I do 2 value"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 436.1,
+            "end": 443.1,
+            "text": " Then you will get 4  If you do 2 value  Then you will get 2  If you do 4 value  Then you will get 24 value"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 443.1,
+            "end": 451.1,
+            "text": " I have written the edge cases  If I do 0 value  Then it will be 0  Which is wrong  So you have to write the edge case here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 451.1,
+            "end": 458.1,
+            "text": " Reduce of empty area with no initial value  So you have to handle these errors  If someone has written 0  And put negative numbers  Then you will handle it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 458.1,
+            "end": 468.1,
+            "text": " But this is how you do it  I hope you understood everything  Now we will shout out  Those who have solved this question  So I will scroll it here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 468.1,
+            "end": 476.1,
+            "text": " By sorting it on the newest first  And while scrolling  I will shout out some random people this time  Because people also complained that  We don't get shout out"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 476.1,
+            "end": 483.1,
+            "text": " So I will shout out from the middle here  Santan Kiran  Karan  Digital Life  TK3066"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 483.1,
+            "end": 489.1,
+            "text": " Mr. Spidey  Sammy  Gupta Meendip  Shant Shukla  Arain Abdeel"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 489.1,
+            "end": 499.1,
+            "text": " Rehan Patan  Now I am scrolling a little faster  And here I will shout out some people again  And here I will shout out Ravi Thapa  He has given this solution"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 499.1,
+            "end": 507.1,
+            "text": " He has put a for loop here  You can't see the reduce  Thumbs down  Ravi Thapa  I said that you are using reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 507.1,
+            "end": 516.1,
+            "text": " You didn't use reduce  Wow  Let's come down  Vikrant Yadav  Shout out"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 516.1,
+            "end": 524.1,
+            "text": " Let's see if he has used reduce  I had to use reduce  What did he do  He put it in a big shortcut  You can see the use of reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 524.1,
+            "end": 532.1,
+            "text": " Very good  He has put a single liner  See that single liner is not always good  The readability of the code is reduced  But nice"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 532.1,
+            "end": 539.1,
+            "text": " Vikrant Yadav big shout out to you  Big shout out  It was fun seeing the solution  Seeing some solutions is fun  It was great"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 539.1,
+            "end": 545.1,
+            "text": " While scrolling down  I would like to give some shout out to some people  Or to Real Facts  Shout out to Grow  To Flow Official"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 545.1,
+            "end": 553.1,
+            "text": " Shout out to Hemant  Shout out to Tausieb  Shout out to Mastan Sheik  And after this we will finally shout out  To those who solved this problem"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 553.1,
+            "end": 559.1,
+            "text": " So developer Pankaj  Shout out to Beast  Shout out to Adhiraaj  And I will see  He made it from reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 559.1,
+            "end": 566.1,
+            "text": " He made it from hand  Don't make it from hand  The input number should be there  Don't make it from hand  He made it from hand"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 566.1,
+            "end": 572.1,
+            "text": " No  It won't work but still shout out  You tried it  Seeing this question  Seeing the solution"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 572.1,
+            "end": 578.1,
+            "text": " Seeing this video  You try again  Adhiraaj  And here  VIP hacker"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 578.1,
+            "end": 585.1,
+            "text": " Shiny  Sandeep  I will see how Sandeep did  Sandeep has put a while loop  For loop"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 585.1,
+            "end": 591.1,
+            "text": " He has put reduced  Is it him  While factorial  Where is the reduced one  No"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 591.1,
+            "end": 597.1,
+            "text": " You should write this in your college exam  The solution  It doesn't work here  Sometimes the question comes  Sometimes nothing comes"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 597.1,
+            "end": 603.1,
+            "text": " Whatever it is  There will be some negative marking  Maybe one number  Out of 6  It happens"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 603.1,
+            "end": 609.1,
+            "text": " The question is 10  Write any random word  Maybe one number  See this one doesn't work  Then here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 609.1,
+            "end": 616.1,
+            "text": " Shout out to Mose, Seer, Ansari  M.R.M.  Facker  Shout out to Code with Ayush  And here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 616.1,
+            "end": 623.1,
+            "text": " See  There is a negative marking here  I will come home  It's not like you write anything  I gave the question"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 623.1,
+            "end": 628.1,
+            "text": " Write the right one  Then you will get 20  If you write wrong  Then you will get 0  You will get it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 628.1,
+            "end": 635.1,
+            "text": " I will put it at home  So here  If you are writing the answer of my question  Then think and write  Where is the reduced one"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 636.1,
+            "end": 644.1,
+            "text": " By ffinx  I want to know where is the reduced one  What is going on  No reduced  I can't see"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 645.1,
+            "end": 654.1,
+            "text": " No problem  Still you tried it  And write it right  They used the reduced method here  Never make this capital error variable"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 654.1,
+            "end": 662.1,
+            "text": " Don't do this  And their solution is good  It's me, Dilip  And shout out to Rahul  Shout out to the user"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 662.1,
+            "end": 669.1,
+            "text": " Shout out to Ankitari  Shout out to Sharma  Shout out to Mohammed  And Fideh  Shout out to graduate laughter"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 669.1,
+            "end": 675.1,
+            "text": " Shout out to their solution  I will see  Unshift  Okay  Okay they used the reduced method"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 675.1,
+            "end": 681.1,
+            "text": " Good  They used for loop  Nice  So these were some solutions  And some shout outs"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 681.1,
+            "end": 687.1,
+            "text": " For this video  I hope you are enjoying the Sigma course  If you haven't done the playlist access  Then do it  Thank you so much guys"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 687.1,
+            "end": 690.1,
+            "text": " For watching this video  And I will see you next time"
+        }
+    ],
+    "text": " In the previous video, I gave you a question in which I told you that you have to do a factorial calculation Many of you have solved it Now I will tell you the solution of it first And after that, I will give a shoutout to all those who solved this question Please like this video and write a sigma in the comment section Let's go to the computer screen Let's roll the intro I have come to the computer screen And I will do that which you all already know But I will show you And here we have reached the 69th video And here we will make an index.html And this problem is very easy I already told you that how to calculate factorial Now you can calculate factorial in two ways And here I gave you a question First of all, I will tell you how you can calculate factorial There are many ways Like here many people have used reduced method You can also use an iterative approach You can also use a recursive method I am going to use a reduced method here Like all the people who have already done the reduced method I will show you how to calculate factorial So how can you calculate factorial here? First of all, I will make a script And here I will write script src and script.js And here I will make a file called script.js I have written let a is equal to 6 Now how I will make this a function of factorial And I will write number here And what I am going to do is I will calculate factorial with the number Now here I will tell you If you write array.from and you write array and number.keys So this will return an array And this will be an array from 1 to n You can make it from for loop But this is a shortcut and I want you to learn it So if I write console.logar And then I will show this script So you will get to see this array in console And here it says not found What is the problem? I have included script.js I have to run factorial I will not run factorial I have to run it And why is this array empty? I have written let a is equal to array.from And here I have written number.keys So keys is a function So I will run it like this And here I have got an array from 0 to 5 But I want my factorial calculation To start from 1 So what I will do is I have not written array.from So I will write array.from And here I will write array.slice1, So I will get from 1 to 6 Now I will write array.slice1, And .reduce And here this function will return a into b Where a and b are two numbers And finally I will write Let c is equal to this And console.log c So here it says 720 If I write here factorial 2 Then here it says 2 If I write here factorial 4 Then here it says 24 And here it says multiply How is this working? If you think I have written it in air I will tell you this First of all I have written an array In a shortcut method you have told 95% don't know how to write an array But if we write array.from That means we want to write an array Then I will say array of these numbers Write it from keys 0,1 to 3,4 So from 0 to 1 It becomes an array But I have written it from 1 to 1 Because I want to start from 1 And I have switched off the 0 one So what have I done till here That I have written an array Which is going from 1 to this number Then I have used the reduced method And given a function which is multiplying And returning it Done, it is equal Write it in the comment Ok, I have written it Ok, listen ahead Finally I have stored it in C And that's it I will remove these console logs Because I don't want I have these console logs in this function I will write here Return a into b Return c That means the factorial function Will return c And the method in the reduced It is returning a into b You can write this function in this way That return a,b And return a star b You can write it directly You can write a star b here You can do this You can remove it from here And write return a star b That will also work But this is a shortcut You can use it if you want Or you can't This is the shortcut of the arrow function That means you can remove this bracket And you can write the single liner And it will return automatically You don't need to write return Ok, good So this is our factorial Using reduce Now I will make it in the name of factorial for loop Factorial function I will make it in the name of fact for Function because Function on Ok And what I will do here I will write number You will get the number And what I will do here I will write for And here I will use a traditional for loop And here I will write I is less than number And less than equal to number And I will start from 1 So that it goes from 1 to number Element is equal to number Let fact is equal to 1 And here I will write Fact is equal to And I will write Fact into index Ok, return Fact That's it It was very simple And here I will write Fact for People say that you are studying very simple Increase the level You have to tell me in the comment section Do tell me Do you think this course is easy Do you want the level to be high Tell me in the comment section Do you want the level to be high Do you think this course is extremely easy Tell me in the comment section Because I have the target To teach beginners And to teach intermediate For everyone's concept And the level is going to increase No doubt Ok So here you see I will reload it And I will lock it I will lock both I will make a new cursor here by pressing Alt First I will put the console log like this Ok And here like this And Ok So see both values are the same If I do 2 value Then you will get 4 If you do 2 value Then you will get 2 If you do 4 value Then you will get 24 value I have written the edge cases If I do 0 value Then it will be 0 Which is wrong So you have to write the edge case here Reduce of empty area with no initial value So you have to handle these errors If someone has written 0 And put negative numbers Then you will handle it But this is how you do it I hope you understood everything Now we will shout out Those who have solved this question So I will scroll it here By sorting it on the newest first And while scrolling I will shout out some random people this time Because people also complained that We don't get shout out So I will shout out from the middle here Santan Kiran Karan Digital Life TK3066 Mr. Spidey Sammy Gupta Meendip Shant Shukla Arain Abdeel Rehan Patan Now I am scrolling a little faster And here I will shout out some people again And here I will shout out Ravi Thapa He has given this solution He has put a for loop here You can't see the reduce Thumbs down Ravi Thapa I said that you are using reduce You didn't use reduce Wow Let's come down Vikrant Yadav Shout out Let's see if he has used reduce I had to use reduce What did he do He put it in a big shortcut You can see the use of reduce Very good He has put a single liner See that single liner is not always good The readability of the code is reduced But nice Vikrant Yadav big shout out to you Big shout out It was fun seeing the solution Seeing some solutions is fun It was great While scrolling down I would like to give some shout out to some people Or to Real Facts Shout out to Grow To Flow Official Shout out to Hemant Shout out to Tausieb Shout out to Mastan Sheik And after this we will finally shout out To those who solved this problem So developer Pankaj Shout out to Beast Shout out to Adhiraaj And I will see He made it from reduce He made it from hand Don't make it from hand The input number should be there Don't make it from hand He made it from hand No It won't work but still shout out You tried it Seeing this question Seeing the solution Seeing this video You try again Adhiraaj And here VIP hacker Shiny Sandeep I will see how Sandeep did Sandeep has put a while loop For loop He has put reduced Is it him While factorial Where is the reduced one No You should write this in your college exam The solution It doesn't work here Sometimes the question comes Sometimes nothing comes Whatever it is There will be some negative marking Maybe one number Out of 6 It happens The question is 10 Write any random word Maybe one number See this one doesn't work Then here Shout out to Mose, Seer, Ansari M.R.M. Facker Shout out to Code with Ayush And here See There is a negative marking here I will come home It's not like you write anything I gave the question Write the right one Then you will get 20 If you write wrong Then you will get 0 You will get it I will put it at home So here If you are writing the answer of my question Then think and write Where is the reduced one By ffinx I want to know where is the reduced one What is going on No reduced I can't see No problem Still you tried it And write it right They used the reduced method here Never make this capital error variable Don't do this And their solution is good It's me, Dilip And shout out to Rahul Shout out to the user Shout out to Ankitari Shout out to Sharma Shout out to Mohammed And Fideh Shout out to graduate laughter Shout out to their solution I will see Unshift Okay Okay they used the reduced method Good They used for loop Nice So these were some solutions And some shout outs For this video I hope you are enjoying the Sigma course If you haven't done the playlist access Then do it Thank you so much guys For watching this video And I will see you next time"
+}

@@ -1,0 +1,488 @@
+{
+    "chunks": [
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 0.0,
+            "end": 20.8,
+            "text": " If you remember, we saw in HTML that there are some inline elements and some block elements.  We talked about that we can change this property.  In today's video, I will tell you how to change the display property with the help of CSS.  And what is the display property in CSS?  There are some default values of the elements, how to change them?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 20.8,
+            "end": 35.120000000000005,
+            "text": " And by changing them, how we will be able to see changes in their appearance?  What is the inline? What is the inline block? What is the flex?  I will tell you all these things in this video.  Let's go to the computer screen.  Do write in the comments, sigma batch OP."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 35.120000000000005,
+            "end": 56.48,
+            "text": " Let's roll the intro.  So guys, I have come to my computer screen and today we will talk about the display property.  It is a very important property.  I already told you in the HTML tutorial that there are some elements inline  and some block elements."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 56.48,
+            "end": 68.08,
+            "text": " Now I will do some other things here.  There will be some open in this video.  About the inline block property.  And I will do some other things here.  Now I will make a folder here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 68.08,
+            "end": 85.48,
+            "text": " I will name it video23.  After video23, I will try to click shift and open with code.  And after opening with code, index.html, I will put my exclamation mark.  And here I will write in the place of document.  CSS display property."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 85.48,
+            "end": 106.48,
+            "text": " And if you ask me, I will turn on the screencast mode.  So here we have to see about the CSS display property.  I will make a style deck here.  And as I already told you, some elements are our inline elements.  Like if I write a div in the box and then preview it and show it to you."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 106.48,
+            "end": 124.48,
+            "text": " Then you will know that the box display will be nothing new in that.  But if I tell you that you can actually convert it to an inline element and this div will also be there.  What does that even mean?  Let's do one thing here.  I will do class equal to box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 124.48,
+            "end": 140.48,
+            "text": " And here I will put a CSS.box.  Now I will give you a prototype.  Many people are worried that we can indent our code.  I will say when you are coding, write it roughly.  And indent it in the wrong place."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 140.48,
+            "end": 156.48,
+            "text": " Listen to me carefully.  I am writing a box here.  And I am writing a border 2px solid blue.  And you will write it and document the format.  So automatically your code will be beautified by VS code."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 156.48,
+            "end": 167.48,
+            "text": " So your VS code is already working for you.  So why are you doing it?  So you see here content is only 5mo box.  But it took the whole width.  I will also put a universal selector."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 167.48,
+            "end": 180.48,
+            "text": " And I will say that the margin should be 0.  And the padding should be 0.  Thank you.  And it will go up.  And it has given a border on all four sides of blue."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 180.48,
+            "end": 190.48,
+            "text": " Which I requested.  Give a border of 2px of blue.  Now I want to work like an inline element.  Can I do it?  Yes, I can."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 190.48,
+            "end": 196.48,
+            "text": " How will I tell you now?  Suppose I have written a span.  I am a good.  Then I wrote another span.  And then I wrote a boy."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 196.48,
+            "end": 205.48,
+            "text": " So the span is an inline element.  It is a block level element.  So what will happen?  It will come in the same line.  Look at it this way."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 205.48,
+            "end": 216.48,
+            "text": " I am a good boy.  It didn't break.  But if I write another div after div.  And also a nice box.  So you see also a nice box is not required."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 216.48,
+            "end": 230.48,
+            "text": " It didn't come in the same line.  It took the whole width.  Now I want this I am a box to be an inline element.  So I can set the display property.  I can say display inline."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 230.48,
+            "end": 239.48,
+            "text": " And as soon as I will do display inline.  You see here.  This is an inline element.  That is, if I put another box here.  I am a class equal to box."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 239.48,
+            "end": 254.48,
+            "text": " This too.  This will also be an inline element.  Because I have set the display property inline in the class box.  Now because I have set it as an inline element.  That is why this is something like this."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 254.48,
+            "end": 262.48,
+            "text": " This is an inline element.  And this was an inline element.  So these elements come from each other.  Let's do one thing.  Let's give padding inside."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 262.48,
+            "end": 267.48,
+            "text": " It will be fun.  It will be fun.  It will be fun.  I will give padding.  It will be awesome."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 267.48,
+            "end": 272.48,
+            "text": " My box.  I will give padding.  How much padding?  I will give padding.  I will give it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 272.48,
+            "end": 278.48,
+            "text": " What kind of money is it?  I will give padding.  I will live with 45 pixels.  Wow.  It will be fun to have a big padding from all sides."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 278.48,
+            "end": 293.48,
+            "text": " Why is this not a top security padding?  Is there any mistake?  No, there is no mistake.  Actually, padding top does not respect if your element is inline.  So what you have to do is, if you add margin in this, it will behave in some way."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 293.48,
+            "end": 305.48,
+            "text": " Margin is 34 pixels.  So margin is everywhere but not from the top.  You can see.  If you want this behavior to be okay, then you can block it inline.  As you can see here, I blocked this inline block."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 305.48,
+            "end": 319.48,
+            "text": " Along with that, if I remove this inline block and try to set its width.  I want to increase its width to 344 pixels.  It does not make any difference.  I will increase its width.  I will increase its width."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 319.48,
+            "end": 331.48,
+            "text": " It does not make any difference.  And here, I am saying Google Chrome.  Google Chrome is saying,  Displine inline block already prevents width from having an effect.  So you cannot do this."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 331.48,
+            "end": 345.48,
+            "text": " Google Chrome.  I will say, I want to set its width.  I have promised my client that I will do its width here.  So you will have to use inline block time key property.  If you want your width and margins to be very good in Obey,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 345.48,
+            "end": 357.48,
+            "text": " then you will have to do something like this.  Okay.  And look here, I have set its width and its margin padding.  So you can see here, look at its padding.  The box is taking its width."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 357.48,
+            "end": 367.48,
+            "text": " And the padding is also set very well.  I have given the border too.  So everything is your pantheism.  Okay.  So inline block property is useful for you."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 367.48,
+            "end": 378.48,
+            "text": " Now I will tell you about display none and display block.  Okay.  If you believe that I will do one thing for this.  I will go to my settings.  And you will say, what are you doing?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 378.48,
+            "end": 387.48,
+            "text": " What are you doing?  I will show you what I am doing.  I will go to settings.  And I have lost my little one so that you do not have any problem.  And I will leave it here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 387.48,
+            "end": 396.48,
+            "text": " So that you do not have any problem.  And I will do live preview.  This is my setting.  Live preview, open preview, target.  I will do embedded preview."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 396.48,
+            "end": 403.48,
+            "text": " And after doing embedded preview,  what I will do is I will do preview here.  And this will be the preview here.  You can see.  I did it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 403.48,
+            "end": 411.48,
+            "text": " I want to tell you some properties.  Now look here.  If I do not do the display and inline block,  I will call its display.  I will call its display."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 411.48,
+            "end": 421.48,
+            "text": " If I call its display, it will disappear from the box.  Okay.  And I will do one thing.  This is my first box.  I will add another class in it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 421.48,
+            "end": 433.48,
+            "text": " Box 1.  And after adding box 1,  what I will do is here,  I will do Todd box 1.  And I will none its display."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 433.48,
+            "end": 439.48,
+            "text": " So as soon as I did none display,  it also disappeared the space.  And the box also disappeared.  And if I remove it,  what will be display none?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 439.48,
+            "end": 446.48,
+            "text": " So look, the IMO box came here.  So I did none display.  I removed it.  I removed it.  I removed it."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 446.48,
+            "end": 455.48,
+            "text": " So as soon as I do display none,  the space which was giving this box will disappear.  And this box will disappear.  But there is a visibility property.  If I do visibility,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 455.48,
+            "end": 463.48,
+            "text": " then the box will disappear.  But its space will remain.  Okay.  So visibility hidden,  you do the preview when you want it to remain in place."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 463.48,
+            "end": 472.48,
+            "text": " And as soon as you put it,  remove it, the space will remain intact.  But if you put display none,  remove it, then what will happen?  The space which was taking it will also disappear."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 472.48,
+            "end": 481.48,
+            "text": " Okay.  So display none is used here.  I hope you understood something.  Now if you want to remove display none,  and set it again,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 481.48,
+            "end": 488.48,
+            "text": " then you can set the blocks of these lines.  Okay.  Now in the flex box and grid,  we will read what is display flex and  what is display grid."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 488.48,
+            "end": 496.48,
+            "text": " But I want to show you a great example of flex box here.  Suppose I want this is my box.  Okay.  This is the box.  In the flex box,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 496.48,
+            "end": 506.48,
+            "text": " you can make anything into a flex box.  And I will say that in the time of 70 to 80%  you will be using the flex box to center things.  You will be using it to scratch the side.  Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 506.48,
+            "end": 516.48,
+            "text": " So here you see that this is my box.  Here also a box is written.  Suppose I want to center this box.  So I will say display flex,  justify content center."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 516.48,
+            "end": 524.48,
+            "text": " You see this is the center.  But I will tell you in the flex.  Don't worry in the upcoming videos.  I flexed the display,  justify content center."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 524.48,
+            "end": 530.48,
+            "text": " See this is the center.  You flexed it.  Okay.  So I hope you understand things.  You can see everything is clear."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 530.48,
+            "end": 535.48,
+            "text": " And after this,  inline flex.  If I flex it inline,  it will come in the same line.  I will show you inline flex."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 535.48,
+            "end": 542.48,
+            "text": " So first,  if I was flexing,  then I did not go down the rest of the things.  But by flexing inline,  these things will not go down from the rest of the sides."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 542.48,
+            "end": 547.48,
+            "text": " I will tell you flex very well.  I will tell you very well.  Don't worry.  After this,  display grid is there."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 547.48,
+            "end": 553.48,
+            "text": " Okay.  After this display grid is there.  And here,  when you flex inline,  you can change the direction of the flex here."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 553.48,
+            "end": 560.48,
+            "text": " Then after that,  you can flex here.  I will tell you all these things in the coming videos.  Don't worry.  If I grid the display like this,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 560.48,
+            "end": 570.48,
+            "text": " then it will tell you about the properties of grid.  And I will tell you about the properties of grid in the coming videos.  But for now,  you can understand that grid is also a display property.  We can do display grid."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 570.48,
+            "end": 581.48,
+            "text": " We can do inline grid.  And I have curated the link of MDN.  I copy it and paste it here.  In which you will be able to see all the properties.  And you see here,"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 581.48,
+            "end": 587.48,
+            "text": " he has told that this is inline block.  This is gone from display none.  This is gone from display flex.  This is gone from display grid.  Okay."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 587.48,
+            "end": 599.48,
+            "text": " But I am telling you all these properties here.  Which you can use.  But again,  the most used one I have told you.  99% of the websites you will make from this."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 599.48,
+            "end": 607.48,
+            "text": " Okay.  So I will give you the link here.  I will close it.  And here,  I will give you the link of exhaustive list."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 607.48,
+            "end": 615.48,
+            "text": " In case you want to know which other properties are there.  You can pick it from here.  But again,  we are going to learn that matters.  And I have told you earlier."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 615.48,
+            "end": 624.48,
+            "text": " We will learn only what matters.  Because if we read the exhaustive list,  then our time is very limited.  We have to learn things in very less time.  I hope you understood."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 624.48,
+            "end": 630.48,
+            "text": " If you haven't accessed the playlist,  then access it.  Quickly access it.  Click here to bookmark.  Click here to save."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 630.48,
+            "end": 639.48,
+            "text": " And I would like to request you all.  If you have seen the videos so far.  So go to the first video.  Please give me a review.  A course review."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 639.48,
+            "end": 648.48,
+            "text": " So that those who are underestimating this free course.  I have received a lot of comments.  That your course is free.  So what is this?  Will it give you a good paid course?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 648.48,
+            "end": 662.48,
+            "text": " I want to tell you that I had thought of keeping this course as a paid course.  But I have then freed it.  So that many people will know.  I want you to go to the first video and tell me.  Not based on what I am saying."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 662.48,
+            "end": 673.48,
+            "text": " And you all don't have to influence yourself.  Based on your learnings.  You all go to the first video and comment.  That did this course help you?  Did this course made you a better developer?"
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 673.48,
+            "end": 686.48,
+            "text": " And as you all have learned.  I hope you have learned that after the upcoming videos.  What kind of developers you will be.  So I want you to give me 5 of the first video.  To give me 5 of the first video."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 686.48,
+            "end": 692.48,
+            "text": " What kind of course is this?  You all go to the first video.  I will be happy.  And you all will get a good comment.  I will make it a day."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 692.48,
+            "end": 702.48,
+            "text": " I hope you all are liking this video.  And all the source code and cheat sheets.  I have given you the link.  You have all that access.  Thank you so much guys for watching this video."
+        },
+        {
+            "number": "23",
+            "title": "CSS Display Property",
+            "start": 702.48,
+            "end": 726.48,
+            "text": " And I will see you next time.  ."
+        }
+    ],
+    "text": " If you remember, we saw in HTML that there are some inline elements and some block elements. We talked about that we can change this property. In today's video, I will tell you how to change the display property with the help of CSS. And what is the display property in CSS? There are some default values of the elements, how to change them? And by changing them, how we will be able to see changes in their appearance? What is the inline? What is the inline block? What is the flex? I will tell you all these things in this video. Let's go to the computer screen. Do write in the comments, sigma batch OP. Let's roll the intro. So guys, I have come to my computer screen and today we will talk about the display property. It is a very important property. I already told you in the HTML tutorial that there are some elements inline and some block elements. Now I will do some other things here. There will be some open in this video. About the inline block property. And I will do some other things here. Now I will make a folder here. I will name it video23. After video23, I will try to click shift and open with code. And after opening with code, index.html, I will put my exclamation mark. And here I will write in the place of document. CSS display property. And if you ask me, I will turn on the screencast mode. So here we have to see about the CSS display property. I will make a style deck here. And as I already told you, some elements are our inline elements. Like if I write a div in the box and then preview it and show it to you. Then you will know that the box display will be nothing new in that. But if I tell you that you can actually convert it to an inline element and this div will also be there. What does that even mean? Let's do one thing here. I will do class equal to box. And here I will put a CSS.box. Now I will give you a prototype. Many people are worried that we can indent our code. I will say when you are coding, write it roughly. And indent it in the wrong place. Listen to me carefully. I am writing a box here. And I am writing a border 2px solid blue. And you will write it and document the format. So automatically your code will be beautified by VS code. So your VS code is already working for you. So why are you doing it? So you see here content is only 5mo box. But it took the whole width. I will also put a universal selector. And I will say that the margin should be 0. And the padding should be 0. Thank you. And it will go up. And it has given a border on all four sides of blue. Which I requested. Give a border of 2px of blue. Now I want to work like an inline element. Can I do it? Yes, I can. How will I tell you now? Suppose I have written a span. I am a good. Then I wrote another span. And then I wrote a boy. So the span is an inline element. It is a block level element. So what will happen? It will come in the same line. Look at it this way. I am a good boy. It didn't break. But if I write another div after div. And also a nice box. So you see also a nice box is not required. It didn't come in the same line. It took the whole width. Now I want this I am a box to be an inline element. So I can set the display property. I can say display inline. And as soon as I will do display inline. You see here. This is an inline element. That is, if I put another box here. I am a class equal to box. This too. This will also be an inline element. Because I have set the display property inline in the class box. Now because I have set it as an inline element. That is why this is something like this. This is an inline element. And this was an inline element. So these elements come from each other. Let's do one thing. Let's give padding inside. It will be fun. It will be fun. It will be fun. I will give padding. It will be awesome. My box. I will give padding. How much padding? I will give padding. I will give it. What kind of money is it? I will give padding. I will live with 45 pixels. Wow. It will be fun to have a big padding from all sides. Why is this not a top security padding? Is there any mistake? No, there is no mistake. Actually, padding top does not respect if your element is inline. So what you have to do is, if you add margin in this, it will behave in some way. Margin is 34 pixels. So margin is everywhere but not from the top. You can see. If you want this behavior to be okay, then you can block it inline. As you can see here, I blocked this inline block. Along with that, if I remove this inline block and try to set its width. I want to increase its width to 344 pixels. It does not make any difference. I will increase its width. I will increase its width. It does not make any difference. And here, I am saying Google Chrome. Google Chrome is saying, Displine inline block already prevents width from having an effect. So you cannot do this. Google Chrome. I will say, I want to set its width. I have promised my client that I will do its width here. So you will have to use inline block time key property. If you want your width and margins to be very good in Obey, then you will have to do something like this. Okay. And look here, I have set its width and its margin padding. So you can see here, look at its padding. The box is taking its width. And the padding is also set very well. I have given the border too. So everything is your pantheism. Okay. So inline block property is useful for you. Now I will tell you about display none and display block. Okay. If you believe that I will do one thing for this. I will go to my settings. And you will say, what are you doing? What are you doing? I will show you what I am doing. I will go to settings. And I have lost my little one so that you do not have any problem. And I will leave it here. So that you do not have any problem. And I will do live preview. This is my setting. Live preview, open preview, target. I will do embedded preview. And after doing embedded preview, what I will do is I will do preview here. And this will be the preview here. You can see. I did it. I want to tell you some properties. Now look here. If I do not do the display and inline block, I will call its display. I will call its display. If I call its display, it will disappear from the box. Okay. And I will do one thing. This is my first box. I will add another class in it. Box 1. And after adding box 1, what I will do is here, I will do Todd box 1. And I will none its display. So as soon as I did none display, it also disappeared the space. And the box also disappeared. And if I remove it, what will be display none? So look, the IMO box came here. So I did none display. I removed it. I removed it. I removed it. So as soon as I do display none, the space which was giving this box will disappear. And this box will disappear. But there is a visibility property. If I do visibility, then the box will disappear. But its space will remain. Okay. So visibility hidden, you do the preview when you want it to remain in place. And as soon as you put it, remove it, the space will remain intact. But if you put display none, remove it, then what will happen? The space which was taking it will also disappear. Okay. So display none is used here. I hope you understood something. Now if you want to remove display none, and set it again, then you can set the blocks of these lines. Okay. Now in the flex box and grid, we will read what is display flex and what is display grid. But I want to show you a great example of flex box here. Suppose I want this is my box. Okay. This is the box. In the flex box, you can make anything into a flex box. And I will say that in the time of 70 to 80% you will be using the flex box to center things. You will be using it to scratch the side. Okay. So here you see that this is my box. Here also a box is written. Suppose I want to center this box. So I will say display flex, justify content center. You see this is the center. But I will tell you in the flex. Don't worry in the upcoming videos. I flexed the display, justify content center. See this is the center. You flexed it. Okay. So I hope you understand things. You can see everything is clear. And after this, inline flex. If I flex it inline, it will come in the same line. I will show you inline flex. So first, if I was flexing, then I did not go down the rest of the things. But by flexing inline, these things will not go down from the rest of the sides. I will tell you flex very well. I will tell you very well. Don't worry. After this, display grid is there. Okay. After this display grid is there. And here, when you flex inline, you can change the direction of the flex here. Then after that, you can flex here. I will tell you all these things in the coming videos. Don't worry. If I grid the display like this, then it will tell you about the properties of grid. And I will tell you about the properties of grid in the coming videos. But for now, you can understand that grid is also a display property. We can do display grid. We can do inline grid. And I have curated the link of MDN. I copy it and paste it here. In which you will be able to see all the properties. And you see here, he has told that this is inline block. This is gone from display none. This is gone from display flex. This is gone from display grid. Okay. But I am telling you all these properties here. Which you can use. But again, the most used one I have told you. 99% of the websites you will make from this. Okay. So I will give you the link here. I will close it. And here, I will give you the link of exhaustive list. In case you want to know which other properties are there. You can pick it from here. But again, we are going to learn that matters. And I have told you earlier. We will learn only what matters. Because if we read the exhaustive list, then our time is very limited. We have to learn things in very less time. I hope you understood. If you haven't accessed the playlist, then access it. Quickly access it. Click here to bookmark. Click here to save. And I would like to request you all. If you have seen the videos so far. So go to the first video. Please give me a review. A course review. So that those who are underestimating this free course. I have received a lot of comments. That your course is free. So what is this? Will it give you a good paid course? I want to tell you that I had thought of keeping this course as a paid course. But I have then freed it. So that many people will know. I want you to go to the first video and tell me. Not based on what I am saying. And you all don't have to influence yourself. Based on your learnings. You all go to the first video and comment. That did this course help you? Did this course made you a better developer? And as you all have learned. I hope you have learned that after the upcoming videos. What kind of developers you will be. So I want you to give me 5 of the first video. To give me 5 of the first video. What kind of course is this? You all go to the first video. I will be happy. And you all will get a good comment. I will make it a day. I hope you all are liking this video. And all the source code and cheat sheets. I have given you the link. You have all that access. Thank you so much guys for watching this video. And I will see you next time. ."
+}

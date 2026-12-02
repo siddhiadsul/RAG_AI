@@ -1,0 +1,327 @@
+{
+    "chunks": [
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 0.0,
+            "end": 18.82,
+            "text": " I read the CSS Box Model, you saw that if any element has a bit less width and more content,  then the items in it will overflow.  We can manage this kind of overflow using CSS Overflow property.  We can bring a scroll bar in CSS horizontally and vertically.  We will learn this in this video."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 18.82,
+            "end": 29.64,
+            "text": " We will also do its practical use in the upcoming projects.  I will go and keep you all high energy.  Do write a sigma match in the comment section below.  Let's go to the computer screen.  Let's roll the intro."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 30.0,
+            "end": 40.0,
+            "text": " Let's go to the computer screen.  Let's go to the computer screen.  Let's go to the computer screen.  Let's go to the computer screen.  So guys, I have already matched my computer screen."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 40.0,
+            "end": 53.0,
+            "text": " As you can see, the first thing I am going to do here is to make a new folder.  I am going to name it video 26.  And today's video is on our overflow property.  What is this overflow property?  Look, you have a box."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 53.0,
+            "end": 65.0,
+            "text": " You have put an SI item in that box.  Because it is bigger than that box.  What will you do? It will overflow.  Now, how do you want this overflow to be handled?  This is on you."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 65.0,
+            "end": 76.0,
+            "text": " I have this box written here.  I am a good boy.  And I love to write lorem45.  I have written this.  Obviously, you have written something good."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 76.0,
+            "end": 87.0,
+            "text": " You will try some meaningful content in the box.  And here you have to correct it.  And you have to type a style tag.  I will write CSS in the dot box.  And I will tell you what CSS is."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 87.0,
+            "end": 100.0,
+            "text": " I will give it width.  I will give it width of 40 VW.  I will give it a viewport width of 40% width.  And I will give it a height of 40 VH.  I will give it a height of 40% of the viewport height."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 100.0,
+            "end": 111.0,
+            "text": " Now, I will give it a border.  That will be 2 pixels solid black.  And you can see the preview of it.  Obviously, I will show you in the browser.  Hey, this is not overflow."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 111.0,
+            "end": 121.0,
+            "text": " So, what will I do to make it overflow?  I will give it 10 VH, 10 VW.  I will give it 10 VH.  If I give it 10 VH, it will overflow.  Or if I give it 30 VH, it will overflow."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 121.0,
+            "end": 131.0,
+            "text": " Now, because it is overflowing,  what will I do?  I will try to fix it.  How can it be fixed?  It can be fixed in two ways."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 131.0,
+            "end": 142.0,
+            "text": " The first way to fix it is  that I will use overflow property here.  I will say some overflow.  And I will say scroll here.  If I make it overflow, it will come here."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 142.0,
+            "end": 152.0,
+            "text": " If I make it overflow, it will come here.  And the overflow thing that is coming from this box,  it will not overflow.  And obviously, it will come here.  And you can see that it is done."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 152.0,
+            "end": 162.0,
+            "text": " To add such a scroll bar,  you can use overflow scroll.  Now, there are many other properties related to overflow.  For example, if you auto overflow here.  I can auto overflow here."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 162.0,
+            "end": 172.0,
+            "text": " And if you auto overflow here,  if it will overflow,  then you will get to see this.  And if it will not overflow,  then you will not get to see the scroll bar."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 172.0,
+            "end": 182.0,
+            "text": " For example, if its view port width is this much,  and its view port height is this much,  then there is no chance of overflow here.  So, by auto overflow,  overflow auto says that"
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 182.0,
+            "end": 192.0,
+            "text": " if you do overflow,  then show the scroll bar.  And if it is not overflow,  then you do not need to show the scroll bar.  Let the element be normal."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 192.0,
+            "end": 202.0,
+            "text": " This is our overflow auto.  And if I say overflow scroll here,  then even if everything is fine here,  then what will happen here?  You will get to see the scroll bar here."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 202.0,
+            "end": 212.0,
+            "text": " You will get to see the scroll bar like this.  That is why it is a good idea to always add the scroll bar.  So, I hope you understood this.  Why do you have to add the scroll bar here?  Now, if I have not wrapped the white space here."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 212.0,
+            "end": 222.0,
+            "text": " Let us say,  if I come to my code,  and you write here,  I will do the white space no wrap.  So, what will happen if you do no wrap?"
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 222.0,
+            "end": 232.0,
+            "text": " If you do no wrap, horizontally,  it will take the whole space.  And vertically, it will not drop the text.  And if I do this,  and I will do a little less here."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 232.0,
+            "end": 242.0,
+            "text": " Let me do a little bit of this.  If I do 40, then it will be this big.  And you can see the scroll bar is increasing here.  That is, when I do no wrap on the white space,  it means that the text does not drop down."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 242.0,
+            "end": 252.0,
+            "text": " Now, if I add ellipses in overflow,  I will show you here.  Ellipses.  Then you will see here,  I have set ellipses in overflow."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 252.0,
+            "end": 262.0,
+            "text": " So, after doing this, I can set another property.  This is called text overflow.  And there is an ellipsis in it.  That is the value of the dots.  So, you can see here."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 262.0,
+            "end": 272.0,
+            "text": " So, this is the white space no wrap  and text overflow ellipsis.  I hope you understood this.  So, I will remove it once.  I will document the format."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 272.0,
+            "end": 282.0,
+            "text": " And you understood.  Here, one thing is noted that  this is not overflow, it is text overflow.  So, you have to remember this thing.  That the overflow is different."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 282.0,
+            "end": 292.0,
+            "text": " So, you can see here.  If I had hidden overflow,  then I would have seen three dots.  And if I had scrolled the overflow,  then I would have seen three dots."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 292.0,
+            "end": 302.0,
+            "text": " You can see here.  Because I have told text overflow here.  That here, you can do ellipses.  And if I remove this ellipsis,  then you can see here, it has scrolled."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 302.0,
+            "end": 312.0,
+            "text": " I hope you have understood this.  How can you use text overflow property?  After this, there is another value.  Overflow clip.  Overflow clip and overflow hidden."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 312.0,
+            "end": 322.0,
+            "text": " Almost the same.  The difference is that the clip  is programmatically scrolling.  It also disables.  If you have put an overflow clip,"
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 322.0,
+            "end": 332.0,
+            "text": " then you cannot scroll programmatically.  Now, the overflow can be handled individually.  Like, I will increase the text.  And in fact, I will do one thing here.  That I have"
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 332.0,
+            "end": 342.0,
+            "text": " no wrapped white space.  I will remove it.  Because I want my content to look like this.  Because I have done overflow auto.  That means, I am not doing overflow."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 342.0,
+            "end": 352.0,
+            "text": " To overflow, I will reduce the height.  I will reduce the width of it.  Or I will reduce the width of it.  I will reduce the width of it.  Now, I can control overflow"
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 352.0,
+            "end": 362.0,
+            "text": " X and overflow Y.  So, I can say that  do overflow X to hidden.  But if overflow Y,  then scroll."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 362.0,
+            "end": 372.0,
+            "text": " So, I can put these properties individually.  And individually,  you can see that  overflow X and overflow Y.  I am hidden the overflow X"
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 372.0,
+            "end": 382.0,
+            "text": " and I am scrolling the overflow Y.  If I hidden the overflow Y,  then it will hide.  Whatever was there, it will hide.  If I hide the overflow Y,"
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 382.0,
+            "end": 392.0,
+            "text": " then overflow X and overflow Y.  Overflow can be written as a short-end.  If I write these three words  and write something like this.  That the overflow is"
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 392.0,
+            "end": 402.0,
+            "text": " hidden  in X and overflow Y.  So, you can see here  that it is auto in Y  and hidden in X."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 402.0,
+            "end": 412.0,
+            "text": " But if I reverse it,  I say auto in Y  and hidden in X.  So, you can see here  that it is hidden in Y."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 412.0,
+            "end": 422.0,
+            "text": " So, here it is auto in X  and hidden in Y.  So, the first one is X and the second one is Y.  Now, many people will ask,  how do I remember"
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 422.0,
+            "end": 432.0,
+            "text": " So, you can see here  that you don't need to remember anything.  If you scroll here  and then hide it here  then overflow X you scrolled"
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 432.0,
+            "end": 442.0,
+            "text": " and you can see the scroll bar.  And here also, if you scroll  then you can see the scroll bar here.  I will recommend auto  because what is auto?"
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 442.0,
+            "end": 452.0,
+            "text": " If the need for the scroll bar  then it puts the scroll bar.  Otherwise, it doesn't put the scroll bar.  What does it do? It doesn't put the scroll bar.  Okay, I hope you understood."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 452.0,
+            "end": 462.0,
+            "text": " So, that was all about the  scrolling and overflow. I hope you understood  how to add scroll bars.  We will use it a lot  when we will make real-world websites."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 462.0,
+            "end": 472.0,
+            "text": " If you haven't made it yet,  then click here  and click on the bookmark.  And I am regularly updating  the source code on GitHub."
+        },
+        {
+            "number": "26",
+            "title": "CSS Overflow Property",
+            "start": 472.0,
+            "end": 482.0,
+            "text": " I hope you are getting it.  Thank you so much for watching this video.  And I will see you next time.  Bye."
+        }
+    ],
+    "text": " I read the CSS Box Model, you saw that if any element has a bit less width and more content, then the items in it will overflow. We can manage this kind of overflow using CSS Overflow property. We can bring a scroll bar in CSS horizontally and vertically. We will learn this in this video. We will also do its practical use in the upcoming projects. I will go and keep you all high energy. Do write a sigma match in the comment section below. Let's go to the computer screen. Let's roll the intro. Let's go to the computer screen. Let's go to the computer screen. Let's go to the computer screen. Let's go to the computer screen. So guys, I have already matched my computer screen. As you can see, the first thing I am going to do here is to make a new folder. I am going to name it video 26. And today's video is on our overflow property. What is this overflow property? Look, you have a box. You have put an SI item in that box. Because it is bigger than that box. What will you do? It will overflow. Now, how do you want this overflow to be handled? This is on you. I have this box written here. I am a good boy. And I love to write lorem45. I have written this. Obviously, you have written something good. You will try some meaningful content in the box. And here you have to correct it. And you have to type a style tag. I will write CSS in the dot box. And I will tell you what CSS is. I will give it width. I will give it width of 40 VW. I will give it a viewport width of 40% width. And I will give it a height of 40 VH. I will give it a height of 40% of the viewport height. Now, I will give it a border. That will be 2 pixels solid black. And you can see the preview of it. Obviously, I will show you in the browser. Hey, this is not overflow. So, what will I do to make it overflow? I will give it 10 VH, 10 VW. I will give it 10 VH. If I give it 10 VH, it will overflow. Or if I give it 30 VH, it will overflow. Now, because it is overflowing, what will I do? I will try to fix it. How can it be fixed? It can be fixed in two ways. The first way to fix it is that I will use overflow property here. I will say some overflow. And I will say scroll here. If I make it overflow, it will come here. If I make it overflow, it will come here. And the overflow thing that is coming from this box, it will not overflow. And obviously, it will come here. And you can see that it is done. To add such a scroll bar, you can use overflow scroll. Now, there are many other properties related to overflow. For example, if you auto overflow here. I can auto overflow here. And if you auto overflow here, if it will overflow, then you will get to see this. And if it will not overflow, then you will not get to see the scroll bar. For example, if its view port width is this much, and its view port height is this much, then there is no chance of overflow here. So, by auto overflow, overflow auto says that if you do overflow, then show the scroll bar. And if it is not overflow, then you do not need to show the scroll bar. Let the element be normal. This is our overflow auto. And if I say overflow scroll here, then even if everything is fine here, then what will happen here? You will get to see the scroll bar here. You will get to see the scroll bar like this. That is why it is a good idea to always add the scroll bar. So, I hope you understood this. Why do you have to add the scroll bar here? Now, if I have not wrapped the white space here. Let us say, if I come to my code, and you write here, I will do the white space no wrap. So, what will happen if you do no wrap? If you do no wrap, horizontally, it will take the whole space. And vertically, it will not drop the text. And if I do this, and I will do a little less here. Let me do a little bit of this. If I do 40, then it will be this big. And you can see the scroll bar is increasing here. That is, when I do no wrap on the white space, it means that the text does not drop down. Now, if I add ellipses in overflow, I will show you here. Ellipses. Then you will see here, I have set ellipses in overflow. So, after doing this, I can set another property. This is called text overflow. And there is an ellipsis in it. That is the value of the dots. So, you can see here. So, this is the white space no wrap and text overflow ellipsis. I hope you understood this. So, I will remove it once. I will document the format. And you understood. Here, one thing is noted that this is not overflow, it is text overflow. So, you have to remember this thing. That the overflow is different. So, you can see here. If I had hidden overflow, then I would have seen three dots. And if I had scrolled the overflow, then I would have seen three dots. You can see here. Because I have told text overflow here. That here, you can do ellipses. And if I remove this ellipsis, then you can see here, it has scrolled. I hope you have understood this. How can you use text overflow property? After this, there is another value. Overflow clip. Overflow clip and overflow hidden. Almost the same. The difference is that the clip is programmatically scrolling. It also disables. If you have put an overflow clip, then you cannot scroll programmatically. Now, the overflow can be handled individually. Like, I will increase the text. And in fact, I will do one thing here. That I have no wrapped white space. I will remove it. Because I want my content to look like this. Because I have done overflow auto. That means, I am not doing overflow. To overflow, I will reduce the height. I will reduce the width of it. Or I will reduce the width of it. I will reduce the width of it. Now, I can control overflow X and overflow Y. So, I can say that do overflow X to hidden. But if overflow Y, then scroll. So, I can put these properties individually. And individually, you can see that overflow X and overflow Y. I am hidden the overflow X and I am scrolling the overflow Y. If I hidden the overflow Y, then it will hide. Whatever was there, it will hide. If I hide the overflow Y, then overflow X and overflow Y. Overflow can be written as a short-end. If I write these three words and write something like this. That the overflow is hidden in X and overflow Y. So, you can see here that it is auto in Y and hidden in X. But if I reverse it, I say auto in Y and hidden in X. So, you can see here that it is hidden in Y. So, here it is auto in X and hidden in Y. So, the first one is X and the second one is Y. Now, many people will ask, how do I remember So, you can see here that you don't need to remember anything. If you scroll here and then hide it here then overflow X you scrolled and you can see the scroll bar. And here also, if you scroll then you can see the scroll bar here. I will recommend auto because what is auto? If the need for the scroll bar then it puts the scroll bar. Otherwise, it doesn't put the scroll bar. What does it do? It doesn't put the scroll bar. Okay, I hope you understood. So, that was all about the scrolling and overflow. I hope you understood how to add scroll bars. We will use it a lot when we will make real-world websites. If you haven't made it yet, then click here and click on the bookmark. And I am regularly updating the source code on GitHub. I hope you are getting it. Thank you so much for watching this video. And I will see you next time. Bye."
+}

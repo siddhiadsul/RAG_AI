@@ -1,0 +1,2441 @@
+{
+    "chunks": [
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 0.0,
+            "end": 4.0,
+            "text": " In JavaScript, the concept of Async await is very important."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 4.0,
+            "end": 10.0,
+            "text": " You will see a big codebase of any type of async await implementation."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 10.0,
+            "end": 18.0,
+            "text": " In this video, we will see why Async await is so important and why it makes things much easier when it comes to dealing with promises."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 18.0,
+            "end": 22.0,
+            "text": " And why we prefer Async await in our projects."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 22.0,
+            "end": 26.0,
+            "text": " If you like this video, please comment below and let us know in the comment section."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 26.0,
+            "end": 30.0,
+            "text": " Let's roll the intro in the computer screen."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 37.0,
+            "end": 42.0,
+            "text": " In this video, I will explain all the concepts in this video."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 42.0,
+            "end": 47.0,
+            "text": " If you have seen this video, then if you had any problem in the previous video, then it would have ended."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 47.0,
+            "end": 51.0,
+            "text": " I will give you the guarantee of this video."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 51.0,
+            "end": 55.0,
+            "text": " But I will give you the guarantee of this video."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 55.0,
+            "end": 59.0,
+            "text": " I will start with this guarantee and the whole effort."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 59.0,
+            "end": 63.0,
+            "text": " I have made a folder here and I will quickly open it and make an index.html."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 63.0,
+            "end": 67.0,
+            "text": " So what is promise?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 67.0,
+            "end": 71.0,
+            "text": " We have passed a callback function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 71.0,
+            "end": 75.0,
+            "text": " So what is promise?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 75.0,
+            "end": 79.0,
+            "text": " I will quickly toggle the word app and show you what is promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 79.0,
+            "end": 83.0,
+            "text": " I will put script colon src and script.js."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 83.0,
+            "end": 87.0,
+            "text": " I will make script.js."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 87.0,
+            "end": 91.0,
+            "text": " Suppose I have a function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 91.0,
+            "end": 95.0,
+            "text": " And that is getData."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 95.0,
+            "end": 99.0,
+            "text": " So this getData function will bring data from the server or not."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 99.0,
+            "end": 103.0,
+            "text": " How long will it take to get data?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 103.0,
+            "end": 107.0,
+            "text": " I am doing console.log loading modules."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 107.0,
+            "end": 111.0,
+            "text": " I am doing console.log loading modules."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 111.0,
+            "end": 115.0,
+            "text": " I am doing console.log loading modules."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 115.0,
+            "end": 119.0,
+            "text": " I am doing something else."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 119.0,
+            "end": 123.0,
+            "text": " So my code is running from bottom to bottom."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 123.0,
+            "end": 127.0,
+            "text": " Now I have to load data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 127.0,
+            "end": 131.0,
+            "text": " You have to understand this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 131.0,
+            "end": 135.0,
+            "text": " Now process data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 135.0,
+            "end": 139.0,
+            "text": " Now we know what JavaScript does."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 139.0,
+            "end": 143.0,
+            "text": " Now you have loaded data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 143.0,
+            "end": 147.0,
+            "text": " Now you want process data only when you load it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 147.0,
+            "end": 151.0,
+            "text": " But I want load data to wait."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 151.0,
+            "end": 155.0,
+            "text": " Because how will the process data be?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 155.0,
+            "end": 159.0,
+            "text": " So we have to load a wait."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 159.0,
+            "end": 163.0,
+            "text": " So what will we do?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 163.0,
+            "end": 167.0,
+            "text": " GetData is equal to getData."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 167.0,
+            "end": 171.0,
+            "text": " It cannot be done in a short time."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 171.0,
+            "end": 175.0,
+            "text": " Because it will have to get data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 175.0,
+            "end": 179.0,
+            "text": " It will give you a promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 179.0,
+            "end": 183.0,
+            "text": " It will give you a promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 183.0,
+            "end": 187.0,
+            "text": " So getData will give you a promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 187.0,
+            "end": 191.0,
+            "text": " Now to simulate the promise here."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 191.0,
+            "end": 195.0,
+            "text": " We can do this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 195.0,
+            "end": 199.0,
+            "text": " So this is the way to make a promise for me."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 199.0,
+            "end": 203.0,
+            "text": " I will not make this promise forever."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 203.0,
+            "end": 207.0,
+            "text": " I will use fetch API."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 207.0,
+            "end": 211.0,
+            "text": " And I am simulating this function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 211.0,
+            "end": 215.0,
+            "text": " And I will set timeout."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 215.0,
+            "end": 219.0,
+            "text": " And I will resolve with value 455."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 219.0,
+            "end": 223.0,
+            "text": " It takes 3 seconds or 3.5 seconds."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 223.0,
+            "end": 227.0,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 227.0,
+            "end": 231.0,
+            "text": " So I will run console.log data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 231.0,
+            "end": 235.0,
+            "text": " So you will see that the data is not there."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 235.0,
+            "end": 239.0,
+            "text": " It is a promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 239.0,
+            "end": 243.0,
+            "text": " It is fulfilled later."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 243.0,
+            "end": 247.0,
+            "text": " So whenever you print a promise object, it shows the timeout."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 247.0,
+            "end": 251.0,
+            "text": " So ignore this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 251.0,
+            "end": 255.0,
+            "text": " But you should understand that it will take time to get this data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 255.0,
+            "end": 259.0,
+            "text": " Because it will take time to get this data, it is returning a promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 259.0,
+            "end": 263.0,
+            "text": " I want to keep bringing this function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 263.0,
+            "end": 267.0,
+            "text": " And I am not doing the task."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 267.0,
+            "end": 271.0,
+            "text": " I am not doing the task."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 271.0,
+            "end": 275.0,
+            "text": " So basically I want to keep asynchronous JavaScript in control."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 275.0,
+            "end": 279.0,
+            "text": " Listen to me carefully."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 279.0,
+            "end": 283.0,
+            "text": " See how JavaScript works."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 283.0,
+            "end": 287.0,
+            "text": " So this works."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 287.0,
+            "end": 291.0,
+            "text": " And this will work."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 291.0,
+            "end": 295.0,
+            "text": " And this will work."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 295.0,
+            "end": 299.0,
+            "text": " So you will see that I will reload it and everything is printed."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 299.0,
+            "end": 303.0,
+            "text": " So this promise is pending."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 303.0,
+            "end": 307.0,
+            "text": " But the code below is not stopped."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 307.0,
+            "end": 311.0,
+            "text": " So this is the benefit of asynchronous JavaScript."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 311.0,
+            "end": 315.0,
+            "text": " But I want this to be not there until the data is there."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 315.0,
+            "end": 319.0,
+            "text": " So I have one way to do this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 319.0,
+            "end": 323.0,
+            "text": " So I will say data.then when the data is there, then run this function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 323.0,
+            "end": 327.0,
+            "text": " With value."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 327.0,
+            "end": 331.0,
+            "text": " I will take v and do whatever I want to do."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 331.0,
+            "end": 335.0,
+            "text": " So I will put all this in this code."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 335.0,
+            "end": 339.0,
+            "text": " But this approach is that we have to give a callback."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 339.0,
+            "end": 343.0,
+            "text": " We gave callback function to dot then."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 343.0,
+            "end": 347.0,
+            "text": " And then it will work."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 347.0,
+            "end": 351.0,
+            "text": " I will show you this approach."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 351.0,
+            "end": 355.0,
+            "text": " So this is the way to do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 355.0,
+            "end": 359.0,
+            "text": " But this is the way to do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 359.0,
+            "end": 363.0,
+            "text": " But this is the way to do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 363.0,
+            "end": 367.0,
+            "text": " This is the way to do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 367.0,
+            "end": 371.0,
+            "text": " This filming method is used."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 371.0,
+            "end": 375.0,
+            "text": " This is the approach."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 375.0,
+            "end": 379.0,
+            "text": " But can we do it better?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 379.0,
+            "end": 383.0,
+            "text": " So this is the way to write a.sync."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 383.0,
+            "end": 387.0,
+            "text": " I will write it and do the format document."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 387.0,
+            "end": 391.0,
+            "text": " I will do it like this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 391.0,
+            "end": 395.0,
+            "text": " So I want this function to stop here."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 395.0,
+            "end": 399.0,
+            "text": " So I can make this function async."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 399.0,
+            "end": 403.0,
+            "text": " Async function will work in the background."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 403.0,
+            "end": 407.0,
+            "text": " So the benefit of making a.sync function is that"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 407.0,
+            "end": 411.0,
+            "text": " it will work in the background."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 411.0,
+            "end": 415.0,
+            "text": " I mean this is the way to do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 415.0,
+            "end": 419.0,
+            "text": " This is the way to do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 419.0,
+            "end": 423.0,
+            "text": " So I will show you everything."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 423.0,
+            "end": 427.0,
+            "text": " So I have reloaded it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 427.0,
+            "end": 431.0,
+            "text": " So you can see everything."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 431.0,
+            "end": 435.0,
+            "text": " But I want to wait for this async function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 435.0,
+            "end": 439.0,
+            "text": " So I will wait for this async function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 439.0,
+            "end": 443.0,
+            "text": " But to wait for it, I will have to make another function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 443.0,
+            "end": 447.0,
+            "text": " I will have to wrap it in a function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 447.0,
+            "end": 451.0,
+            "text": " So I will make a main function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 451.0,
+            "end": 455.0,
+            "text": " I will do it so that it is easier to wrap."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 455.0,
+            "end": 459.0,
+            "text": " So I have wrapped all the code."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 459.0,
+            "end": 463.0,
+            "text": " I have wrapped it in a main function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 463.0,
+            "end": 467.0,
+            "text": " So I have wrapped it in a main function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 467.0,
+            "end": 471.0,
+            "text": " After wrapping this function,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 471.0,
+            "end": 475.0,
+            "text": " I will make it color."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 475.0,
+            "end": 479.0,
+            "text": " So this will be the main function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 479.0,
+            "end": 483.0,
+            "text": " So you are waiting for this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 483.0,
+            "end": 487.0,
+            "text": " So this will be the end of this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 487.0,
+            "end": 491.0,
+            "text": " So this is the way to use this async function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 491.0,
+            "end": 495.0,
+            "text": " So for now, you can see that there should be an async function to use the await."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 495.0,
+            "end": 499.0,
+            "text": " So I am explaining it again."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 499.0,
+            "end": 503.0,
+            "text": " And I have kept this function here."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 503.0,
+            "end": 507.0,
+            "text": " This function will work."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 507.0,
+            "end": 511.0,
+            "text": " Now if I don't write await here, it starts running in the background."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 511.0,
+            "end": 515.0,
+            "text": " So I will wait for this async function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 515.0,
+            "end": 519.0,
+            "text": " And it will bring the value in the data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 519.0,
+            "end": 523.0,
+            "text": " So this is the end of this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 523.0,
+            "end": 527.0,
+            "text": " So I can use this async function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 527.0,
+            "end": 531.0,
+            "text": " So you should know this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 531.0,
+            "end": 535.0,
+            "text": " By the way, if you haven't accessed the nodes yet, then access them."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 535.0,
+            "end": 539.0,
+            "text": " If you don't understand, then the first question you should ask yourself is"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 539.0,
+            "end": 543.0,
+            "text": " whether you have read out the nodes."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 543.0,
+            "end": 547.0,
+            "text": " If you haven't read out the nodes, then you should be saying that I don't understand."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 547.0,
+            "end": 551.0,
+            "text": " If you haven't seen the video, then you should have written the code."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 551.0,
+            "end": 555.0,
+            "text": " If you haven't read out the nodes, then you should be saying that I don't understand."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 555.0,
+            "end": 559.0,
+            "text": " So this is the async await."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 559.0,
+            "end": 563.0,
+            "text": " So I have told you that this is a special syntax to work with promises."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 563.0,
+            "end": 567.0,
+            "text": " And nothing else."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 567.0,
+            "end": 571.0,
+            "text": " So I am explaining it again."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 571.0,
+            "end": 575.0,
+            "text": " So whenever we make a promise,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 575.0,
+            "end": 579.0,
+            "text": " we get some functions that return the promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 579.0,
+            "end": 583.0,
+            "text": " So this is the get data function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 583.0,
+            "end": 587.0,
+            "text": " So we are simulating a new promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 587.0,
+            "end": 591.0,
+            "text": " Simulate getting data from a server."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 591.0,
+            "end": 595.0,
+            "text": " So we are making a simulation."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 595.0,
+            "end": 599.0,
+            "text": " So wait for the code to run after 3 seconds."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 599.0,
+            "end": 603.0,
+            "text": " Now I will duplicate this function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 603.0,
+            "end": 607.0,
+            "text": " Why do I duplicate?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 607.0,
+            "end": 611.0,
+            "text": " Because I will convert this function to the actual function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 611.0,
+            "end": 615.0,
+            "text": " And I will tell you what fetch API is."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 615.0,
+            "end": 619.0,
+            "text": " Now I will take any dummy API and I am a big fan of JSON placeholder."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 619.0,
+            "end": 623.0,
+            "text": " JSON placeholder is a free, fake, REST API."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 623.0,
+            "end": 627.0,
+            "text": " So basically what is fetch API?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 627.0,
+            "end": 631.0,
+            "text": " Which you can use in some way."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 631.0,
+            "end": 635.0,
+            "text": " So let X is equal to, let X is equal to,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 635.0,
+            "end": 639.0,
+            "text": " fetch will return a promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 639.0,
+            "end": 643.0,
+            "text": " And then I will say dot then."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 643.0,
+            "end": 647.0,
+            "text": " And I will do that again."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 647.0,
+            "end": 651.0,
+            "text": " So this is two promises."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 651.0,
+            "end": 655.0,
+            "text": " This syntax sometimes seems confusing to people."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 655.0,
+            "end": 659.0,
+            "text": " But this is it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 659.0,
+            "end": 663.0,
+            "text": " So what is this doing?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 663.0,
+            "end": 667.0,
+            "text": " I will prove this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 667.0,
+            "end": 671.0,
+            "text": " So let me reload this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 671.0,
+            "end": 675.0,
+            "text": " This is also identifying me."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 675.0,
+            "end": 679.0,
+            "text": " Let me see what is wrong."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 679.0,
+            "end": 683.0,
+            "text": " So I am not doing any return here."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 683.0,
+            "end": 687.0,
+            "text": " So if I return 455"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 687.0,
+            "end": 691.0,
+            "text": " But here I am loading this data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 691.0,
+            "end": 695.0,
+            "text": " So if I await this, this is my casing function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 695.0,
+            "end": 699.0,
+            "text": " I will wait for this fetch API to bring this data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 699.0,
+            "end": 703.0,
+            "text": " That data will come."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 703.0,
+            "end": 707.0,
+            "text": " Then I will say let data is equal to await X.JSON."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 707.0,
+            "end": 711.0,
+            "text": " So when we do X.JSON, it takes some time to parse in JSON."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 711.0,
+            "end": 715.0,
+            "text": " And finally when we do console.log data, we get that data on this URL."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 715.0,
+            "end": 719.0,
+            "text": " So let me show you this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 719.0,
+            "end": 723.0,
+            "text": " So I will reload this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 723.0,
+            "end": 727.0,
+            "text": " I will slow the network."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 727.0,
+            "end": 731.0,
+            "text": " So first we will see this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 731.0,
+            "end": 735.0,
+            "text": " Now the data is coming from the network."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 735.0,
+            "end": 739.0,
+            "text": " And when the data is coming from the network, you will get this printable."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 739.0,
+            "end": 743.0,
+            "text": " So fetch API is used in this way."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 743.0,
+            "end": 747.0,
+            "text": " In fetch, we have get request, post request options."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 747.0,
+            "end": 751.0,
+            "text": " And to see the syntax of fetch API,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 751.0,
+            "end": 755.0,
+            "text": " you can open its MNR."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 755.0,
+            "end": 759.0,
+            "text": " And we have to wait twice for fetch API to parse."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 759.0,
+            "end": 763.0,
+            "text": " Because fetch API first returns this promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 763.0,
+            "end": 767.0,
+            "text": " And then we parse it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 767.0,
+            "end": 771.0,
+            "text": " And then we also return this promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 771.0,
+            "end": 775.0,
+            "text": " You can also parse in text."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 775.0,
+            "end": 779.0,
+            "text": " If I do this, you will see text here."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 779.0,
+            "end": 783.0,
+            "text": " I will speed up the network speed."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 783.0,
+            "end": 787.0,
+            "text": " So this is text, this is string."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 787.0,
+            "end": 791.0,
+            "text": " If you want to parse in string form, you can do this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 791.0,
+            "end": 795.0,
+            "text": " Otherwise you can parse in JSON."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 795.0,
+            "end": 799.0,
+            "text": " Because most of the data we get is in JavaScript object."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 799.0,
+            "end": 803.0,
+            "text": " And then in fetch API, you don't need to import any module."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 803.0,
+            "end": 807.0,
+            "text": " You don't need to import any module."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 807.0,
+            "end": 811.0,
+            "text": " So we made an async function that will bring data in the background."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 811.0,
+            "end": 815.0,
+            "text": " And then we did this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 815.0,
+            "end": 819.0,
+            "text": " If I don't wait for it, what will happen then?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 819.0,
+            "end": 823.0,
+            "text": " Will I get data in data? No, I will not."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 823.0,
+            "end": 827.0,
+            "text": " I will reload it and you see I am getting promise pending."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 827.0,
+            "end": 831.0,
+            "text": " So if I reload it,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 831.0,
+            "end": 835.0,
+            "text": " you see promise and not data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 835.0,
+            "end": 839.0,
+            "text": " If you want to see data, I will return this data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 839.0,
+            "end": 843.0,
+            "text": " Then you will get this data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 843.0,
+            "end": 847.0,
+            "text": " So here I will reload it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 847.0,
+            "end": 851.0,
+            "text": " And the data that I have returned,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 851.0,
+            "end": 855.0,
+            "text": " I have returned a promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 855.0,
+            "end": 859.0,
+            "text": " I have not waited for this promise to be resolved."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 859.0,
+            "end": 863.0,
+            "text": " So if I want to wait for this promise to be settled,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 863.0,
+            "end": 867.0,
+            "text": " I will write a wait."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 867.0,
+            "end": 871.0,
+            "text": " Settle means resolve or reject."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 871.0,
+            "end": 875.0,
+            "text": " Resolve means promise has"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 875.0,
+            "end": 879.0,
+            "text": " processed or I will say promise has settled"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 879.0,
+            "end": 883.0,
+            "text": " successfully. See these are very important terms and"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 883.0,
+            "end": 887.0,
+            "text": " you didn't understand. Reject means promise has"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 887.0,
+            "end": 891.0,
+            "text": " not settled successfully."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 891.0,
+            "end": 895.0,
+            "text": " So I will not put this thing here."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 895.0,
+            "end": 899.0,
+            "text": " I will write it at the top."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 899.0,
+            "end": 903.0,
+            "text": " It is very important. Very few people understand."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 903.0,
+            "end": 907.0,
+            "text": " This concept is very few people understand."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 907.0,
+            "end": 911.0,
+            "text": " See we made an async function and we ran it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 911.0,
+            "end": 915.0,
+            "text": " So what we will do is we will run this and that."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 915.0,
+            "end": 919.0,
+            "text": " We will wait for the data because it will take time to arrive."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 919.0,
+            "end": 923.0,
+            "text": " So we will wait for the promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 923.0,
+            "end": 927.0,
+            "text": " So this async function is returning a promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 927.0,
+            "end": 931.0,
+            "text": " So what will happen here?"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 931.0,
+            "end": 935.0,
+            "text": " We will wait for this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 935.0,
+            "end": 939.0,
+            "text": " So here we have waited for this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 939.0,
+            "end": 943.0,
+            "text": " So this is pass as json."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 943.0,
+            "end": 947.0,
+            "text": " So pass as json."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 947.0,
+            "end": 951.0,
+            "text": " And here it will arrive."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 951.0,
+            "end": 955.0,
+            "text": " So if you wait for this, you will get a promise."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 955.0,
+            "end": 959.0,
+            "text": " But we need data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 959.0,
+            "end": 963.0,
+            "text": " So we can run a lot of data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 963.0,
+            "end": 967.0,
+            "text": " You can do this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 967.0,
+            "end": 971.0,
+            "text": " So I would like to tell you that"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 971.0,
+            "end": 975.0,
+            "text": " if you want to use the post request of fetch API,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 975.0,
+            "end": 979.0,
+            "text": " you have an example of MDN."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 979.0,
+            "end": 983.0,
+            "text": " You have to give additional options to use the post request."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 983.0,
+            "end": 987.0,
+            "text": " Now I will show you one thing."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 987.0,
+            "end": 991.0,
+            "text": " I have got this from MDN."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 991.0,
+            "end": 995.0,
+            "text": " See this is a function of post data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 995.0,
+            "end": 999.0,
+            "text": " You can give this in fetch."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 999.0,
+            "end": 1003.0,
+            "text": " If you have simple request in fetch,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1003.0,
+            "end": 1007.0,
+            "text": " then you can leave it as we have written simple in fetch."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1007.0,
+            "end": 1011.0,
+            "text": " But if you don't want to get, post, delete or any other request,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1011.0,
+            "end": 1015.0,
+            "text": " then you can specify the method."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1015.0,
+            "end": 1019.0,
+            "text": " You can specify the mode, cash, credentials, headers."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1019.0,
+            "end": 1023.0,
+            "text": " Sometimes we have to give a token in header."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1023.0,
+            "end": 1027.0,
+            "text": " So here we have specified the body as json.string."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1027.0,
+            "end": 1031.0,
+            "text": " So you can give the body as per the content type."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1031.0,
+            "end": 1035.0,
+            "text": " And if you get a template, then the data will arrive."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1035.0,
+            "end": 1039.0,
+            "text": " So I do a lot of search like this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1039.0,
+            "end": 1043.0,
+            "text": " And then I remove all the comments."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1043.0,
+            "end": 1047.0,
+            "text": " And I mostly need method post."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1047.0,
+            "end": 1051.0,
+            "text": " Content type is what I need."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1051.0,
+            "end": 1055.0,
+            "text": " And after this, I get simple work."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1055.0,
+            "end": 1059.0,
+            "text": " I remove all the comments."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1059.0,
+            "end": 1063.0,
+            "text": " I don't remember the name of the extension."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1063.0,
+            "end": 1067.0,
+            "text": " But I will write it down and document it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1067.0,
+            "end": 1071.0,
+            "text": " So if I want to cut the post request,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1071.0,
+            "end": 1075.0,
+            "text": " I will show you how to use this function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1075.0,
+            "end": 1079.0,
+            "text": " Post data is just a convenient function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1079.0,
+            "end": 1083.0,
+            "text": " For example, you can use this function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1083.0,
+            "end": 1087.0,
+            "text": " I want to show you that the json placeholder"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1087.0,
+            "end": 1091.0,
+            "text": " has many examples to use in post request."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1091.0,
+            "end": 1095.0,
+            "text": " So I will show you."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1095.0,
+            "end": 1099.0,
+            "text": " You can use this function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1099.0,
+            "end": 1103.0,
+            "text": " So to use this function,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1103.0,
+            "end": 1107.0,
+            "text": " they have also given an example."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1107.0,
+            "end": 1111.0,
+            "text": " If you want to do this,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1111.0,
+            "end": 1115.0,
+            "text": " then you can do this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1115.0,
+            "end": 1119.0,
+            "text": " But I am telling you that when you work on production projects,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1119.0,
+            "end": 1123.0,
+            "text": " you will need such examples."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1123.0,
+            "end": 1127.0,
+            "text": " But for now, I will do the post request."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1127.0,
+            "end": 1131.0,
+            "text": " I will document the format."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1131.0,
+            "end": 1135.0,
+            "text": " I will add it like this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1135.0,
+            "end": 1139.0,
+            "text": " I will do it like this."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1139.0,
+            "end": 1143.0,
+            "text": " If I reload it,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1143.0,
+            "end": 1147.0,
+            "text": " it says x.json is not a function."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1147.0,
+            "end": 1151.0,
+            "text": " So I have done the application json."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1151.0,
+            "end": 1155.0,
+            "text": " I have made a post request."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1155.0,
+            "end": 1159.0,
+            "text": " I am not getting data json."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1159.0,
+            "end": 1163.0,
+            "text": " But I think it is getting data json."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1163.0,
+            "end": 1167.0,
+            "text": " I will have to wait for it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1167.0,
+            "end": 1171.0,
+            "text": " I will have to wait for it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1171.0,
+            "end": 1175.0,
+            "text": " I will wait for it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1175.0,
+            "end": 1179.0,
+            "text": " Now I am getting the object."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1179.0,
+            "end": 1183.0,
+            "text": " You can do the post request, the delete request,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1183.0,
+            "end": 1187.0,
+            "text": " If you don't know what is the post request,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1187.0,
+            "end": 1191.0,
+            "text": " then you can do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1191.0,
+            "end": 1195.0,
+            "text": " If you are accessing this node,"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1195.0,
+            "end": 1199.0,
+            "text": " then you can do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1199.0,
+            "end": 1203.0,
+            "text": " If you are accessing the website, then you can do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1203.0,
+            "end": 1207.0,
+            "text": " You can submit the post request data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1207.0,
+            "end": 1211.0,
+            "text": " You can do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1211.0,
+            "end": 1215.0,
+            "text": " You can do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1215.0,
+            "end": 1219.0,
+            "text": " You can do it."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1219.0,
+            "end": 1223.0,
+            "text": " You can submit the file as well as the post request data."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1223.0,
+            "end": 1227.0,
+            "text": " You can submit files as well as the file."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1227.0,
+            "end": 1231.0,
+            "text": " You can submit way as per your request."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1231.0,
+            "end": 1235.0,
+            "text": " But you can resell a lot of data due to post requests."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1235.0,
+            "end": 1239.0,
+            "text": " Some of customers ours is a complex request like login or post request."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1239.0,
+            "end": 1243.0,
+            "text": " So for security problem, Ductis is done."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1243.0,
+            "end": 1247.0,
+            "text": " There is an options request for the process."
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1247.0,
+            "end": 1251.0,
+            "text": " I will not go into detail in this video"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1251.0,
+            "end": 1255.0,
+            "text": " Basically, there is a request on the server to know what is permitted and what is not"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1255.0,
+            "end": 1259.0,
+            "text": " This is a small request, so it is sent as an option request"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1259.0,
+            "end": 1263.0,
+            "text": " Before performing a big operation on the server, it is not available"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1263.0,
+            "end": 1267.0,
+            "text": " I will not go into much of the complications, when we will make the projects"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1267.0,
+            "end": 1271.0,
+            "text": " I will tell you the actual usage of the complication"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1271.0,
+            "end": 1275.0,
+            "text": " You will enjoy it, you may not enjoy it as much as the theory"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1275.0,
+            "end": 1279.0,
+            "text": " I believe that the concept of promise is difficult to grasp"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1279.0,
+            "end": 1283.0,
+            "text": " I also grasped it, and today's day, I don't have any problem"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1283.0,
+            "end": 1287.0,
+            "text": " It is very easy, it is very easy"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1287.0,
+            "end": 1291.0,
+            "text": " It is a promise of code execution, it is thrown in the background"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1291.0,
+            "end": 1295.0,
+            "text": " When it is done, you will take the value from that object"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1295.0,
+            "end": 1299.0,
+            "text": " There is one object that is referencing the code that is going to run in the background"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1299.0,
+            "end": 1303.0,
+            "text": " When the code runs, you take the value from it"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1303.0,
+            "end": 1307.0,
+            "text": " You can know whether it is rejected or fulfilled"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1307.0,
+            "end": 1311.0,
+            "text": " You can understand it as a reference"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1311.0,
+            "end": 1315.0,
+            "text": " You will get the code after doing it"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1315.0,
+            "end": 1319.0,
+            "text": " If you are going to ask me a question, I will put it in the promise"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1319.0,
+            "end": 1323.0,
+            "text": " You will not get the comment"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1323.0,
+            "end": 1327.0,
+            "text": " I have written so many codes, if you have not written it, then the biggest problem is here"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1327.0,
+            "end": 1331.0,
+            "text": " The biggest problem is here"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1331.0,
+            "end": 1335.0,
+            "text": " You can't understand any paid book, paid teacher"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1335.0,
+            "end": 1339.0,
+            "text": " What is the promise until you write it yourself"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1339.0,
+            "end": 1343.0,
+            "text": " You should understand it as soon as possible"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1343.0,
+            "end": 1347.0,
+            "text": " You should do your best"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1347.0,
+            "end": 1351.0,
+            "text": " The day you understand it, you feel that you are right"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1351.0,
+            "end": 1355.0,
+            "text": " You should write the code, you should take the laptop, or the replete"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1355.0,
+            "end": 1359.0,
+            "text": " If you have a laptop, well and good"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1359.0,
+            "end": 1363.0,
+            "text": " Then you should do it in the laptop"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1363.0,
+            "end": 1367.0,
+            "text": " So when you use all these things, you will understand it clearly"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1367.0,
+            "end": 1371.0,
+            "text": " But I hope that I have explained the promise in this video"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1371.0,
+            "end": 1375.0,
+            "text": " I want you to write the comment"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1375.0,
+            "end": 1379.0,
+            "text": " The rest is on practice"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1379.0,
+            "end": 1383.0,
+            "text": " You will not see the clarity video on your mobile"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1383.0,
+            "end": 1387.0,
+            "text": " I will go ahead without lecture"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1387.0,
+            "end": 1391.0,
+            "text": " You will get all the updated codes on your laptop"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1391.0,
+            "end": 1395.0,
+            "text": " When this video is uploaded, you will get all the updated codes on your laptop"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1395.0,
+            "end": 1399.0,
+            "text": " That's all for now, thank you so much for watching this video"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1399.0,
+            "end": 1403.0,
+            "text": " I will see you next time"
+        },
+        {
+            "number": "76",
+            "title": "Async Await & Fetch API in JavaScript with Examples",
+            "start": 1417.0,
+            "end": 1421.0,
+            "text": " Thank you for watching this video"
+        }
+    ],
+    "text": " In JavaScript, the concept of Async await is very important. You will see a big codebase of any type of async await implementation. In this video, we will see why Async await is so important and why it makes things much easier when it comes to dealing with promises. And why we prefer Async await in our projects. If you like this video, please comment below and let us know in the comment section. Let's roll the intro in the computer screen. In this video, I will explain all the concepts in this video. If you have seen this video, then if you had any problem in the previous video, then it would have ended. I will give you the guarantee of this video. But I will give you the guarantee of this video. I will start with this guarantee and the whole effort. I have made a folder here and I will quickly open it and make an index.html. So what is promise? We have passed a callback function. So what is promise? I will quickly toggle the word app and show you what is promise. I will put script colon src and script.js. I will make script.js. Suppose I have a function. And that is getData. So this getData function will bring data from the server or not. How long will it take to get data? I am doing console.log loading modules. I am doing console.log loading modules. I am doing console.log loading modules. I am doing something else. So my code is running from bottom to bottom. Now I have to load data. You have to understand this. Now process data. Now we know what JavaScript does. Now you have loaded data. Now you want process data only when you load it. But I want load data to wait. Because how will the process data be? So we have to load a wait. So what will we do? GetData is equal to getData. It cannot be done in a short time. Because it will have to get data. It will give you a promise. It will give you a promise. So getData will give you a promise. Now to simulate the promise here. We can do this. So this is the way to make a promise for me. I will not make this promise forever. I will use fetch API. And I am simulating this function. And I will set timeout. And I will resolve with value 455. It takes 3 seconds or 3.5 seconds. So what will happen? So I will run console.log data. So you will see that the data is not there. It is a promise. It is fulfilled later. So whenever you print a promise object, it shows the timeout. So ignore this. But you should understand that it will take time to get this data. Because it will take time to get this data, it is returning a promise. I want to keep bringing this function. And I am not doing the task. I am not doing the task. So basically I want to keep asynchronous JavaScript in control. Listen to me carefully. See how JavaScript works. So this works. And this will work. And this will work. So you will see that I will reload it and everything is printed. So this promise is pending. But the code below is not stopped. So this is the benefit of asynchronous JavaScript. But I want this to be not there until the data is there. So I have one way to do this. So I will say data.then when the data is there, then run this function. With value. I will take v and do whatever I want to do. So I will put all this in this code. But this approach is that we have to give a callback. We gave callback function to dot then. And then it will work. I will show you this approach. So this is the way to do it. But this is the way to do it. But this is the way to do it. This is the way to do it. This filming method is used. This is the approach. But can we do it better? So this is the way to write a.sync. I will write it and do the format document. I will do it like this. So I want this function to stop here. So I can make this function async. Async function will work in the background. So the benefit of making a.sync function is that it will work in the background. I mean this is the way to do it. This is the way to do it. So I will show you everything. So I have reloaded it. So you can see everything. But I want to wait for this async function. So I will wait for this async function. But to wait for it, I will have to make another function. I will have to wrap it in a function. So I will make a main function. I will do it so that it is easier to wrap. So I have wrapped all the code. I have wrapped it in a main function. So I have wrapped it in a main function. After wrapping this function, I will make it color. So this will be the main function. So you are waiting for this. So this will be the end of this. So this is the way to use this async function. So for now, you can see that there should be an async function to use the await. So I am explaining it again. And I have kept this function here. This function will work. Now if I don't write await here, it starts running in the background. So I will wait for this async function. And it will bring the value in the data. So this is the end of this. So I can use this async function. So you should know this. By the way, if you haven't accessed the nodes yet, then access them. If you don't understand, then the first question you should ask yourself is whether you have read out the nodes. If you haven't read out the nodes, then you should be saying that I don't understand. If you haven't seen the video, then you should have written the code. If you haven't read out the nodes, then you should be saying that I don't understand. So this is the async await. So I have told you that this is a special syntax to work with promises. And nothing else. So I am explaining it again. So whenever we make a promise, we get some functions that return the promise. So this is the get data function. So we are simulating a new promise. Simulate getting data from a server. So we are making a simulation. So wait for the code to run after 3 seconds. Now I will duplicate this function. Why do I duplicate? Because I will convert this function to the actual function. And I will tell you what fetch API is. Now I will take any dummy API and I am a big fan of JSON placeholder. JSON placeholder is a free, fake, REST API. So basically what is fetch API? Which you can use in some way. So let X is equal to, let X is equal to, fetch will return a promise. And then I will say dot then. And I will do that again. So this is two promises. This syntax sometimes seems confusing to people. But this is it. So what is this doing? I will prove this. So let me reload this. This is also identifying me. Let me see what is wrong. So I am not doing any return here. So if I return 455 But here I am loading this data. So if I await this, this is my casing function. I will wait for this fetch API to bring this data. That data will come. Then I will say let data is equal to await X.JSON. So when we do X.JSON, it takes some time to parse in JSON. And finally when we do console.log data, we get that data on this URL. So let me show you this. So I will reload this. I will slow the network. So first we will see this. Now the data is coming from the network. And when the data is coming from the network, you will get this printable. So fetch API is used in this way. In fetch, we have get request, post request options. And to see the syntax of fetch API, you can open its MNR. And we have to wait twice for fetch API to parse. Because fetch API first returns this promise. And then we parse it. And then we also return this promise. You can also parse in text. If I do this, you will see text here. I will speed up the network speed. So this is text, this is string. If you want to parse in string form, you can do this. Otherwise you can parse in JSON. Because most of the data we get is in JavaScript object. And then in fetch API, you don't need to import any module. You don't need to import any module. So we made an async function that will bring data in the background. And then we did this. If I don't wait for it, what will happen then? Will I get data in data? No, I will not. I will reload it and you see I am getting promise pending. So if I reload it, you see promise and not data. If you want to see data, I will return this data. Then you will get this data. So here I will reload it. And the data that I have returned, I have returned a promise. I have not waited for this promise to be resolved. So if I want to wait for this promise to be settled, I will write a wait. Settle means resolve or reject. Resolve means promise has processed or I will say promise has settled successfully. See these are very important terms and you didn't understand. Reject means promise has not settled successfully. So I will not put this thing here. I will write it at the top. It is very important. Very few people understand. This concept is very few people understand. See we made an async function and we ran it. So what we will do is we will run this and that. We will wait for the data because it will take time to arrive. So we will wait for the promise. So this async function is returning a promise. So what will happen here? We will wait for this. So here we have waited for this. So this is pass as json. So pass as json. And here it will arrive. So if you wait for this, you will get a promise. But we need data. So we can run a lot of data. You can do this. So I would like to tell you that if you want to use the post request of fetch API, you have an example of MDN. You have to give additional options to use the post request. Now I will show you one thing. I have got this from MDN. See this is a function of post data. You can give this in fetch. If you have simple request in fetch, then you can leave it as we have written simple in fetch. But if you don't want to get, post, delete or any other request, then you can specify the method. You can specify the mode, cash, credentials, headers. Sometimes we have to give a token in header. So here we have specified the body as json.string. So you can give the body as per the content type. And if you get a template, then the data will arrive. So I do a lot of search like this. And then I remove all the comments. And I mostly need method post. Content type is what I need. And after this, I get simple work. I remove all the comments. I don't remember the name of the extension. But I will write it down and document it. So if I want to cut the post request, I will show you how to use this function. Post data is just a convenient function. For example, you can use this function. I want to show you that the json placeholder has many examples to use in post request. So I will show you. You can use this function. So to use this function, they have also given an example. If you want to do this, then you can do this. But I am telling you that when you work on production projects, you will need such examples. But for now, I will do the post request. I will document the format. I will add it like this. I will do it like this. If I reload it, it says x.json is not a function. So I have done the application json. I have made a post request. I am not getting data json. But I think it is getting data json. I will have to wait for it. I will have to wait for it. I will wait for it. Now I am getting the object. You can do the post request, the delete request, If you don't know what is the post request, then you can do it. If you are accessing this node, then you can do it. If you are accessing the website, then you can do it. You can submit the post request data. You can do it. You can do it. You can do it. You can submit the file as well as the post request data. You can submit files as well as the file. You can submit way as per your request. But you can resell a lot of data due to post requests. Some of customers ours is a complex request like login or post request. So for security problem, Ductis is done. There is an options request for the process. I will not go into detail in this video Basically, there is a request on the server to know what is permitted and what is not This is a small request, so it is sent as an option request Before performing a big operation on the server, it is not available I will not go into much of the complications, when we will make the projects I will tell you the actual usage of the complication You will enjoy it, you may not enjoy it as much as the theory I believe that the concept of promise is difficult to grasp I also grasped it, and today's day, I don't have any problem It is very easy, it is very easy It is a promise of code execution, it is thrown in the background When it is done, you will take the value from that object There is one object that is referencing the code that is going to run in the background When the code runs, you take the value from it You can know whether it is rejected or fulfilled You can understand it as a reference You will get the code after doing it If you are going to ask me a question, I will put it in the promise You will not get the comment I have written so many codes, if you have not written it, then the biggest problem is here The biggest problem is here You can't understand any paid book, paid teacher What is the promise until you write it yourself You should understand it as soon as possible You should do your best The day you understand it, you feel that you are right You should write the code, you should take the laptop, or the replete If you have a laptop, well and good Then you should do it in the laptop So when you use all these things, you will understand it clearly But I hope that I have explained the promise in this video I want you to write the comment The rest is on practice You will not see the clarity video on your mobile I will go ahead without lecture You will get all the updated codes on your laptop When this video is uploaded, you will get all the updated codes on your laptop That's all for now, thank you so much for watching this video I will see you next time Thank you for watching this video"
+}

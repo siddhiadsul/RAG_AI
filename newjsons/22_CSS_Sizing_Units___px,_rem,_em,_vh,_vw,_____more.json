@@ -1,0 +1,999 @@
+{
+    "chunks": [
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 0.0,
+            "end": 23.1,
+            "text": " In CSS, you will get different sizes of units.  You will get pixels, VH, VW, RAM, M.  Which unit you want to use, which one is the best, which one to avoid, and what does this unit mean?  This is the topic of this video. Let's go to the computer screen.  I am really very excited. Let's roll the intro."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 31.0,
+            "end": 48.0,
+            "text": " So, this is the match of my computer screen.  And the things that I am going to tell you today are very dangerous and fun to learn.  Because its use is so much of sizing.  It is so much of use that you can make any website.  It will always be good to know about sizing."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 48.0,
+            "end": 63.0,
+            "text": " Or I will shift right click and after that I will make a new folder.  In fact, to make a new folder, I will do something like this.  I will do this and after that I will shift right click and open with code.  I will make an index.htm file.  And here I will tell you."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 63.0,
+            "end": 78.0,
+            "text": " So, if you have a box, I have written a box.  And here it says this is a box.  I have given a basic style in this.  I have given a box, give a border in it.  Two pixels, solid black."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 78.0,
+            "end": 91.0,
+            "text": " And its width is 233 pixels.  So, what are pixels?  One unit is used here.  Is it only a unit named pixel? No.  We have a lot of units to use in CSS."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 91.0,
+            "end": 106.0,
+            "text": " You can use any type of unit.  And when to use which unit?  It depends on what you are doing.  For example, if you want to set your height according to the viewport height.  You can do that too."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 106.0,
+            "end": 120.0,
+            "text": " And I will tell you this here.  First of all, if you are not accessing the playlist, then do it.  I am talking about it because I have access to many of the playlist.  And the source code is also written.  I am telling you this again and again."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 120.0,
+            "end": 131.0,
+            "text": " I hope you have got the source code.  I will show you by previewing it.  So, this is the box I have written.  I have given a width of 200 pixels.  You can also add black background."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 131.0,
+            "end": 151.0,
+            "text": " Sorry, add aquamarine in it.  Now, one unit is our pixel.  I will tell you about some other units.  The pixel is 196 of an inch.  If I have written 233 pixels here, then you can see that the width will be set according to it."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 151.0,
+            "end": 160.0,
+            "text": " Now, I will work here.  I will apply a universal selector.  I will apply a universal selector.  I will do m0 here.  If you write m0, then margin becomes 0."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 160.0,
+            "end": 175.0,
+            "text": " And if you write p0, then padding becomes 0.  So, margin padding by default will become 0.  Now, my monitor is 2K monitor.  2K monitor resolution.  If I look at the resolution of 2K monitor, then its width is 2048 pixels."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 175.0,
+            "end": 189.0,
+            "text": " So, if I do 2048 pixels here, then 2048 pixels.  So, you can see here that it has taken the whole width.  And a little scroll bar has also come.  Maybe a little bit light.  Because of its border."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 189.0,
+            "end": 211.0,
+            "text": " If I do box sizing, then border box.  Box sizing, border box.  And if I show you, then the horizontal scroll bar has also gone.  Now, if I inspect you and increase it to 1 pixel, then horizontal scroll bar has come.  So, exactly my width of 2048 pixels is here."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 211.0,
+            "end": 224.0,
+            "text": " I hope you understood this.  So, the width of pixel means this.  Now, if you have said that it is the width of 2048 pixels.  And if you go to a small device, which doesn't have such a big monitor,  then you have a 1080p monitor."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 224.0,
+            "end": 240.0,
+            "text": " Its default width is I think 1920 cross 1080.  That is its height is 1080 and width is 1920.  In such a way, your website code will be broken.  So, you don't want your website code to be broken.  That's why you will use a responsive unit."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 240.0,
+            "end": 253.0,
+            "text": " So, I told you a unit in the pixel.  We will use this and say, the width of this unit is 100 VW.  VW means viewport width.  That is, the width of your viewport will be as much as it takes.  What will happen if I increase it?"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 253.0,
+            "end": 265.0,
+            "text": " Obviously, if I increase it, you can see a horizontal scroll bar.  And one thing I want to show you.  As I told you in some of the videos from the beginning,  you can click here by right-licking and inspect.  You can click on this TV."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 265.0,
+            "end": 277.0,
+            "text": " And as you click on this and choose the responsive,  then you will do this.  You can't see the scroll bar.  Because the width of this unit is mapped in the VH unit.  Because the width of this unit is mapped in the VH unit."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 277.0,
+            "end": 289.0,
+            "text": " That's why you didn't get to see the horizontal scroll bar here.  So, you can do this.  Now, if I don't want to use VH,  you can see a huge advantage of using VH.  That horizontal scroll bar doesn't come here."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 289.0,
+            "end": 304.0,
+            "text": " So, sometimes you want the width of your element to be equal to the width of the viewport.  Or you want, let us say, this is ATVW.  So, here you see,  this container will come in this way.  You have to do this a lot of times."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 304.0,
+            "end": 316.0,
+            "text": " You want to center something.  Like I want to center this div.  And I want to do ATVW here.  So, what I will do in SMM is, I will auto-margin.  What does margin auto mean?"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 316.0,
+            "end": 334.0,
+            "text": " If I auto-margin auto, margin auto means,  that I want to automatically auto-margin from left to right.  And the div you have from margin auto,  because the margin automatically of left and right will be centered.  You see here, you have to auto-margin to center."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 334.0,
+            "end": 346.0,
+            "text": " But you have to keep one thing in mind.  If you auto-margin auto,  this center will be there only when it is a block-level element.  If it is an inline element, then this center will not be there.  I will show you by doing this."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 346.0,
+            "end": 359.0,
+            "text": " Suppose this box has a span.  Suppose.  Suppose this is a span.  So, first of all, you cannot put a width on it.  And second thing is, you cannot do this in this way."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 359.0,
+            "end": 368.0,
+            "text": " You cannot say this is a margin auto.  So, I will tell you the solution of this problem in the upcoming videos.  What to do?  You can center like this.  Suppose I want to make another box."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 368.0,
+            "end": 380.0,
+            "text": " I want to say that this was my nav bar.  Now I want to make a container.  And I want to give this container exactly the width.  Which I gave above.  So, if you see here, I want to give it the width."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 380.0,
+            "end": 394.0,
+            "text": " Obviously, I will do one thing.  I will apply exactly the same thing.  And maybe I want to give the margin top of 23 pixels.  So, if you have to separate horizontal and vertical margins,  then you can use margin short and property."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 394.0,
+            "end": 406.0,
+            "text": " Here, 23 pixels is the margin of top bottom.  And auto means auto from left right.  So, you see 23 pixels is the margin of top bottom.  Now, because there is nothing in this container.  I will write 56."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 406.0,
+            "end": 417.0,
+            "text": " And you will tell me in the comment why I wrote 56.  What was the reason for writing 56?  I will do format document.  And here you see that I have made two boxes.  And exactly the width of this box is the same."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 417.0,
+            "end": 427.0,
+            "text": " If I see this in an iPhone,  Suppose iPhone 12 Pro.  Actually, I don't have 12 Pro.  I have 13.  And 15 is also coming."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 427.0,
+            "end": 437.0,
+            "text": " Many people were asking for the update.  So, when it will come, they are not giving it.  They are waiting for the order.  I am waiting.  Now, you can see that it is showing in the phone."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 437.0,
+            "end": 450.0,
+            "text": " If I responsive it, it will adapt like this.  So, this is a very small taste of responsive design.  But a lot is yet to come.  We are going to do a lot of things in the perspective of responsive design.  This is not all."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 450.0,
+            "end": 461.0,
+            "text": " We will see more things in the upcoming videos.  Now, I want to tell you about VH.  If I want to say that the height of this container  will be 80% of the height of my viewport.  So, I will do 80 VH."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 461.0,
+            "end": 472.0,
+            "text": " So, 80% of height is taken.  Now, I want to say that this is 10% of the height of viewport.  So, I will do this.  I will do the height of 10 VH.  So, this is 10 VH of height."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 472.0,
+            "end": 482.0,
+            "text": " And this is 80% of the viewport height.  Now, if I change the height of viewport.  If I change the height of viewport.  Like this.  I will do it small."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 482.0,
+            "end": 492.0,
+            "text": " So, we will take 10% of viewport height.  And the lower one will take 80% of viewport height.  So, VH and VW are very important units.  Pixel is our universal unit.  We will use it."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 492.0,
+            "end": 502.0,
+            "text": " And you cannot escape from it.  You have to use it.  We will always use it.  After this, REM and M are very important units.  So, the M is E-M."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 502.0,
+            "end": 512.0,
+            "text": " So, first of all, I will tell you about M.  E-M.  Imagine the size of the container.  I say the size of the font.  Let's say 1M."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 512.0,
+            "end": 522.0,
+            "text": " Imagine that the size of the container.  The size of the font.  16 pixels.  The default is going to be compute.  I will make it more interesting."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 522.0,
+            "end": 532.0,
+            "text": " I will put a paragraph in it.  And I have written this in the lorem.  And you will know why I did this.  Now, I will put this in the font size.  I will put it in the paragraph."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 532.0,
+            "end": 542.0,
+            "text": " I will say that the size of the font.  The size of the container.  And I will make it in the font size.  I will make the font size 16 pixels.  Now, you can see the things."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 542.0,
+            "end": 552.0,
+            "text": " Where are they going?  The font size is 16 pixels.  The paragraph will inherit the font size.  If I don't write this.  Obviously, the font size will be 16 pixels."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 552.0,
+            "end": 562.0,
+            "text": " The default is 16 pixels.  If I make it 18 pixels.  It will change in 18 pixels.  You can see that it is getting a little bigger.  This is also getting bigger."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 562.0,
+            "end": 572.0,
+            "text": " So, I have changed the size of it.  Now, here.  What I will do?  I will make the font size 1M.  The computed font size."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 572.0,
+            "end": 582.0,
+            "text": " You all listen to me carefully.  Because it is very important to understand the RAM and M.  I will search for the font size in the computer.  Now, you see that 18 pixels is coming here.  The size of the paragraph is 18 pixels."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 582.0,
+            "end": 592.0,
+            "text": " Because it will inherit the container.  Some properties inherit in CSS.  Some properties inherit in CSS.  So, this property will inherit.  And you can see here."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 592.0,
+            "end": 602.0,
+            "text": " The font size is 18.  So far, so good.  You all understood.  Now, I will tell you.  If I write 1M, what will the difference be?"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 602.0,
+            "end": 612.0,
+            "text": " It doesn't matter.  18 pixels is the same.  If I make it 1.2M or 1.5M from the letter.  The font size of it.  It will be 1.5 times."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 612.0,
+            "end": 622.0,
+            "text": " The value of the font size.  It will be 1.5 times.  So, you see here.  How much is 1.5 times?  1.8 times 1.5 times is 27."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 622.0,
+            "end": 632.0,
+            "text": " Now, I will do 2.  So, you can see the calculation.  I will do 2.  If I do 2, you can see it.  You all understood."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 632.0,
+            "end": 642.0,
+            "text": " What will be the font size of the container?  The font size of the container.  It will be the same.  So, M means.  The font size of the container."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 642.0,
+            "end": 652.0,
+            "text": " The amount of the font size.  If I do 1.5M  or 2M  The amount of the font size.  The amount of the font size."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 652.0,
+            "end": 662.0,
+            "text": " The amount of the font size.  If I remove 18 pixels from here.  So, what will happen?  It will be 16 times.  The font size of the container."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 662.0,
+            "end": 672.0,
+            "text": " It will be 32 times.  If you see the value in the computer.  You will get 32.  Now, M is clear.  Let me tell you."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 672.0,
+            "end": 682.0,
+            "text": " For some weird reason  Anything can happen.  I will tell you on my website.  For any reason, I will do  the font size."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 682.0,
+            "end": 692.0,
+            "text": " I will do the font size  of 12 pixels.  The font size of the HTML  is 12 pixels.  So, what will happen?"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 692.0,
+            "end": 702.0,
+            "text": " It will be 12 pixels.  The font size of the box is inherent.  Now,  I want to know the font size of the root element.  The HTML is the root element."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 702.0,
+            "end": 712.0,
+            "text": " By the way, I will tell you.  I want to know the font size of the root element.  So, I will do 2 times.  This is my font size.  How will I do this? I will write the RAM."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 712.0,
+            "end": 722.0,
+            "text": " The RAM means the amount of the root.  The amount of the root.  So, if I do 2 RAM.  So, what will happen?  If I do 2 RAM."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 722.0,
+            "end": 732.0,
+            "text": " It will get 12 to 24 pixels.  You can see it here.  The amount of root.  Give the font size of the root.  The amount of the root."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 732.0,
+            "end": 742.0,
+            "text": " Give the amount of the root.  I hope you understood.  Look at the paragraph.  I told you.  Give the amount of 2 RAM."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 742.0,
+            "end": 752.0,
+            "text": " The amount of root.  The amount of root.  The amount of root.  If I do the same,  I will get the amount of the root."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 752.0,
+            "end": 762.0,
+            "text": " Tell me in the comment section.  Please do not do this.  You will have to comment below.  I am waiting for you.  The number of people who commented 24."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 762.0,
+            "end": 772.0,
+            "text": " You did it right.  I told you.  I know.  I will tell you.  See."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 772.0,
+            "end": 782.0,
+            "text": " The font size property is inherited.  First, you will get the head from HTML.  You will get the body from HTML.  You will get the isDiv.  What will happen to the container?"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 782.0,
+            "end": 792.0,
+            "text": " The container will be 12 pixels.  The paragraph will be 12 pixels.  Because it has not changed.  Because the font size was 12 pixels.  If I do 2M"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 792.0,
+            "end": 802.0,
+            "text": " i.e. the double of 12 is 24.  Then you will get 24.  If I do 18,  I will tell in the comment section.  What will happen to the font size?"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 802.0,
+            "end": 812.0,
+            "text": " I am telling you the answer.  The answer is 18 x 36.  The font size will be 36.  Because it will get 36.  If you still don't understand this."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 812.0,
+            "end": 822.0,
+            "text": " Then watch the video.  You will definitely understand the difference between the two.  The difference between the two.  Are these the units?  No. There are many other units."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 822.0,
+            "end": 832.0,
+            "text": " But what happens is that this is the most used unit.  And personally,  I will use these units to make my websites.  Yes. I will tell you about two units.  Women and VMAX."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 832.0,
+            "end": 842.0,
+            "text": " You already know their names.  But I will tell you practically.  What is women and VMAX?  Sometimes,  your width is bigger than the height."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 842.0,
+            "end": 852.0,
+            "text": " But your height in the phone is bigger than the width.  Whether it is bigger or not.  So if you are in the phone,  then your women will be the width.  But if you are in the computer,"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 852.0,
+            "end": 862.0,
+            "text": " then your women will be the height.  Because the height is small.  The monitor.  But the phone is the width of it.  So what is the meaning of women and VMAX?"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 862.0,
+            "end": 872.0,
+            "text": " I will tell you.  So if I say 100 women.  So 100 of  the height and width  will be the minimum."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 872.0,
+            "end": 882.0,
+            "text": " So this is the minimum.  And if this is the minimum.  I will show you.  So I will make another container.  I will write here."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 882.0,
+            "end": 892.0,
+            "text": " I made a container in the name of myCount.  I will write another container.  And here I will style myCount.  So I will write .myCount.  And here I will give it"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 892.0,
+            "end": 902.0,
+            "text": " background color red.  And I will give it color.  What should I give?  I will give it the font size.  I will give it 22 pixels."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 902.0,
+            "end": 912.0,
+            "text": " And here you see that I made another container.  Now I want to give  its width.  Women.  So I will say."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 912.0,
+            "end": 922.0,
+            "text": " So I will do 100 women.  So how much will it be?  What is the women?  Is it women height or width?  It will be for this."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 922.0,
+            "end": 932.0,
+            "text": " In this device.  I am making a video on this.  What is women?  It will be equal to VH.  So 100 women means 100 VH."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 932.0,
+            "end": 942.0,
+            "text": " For this device.  For this particular device.  So you see here.  So 100 women or 100 VH is written.  It is the same thing."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 942.0,
+            "end": 952.0,
+            "text": " Not always. In this device.  Now what happens is that  If you want.  If you want.  If you want to become VW in the computer."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 952.0,
+            "end": 962.0,
+            "text": " So you are looking for VMAX.  In complex scenarios.  You can use it.  But it is not used.  Women VMAX should be known."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 962.0,
+            "end": 972.0,
+            "text": " So if I.  Here.  I gave it the width.  By count.  It is 100 women."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 972.0,
+            "end": 982.0,
+            "text": " If I do 100 VH.  Then what will the difference be?  It will not be a difference.  It is the same thing.  What will my women do in my phone?"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 982.0,
+            "end": 992.0,
+            "text": " Will it be VH or VW?  Tell me in the comment section.  In my phone.  Will women be the height or width?  Tell me in the comment section."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 992.0,
+            "end": 1002.0,
+            "text": " What will women be in the phone?  What will women be in the device?  I hope you understand the concept of women VMAX.  So this was about women and VMAX.  Then there are many more complex units."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1002.0,
+            "end": 1012.0,
+            "text": " I am using the word complex.  Because it is not used that much.  Your websites will be made of all these units.  And the rest.  If I open the MDN docs."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1012.0,
+            "end": 1022.0,
+            "text": " CSS MDN  Docs  Reference for Units.  You will get to see many units.  Now see here."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1022.0,
+            "end": 1032.0,
+            "text": " There are Q, N, PC, PT.  You will not remember all these units.  But in this video I have told you.  That matters.  You are going to learn that matters."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1032.0,
+            "end": 1042.0,
+            "text": " And if you want a reference.  Then you can do a screenshot.  You can do a screenshot.  M is the font size of the element.  X is the font size of the element."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1042.0,
+            "end": 1052.0,
+            "text": " And there are many more units.  But as I told you.  That is the most important.  And in the same use.  You are going to get the most."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1052.0,
+            "end": 1062.0,
+            "text": " But in case you are looking for a comprehensive list.  Here is the comprehensive list for you.  And I will give you the link of this MDN.  In this source code.  You have also got the link of this MDN."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1062.0,
+            "end": 1072.0,
+            "text": " But do not read this list.  I will recommend you.  My suggestion is for you.  Because as I told you in this video.  Do not do that."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1072.0,
+            "end": 1082.0,
+            "text": " Remember so many units.  Maybe not for a normal person.  If you are a challenger.  You can do it.  People comment."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1082.0,
+            "end": 1092.0,
+            "text": " I will do it.  I am saying in normal scenarios.  That it is not possible.  I get many comments.  But you got the point."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1092.0,
+            "end": 1102.0,
+            "text": " What I am talking about.  This was all about units.  I hope you are enjoying this.  In the course of Sigma Web Development.  I want to tell you about Max Width and Min Width."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1102.0,
+            "end": 1112.0,
+            "text": " Or Max Height.  Or Min Height.  If I come here.  And I will tell you.  I want to make this container a little beautiful."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1112.0,
+            "end": 1122.0,
+            "text": " First I want to remove this background color.  And I will size the box.  And along with that.  I have put this border.  I will put it here."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1122.0,
+            "end": 1132.0,
+            "text": " And I will give this margin.  So that it becomes center.  And now it looks like this.  As you can see.  I will put the border here."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1132.0,
+            "end": 1142.0,
+            "text": " So that you can see the border.  And I will darken the color.  So I will not yellow.  I will black it.  And here you see the border."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1142.0,
+            "end": 1152.0,
+            "text": " I will copy it.  And I will give this border in my account box.  I have given this border here.  I don't need to do it properly.  But again. I have made it a V min."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1152.0,
+            "end": 1162.0,
+            "text": " 100 V min.  If I do 100 V max.  Then it will go out a little.  But that's fine.  I will do 100 VW for this width."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1162.0,
+            "end": 1172.0,
+            "text": " Sorry. I will do 80 VW.  So that confusion is not coming.  And let me do one more thing.  80 VW.  Okay."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1172.0,
+            "end": 1182.0,
+            "text": " So this is how it looks like in front of us.  Okay.  We have made a very basic website.  Friends, you can see here.  This is the new feature and this is the main content."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1182.0,
+            "end": 1192.0,
+            "text": " This website is now yours.  Now you see here.  I have written the container.  I want to tell you the point.  I want to keep this container"
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1192.0,
+            "end": 1202.0,
+            "text": " some height.  Or I will do the same thing.  I will do it in this div.  Because this is our main content of the website.  Suppose you are putting some content here."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1202.0,
+            "end": 1212.0,
+            "text": " Then your website will look like this.  Its height.  If I set the height from this.  Then you will see what will happen.  And you want your website to look like this."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1212.0,
+            "end": 1222.0,
+            "text": " Your footer is absolutely below.  So you will want this box.  There is a minimum height.  What is it?  Minimum height."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1222.0,
+            "end": 1232.0,
+            "text": " And if I put more content than that.  Then it will adjust to height.  So I will say that do one thing.  Its minimum height.  Min, bit, min, height."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1232.0,
+            "end": 1242.0,
+            "text": " Its minimum height is at least 80 VH.  Keep it.  Whether it contains content or not.  We have to keep 80 VH.  So this is its minimum height."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1242.0,
+            "end": 1252.0,
+            "text": " But there is no limit to maximum.  The more content you put in it, the more it will increase.  It will increase.  So if I put in here  a lot of Lorems."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1252.0,
+            "end": 1262.0,
+            "text": " In fact I will put in Lorems.  I don't know how many texts it is.  It is a  less text.  It is less."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1262.0,
+            "end": 1272.0,
+            "text": " So I want to fill it.  I will do Lorems 1,2,3,3.  I know it is a lot of texts.  It is a lot of texts.  And our website has been adjusted."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1272.0,
+            "end": 1282.0,
+            "text": " Our website has been adjusted.  And look. Our box has been adjusted.  Its height has been adjusted.  And the amount of content I will put in it.  It will keep on taking."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1282.0,
+            "end": 1292.0,
+            "text": " I have set its minimum height.  And same goes for min width also.  I can say that keep the minimum width.  The maximum amount of space it will take.  It will not be given."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1292.0,
+            "end": 1304.0,
+            "text": " This is how we can do it.  I hope you are enjoying it.  I will reduce the text.  I think I have done something more.  I could have done it by 999."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1304.0,
+            "end": 1314.0,
+            "text": " Could have done it.  I could have demonstrated it by 999.  And in fact if I want to do it more.  I can do it more.  But you got the point."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1314.0,
+            "end": 1324.0,
+            "text": " I will do it by 999.  You can expand it.  If you see the lorem 999.  You can expand it.  Expand."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1324.0,
+            "end": 1338.0,
+            "text": " To see that.  This container will adjust its height.  I will put a comment here.  You will get the amount of text.  You will get to see that its height is increasing."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1338.0,
+            "end": 1350.0,
+            "text": " The second container.  And it is being adjusted.  I hope you understood.  I have shown you the exhaustive list.  The exhaustive list of units."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1350.0,
+            "end": 1362.0,
+            "text": " Before I tell you one more thing.  Percentage units.  Percentage units are very important.  Percentage units means.  Suppose you did 50% width in a particular box."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1362.0,
+            "end": 1374.0,
+            "text": " This means 50% of the parent of the width.  If I give the paragraph width 50%.  Let me show you.  If I give the paragraph width 50%.  This means."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1374.0,
+            "end": 1388.0,
+            "text": " The parent of the paragraph width 50%.  So 50% is the parent of the paragraph.  So 50% of the parent width 50%.  The property of the parent.  It doesn't look everywhere."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1388.0,
+            "end": 1398.0,
+            "text": " You have to keep this in mind.  A common mistake.  People do.  Where there is no height set.  People put a height 100% in the container."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1398.0,
+            "end": 1408.0,
+            "text": " If the parent's height is not set.  They face a problem.  So always use VH and VW units.  You can use the percentage.  If you know what you are doing."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1408.0,
+            "end": 1418.0,
+            "text": " You know that the parent's width is set.  And you want to give its half or 25% width.  For example in this case.  I am giving the paragraph width 50%.  I will put a powder on it."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1418.0,
+            "end": 1428.0,
+            "text": " I will put a powder 2 pixels.  I will put a solid red here.  And you can see how it looks.  It took 50% of the parent.  Now if I put something in it."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1428.0,
+            "end": 1438.0,
+            "text": " I will put a span in it.  And I will say that.  The container, the pattern.  The span.  Make the border 2 pixels solid blue."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1438.0,
+            "end": 1448.0,
+            "text": " And make the width 50%.  So it will be 50% of the parent's width.  If I put a span in the paragraph.  Let me show you.  If I put a span."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1448.0,
+            "end": 1458.0,
+            "text": " And I write the word.  So you see here.  Here I put a span.  And I put a div.  And I didn't put a span."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1458.0,
+            "end": 1468.0,
+            "text": " I had to put a div.  I am putting a div.  Because the span is an inline element.  So it will be a little difficult.  So if I say that."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1468.0,
+            "end": 1478.0,
+            "text": " If there is a div in the pk.  Then I styled it like this.  And the problem is that.  I had to write it like this.  I will write it like this."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1478.0,
+            "end": 1488.0,
+            "text": " Why will I write it like this?  Because the immediate child will be on it.  And I wrote here.  Border 2 pixels solid blue.  Actually the thing is. We can't put a div in the paragraph."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1488.0,
+            "end": 1498.0,
+            "text": " So let me do this.  I make it div.  And make the div in it.  Instead of the parameter.  I make it div."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1498.0,
+            "end": 1508.0,
+            "text": " And let's make it div.  And now you see here.  What I want to say.  It will be visible to you.  So this 50% of its parent."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1508.0,
+            "end": 1518.0,
+            "text": " And this 50% of its parent.  What is the parent of the red box?  This outer black border box.  I hope the things are clear.  You know everything in the case of percentage."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1518.0,
+            "end": 1528.0,
+            "text": " You have the link of the rest.  You have to see a little about the rest of the units.  And I am telling you.  As much as I have told you in this video.  It's all that you need to know."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1528.0,
+            "end": 1538.0,
+            "text": " And the rest of the things.  There are so many here.  EXI, CAP, CH.  I will say very less.  1 to 2% of the websites are used."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1538.0,
+            "end": 1548.0,
+            "text": " You will increase your CSS skills.  Know about all these things.  What is the thing to read.  I hope you are enjoying the Sigma Web Development course.  And if you haven't done the playlist yet."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1548.0,
+            "end": 1558.0,
+            "text": " Then access the playlist.  Click here.  And save here.  And access the source code.  Like the video."
+        },
+        {
+            "number": "22",
+            "title": "CSS Sizing Units & px, rem, em, vh, vw, and more",
+            "start": 1558.0,
+            "end": 1570.0,
+            "text": " Thank you so much for watching this video.  And I will see you next time.  Bye."
+        }
+    ],
+    "text": " In CSS, you will get different sizes of units. You will get pixels, VH, VW, RAM, M. Which unit you want to use, which one is the best, which one to avoid, and what does this unit mean? This is the topic of this video. Let's go to the computer screen. I am really very excited. Let's roll the intro. So, this is the match of my computer screen. And the things that I am going to tell you today are very dangerous and fun to learn. Because its use is so much of sizing. It is so much of use that you can make any website. It will always be good to know about sizing. Or I will shift right click and after that I will make a new folder. In fact, to make a new folder, I will do something like this. I will do this and after that I will shift right click and open with code. I will make an index.htm file. And here I will tell you. So, if you have a box, I have written a box. And here it says this is a box. I have given a basic style in this. I have given a box, give a border in it. Two pixels, solid black. And its width is 233 pixels. So, what are pixels? One unit is used here. Is it only a unit named pixel? No. We have a lot of units to use in CSS. You can use any type of unit. And when to use which unit? It depends on what you are doing. For example, if you want to set your height according to the viewport height. You can do that too. And I will tell you this here. First of all, if you are not accessing the playlist, then do it. I am talking about it because I have access to many of the playlist. And the source code is also written. I am telling you this again and again. I hope you have got the source code. I will show you by previewing it. So, this is the box I have written. I have given a width of 200 pixels. You can also add black background. Sorry, add aquamarine in it. Now, one unit is our pixel. I will tell you about some other units. The pixel is 196 of an inch. If I have written 233 pixels here, then you can see that the width will be set according to it. Now, I will work here. I will apply a universal selector. I will apply a universal selector. I will do m0 here. If you write m0, then margin becomes 0. And if you write p0, then padding becomes 0. So, margin padding by default will become 0. Now, my monitor is 2K monitor. 2K monitor resolution. If I look at the resolution of 2K monitor, then its width is 2048 pixels. So, if I do 2048 pixels here, then 2048 pixels. So, you can see here that it has taken the whole width. And a little scroll bar has also come. Maybe a little bit light. Because of its border. If I do box sizing, then border box. Box sizing, border box. And if I show you, then the horizontal scroll bar has also gone. Now, if I inspect you and increase it to 1 pixel, then horizontal scroll bar has come. So, exactly my width of 2048 pixels is here. I hope you understood this. So, the width of pixel means this. Now, if you have said that it is the width of 2048 pixels. And if you go to a small device, which doesn't have such a big monitor, then you have a 1080p monitor. Its default width is I think 1920 cross 1080. That is its height is 1080 and width is 1920. In such a way, your website code will be broken. So, you don't want your website code to be broken. That's why you will use a responsive unit. So, I told you a unit in the pixel. We will use this and say, the width of this unit is 100 VW. VW means viewport width. That is, the width of your viewport will be as much as it takes. What will happen if I increase it? Obviously, if I increase it, you can see a horizontal scroll bar. And one thing I want to show you. As I told you in some of the videos from the beginning, you can click here by right-licking and inspect. You can click on this TV. And as you click on this and choose the responsive, then you will do this. You can't see the scroll bar. Because the width of this unit is mapped in the VH unit. Because the width of this unit is mapped in the VH unit. That's why you didn't get to see the horizontal scroll bar here. So, you can do this. Now, if I don't want to use VH, you can see a huge advantage of using VH. That horizontal scroll bar doesn't come here. So, sometimes you want the width of your element to be equal to the width of the viewport. Or you want, let us say, this is ATVW. So, here you see, this container will come in this way. You have to do this a lot of times. You want to center something. Like I want to center this div. And I want to do ATVW here. So, what I will do in SMM is, I will auto-margin. What does margin auto mean? If I auto-margin auto, margin auto means, that I want to automatically auto-margin from left to right. And the div you have from margin auto, because the margin automatically of left and right will be centered. You see here, you have to auto-margin to center. But you have to keep one thing in mind. If you auto-margin auto, this center will be there only when it is a block-level element. If it is an inline element, then this center will not be there. I will show you by doing this. Suppose this box has a span. Suppose. Suppose this is a span. So, first of all, you cannot put a width on it. And second thing is, you cannot do this in this way. You cannot say this is a margin auto. So, I will tell you the solution of this problem in the upcoming videos. What to do? You can center like this. Suppose I want to make another box. I want to say that this was my nav bar. Now I want to make a container. And I want to give this container exactly the width. Which I gave above. So, if you see here, I want to give it the width. Obviously, I will do one thing. I will apply exactly the same thing. And maybe I want to give the margin top of 23 pixels. So, if you have to separate horizontal and vertical margins, then you can use margin short and property. Here, 23 pixels is the margin of top bottom. And auto means auto from left right. So, you see 23 pixels is the margin of top bottom. Now, because there is nothing in this container. I will write 56. And you will tell me in the comment why I wrote 56. What was the reason for writing 56? I will do format document. And here you see that I have made two boxes. And exactly the width of this box is the same. If I see this in an iPhone, Suppose iPhone 12 Pro. Actually, I don't have 12 Pro. I have 13. And 15 is also coming. Many people were asking for the update. So, when it will come, they are not giving it. They are waiting for the order. I am waiting. Now, you can see that it is showing in the phone. If I responsive it, it will adapt like this. So, this is a very small taste of responsive design. But a lot is yet to come. We are going to do a lot of things in the perspective of responsive design. This is not all. We will see more things in the upcoming videos. Now, I want to tell you about VH. If I want to say that the height of this container will be 80% of the height of my viewport. So, I will do 80 VH. So, 80% of height is taken. Now, I want to say that this is 10% of the height of viewport. So, I will do this. I will do the height of 10 VH. So, this is 10 VH of height. And this is 80% of the viewport height. Now, if I change the height of viewport. If I change the height of viewport. Like this. I will do it small. So, we will take 10% of viewport height. And the lower one will take 80% of viewport height. So, VH and VW are very important units. Pixel is our universal unit. We will use it. And you cannot escape from it. You have to use it. We will always use it. After this, REM and M are very important units. So, the M is E-M. So, first of all, I will tell you about M. E-M. Imagine the size of the container. I say the size of the font. Let's say 1M. Imagine that the size of the container. The size of the font. 16 pixels. The default is going to be compute. I will make it more interesting. I will put a paragraph in it. And I have written this in the lorem. And you will know why I did this. Now, I will put this in the font size. I will put it in the paragraph. I will say that the size of the font. The size of the container. And I will make it in the font size. I will make the font size 16 pixels. Now, you can see the things. Where are they going? The font size is 16 pixels. The paragraph will inherit the font size. If I don't write this. Obviously, the font size will be 16 pixels. The default is 16 pixels. If I make it 18 pixels. It will change in 18 pixels. You can see that it is getting a little bigger. This is also getting bigger. So, I have changed the size of it. Now, here. What I will do? I will make the font size 1M. The computed font size. You all listen to me carefully. Because it is very important to understand the RAM and M. I will search for the font size in the computer. Now, you see that 18 pixels is coming here. The size of the paragraph is 18 pixels. Because it will inherit the container. Some properties inherit in CSS. Some properties inherit in CSS. So, this property will inherit. And you can see here. The font size is 18. So far, so good. You all understood. Now, I will tell you. If I write 1M, what will the difference be? It doesn't matter. 18 pixels is the same. If I make it 1.2M or 1.5M from the letter. The font size of it. It will be 1.5 times. The value of the font size. It will be 1.5 times. So, you see here. How much is 1.5 times? 1.8 times 1.5 times is 27. Now, I will do 2. So, you can see the calculation. I will do 2. If I do 2, you can see it. You all understood. What will be the font size of the container? The font size of the container. It will be the same. So, M means. The font size of the container. The amount of the font size. If I do 1.5M or 2M The amount of the font size. The amount of the font size. The amount of the font size. If I remove 18 pixels from here. So, what will happen? It will be 16 times. The font size of the container. It will be 32 times. If you see the value in the computer. You will get 32. Now, M is clear. Let me tell you. For some weird reason Anything can happen. I will tell you on my website. For any reason, I will do the font size. I will do the font size of 12 pixels. The font size of the HTML is 12 pixels. So, what will happen? It will be 12 pixels. The font size of the box is inherent. Now, I want to know the font size of the root element. The HTML is the root element. By the way, I will tell you. I want to know the font size of the root element. So, I will do 2 times. This is my font size. How will I do this? I will write the RAM. The RAM means the amount of the root. The amount of the root. So, if I do 2 RAM. So, what will happen? If I do 2 RAM. It will get 12 to 24 pixels. You can see it here. The amount of root. Give the font size of the root. The amount of the root. Give the amount of the root. I hope you understood. Look at the paragraph. I told you. Give the amount of 2 RAM. The amount of root. The amount of root. The amount of root. If I do the same, I will get the amount of the root. Tell me in the comment section. Please do not do this. You will have to comment below. I am waiting for you. The number of people who commented 24. You did it right. I told you. I know. I will tell you. See. The font size property is inherited. First, you will get the head from HTML. You will get the body from HTML. You will get the isDiv. What will happen to the container? The container will be 12 pixels. The paragraph will be 12 pixels. Because it has not changed. Because the font size was 12 pixels. If I do 2M i.e. the double of 12 is 24. Then you will get 24. If I do 18, I will tell in the comment section. What will happen to the font size? I am telling you the answer. The answer is 18 x 36. The font size will be 36. Because it will get 36. If you still don't understand this. Then watch the video. You will definitely understand the difference between the two. The difference between the two. Are these the units? No. There are many other units. But what happens is that this is the most used unit. And personally, I will use these units to make my websites. Yes. I will tell you about two units. Women and VMAX. You already know their names. But I will tell you practically. What is women and VMAX? Sometimes, your width is bigger than the height. But your height in the phone is bigger than the width. Whether it is bigger or not. So if you are in the phone, then your women will be the width. But if you are in the computer, then your women will be the height. Because the height is small. The monitor. But the phone is the width of it. So what is the meaning of women and VMAX? I will tell you. So if I say 100 women. So 100 of the height and width will be the minimum. So this is the minimum. And if this is the minimum. I will show you. So I will make another container. I will write here. I made a container in the name of myCount. I will write another container. And here I will style myCount. So I will write .myCount. And here I will give it background color red. And I will give it color. What should I give? I will give it the font size. I will give it 22 pixels. And here you see that I made another container. Now I want to give its width. Women. So I will say. So I will do 100 women. So how much will it be? What is the women? Is it women height or width? It will be for this. In this device. I am making a video on this. What is women? It will be equal to VH. So 100 women means 100 VH. For this device. For this particular device. So you see here. So 100 women or 100 VH is written. It is the same thing. Not always. In this device. Now what happens is that If you want. If you want. If you want to become VW in the computer. So you are looking for VMAX. In complex scenarios. You can use it. But it is not used. Women VMAX should be known. So if I. Here. I gave it the width. By count. It is 100 women. If I do 100 VH. Then what will the difference be? It will not be a difference. It is the same thing. What will my women do in my phone? Will it be VH or VW? Tell me in the comment section. In my phone. Will women be the height or width? Tell me in the comment section. What will women be in the phone? What will women be in the device? I hope you understand the concept of women VMAX. So this was about women and VMAX. Then there are many more complex units. I am using the word complex. Because it is not used that much. Your websites will be made of all these units. And the rest. If I open the MDN docs. CSS MDN Docs Reference for Units. You will get to see many units. Now see here. There are Q, N, PC, PT. You will not remember all these units. But in this video I have told you. That matters. You are going to learn that matters. And if you want a reference. Then you can do a screenshot. You can do a screenshot. M is the font size of the element. X is the font size of the element. And there are many more units. But as I told you. That is the most important. And in the same use. You are going to get the most. But in case you are looking for a comprehensive list. Here is the comprehensive list for you. And I will give you the link of this MDN. In this source code. You have also got the link of this MDN. But do not read this list. I will recommend you. My suggestion is for you. Because as I told you in this video. Do not do that. Remember so many units. Maybe not for a normal person. If you are a challenger. You can do it. People comment. I will do it. I am saying in normal scenarios. That it is not possible. I get many comments. But you got the point. What I am talking about. This was all about units. I hope you are enjoying this. In the course of Sigma Web Development. I want to tell you about Max Width and Min Width. Or Max Height. Or Min Height. If I come here. And I will tell you. I want to make this container a little beautiful. First I want to remove this background color. And I will size the box. And along with that. I have put this border. I will put it here. And I will give this margin. So that it becomes center. And now it looks like this. As you can see. I will put the border here. So that you can see the border. And I will darken the color. So I will not yellow. I will black it. And here you see the border. I will copy it. And I will give this border in my account box. I have given this border here. I don't need to do it properly. But again. I have made it a V min. 100 V min. If I do 100 V max. Then it will go out a little. But that's fine. I will do 100 VW for this width. Sorry. I will do 80 VW. So that confusion is not coming. And let me do one more thing. 80 VW. Okay. So this is how it looks like in front of us. Okay. We have made a very basic website. Friends, you can see here. This is the new feature and this is the main content. This website is now yours. Now you see here. I have written the container. I want to tell you the point. I want to keep this container some height. Or I will do the same thing. I will do it in this div. Because this is our main content of the website. Suppose you are putting some content here. Then your website will look like this. Its height. If I set the height from this. Then you will see what will happen. And you want your website to look like this. Your footer is absolutely below. So you will want this box. There is a minimum height. What is it? Minimum height. And if I put more content than that. Then it will adjust to height. So I will say that do one thing. Its minimum height. Min, bit, min, height. Its minimum height is at least 80 VH. Keep it. Whether it contains content or not. We have to keep 80 VH. So this is its minimum height. But there is no limit to maximum. The more content you put in it, the more it will increase. It will increase. So if I put in here a lot of Lorems. In fact I will put in Lorems. I don't know how many texts it is. It is a less text. It is less. So I want to fill it. I will do Lorems 1,2,3,3. I know it is a lot of texts. It is a lot of texts. And our website has been adjusted. Our website has been adjusted. And look. Our box has been adjusted. Its height has been adjusted. And the amount of content I will put in it. It will keep on taking. I have set its minimum height. And same goes for min width also. I can say that keep the minimum width. The maximum amount of space it will take. It will not be given. This is how we can do it. I hope you are enjoying it. I will reduce the text. I think I have done something more. I could have done it by 999. Could have done it. I could have demonstrated it by 999. And in fact if I want to do it more. I can do it more. But you got the point. I will do it by 999. You can expand it. If you see the lorem 999. You can expand it. Expand. To see that. This container will adjust its height. I will put a comment here. You will get the amount of text. You will get to see that its height is increasing. The second container. And it is being adjusted. I hope you understood. I have shown you the exhaustive list. The exhaustive list of units. Before I tell you one more thing. Percentage units. Percentage units are very important. Percentage units means. Suppose you did 50% width in a particular box. This means 50% of the parent of the width. If I give the paragraph width 50%. Let me show you. If I give the paragraph width 50%. This means. The parent of the paragraph width 50%. So 50% is the parent of the paragraph. So 50% of the parent width 50%. The property of the parent. It doesn't look everywhere. You have to keep this in mind. A common mistake. People do. Where there is no height set. People put a height 100% in the container. If the parent's height is not set. They face a problem. So always use VH and VW units. You can use the percentage. If you know what you are doing. You know that the parent's width is set. And you want to give its half or 25% width. For example in this case. I am giving the paragraph width 50%. I will put a powder on it. I will put a powder 2 pixels. I will put a solid red here. And you can see how it looks. It took 50% of the parent. Now if I put something in it. I will put a span in it. And I will say that. The container, the pattern. The span. Make the border 2 pixels solid blue. And make the width 50%. So it will be 50% of the parent's width. If I put a span in the paragraph. Let me show you. If I put a span. And I write the word. So you see here. Here I put a span. And I put a div. And I didn't put a span. I had to put a div. I am putting a div. Because the span is an inline element. So it will be a little difficult. So if I say that. If there is a div in the pk. Then I styled it like this. And the problem is that. I had to write it like this. I will write it like this. Why will I write it like this? Because the immediate child will be on it. And I wrote here. Border 2 pixels solid blue. Actually the thing is. We can't put a div in the paragraph. So let me do this. I make it div. And make the div in it. Instead of the parameter. I make it div. And let's make it div. And now you see here. What I want to say. It will be visible to you. So this 50% of its parent. And this 50% of its parent. What is the parent of the red box? This outer black border box. I hope the things are clear. You know everything in the case of percentage. You have the link of the rest. You have to see a little about the rest of the units. And I am telling you. As much as I have told you in this video. It's all that you need to know. And the rest of the things. There are so many here. EXI, CAP, CH. I will say very less. 1 to 2% of the websites are used. You will increase your CSS skills. Know about all these things. What is the thing to read. I hope you are enjoying the Sigma Web Development course. And if you haven't done the playlist yet. Then access the playlist. Click here. And save here. And access the source code. Like the video. Thank you so much for watching this video. And I will see you next time. Bye."
+}

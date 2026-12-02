@@ -1,0 +1,2609 @@
+{
+    "chunks": [
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 2.66,
+            "text": " In the previous video, I gave you a question"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 2.66,
+            "end": 5.54,
+            "text": " in which I told you that you have to do a factorial calculation"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 5.54,
+            "end": 7.4,
+            "text": " Many of you have solved it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 7.4,
+            "end": 9.8,
+            "text": " Now I will tell you the solution of it first"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 9.8,
+            "end": 13.0,
+            "text": " And after that, I will give a shoutout to all those who solved this question"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 13.0,
+            "end": 17.1,
+            "text": " Please like this video and write a sigma in the comment section"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 17.1,
+            "end": 18.6,
+            "text": " Let's go to the computer screen"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 18.6,
+            "end": 20.1,
+            "text": " Let's roll the intro"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 20.1,
+            "end": 30.1,
+            "text": " I have come to the computer screen"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 30.1,
+            "end": 33.1,
+            "text": " And I will do that which you all already know"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 33.1,
+            "end": 34.6,
+            "text": " But I will show you"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 34.6,
+            "end": 39.6,
+            "text": " And here we have reached the 69th video"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 39.6,
+            "end": 44.6,
+            "text": " And here we will make an index.html"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 44.6,
+            "end": 47.1,
+            "text": " And this problem is very easy"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 47.6,
+            "end": 53.6,
+            "text": " I already told you that how to calculate factorial"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 53.6,
+            "end": 57.1,
+            "text": " Now you can calculate factorial in two ways"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 57.1,
+            "end": 60.1,
+            "text": " And here I gave you a question"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 60.1,
+            "end": 66.1,
+            "text": " First of all, I will tell you how you can calculate factorial"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 66.1,
+            "end": 67.6,
+            "text": " There are many ways"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 67.6,
+            "end": 71.1,
+            "text": " Like here many people have used reduced method"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 71.1,
+            "end": 73.6,
+            "text": " You can also use an iterative approach"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 73.6,
+            "end": 77.1,
+            "text": " You can also use a recursive method"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 77.1,
+            "end": 80.1,
+            "text": " I am going to use a reduced method here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 80.1,
+            "end": 83.6,
+            "text": " Like all the people who have already done the reduced method"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 83.6,
+            "end": 89.1,
+            "text": " I will show you how to calculate factorial"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 89.1,
+            "end": 92.6,
+            "text": " So how can you calculate factorial here?"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 92.6,
+            "end": 95.1,
+            "text": " First of all, I will make a script"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 95.1,
+            "end": 100.1,
+            "text": " And here I will write script src and script.js"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 100.1,
+            "end": 104.1,
+            "text": " And here I will make a file called script.js"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 104.1,
+            "end": 106.1,
+            "text": " I have written let a is equal to 6"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 106.1,
+            "end": 114.1,
+            "text": " Now how I will make this a function of factorial"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 114.1,
+            "end": 116.1,
+            "text": " And I will write number here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 116.1,
+            "end": 118.1,
+            "text": " And what I am going to do is"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 118.1,
+            "end": 121.1,
+            "text": " I will calculate factorial with the number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 121.1,
+            "end": 123.1,
+            "text": " Now here I will tell you"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 123.1,
+            "end": 128.1,
+            "text": " If you write array.from and you write array and number.keys"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 128.1,
+            "end": 131.1,
+            "text": " So this will return an array"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 131.1,
+            "end": 133.1,
+            "text": " And this will be an array from 1 to n"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 133.1,
+            "end": 135.1,
+            "text": " You can make it from for loop"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 135.1,
+            "end": 138.1,
+            "text": " But this is a shortcut and I want you to learn it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 138.1,
+            "end": 141.1,
+            "text": " So if I write console.logar"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 141.1,
+            "end": 143.1,
+            "text": " And then I will show this script"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 143.1,
+            "end": 146.1,
+            "text": " So you will get to see this array in console"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 146.1,
+            "end": 148.1,
+            "text": " And here it says not found"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 148.1,
+            "end": 150.1,
+            "text": " What is the problem?"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 150.1,
+            "end": 153.1,
+            "text": " I have included script.js"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 153.1,
+            "end": 155.1,
+            "text": " I have to run factorial"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 155.1,
+            "end": 157.1,
+            "text": " I will not run factorial"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 157.1,
+            "end": 159.1,
+            "text": " I have to run it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 159.1,
+            "end": 161.1,
+            "text": " And why is this array empty?"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 161.1,
+            "end": 164.1,
+            "text": " I have written let a is equal to array.from"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 164.1,
+            "end": 168.1,
+            "text": " And here I have written number.keys"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 168.1,
+            "end": 170.1,
+            "text": " So keys is a function"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 170.1,
+            "end": 172.1,
+            "text": " So I will run it like this"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 172.1,
+            "end": 174.1,
+            "text": " And here I have got an array from 0 to 5"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 174.1,
+            "end": 178.1,
+            "text": " But I want my factorial calculation"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 178.1,
+            "end": 181.1,
+            "text": " To start from 1"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 181.1,
+            "end": 183.1,
+            "text": " So what I will do is"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 183.1,
+            "end": 185.1,
+            "text": " I have not written array.from"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 185.1,
+            "end": 187.1,
+            "text": " So I will write array.from"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 187.1,
+            "end": 189.1,
+            "text": " And here I will write"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 189.1,
+            "end": 191.1,
+            "text": " array.slice1,"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 191.1,
+            "end": 195.1,
+            "text": " So I will get from 1 to 6"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 195.1,
+            "end": 199.1,
+            "text": " Now I will write array.slice1,"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 199.1,
+            "end": 201.1,
+            "text": " And .reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 201.1,
+            "end": 205.1,
+            "text": " And here this function will return"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 205.1,
+            "end": 207.1,
+            "text": " a into b"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 207.1,
+            "end": 210.1,
+            "text": " Where a and b are two numbers"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 210.1,
+            "end": 212.1,
+            "text": " And finally I will write"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 212.1,
+            "end": 215.1,
+            "text": " Let c is equal to this"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 215.1,
+            "end": 219.1,
+            "text": " And console.log c"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 219.1,
+            "end": 222.1,
+            "text": " So here it says 720"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 222.1,
+            "end": 224.1,
+            "text": " If I write here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 224.1,
+            "end": 226.1,
+            "text": " factorial 2"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 226.1,
+            "end": 228.1,
+            "text": " Then here it says 2"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 228.1,
+            "end": 229.1,
+            "text": " If I write here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 229.1,
+            "end": 230.1,
+            "text": " factorial 4"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 230.1,
+            "end": 231.1,
+            "text": " Then here it says 24"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 231.1,
+            "end": 233.1,
+            "text": " And here it says multiply"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 233.1,
+            "end": 234.1,
+            "text": " How is this working?"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 234.1,
+            "end": 236.1,
+            "text": " If you think I have written it in air"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 236.1,
+            "end": 237.1,
+            "text": " I will tell you this"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 237.1,
+            "end": 239.1,
+            "text": " First of all I have written an array"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 239.1,
+            "end": 241.1,
+            "text": " In a shortcut method you have told"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 241.1,
+            "end": 244.1,
+            "text": " 95% don't know how to write an array"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 244.1,
+            "end": 247.1,
+            "text": " But if we write array.from"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 247.1,
+            "end": 249.1,
+            "text": " That means we want to write an array"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 249.1,
+            "end": 251.1,
+            "text": " Then I will say array of these numbers"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 251.1,
+            "end": 254.1,
+            "text": " Write it from keys 0,1 to 3,4"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 254.1,
+            "end": 256.1,
+            "text": " So from 0 to 1"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 256.1,
+            "end": 257.1,
+            "text": " It becomes an array"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 257.1,
+            "end": 259.1,
+            "text": " But I have written it from 1 to 1"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 259.1,
+            "end": 260.1,
+            "text": " Because I want to start from 1"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 260.1,
+            "end": 262.1,
+            "text": " And I have switched off the 0 one"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 262.1,
+            "end": 264.1,
+            "text": " So what have I done till here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 264.1,
+            "end": 266.1,
+            "text": " That I have written an array"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 266.1,
+            "end": 268.1,
+            "text": " Which is going from 1 to this number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 268.1,
+            "end": 270.1,
+            "text": " Then I have used the reduced method"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 270.1,
+            "end": 272.1,
+            "text": " And given a function which is multiplying"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 272.1,
+            "end": 274.1,
+            "text": " And returning it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 274.1,
+            "end": 276.1,
+            "text": " Done, it is equal"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 276.1,
+            "end": 277.1,
+            "text": " Write it in the comment"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 277.1,
+            "end": 278.1,
+            "text": " Ok, I have written it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 278.1,
+            "end": 280.1,
+            "text": " Ok, listen ahead"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 280.1,
+            "end": 282.1,
+            "text": " Finally I have stored it in C"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 282.1,
+            "end": 283.1,
+            "text": " And that's it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 283.1,
+            "end": 284.1,
+            "text": " I will remove these console logs"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 284.1,
+            "end": 285.1,
+            "text": " Because I don't want"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 285.1,
+            "end": 287.1,
+            "text": " I have these console logs in this function"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 287.1,
+            "end": 288.1,
+            "text": " I will write here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 288.1,
+            "end": 290.1,
+            "text": " Return a into b"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 290.1,
+            "end": 291.1,
+            "text": " Return c"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 291.1,
+            "end": 293.1,
+            "text": " That means the factorial function"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 293.1,
+            "end": 294.1,
+            "text": " Will return c"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 294.1,
+            "end": 296.1,
+            "text": " And the method in the reduced"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 296.1,
+            "end": 297.1,
+            "text": " It is returning a into b"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 297.1,
+            "end": 299.1,
+            "text": " You can write this function in this way"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 299.1,
+            "end": 301.1,
+            "text": " That return a,b"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 301.1,
+            "end": 303.1,
+            "text": " And return a star b"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 303.1,
+            "end": 305.1,
+            "text": " You can write it directly"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 305.1,
+            "end": 307.1,
+            "text": " You can write a star b here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 307.1,
+            "end": 309.1,
+            "text": " You can do this"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 309.1,
+            "end": 311.1,
+            "text": " You can remove it from here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 311.1,
+            "end": 313.1,
+            "text": " And write return a star b"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 313.1,
+            "end": 314.1,
+            "text": " That will also work"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 314.1,
+            "end": 316.1,
+            "text": " But this is a shortcut"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 316.1,
+            "end": 318.1,
+            "text": " You can use it if you want"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 318.1,
+            "end": 319.1,
+            "text": " Or you can't"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 319.1,
+            "end": 320.1,
+            "text": " This is the shortcut of the arrow function"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 320.1,
+            "end": 322.1,
+            "text": " That means you can remove this bracket"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 322.1,
+            "end": 324.1,
+            "text": " And you can write the single liner"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 324.1,
+            "end": 325.1,
+            "text": " And it will return automatically"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 325.1,
+            "end": 327.1,
+            "text": " You don't need to write return"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 327.1,
+            "end": 328.1,
+            "text": " Ok, good"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 328.1,
+            "end": 330.1,
+            "text": " So this is our factorial"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 330.1,
+            "end": 331.1,
+            "text": " Using reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 331.1,
+            "end": 333.1,
+            "text": " Now I will make it in the name of factorial for loop"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 333.1,
+            "end": 336.1,
+            "text": " Factorial function"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 336.1,
+            "end": 338.1,
+            "text": " I will make it in the name of fact for"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 338.1,
+            "end": 340.1,
+            "text": " Function because"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 340.1,
+            "end": 341.1,
+            "text": " Function on"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 341.1,
+            "end": 342.1,
+            "text": " Ok"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 342.1,
+            "end": 344.1,
+            "text": " And what I will do here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 344.1,
+            "end": 346.1,
+            "text": " I will write number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 346.1,
+            "end": 347.1,
+            "text": " You will get the number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 347.1,
+            "end": 348.1,
+            "text": " And what I will do here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 348.1,
+            "end": 349.1,
+            "text": " I will write for"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 349.1,
+            "end": 352.1,
+            "text": " And here I will use a traditional for loop"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 352.1,
+            "end": 353.1,
+            "text": " And here I will write"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 353.1,
+            "end": 356.1,
+            "text": " I is less than number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 356.1,
+            "end": 358.1,
+            "text": " And less than equal to number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 358.1,
+            "end": 360.1,
+            "text": " And I will start from 1"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 360.1,
+            "end": 361.1,
+            "text": " So that it goes from 1 to number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 361.1,
+            "end": 363.1,
+            "text": " Element is equal to number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 363.1,
+            "end": 365.1,
+            "text": " Let fact is equal to 1"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 365.1,
+            "end": 367.1,
+            "text": " And here I will write"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 367.1,
+            "end": 369.1,
+            "text": " Fact is equal to"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 369.1,
+            "end": 371.1,
+            "text": " And I will write"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 371.1,
+            "end": 374.1,
+            "text": " Fact into index"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 374.1,
+            "end": 376.1,
+            "text": " Ok, return"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 376.1,
+            "end": 377.1,
+            "text": " Fact"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 377.1,
+            "end": 378.1,
+            "text": " That's it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 378.1,
+            "end": 380.1,
+            "text": " It was very simple"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 380.1,
+            "end": 382.1,
+            "text": " And here I will write"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 382.1,
+            "end": 383.1,
+            "text": " Fact for"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 383.1,
+            "end": 385.1,
+            "text": " People say that you are studying very simple"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 385.1,
+            "end": 387.1,
+            "text": " Increase the level"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 387.1,
+            "end": 389.1,
+            "text": " You have to tell me in the comment section"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 389.1,
+            "end": 390.1,
+            "text": " Do tell me"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 390.1,
+            "end": 391.1,
+            "text": " Do you think this course is easy"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 391.1,
+            "end": 393.1,
+            "text": " Do you want the level to be high"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 393.1,
+            "end": 395.1,
+            "text": " Tell me in the comment section"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 395.1,
+            "end": 396.1,
+            "text": " Do you want the level to be high"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 396.1,
+            "end": 398.1,
+            "text": " Do you think this course is extremely easy"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 398.1,
+            "end": 399.1,
+            "text": " Tell me in the comment section"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 399.1,
+            "end": 401.1,
+            "text": " Because I have the target"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 401.1,
+            "end": 402.1,
+            "text": " To teach beginners"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 402.1,
+            "end": 404.1,
+            "text": " And to teach intermediate"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 404.1,
+            "end": 406.1,
+            "text": " For everyone's concept"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 406.1,
+            "end": 407.1,
+            "text": " And the level is going to increase"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 407.1,
+            "end": 408.1,
+            "text": " No doubt"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 408.1,
+            "end": 409.1,
+            "text": " Ok"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 409.1,
+            "end": 410.1,
+            "text": " So here you see"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 410.1,
+            "end": 412.1,
+            "text": " I will reload it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 412.1,
+            "end": 413.1,
+            "text": " And I will lock it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 413.1,
+            "end": 415.1,
+            "text": " I will lock both"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 415.1,
+            "end": 417.1,
+            "text": " I will make a new cursor here by pressing Alt"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 417.1,
+            "end": 418.1,
+            "text": " First"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 420.1,
+            "end": 422.1,
+            "text": " I will put the console log like this"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 422.1,
+            "end": 423.1,
+            "text": " Ok"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 424.1,
+            "end": 426.1,
+            "text": " And here like this"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 427.1,
+            "end": 428.1,
+            "text": " And"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 429.1,
+            "end": 430.1,
+            "text": " Ok"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 430.1,
+            "end": 432.1,
+            "text": " So see both values are the same"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 433.1,
+            "end": 436.1,
+            "text": " If I do 2 value"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 436.1,
+            "end": 438.1,
+            "text": " Then you will get 4"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 438.1,
+            "end": 440.1,
+            "text": " If you do 2 value"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 440.1,
+            "end": 441.1,
+            "text": " Then you will get 2"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 441.1,
+            "end": 442.1,
+            "text": " If you do 4 value"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 442.1,
+            "end": 443.1,
+            "text": " Then you will get 24 value"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 443.1,
+            "end": 445.1,
+            "text": " I have written the edge cases"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 445.1,
+            "end": 447.1,
+            "text": " If I do 0 value"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 447.1,
+            "end": 448.1,
+            "text": " Then it will be 0"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 448.1,
+            "end": 449.1,
+            "text": " Which is wrong"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 449.1,
+            "end": 451.1,
+            "text": " So you have to write the edge case here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 451.1,
+            "end": 453.1,
+            "text": " Reduce of empty area with no initial value"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 453.1,
+            "end": 454.1,
+            "text": " So you have to handle these errors"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 454.1,
+            "end": 456.1,
+            "text": " If someone has written 0"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 456.1,
+            "end": 457.1,
+            "text": " And put negative numbers"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 457.1,
+            "end": 458.1,
+            "text": " Then you will handle it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 458.1,
+            "end": 460.1,
+            "text": " But this is how you do it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 460.1,
+            "end": 462.1,
+            "text": " I hope you understood everything"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 462.1,
+            "end": 464.1,
+            "text": " Now we will shout out"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 464.1,
+            "end": 466.1,
+            "text": " Those who have solved this question"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 466.1,
+            "end": 468.1,
+            "text": " So I will scroll it here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 468.1,
+            "end": 470.1,
+            "text": " By sorting it on the newest first"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 470.1,
+            "end": 471.1,
+            "text": " And while scrolling"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 471.1,
+            "end": 473.1,
+            "text": " I will shout out some random people this time"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 473.1,
+            "end": 475.1,
+            "text": " Because people also complained that"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 475.1,
+            "end": 476.1,
+            "text": " We don't get shout out"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 476.1,
+            "end": 478.1,
+            "text": " So I will shout out from the middle here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 478.1,
+            "end": 480.1,
+            "text": " Santan Kiran"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 480.1,
+            "end": 481.1,
+            "text": " Karan"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 481.1,
+            "end": 482.1,
+            "text": " Digital Life"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 482.1,
+            "end": 483.1,
+            "text": " TK3066"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 483.1,
+            "end": 484.1,
+            "text": " Mr. Spidey"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 484.1,
+            "end": 485.1,
+            "text": " Sammy"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 485.1,
+            "end": 486.1,
+            "text": " Gupta Meendip"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 486.1,
+            "end": 488.1,
+            "text": " Shant Shukla"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 488.1,
+            "end": 489.1,
+            "text": " Arain Abdeel"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 489.1,
+            "end": 490.1,
+            "text": " Rehan Patan"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 490.1,
+            "end": 492.1,
+            "text": " Now I am scrolling a little faster"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 493.1,
+            "end": 495.1,
+            "text": " And here I will shout out some people again"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 495.1,
+            "end": 498.1,
+            "text": " And here I will shout out Ravi Thapa"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 498.1,
+            "end": 499.1,
+            "text": " He has given this solution"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 499.1,
+            "end": 501.1,
+            "text": " He has put a for loop here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 501.1,
+            "end": 502.1,
+            "text": " You can't see the reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 502.1,
+            "end": 503.1,
+            "text": " Thumbs down"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 503.1,
+            "end": 505.1,
+            "text": " Ravi Thapa"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 505.1,
+            "end": 507.1,
+            "text": " I said that you are using reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 507.1,
+            "end": 509.1,
+            "text": " You didn't use reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 510.1,
+            "end": 511.1,
+            "text": " Wow"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 513.1,
+            "end": 514.1,
+            "text": " Let's come down"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 514.1,
+            "end": 515.1,
+            "text": " Vikrant Yadav"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 515.1,
+            "end": 516.1,
+            "text": " Shout out"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 516.1,
+            "end": 518.1,
+            "text": " Let's see if he has used reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 519.1,
+            "end": 520.1,
+            "text": " I had to use reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 520.1,
+            "end": 521.1,
+            "text": " What did he do"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 521.1,
+            "end": 522.1,
+            "text": " He put it in a big shortcut"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 522.1,
+            "end": 524.1,
+            "text": " You can see the use of reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 524.1,
+            "end": 525.1,
+            "text": " Very good"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 525.1,
+            "end": 527.1,
+            "text": " He has put a single liner"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 527.1,
+            "end": 529.1,
+            "text": " See that single liner is not always good"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 529.1,
+            "end": 531.1,
+            "text": " The readability of the code is reduced"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 531.1,
+            "end": 532.1,
+            "text": " But nice"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 532.1,
+            "end": 534.1,
+            "text": " Vikrant Yadav big shout out to you"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 534.1,
+            "end": 535.1,
+            "text": " Big shout out"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 535.1,
+            "end": 537.1,
+            "text": " It was fun seeing the solution"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 537.1,
+            "end": 538.1,
+            "text": " Seeing some solutions is fun"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 538.1,
+            "end": 539.1,
+            "text": " It was great"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 539.1,
+            "end": 541.1,
+            "text": " While scrolling down"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 541.1,
+            "end": 542.1,
+            "text": " I would like to give some shout out to some people"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 542.1,
+            "end": 543.1,
+            "text": " Or to Real Facts"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 543.1,
+            "end": 544.1,
+            "text": " Shout out to Grow"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 544.1,
+            "end": 545.1,
+            "text": " To Flow Official"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 545.1,
+            "end": 546.1,
+            "text": " Shout out to Hemant"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 546.1,
+            "end": 547.1,
+            "text": " Shout out to Tausieb"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 547.1,
+            "end": 549.1,
+            "text": " Shout out to Mastan Sheik"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 549.1,
+            "end": 551.1,
+            "text": " And after this we will finally shout out"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 551.1,
+            "end": 553.1,
+            "text": " To those who solved this problem"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 553.1,
+            "end": 555.1,
+            "text": " So developer Pankaj"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 555.1,
+            "end": 556.1,
+            "text": " Shout out to Beast"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 556.1,
+            "end": 557.1,
+            "text": " Shout out to Adhiraaj"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 557.1,
+            "end": 558.1,
+            "text": " And I will see"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 558.1,
+            "end": 559.1,
+            "text": " He made it from reduce"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 559.1,
+            "end": 560.1,
+            "text": " He made it from hand"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 560.1,
+            "end": 561.1,
+            "text": " Don't make it from hand"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 561.1,
+            "end": 563.1,
+            "text": " The input number should be there"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 563.1,
+            "end": 565.1,
+            "text": " Don't make it from hand"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 565.1,
+            "end": 566.1,
+            "text": " He made it from hand"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 566.1,
+            "end": 567.1,
+            "text": " No"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 567.1,
+            "end": 568.1,
+            "text": " It won't work but still shout out"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 568.1,
+            "end": 569.1,
+            "text": " You tried it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 570.1,
+            "end": 571.1,
+            "text": " Seeing this question"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 571.1,
+            "end": 572.1,
+            "text": " Seeing the solution"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 572.1,
+            "end": 573.1,
+            "text": " Seeing this video"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 573.1,
+            "end": 574.1,
+            "text": " You try again"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 574.1,
+            "end": 575.1,
+            "text": " Adhiraaj"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 575.1,
+            "end": 577.1,
+            "text": " And here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 577.1,
+            "end": 578.1,
+            "text": " VIP hacker"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 578.1,
+            "end": 579.1,
+            "text": " Shiny"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 579.1,
+            "end": 580.1,
+            "text": " Sandeep"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 580.1,
+            "end": 582.1,
+            "text": " I will see how Sandeep did"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 582.1,
+            "end": 584.1,
+            "text": " Sandeep has put a while loop"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 584.1,
+            "end": 585.1,
+            "text": " For loop"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 585.1,
+            "end": 586.1,
+            "text": " He has put reduced"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 586.1,
+            "end": 587.1,
+            "text": " Is it him"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 587.1,
+            "end": 588.1,
+            "text": " While factorial"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 588.1,
+            "end": 590.1,
+            "text": " Where is the reduced one"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 590.1,
+            "end": 591.1,
+            "text": " No"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 591.1,
+            "end": 593.1,
+            "text": " You should write this in your college exam"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 593.1,
+            "end": 594.1,
+            "text": " The solution"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 594.1,
+            "end": 595.1,
+            "text": " It doesn't work here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 595.1,
+            "end": 596.1,
+            "text": " Sometimes the question comes"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 596.1,
+            "end": 597.1,
+            "text": " Sometimes nothing comes"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 597.1,
+            "end": 598.1,
+            "text": " Whatever it is"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 598.1,
+            "end": 600.1,
+            "text": " There will be some negative marking"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 600.1,
+            "end": 601.1,
+            "text": " Maybe one number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 601.1,
+            "end": 602.1,
+            "text": " Out of 6"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 602.1,
+            "end": 603.1,
+            "text": " It happens"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 603.1,
+            "end": 604.1,
+            "text": " The question is 10"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 604.1,
+            "end": 605.1,
+            "text": " Write any random word"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 605.1,
+            "end": 606.1,
+            "text": " Maybe one number"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 606.1,
+            "end": 608.1,
+            "text": " See this one doesn't work"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 608.1,
+            "end": 609.1,
+            "text": " Then here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 609.1,
+            "end": 611.1,
+            "text": " Shout out to Mose, Seer, Ansari"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 611.1,
+            "end": 612.1,
+            "text": " M.R.M."
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 612.1,
+            "end": 613.1,
+            "text": " Facker"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 613.1,
+            "end": 615.1,
+            "text": " Shout out to Code with Ayush"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 615.1,
+            "end": 616.1,
+            "text": " And here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 616.1,
+            "end": 617.1,
+            "text": " See"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 617.1,
+            "end": 619.1,
+            "text": " There is a negative marking here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 619.1,
+            "end": 620.1,
+            "text": " I will come home"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 620.1,
+            "end": 622.1,
+            "text": " It's not like you write anything"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 622.1,
+            "end": 623.1,
+            "text": " I gave the question"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 623.1,
+            "end": 624.1,
+            "text": " Write the right one"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 624.1,
+            "end": 625.1,
+            "text": " Then you will get 20"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 625.1,
+            "end": 626.1,
+            "text": " If you write wrong"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 626.1,
+            "end": 627.1,
+            "text": " Then you will get 0"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 627.1,
+            "end": 628.1,
+            "text": " You will get it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 628.1,
+            "end": 629.1,
+            "text": " I will put it at home"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 629.1,
+            "end": 630.1,
+            "text": " So here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 630.1,
+            "end": 632.1,
+            "text": " If you are writing the answer of my question"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 632.1,
+            "end": 633.1,
+            "text": " Then think and write"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 634.1,
+            "end": 635.1,
+            "text": " Where is the reduced one"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 636.1,
+            "end": 637.1,
+            "text": " By ffinx"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 637.1,
+            "end": 639.1,
+            "text": " I want to know where is the reduced one"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 639.1,
+            "end": 640.1,
+            "text": " What is going on"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 642.1,
+            "end": 643.1,
+            "text": " No reduced"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 643.1,
+            "end": 644.1,
+            "text": " I can't see"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 645.1,
+            "end": 646.1,
+            "text": " No problem"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 646.1,
+            "end": 647.1,
+            "text": " Still you tried it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 647.1,
+            "end": 648.1,
+            "text": " And write it right"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 649.1,
+            "end": 651.1,
+            "text": " They used the reduced method here"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 651.1,
+            "end": 654.1,
+            "text": " Never make this capital error variable"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 654.1,
+            "end": 656.1,
+            "text": " Don't do this"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 657.1,
+            "end": 658.1,
+            "text": " And their solution is good"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 658.1,
+            "end": 659.1,
+            "text": " It's me, Dilip"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 660.1,
+            "end": 661.1,
+            "text": " And shout out to Rahul"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 661.1,
+            "end": 662.1,
+            "text": " Shout out to the user"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 662.1,
+            "end": 663.1,
+            "text": " Shout out to Ankitari"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 663.1,
+            "end": 664.1,
+            "text": " Shout out to Sharma"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 664.1,
+            "end": 666.1,
+            "text": " Shout out to Mohammed"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 666.1,
+            "end": 667.1,
+            "text": " And Fideh"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 667.1,
+            "end": 669.1,
+            "text": " Shout out to graduate laughter"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 669.1,
+            "end": 670.1,
+            "text": " Shout out to their solution"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 670.1,
+            "end": 671.1,
+            "text": " I will see"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 671.1,
+            "end": 672.1,
+            "text": " Unshift"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 672.1,
+            "end": 673.1,
+            "text": " Okay"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 673.1,
+            "end": 675.1,
+            "text": " Okay they used the reduced method"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 675.1,
+            "end": 676.1,
+            "text": " Good"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 676.1,
+            "end": 677.1,
+            "text": " They used for loop"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 677.1,
+            "end": 678.1,
+            "text": " Nice"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 678.1,
+            "end": 680.1,
+            "text": " So these were some solutions"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 680.1,
+            "end": 681.1,
+            "text": " And some shout outs"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 681.1,
+            "end": 682.1,
+            "text": " For this video"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 682.1,
+            "end": 684.1,
+            "text": " I hope you are enjoying the Sigma course"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 684.1,
+            "end": 685.1,
+            "text": " If you haven't done the playlist access"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 685.1,
+            "end": 686.1,
+            "text": " Then do it"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 686.1,
+            "end": 687.1,
+            "text": " Thank you so much guys"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 687.1,
+            "end": 688.1,
+            "text": " For watching this video"
+        },
+        {
+            "number": "69",
+            "title": "JavaScript Exercise 11 & Solution & Shoutouts",
+            "start": 688.1,
+            "end": 690.1,
+            "text": " And I will see you next time"
+        }
+    ],
+    "text": " In the previous video, I gave you a question in which I told you that you have to do a factorial calculation Many of you have solved it Now I will tell you the solution of it first And after that, I will give a shoutout to all those who solved this question Please like this video and write a sigma in the comment section Let's go to the computer screen Let's roll the intro I have come to the computer screen And I will do that which you all already know But I will show you And here we have reached the 69th video And here we will make an index.html And this problem is very easy I already told you that how to calculate factorial Now you can calculate factorial in two ways And here I gave you a question First of all, I will tell you how you can calculate factorial There are many ways Like here many people have used reduced method You can also use an iterative approach You can also use a recursive method I am going to use a reduced method here Like all the people who have already done the reduced method I will show you how to calculate factorial So how can you calculate factorial here? First of all, I will make a script And here I will write script src and script.js And here I will make a file called script.js I have written let a is equal to 6 Now how I will make this a function of factorial And I will write number here And what I am going to do is I will calculate factorial with the number Now here I will tell you If you write array.from and you write array and number.keys So this will return an array And this will be an array from 1 to n You can make it from for loop But this is a shortcut and I want you to learn it So if I write console.logar And then I will show this script So you will get to see this array in console And here it says not found What is the problem? I have included script.js I have to run factorial I will not run factorial I have to run it And why is this array empty? I have written let a is equal to array.from And here I have written number.keys So keys is a function So I will run it like this And here I have got an array from 0 to 5 But I want my factorial calculation To start from 1 So what I will do is I have not written array.from So I will write array.from And here I will write array.slice1, So I will get from 1 to 6 Now I will write array.slice1, And .reduce And here this function will return a into b Where a and b are two numbers And finally I will write Let c is equal to this And console.log c So here it says 720 If I write here factorial 2 Then here it says 2 If I write here factorial 4 Then here it says 24 And here it says multiply How is this working? If you think I have written it in air I will tell you this First of all I have written an array In a shortcut method you have told 95% don't know how to write an array But if we write array.from That means we want to write an array Then I will say array of these numbers Write it from keys 0,1 to 3,4 So from 0 to 1 It becomes an array But I have written it from 1 to 1 Because I want to start from 1 And I have switched off the 0 one So what have I done till here That I have written an array Which is going from 1 to this number Then I have used the reduced method And given a function which is multiplying And returning it Done, it is equal Write it in the comment Ok, I have written it Ok, listen ahead Finally I have stored it in C And that's it I will remove these console logs Because I don't want I have these console logs in this function I will write here Return a into b Return c That means the factorial function Will return c And the method in the reduced It is returning a into b You can write this function in this way That return a,b And return a star b You can write it directly You can write a star b here You can do this You can remove it from here And write return a star b That will also work But this is a shortcut You can use it if you want Or you can't This is the shortcut of the arrow function That means you can remove this bracket And you can write the single liner And it will return automatically You don't need to write return Ok, good So this is our factorial Using reduce Now I will make it in the name of factorial for loop Factorial function I will make it in the name of fact for Function because Function on Ok And what I will do here I will write number You will get the number And what I will do here I will write for And here I will use a traditional for loop And here I will write I is less than number And less than equal to number And I will start from 1 So that it goes from 1 to number Element is equal to number Let fact is equal to 1 And here I will write Fact is equal to And I will write Fact into index Ok, return Fact That's it It was very simple And here I will write Fact for People say that you are studying very simple Increase the level You have to tell me in the comment section Do tell me Do you think this course is easy Do you want the level to be high Tell me in the comment section Do you want the level to be high Do you think this course is extremely easy Tell me in the comment section Because I have the target To teach beginners And to teach intermediate For everyone's concept And the level is going to increase No doubt Ok So here you see I will reload it And I will lock it I will lock both I will make a new cursor here by pressing Alt First I will put the console log like this Ok And here like this And Ok So see both values are the same If I do 2 value Then you will get 4 If you do 2 value Then you will get 2 If you do 4 value Then you will get 24 value I have written the edge cases If I do 0 value Then it will be 0 Which is wrong So you have to write the edge case here Reduce of empty area with no initial value So you have to handle these errors If someone has written 0 And put negative numbers Then you will handle it But this is how you do it I hope you understood everything Now we will shout out Those who have solved this question So I will scroll it here By sorting it on the newest first And while scrolling I will shout out some random people this time Because people also complained that We don't get shout out So I will shout out from the middle here Santan Kiran Karan Digital Life TK3066 Mr. Spidey Sammy Gupta Meendip Shant Shukla Arain Abdeel Rehan Patan Now I am scrolling a little faster And here I will shout out some people again And here I will shout out Ravi Thapa He has given this solution He has put a for loop here You can't see the reduce Thumbs down Ravi Thapa I said that you are using reduce You didn't use reduce Wow Let's come down Vikrant Yadav Shout out Let's see if he has used reduce I had to use reduce What did he do He put it in a big shortcut You can see the use of reduce Very good He has put a single liner See that single liner is not always good The readability of the code is reduced But nice Vikrant Yadav big shout out to you Big shout out It was fun seeing the solution Seeing some solutions is fun It was great While scrolling down I would like to give some shout out to some people Or to Real Facts Shout out to Grow To Flow Official Shout out to Hemant Shout out to Tausieb Shout out to Mastan Sheik And after this we will finally shout out To those who solved this problem So developer Pankaj Shout out to Beast Shout out to Adhiraaj And I will see He made it from reduce He made it from hand Don't make it from hand The input number should be there Don't make it from hand He made it from hand No It won't work but still shout out You tried it Seeing this question Seeing the solution Seeing this video You try again Adhiraaj And here VIP hacker Shiny Sandeep I will see how Sandeep did Sandeep has put a while loop For loop He has put reduced Is it him While factorial Where is the reduced one No You should write this in your college exam The solution It doesn't work here Sometimes the question comes Sometimes nothing comes Whatever it is There will be some negative marking Maybe one number Out of 6 It happens The question is 10 Write any random word Maybe one number See this one doesn't work Then here Shout out to Mose, Seer, Ansari M.R.M. Facker Shout out to Code with Ayush And here See There is a negative marking here I will come home It's not like you write anything I gave the question Write the right one Then you will get 20 If you write wrong Then you will get 0 You will get it I will put it at home So here If you are writing the answer of my question Then think and write Where is the reduced one By ffinx I want to know where is the reduced one What is going on No reduced I can't see No problem Still you tried it And write it right They used the reduced method here Never make this capital error variable Don't do this And their solution is good It's me, Dilip And shout out to Rahul Shout out to the user Shout out to Ankitari Shout out to Sharma Shout out to Mohammed And Fideh Shout out to graduate laughter Shout out to their solution I will see Unshift Okay Okay they used the reduced method Good They used for loop Nice So these were some solutions And some shout outs For this video I hope you are enjoying the Sigma course If you haven't done the playlist access Then do it Thank you so much guys For watching this video And I will see you next time"
+}

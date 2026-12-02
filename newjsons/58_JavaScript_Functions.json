@@ -1,0 +1,264 @@
+{
+    "chunks": [
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 0.0,
+            "end": 30.1,
+            "text": " Sometimes our code gets repetitive and when it gets repetitive we have to package a particular code to a function.  The advantage of making functions in JavaScript is that you can pass arguments and do a particular work.  For example, print some statements, sum up numbers, take out the average of numbers.  There are many other functions that can be made in JavaScript. What are these functions? What is the syntax?  Let's see why we should use this function. Let's write a sigma batch in the comment section."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 30.1,
+            "end": 58.6,
+            "text": " Let's go to the computer screen. Let's roll the intro.  So, what is the function of a function in JavaScript?  In JavaScript, a function is a block of code.  If we want to use it again and again, we use it.  Let me explain what it is. I will make a folder named video number 58 and I will quickly open it in my VS code."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 58.6,
+            "end": 79.4,
+            "text": " I will show you directly by making a function.  I will show you by making a function and I will say index.js.  Now, I will tell you to print, hey, Harry, you are nice.  Suppose you have to do this. Then you have to do this for other people.  Or let's do one thing, you are nice. You have to write, hey, Harry, you are good."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 79.4,
+            "end": 102.4,
+            "text": " And hey, Harry, your t-shirt is nice.  Then I will write hey, Harry, your course is good too.  Suppose I have written this. Now what will I do?  I will run it here. I have run it.  So, you see what will happen here? That this will be my output."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 102.4,
+            "end": 122.4,
+            "text": " That hey, Harry, you are nice. Hey, Harry, you are good.  Now, suppose I have to change this.  And I have to do Rohan instead of Harry.  So, what will I have to do? That I have to change all these instances.  If this was 4000, I would have to change it 4000 times."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 122.4,
+            "end": 145.4,
+            "text": " So, what will be convenient for me? That I make a function of this.  And I will variable this thing here. So that if I have to run it for someone else, then I can run it.  So, to make a function, we use the function keyword.  And here you will see a snippet that will take your function's name and parameters.  So, if I name this here, that this function is nice."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 145.4,
+            "end": 165.4,
+            "text": " And I will tap and write the name in the place of the parameters.  And I will say that what will it do? That first, it will print hey.  And then whatever name will be here, it will print. So, I will make a string here and concatenate the string.  And you can do concatenate on the string.  So, what will happen here? Hey will come, space will come, then whatever name will come, it will come."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 165.4,
+            "end": 182.4,
+            "text": " And here you will get nice.  Or whatever I will give, it will come. And all these things will come.  So, what will I do basically? That whatever I did like this, I will do it like this.  So, we did it like this. You are nice. Then we did it like this. You are good.  And after that we did it like this. Your t-shirt is nice."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 182.4,
+            "end": 205.4,
+            "text": " And what we did was, your course is nice. Your course is good too.  Okay, oops, I will copy it. And here your course is good too. I will put it here.  So, now if I have to change the name too, then what will I do?  If I run a nice Heady here, then I will get to see all these things for Heady.  And if I do a nice Rohan here, then you will see that I will get to see all these things for Rohan."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 205.4,
+            "end": 225.4,
+            "text": " So, I will have to change all the lines again and again.  I have made a block of code here which runs according to certain parameters.  So, I hope you understood why you people use the function.  That is why it is used because we don't want that we are repetitive.  We want that we do one thing over and over again through a function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 225.4,
+            "end": 245.4,
+            "text": " Now, suppose I have to do this thing for Rohan too. And suppose I have to do this thing for Shivam too.  And when I do this thing for Shivam, then you see that you are nice.  You are nice. I did it twice actually. And you are good.  And after that all these things are done for Shivam too.  So, we can reuse a function. Plus, we have to change it in the function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 245.4,
+            "end": 271.4,
+            "text": " So, we can also get that change. So, we are basically packaging a block of code like this.  In a particular name which is nice. Nice means that whatever name is given, it will print four lines here.  Now, let's talk about another basic function which is very simple.  Its name is sum. Okay. S-U-M-Sum. And after doing this, what will I do?  I will give A and B. And what will I do here? I will say that the sum function"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 271.4,
+            "end": 292.4,
+            "text": " locks A plus B. Okay. It locks A plus B.  And I will have to call a function. I will have to write a nice Rohan like this.  Otherwise, it won't automatically run. I will tell you this too.  So, if I write sum 1, 2 here. If I write sum here. Or if I write 3, 5 here.  Then I will get 8 here. So, I will run. So, I got 8 here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 292.4,
+            "end": 319.4,
+            "text": " Because when I say sum 3, 5. So, 3 and 5 will go here. 3 will go in A.  5 will go in B. And when I do A plus B. So, the 8 will be printed.  So, it is a very simple thing. When I wrote the function sum here and gave 3 and 5.  So, 3 plus 5 will be printed by a console lock here. Okay.  Now, suppose that I want to lock a console here. And I want to say the sum of these numbers is."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 319.4,
+            "end": 340.4,
+            "text": " And I want to write sum here. Whatever is sum. Okay.  Suppose that I want to put it in result. So, if I say something like this.  Result is equal to. So, in result, the sum of 5 and 3 won't come.  Because the JavaScript program doesn't know what value to put.  So, to put the value, we use the return keyword. And we say A plus B."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 340.4,
+            "end": 359.4,
+            "text": " So, when I write sum A B and return A plus B here.  So, the value of A plus B will come in result.  And the return keyword is given as a value. And when we call sum 3 5.  So, 3 will go as A. 5 will go as B. And 3 plus 5 will be our 8.  Which will come in our result. And now, I will run this program."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 359.4,
+            "end": 379.4,
+            "text": " So, you will get to see the sum of these numbers as 8. Because 8 has come in the result.  So, it is a very simple thing. I hope you have understood.  The function is used for this. Now, if I want to do this thing again and again.  I can do it again and again. I can do it again.  Result 1, result 2. Suppose I want to do it again. Result 1."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 379.4,
+            "end": 405.4,
+            "text": " Oops! I want to call it result 1. I want to call it result 2.  And I want to call it result 3. And I change these numbers here.  Suppose I make this 13. Result 1, result 2, result 3.  And I will do the same thing here. I will do 1, 2, and 3.  And you see, I added more numbers using the function of the same sum."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 405.4,
+            "end": 425.4,
+            "text": " So, this sum function is reusable. So, why is the function used?  Because it is reusable in your code. And along with that, you can pass some arguments.  You are passing 3 and 5 here. In this line, you are passing 7 and 5.  In this line, you are passing 3 and 13. Okay?  Suppose I want a parameter called C. Which is optional."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 425.4,
+            "end": 447.4,
+            "text": " So, I will write C is equal to 3. C will be by default 3.  And I want to return a plus b plus c.  So, I will write a plus b plus c here and document the format.  So, as soon as I run it, the sum of these numbers is 11, 15, and 19.  So, 5 and 3 are 8. And the default value of 8 is given."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 447.4,
+            "end": 471.4,
+            "text": " 8 and 3 are 11. And 7 and 5 are 12.  So, I will write 3 and 15. And then, 13 and 3 are 16.  And when 16 is combined, 19 will come. So, these are the three default values of C.  They say, default parameter. One function has the default value of the argument.  And when we will do C is equal to 3, the default value of C will be 3."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 471.4,
+            "end": 491.4,
+            "text": " Now, if I want to pass a special value of C instead of 1,  i.e. 13 plus 3, 16 plus 1, 17, print.  So, if we are passing C, which was optional, then you will get 17 in result 3.  As you can see on your computer screen. So, this is our function.  We make it like this from the function keyword. We call it as many times as we want."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 491.4,
+            "end": 508.4,
+            "text": " We will give it the name as a string. So, this block will be executed.  And as many times as we will do it, it will be done as many times as possible.  Along with that, we can also get a return value.  So, the way I write that sum is equal to a, b, c.  And I gave the default value of c. A and b will be passed."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 508.4,
+            "end": 526.4,
+            "text": " It is compulsory. You will have to give it. You cannot do that.  You just did sum 3. Because if you do something like this and run it,  then you will get an error and you will get a nann.  Nann means not a number. Why did you do nann?  Because you did not pass b. So, the return value did not come."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 526.4,
+            "end": 542.4,
+            "text": " If I show you console.lock.  And I say a, b and c. Lock 3.  So, the value of b has been undefined. I will show you.  So, b has been undefined. When 3 passed.  And when b's time came, then undefined passed."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 542.4,
+            "end": 560.4,
+            "text": " And you do undefined plus any number. So, JavaScript returns nann.  And nann means not a number. So, you are getting the not a number.  Because you did not pass the argument correctly.  So, if I write 3, any number, like 2, then 3, 2, 5 and 3.  8 will come. So, you can see here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 560.4,
+            "end": 578.4,
+            "text": " 5 and 3 will be seen here.  And 15 and 17 will be printed here.  Because we are getting it. And we can use this sum function many times.  In this code. Okay. In this program.  So, that was about functions in JavaScript."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 578.4,
+            "end": 595.4,
+            "text": " Now, I will tell you about arrow function.  And I will tell you that you can put functions in a variable like this.  And you can use a syntax like this.  Which is called arrow function.  And here you can say that a console.log"
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 595.4,
+            "end": 607.4,
+            "text": " I am an arrow function.  Okay. You wrote like this.  And here you wrote.  I will write a here.  Or I will write x here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 607.4,
+            "end": 629.4,
+            "text": " I can write a here. I want to write x here.  So, if I run it from 34 to 64.  And I run it from 66 to 84.  And I run it.  So, you see 34. I am an arrow function 34."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 629.4,
+            "end": 642.4,
+            "text": " Then 66, then 84.  So, this function can be used.  And this is called arrow function.  This is a convenient syntax.  And you can easily store a function in a variable."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 642.4,
+            "end": 657.4,
+            "text": " So, there is a variable which is a function.  So, you can make a variable like this.  So, the benefit of doing this is that you can pass the function to another function.  So, I have said this a little complex.  If you are beginner, you will feel a little complex."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 657.4,
+            "end": 670.4,
+            "text": " But that is the fact.  So, if you are not downloading JavaScript's notes.  Then you can go here.  And do grab the copy of JavaScript's notes.  Because I have told you a lot of terminology here."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 670.4,
+            "end": 685.4,
+            "text": " Like you see here this function with parameter.  These parameters are behaving as local variables.  Here you see the function is being invoked.  And function invocation is a way that you use the function.  Basically, what we have put the function calls."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 685.4,
+            "end": 695.4,
+            "text": " It is called function invocation.  You can call the function.  You can say the function I invoked.  It is equal to the value of the function.  Now, I have told you about the return value."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 695.4,
+            "end": 710.4,
+            "text": " And I have told you about the arrow function syntax.  Which is a fancy syntax.  And along with that, you can add a function to a variable.  So, if you want to add a function to a variable.  Then you can easily add it to the arrow function."
+        },
+        {
+            "number": "58",
+            "title": "JavaScript Functions",
+            "start": 710.4,
+            "end": 723.4,
+            "text": " I hope that this video is helpful for you.  And you have accessed the playlists of Sigma Development Express.  If you haven't done it, then go and bookmark and save.  That's all for now.  And I will see you next time."
+        }
+    ],
+    "text": " Sometimes our code gets repetitive and when it gets repetitive we have to package a particular code to a function. The advantage of making functions in JavaScript is that you can pass arguments and do a particular work. For example, print some statements, sum up numbers, take out the average of numbers. There are many other functions that can be made in JavaScript. What are these functions? What is the syntax? Let's see why we should use this function. Let's write a sigma batch in the comment section. Let's go to the computer screen. Let's roll the intro. So, what is the function of a function in JavaScript? In JavaScript, a function is a block of code. If we want to use it again and again, we use it. Let me explain what it is. I will make a folder named video number 58 and I will quickly open it in my VS code. I will show you directly by making a function. I will show you by making a function and I will say index.js. Now, I will tell you to print, hey, Harry, you are nice. Suppose you have to do this. Then you have to do this for other people. Or let's do one thing, you are nice. You have to write, hey, Harry, you are good. And hey, Harry, your t-shirt is nice. Then I will write hey, Harry, your course is good too. Suppose I have written this. Now what will I do? I will run it here. I have run it. So, you see what will happen here? That this will be my output. That hey, Harry, you are nice. Hey, Harry, you are good. Now, suppose I have to change this. And I have to do Rohan instead of Harry. So, what will I have to do? That I have to change all these instances. If this was 4000, I would have to change it 4000 times. So, what will be convenient for me? That I make a function of this. And I will variable this thing here. So that if I have to run it for someone else, then I can run it. So, to make a function, we use the function keyword. And here you will see a snippet that will take your function's name and parameters. So, if I name this here, that this function is nice. And I will tap and write the name in the place of the parameters. And I will say that what will it do? That first, it will print hey. And then whatever name will be here, it will print. So, I will make a string here and concatenate the string. And you can do concatenate on the string. So, what will happen here? Hey will come, space will come, then whatever name will come, it will come. And here you will get nice. Or whatever I will give, it will come. And all these things will come. So, what will I do basically? That whatever I did like this, I will do it like this. So, we did it like this. You are nice. Then we did it like this. You are good. And after that we did it like this. Your t-shirt is nice. And what we did was, your course is nice. Your course is good too. Okay, oops, I will copy it. And here your course is good too. I will put it here. So, now if I have to change the name too, then what will I do? If I run a nice Heady here, then I will get to see all these things for Heady. And if I do a nice Rohan here, then you will see that I will get to see all these things for Rohan. So, I will have to change all the lines again and again. I have made a block of code here which runs according to certain parameters. So, I hope you understood why you people use the function. That is why it is used because we don't want that we are repetitive. We want that we do one thing over and over again through a function. Now, suppose I have to do this thing for Rohan too. And suppose I have to do this thing for Shivam too. And when I do this thing for Shivam, then you see that you are nice. You are nice. I did it twice actually. And you are good. And after that all these things are done for Shivam too. So, we can reuse a function. Plus, we have to change it in the function. So, we can also get that change. So, we are basically packaging a block of code like this. In a particular name which is nice. Nice means that whatever name is given, it will print four lines here. Now, let's talk about another basic function which is very simple. Its name is sum. Okay. S-U-M-Sum. And after doing this, what will I do? I will give A and B. And what will I do here? I will say that the sum function locks A plus B. Okay. It locks A plus B. And I will have to call a function. I will have to write a nice Rohan like this. Otherwise, it won't automatically run. I will tell you this too. So, if I write sum 1, 2 here. If I write sum here. Or if I write 3, 5 here. Then I will get 8 here. So, I will run. So, I got 8 here. Because when I say sum 3, 5. So, 3 and 5 will go here. 3 will go in A. 5 will go in B. And when I do A plus B. So, the 8 will be printed. So, it is a very simple thing. When I wrote the function sum here and gave 3 and 5. So, 3 plus 5 will be printed by a console lock here. Okay. Now, suppose that I want to lock a console here. And I want to say the sum of these numbers is. And I want to write sum here. Whatever is sum. Okay. Suppose that I want to put it in result. So, if I say something like this. Result is equal to. So, in result, the sum of 5 and 3 won't come. Because the JavaScript program doesn't know what value to put. So, to put the value, we use the return keyword. And we say A plus B. So, when I write sum A B and return A plus B here. So, the value of A plus B will come in result. And the return keyword is given as a value. And when we call sum 3 5. So, 3 will go as A. 5 will go as B. And 3 plus 5 will be our 8. Which will come in our result. And now, I will run this program. So, you will get to see the sum of these numbers as 8. Because 8 has come in the result. So, it is a very simple thing. I hope you have understood. The function is used for this. Now, if I want to do this thing again and again. I can do it again and again. I can do it again. Result 1, result 2. Suppose I want to do it again. Result 1. Oops! I want to call it result 1. I want to call it result 2. And I want to call it result 3. And I change these numbers here. Suppose I make this 13. Result 1, result 2, result 3. And I will do the same thing here. I will do 1, 2, and 3. And you see, I added more numbers using the function of the same sum. So, this sum function is reusable. So, why is the function used? Because it is reusable in your code. And along with that, you can pass some arguments. You are passing 3 and 5 here. In this line, you are passing 7 and 5. In this line, you are passing 3 and 13. Okay? Suppose I want a parameter called C. Which is optional. So, I will write C is equal to 3. C will be by default 3. And I want to return a plus b plus c. So, I will write a plus b plus c here and document the format. So, as soon as I run it, the sum of these numbers is 11, 15, and 19. So, 5 and 3 are 8. And the default value of 8 is given. 8 and 3 are 11. And 7 and 5 are 12. So, I will write 3 and 15. And then, 13 and 3 are 16. And when 16 is combined, 19 will come. So, these are the three default values of C. They say, default parameter. One function has the default value of the argument. And when we will do C is equal to 3, the default value of C will be 3. Now, if I want to pass a special value of C instead of 1, i.e. 13 plus 3, 16 plus 1, 17, print. So, if we are passing C, which was optional, then you will get 17 in result 3. As you can see on your computer screen. So, this is our function. We make it like this from the function keyword. We call it as many times as we want. We will give it the name as a string. So, this block will be executed. And as many times as we will do it, it will be done as many times as possible. Along with that, we can also get a return value. So, the way I write that sum is equal to a, b, c. And I gave the default value of c. A and b will be passed. It is compulsory. You will have to give it. You cannot do that. You just did sum 3. Because if you do something like this and run it, then you will get an error and you will get a nann. Nann means not a number. Why did you do nann? Because you did not pass b. So, the return value did not come. If I show you console.lock. And I say a, b and c. Lock 3. So, the value of b has been undefined. I will show you. So, b has been undefined. When 3 passed. And when b's time came, then undefined passed. And you do undefined plus any number. So, JavaScript returns nann. And nann means not a number. So, you are getting the not a number. Because you did not pass the argument correctly. So, if I write 3, any number, like 2, then 3, 2, 5 and 3. 8 will come. So, you can see here. 5 and 3 will be seen here. And 15 and 17 will be printed here. Because we are getting it. And we can use this sum function many times. In this code. Okay. In this program. So, that was about functions in JavaScript. Now, I will tell you about arrow function. And I will tell you that you can put functions in a variable like this. And you can use a syntax like this. Which is called arrow function. And here you can say that a console.log I am an arrow function. Okay. You wrote like this. And here you wrote. I will write a here. Or I will write x here. I can write a here. I want to write x here. So, if I run it from 34 to 64. And I run it from 66 to 84. And I run it. So, you see 34. I am an arrow function 34. Then 66, then 84. So, this function can be used. And this is called arrow function. This is a convenient syntax. And you can easily store a function in a variable. So, there is a variable which is a function. So, you can make a variable like this. So, the benefit of doing this is that you can pass the function to another function. So, I have said this a little complex. If you are beginner, you will feel a little complex. But that is the fact. So, if you are not downloading JavaScript's notes. Then you can go here. And do grab the copy of JavaScript's notes. Because I have told you a lot of terminology here. Like you see here this function with parameter. These parameters are behaving as local variables. Here you see the function is being invoked. And function invocation is a way that you use the function. Basically, what we have put the function calls. It is called function invocation. You can call the function. You can say the function I invoked. It is equal to the value of the function. Now, I have told you about the return value. And I have told you about the arrow function syntax. Which is a fancy syntax. And along with that, you can add a function to a variable. So, if you want to add a function to a variable. Then you can easily add it to the arrow function. I hope that this video is helpful for you. And you have accessed the playlists of Sigma Development Express. If you haven't done it, then go and bookmark and save. That's all for now. And I will see you next time."
+}

@@ -1,0 +1,243 @@
+{
+    "chunks": [
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 0.0,
+            "end": 15.44,
+            "text": " In today's video, we will see what is the benefit of  representing things in the tree-like structure  through the Javascript Bomb and Document Object Model.  Do like this video and write your Javascript  in the comments section. Let's go to the computer screen."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 15.44,
+            "end": 36.94,
+            "text": " Let's roll the intro.  So guys, I have come to my computer screen.  The first thing I am going to do is to make a folder.  This is a constant trend in this course.  No matter how much you go, don't make a folder."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 36.94,
+            "end": 51.94,
+            "text": " But I will make a folder and open it with code.  And here is an index.html  and here is a boilerplate code.  I will put the script in my own.  And I am going to write the script here."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 51.94,
+            "end": 66.94,
+            "text": " And I am going to tell you that  I am writing the Javascript DOM in this case.  What is this DOM? DOM stands for Document Object Model.  Now what happens is, if I have written it in the name of  Javascript DOM, you can see this."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 66.94,
+            "end": 80.94,
+            "text": " In this page, there will be a body.  We can see the content of the body here.  This page will be titled.  Like you see, this is the title of this course.  So you will have title,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 80.94,
+            "end": 95.94,
+            "text": " and along with that, you will get Metatags,  along with that, body.  Now I will run this.  I will click here and show you the content.  And as soon as I write in the script,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 95.94,
+            "end": 110.94,
+            "text": " Document.title is equal to,  I have written Document.title is equal to  Harry is good.  So basically as soon as I reload it,  the title will be this."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 110.94,
+            "end": 125.94,
+            "text": " But as soon as this Javascript execute,  the title will be this. Document Object Model is used  so that you can map the entire HTML  as a Document Tree.  Now if I write here console.log.document.title,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 125.94,
+            "end": 140.94,
+            "text": " you will get title.  And if I write here document.body,  you will get the page to see the body.  So if I reload it and show you here,  you will get to see the body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 140.94,
+            "end": 155.94,
+            "text": " Now you will get to see the things  inside this document.body.  If I put it in the body,  I will put it in the box.  And I will put this in the box."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 155.94,
+            "end": 170.94,
+            "text": " So you will get to see this.  So what is this? In a tree like structure,  you can write document.body.  And this is used to change any element.  Or if I want to change any element,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 170.94,
+            "end": 185.94,
+            "text": " I can change that text.  So this is called Document Object Model.  I can say that if I want to change  a particular element style, I will say document.body.style.  background is equal to green."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 185.94,
+            "end": 200.94,
+            "text": " So my document will turn green.  So document.body.style.  And I will write background color.  Here the CSS properties,  will be written as background color."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 200.94,
+            "end": 215.94,
+            "text": " And if I write green,  you will get to see inline CSS.  So with the help of inline CSS,  the background color is given in green.  So you can inject it with inline CSS."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 215.94,
+            "end": 230.94,
+            "text": " So this is our Document Object Model.  Now it is called a BOM, Browser Object Model.  Now you will not get to know about BOM and DOM.  But in the interview, you will get to know.  Document Object Model is the mapping of the entire document."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 230.94,
+            "end": 245.94,
+            "text": " The entire object.  And the BOM is Browser Object Model.  Now except for document, if you want to work with someone,  then the browser provides you with some additional objects.  It is called BOM."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 245.94,
+            "end": 260.94,
+            "text": " Like location.href is provided to you.  So you can redirect it to another URL.  If I write window object,  then there is a window object in which you have document.  And if I write window.document."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 260.94,
+            "end": 275.94,
+            "text": " window.document.  Then you get document.  If you write window.document.body, then you get body.  Now window is a global object.  And you need to write window.document.body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 275.94,
+            "end": 290.94,
+            "text": " Then your work will be done.  So window object comes in your DOM, BOM, and JavaScript code.  This is a global object.  You can write without even writing window.document.  Now why are we reading all these things?"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 290.94,
+            "end": 305.94,
+            "text": " I will tell you this quickly.  We are reading all these things so that we can target elements  that we are going to see in the upcoming videos.  So how we will target elements.  For example, I want this particular element,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 305.94,
+            "end": 320.94,
+            "text": " this color green, then I can target it.  In one thing, I want to tell you that you are on any browser.  So you can write it right.  As soon as you click on inspect, then you see this element.  If I have selected this element, then this element is selected."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 320.94,
+            "end": 335.94,
+            "text": " Or if I want to select this particular element or select this whole div,  then you see that it is written equal to equal to dollar 0.  Now listen to this trick carefully, it will work for life.  I can use the dollar 0 to refer this object.  So if I write dollar 0 here, then you see that this element is coming."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 335.94,
+            "end": 350.94,
+            "text": " So you see that this element is coming.  So whatever is selected, it becomes dollar 0.  Now if I write dot style dot background color,  and I write equals to green,  then I can green its background color."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 350.94,
+            "end": 365.94,
+            "text": " So what is dollar 0?  The element you have selected is dollar 0.  The one you have clicked here is dollar 0.  Now if I want to make it dollar 0, then I will inspect it correctly.  And the element I will click here is dollar 0."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 365.94,
+            "end": 380.94,
+            "text": " The thumbnail section is dollar 0.  Here this container is dollar 0.  So if I run dollar 0 style dot background color green, then this one will be green.  So dollar 0 is in the browser.  So you can select a particular element and add styles."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 380.94,
+            "end": 395.94,
+            "text": " So this is our document object model.  Now I want to show you this image which will represent DOM well.  And you will understand what is DOM exactly.  So in the document, there is our HTML.  In which there is head and body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 395.94,
+            "end": 411.94,
+            "text": " In the body, there is what we see.  And here you can see that every element has a leaf node.  It is either text or an empty element.  So what you have to do is  to select any element, you have to go through DOM."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 411.94,
+            "end": 426.94,
+            "text": " You may want to search through a particular node.  I want to find any div in the body.  So that is the function.  If you want to select a given class element in the body,  you can select multiple elements."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 426.94,
+            "end": 441.94,
+            "text": " You can do that.  In all these things, this facility provides you with a selection.  You can use any complex query to select different elements.  You can use CSS selectors within JavaScript.  If you want to use multiple nodes with a particular CSS selector,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 441.94,
+            "end": 456.94,
+            "text": " you can use CSS selectors within JavaScript.  So I hope you have understood about DOM.  If you want to learn more about DOM,  then this is an MDN page in which it is mentioned that  DOM represents a logical tree."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 456.94,
+            "end": 471.94,
+            "text": " Every branch ends in a node.  It is an object representation.  So until we do this,  you will not understand this.  So what we will do is,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 471.94,
+            "end": 486.94,
+            "text": " I will show you in the upcoming videos  how elements are targeted.  I have shown you a small example here.  In the upcoming videos, we will do more complex things.  You will understand how JavaScript targets"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 486.94,
+            "end": 501.94,
+            "text": " elements and changes their CSS.  Or you can add them to DOM.  I hope you liked this video.  You are getting to learn more about DOM.  That's all for this video."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 501.94,
+            "end": 519.94,
+            "text": " If you haven't done the playlist, then do it.  Thank you so much for watching this video.  I will see you next time.  Bye."
+        }
+    ],
+    "text": " In today's video, we will see what is the benefit of representing things in the tree-like structure through the Javascript Bomb and Document Object Model. Do like this video and write your Javascript in the comments section. Let's go to the computer screen. Let's roll the intro. So guys, I have come to my computer screen. The first thing I am going to do is to make a folder. This is a constant trend in this course. No matter how much you go, don't make a folder. But I will make a folder and open it with code. And here is an index.html and here is a boilerplate code. I will put the script in my own. And I am going to write the script here. And I am going to tell you that I am writing the Javascript DOM in this case. What is this DOM? DOM stands for Document Object Model. Now what happens is, if I have written it in the name of Javascript DOM, you can see this. In this page, there will be a body. We can see the content of the body here. This page will be titled. Like you see, this is the title of this course. So you will have title, and along with that, you will get Metatags, along with that, body. Now I will run this. I will click here and show you the content. And as soon as I write in the script, Document.title is equal to, I have written Document.title is equal to Harry is good. So basically as soon as I reload it, the title will be this. But as soon as this Javascript execute, the title will be this. Document Object Model is used so that you can map the entire HTML as a Document Tree. Now if I write here console.log.document.title, you will get title. And if I write here document.body, you will get the page to see the body. So if I reload it and show you here, you will get to see the body. Now you will get to see the things inside this document.body. If I put it in the body, I will put it in the box. And I will put this in the box. So you will get to see this. So what is this? In a tree like structure, you can write document.body. And this is used to change any element. Or if I want to change any element, I can change that text. So this is called Document Object Model. I can say that if I want to change a particular element style, I will say document.body.style. background is equal to green. So my document will turn green. So document.body.style. And I will write background color. Here the CSS properties, will be written as background color. And if I write green, you will get to see inline CSS. So with the help of inline CSS, the background color is given in green. So you can inject it with inline CSS. So this is our Document Object Model. Now it is called a BOM, Browser Object Model. Now you will not get to know about BOM and DOM. But in the interview, you will get to know. Document Object Model is the mapping of the entire document. The entire object. And the BOM is Browser Object Model. Now except for document, if you want to work with someone, then the browser provides you with some additional objects. It is called BOM. Like location.href is provided to you. So you can redirect it to another URL. If I write window object, then there is a window object in which you have document. And if I write window.document. window.document. Then you get document. If you write window.document.body, then you get body. Now window is a global object. And you need to write window.document.body. Then your work will be done. So window object comes in your DOM, BOM, and JavaScript code. This is a global object. You can write without even writing window.document. Now why are we reading all these things? I will tell you this quickly. We are reading all these things so that we can target elements that we are going to see in the upcoming videos. So how we will target elements. For example, I want this particular element, this color green, then I can target it. In one thing, I want to tell you that you are on any browser. So you can write it right. As soon as you click on inspect, then you see this element. If I have selected this element, then this element is selected. Or if I want to select this particular element or select this whole div, then you see that it is written equal to equal to dollar 0. Now listen to this trick carefully, it will work for life. I can use the dollar 0 to refer this object. So if I write dollar 0 here, then you see that this element is coming. So you see that this element is coming. So whatever is selected, it becomes dollar 0. Now if I write dot style dot background color, and I write equals to green, then I can green its background color. So what is dollar 0? The element you have selected is dollar 0. The one you have clicked here is dollar 0. Now if I want to make it dollar 0, then I will inspect it correctly. And the element I will click here is dollar 0. The thumbnail section is dollar 0. Here this container is dollar 0. So if I run dollar 0 style dot background color green, then this one will be green. So dollar 0 is in the browser. So you can select a particular element and add styles. So this is our document object model. Now I want to show you this image which will represent DOM well. And you will understand what is DOM exactly. So in the document, there is our HTML. In which there is head and body. In the body, there is what we see. And here you can see that every element has a leaf node. It is either text or an empty element. So what you have to do is to select any element, you have to go through DOM. You may want to search through a particular node. I want to find any div in the body. So that is the function. If you want to select a given class element in the body, you can select multiple elements. You can do that. In all these things, this facility provides you with a selection. You can use any complex query to select different elements. You can use CSS selectors within JavaScript. If you want to use multiple nodes with a particular CSS selector, you can use CSS selectors within JavaScript. So I hope you have understood about DOM. If you want to learn more about DOM, then this is an MDN page in which it is mentioned that DOM represents a logical tree. Every branch ends in a node. It is an object representation. So until we do this, you will not understand this. So what we will do is, I will show you in the upcoming videos how elements are targeted. I have shown you a small example here. In the upcoming videos, we will do more complex things. You will understand how JavaScript targets elements and changes their CSS. Or you can add them to DOM. I hope you liked this video. You are getting to learn more about DOM. That's all for this video. If you haven't done the playlist, then do it. Thank you so much for watching this video. I will see you next time. Bye."
+}

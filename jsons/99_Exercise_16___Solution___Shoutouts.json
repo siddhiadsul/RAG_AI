@@ -1,0 +1,3309 @@
+{
+    "chunks": [
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 4.16,
+            "text": " Guys, I had given you a problem where you had to generate dummy data."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 4.16,
+            "end": 7.92,
+            "text": " In today's video, I will tell you the solution to the problem first."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 7.92,
+            "end": 11.32,
+            "text": " And then, I will give a shoutout to all those who have solved it."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 11.32,
+            "end": 15.860000000000001,
+            "text": " If you like this video and write a sigma batch in the comment section,"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 15.860000000000001,
+            "end": 17.36,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 17.36,
+            "end": 18.86,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 18.86,
+            "end": 32.18,
+            "text": " So guys, I had told you to solve this question in video number 87."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 32.18,
+            "end": 34.18,
+            "text": " And you have solved it for some people."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 34.18,
+            "end": 37.18,
+            "text": " But let me show you my solution and then we will move on."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 37.18,
+            "end": 38.18,
+            "text": " So what will I do here?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 38.18,
+            "end": 41.68,
+            "text": " First of all, I will do npm in 8-y."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 41.68,
+            "end": 46.94,
+            "text": " Okay, after doing npm in 8-y, I will do npm i express at 4."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 46.94,
+            "end": 50.54,
+            "text": " By the way, the 5th version of express is released when you are watching this video."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 50.54,
+            "end": 52.54,
+            "text": " So use it and put it with it."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 52.54,
+            "end": 54.54,
+            "text": " But I want you to follow along."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 54.54,
+            "end": 57.54,
+            "text": " So install the 4 version only for course course."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 57.54,
+            "end": 60.54,
+            "text": " When your understanding is built, you can use version 5."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 60.54,
+            "end": 64.94,
+            "text": " But what I am going to do here is that I will do one thing first."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 64.94,
+            "end": 68.94,
+            "text": " I will transfer the question in md."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 68.94,
+            "end": 70.94,
+            "text": " So that things are clean."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 70.94,
+            "end": 72.94,
+            "text": " I have not done much work here."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 72.94,
+            "end": 74.94,
+            "text": " I have shifted the question here."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 74.94,
+            "end": 77.94,
+            "text": " And let it stay like this for a minute."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 77.94,
+            "end": 79.94,
+            "text": " And what will I do here?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 79.94,
+            "end": 81.94,
+            "text": " I will bring the boilerplate app of express."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 81.94,
+            "end": 85.94,
+            "text": " So I am going to bring the boilerplate app of express."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 85.94,
+            "end": 87.94,
+            "text": " I am on the way."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 87.94,
+            "end": 89.94,
+            "text": " I am here."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 89.94,
+            "end": 91.94,
+            "text": " I have put the boilerplate app of express."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 91.94,
+            "end": 96.94,
+            "text": " Now I just want to render an ejs template."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 96.94,
+            "end": 98.94,
+            "text": " And what will I do here?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 98.94,
+            "end": 100.94,
+            "text": " I will write npm i ejs."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 100.94,
+            "end": 102.94,
+            "text": " And the ejs will be installed."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 103.94,
+            "end": 105.94,
+            "text": " And after installing the ejs,"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 105.94,
+            "end": 108.94,
+            "text": " I will render the template."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 108.94,
+            "end": 110.94,
+            "text": " So how to use ejs?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 110.94,
+            "end": 112.94,
+            "text": " ejs with express."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 112.94,
+            "end": 114.94,
+            "text": " I have given you the link of the GitHub."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 114.94,
+            "end": 116.94,
+            "text": " You can also bookmark it."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 116.94,
+            "end": 121.94,
+            "text": " Bookmarking things is good."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 121.94,
+            "end": 123.94,
+            "text": " So install npm ejs."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 123.94,
+            "end": 125.94,
+            "text": " We have to make a views folder."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 125.94,
+            "end": 127.94,
+            "text": " And we have to write something like this."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 127.94,
+            "end": 129.94,
+            "text": " And nothing else."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 129.94,
+            "end": 131.94,
+            "text": " It is simple."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 131.94,
+            "end": 133.94,
+            "text": " We have to make a view folder."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 133.94,
+            "end": 135.94,
+            "text": " We have to make a view folder."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 135.94,
+            "end": 137.94,
+            "text": " And I will add index.html."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 137.94,
+            "end": 139.94,
+            "text": " And to make it quick,"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 139.94,
+            "end": 141.94,
+            "text": " I will use bootstrap."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 141.94,
+            "end": 143.94,
+            "text": " People call bootstrap bad."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 143.94,
+            "end": 145.94,
+            "text": " They say bootstrap is bad."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 145.94,
+            "end": 147.94,
+            "text": " But to be honest, bootstrap is a good thing."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 147.94,
+            "end": 149.94,
+            "text": " Because the advantage is that"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 149.94,
+            "end": 151.94,
+            "text": " using bootstrap, things get quick."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 151.94,
+            "end": 153.94,
+            "text": " And I love the fact that"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 153.94,
+            "end": 155.94,
+            "text": " you can use many components"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 155.94,
+            "end": 157.94,
+            "text": " by doing this."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 157.94,
+            "end": 159.94,
+            "text": " I love the fact that this is a possibility."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 159.94,
+            "end": 161.94,
+            "text": " So after doing this,"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 161.94,
+            "end": 163.94,
+            "text": " we have to do this."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 163.94,
+            "end": 165.94,
+            "text": " So I forgot."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 165.94,
+            "end": 167.94,
+            "text": " So I will do res.render."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 167.94,
+            "end": 169.94,
+            "text": " And after doing this,"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 169.94,
+            "end": 171.94,
+            "text": " this is the right way."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 171.94,
+            "end": 173.94,
+            "text": " I will do npmimongus."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 173.94,
+            "end": 175.94,
+            "text": " npmimongus"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 175.94,
+            "end": 177.94,
+            "text": " And here I will do nodemon"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 177.94,
+            "end": 179.94,
+            "text": " main.js."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 179.94,
+            "end": 181.94,
+            "text": " After this, I will do nodemon"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 181.94,
+            "end": 183.94,
+            "text": " main.js."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 183.94,
+            "end": 185.94,
+            "text": " Nodemon"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 185.94,
+            "end": 187.94,
+            "text": " Main.js and my server will start."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 187.94,
+            "end": 189.94,
+            "text": " So you can do nodemon."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 189.94,
+            "end": 191.94,
+            "text": " Give it everything."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 191.94,
+            "end": 193.94,
+            "text": " My bank account password."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 193.94,
+            "end": 195.94,
+            "text": " But you run this app."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 195.94,
+            "end": 197.94,
+            "text": " Now what we will do here?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 197.94,
+            "end": 199.94,
+            "text": " We will go to localhost3000."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 199.94,
+            "end": 201.94,
+            "text": " What is he saying?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 201.94,
+            "end": 203.94,
+            "text": " Hey, Lord."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 203.94,
+            "end": 205.94,
+            "text": " Hey, Lord."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 205.94,
+            "end": 207.94,
+            "text": " Hey, Lord."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 207.94,
+            "end": 209.94,
+            "text": " Hey, Lord."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 209.94,
+            "end": 211.94,
+            "text": " Hey, Lord."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 211.94,
+            "end": 213.94,
+            "text": " Hey, Lord."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 213.94,
+            "end": 215.94,
+            "text": " Hey, Lord."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 215.94,
+            "end": 217.94,
+            "text": " Hey, Lord."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 217.94,
+            "end": 219.94,
+            "text": " Hey, Lord."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 219.94,
+            "end": 221.94,
+            "text": " Hey, Lord."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 221.94,
+            "end": 223.94,
+            "text": " Lord."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 223.94,
+            "end": 225.94,
+            "text": " Hey, Lord,"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 225.94,
+            "end": 227.94,
+            "text": " sleep."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 227.94,
+            "end": 237.94,
+            "text": " Oh my."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 237.94,
+            "end": 239.94,
+            "text": " I am so full now."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 239.94,
+            "end": 241.94,
+            "text": " Il you know."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 241.94,
+            "end": 243.94,
+            "text": " We are in this world because"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 243.94,
+            "end": 250.94,
+            "text": " I will use this button to generate the nav."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 250.94,
+            "end": 256.94,
+            "text": " I will create a Dev.container."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 256.94,
+            "end": 260.94,
+            "text": " I am giving a shape to my app."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 260.94,
+            "end": 264.94,
+            "text": " You can learn how to use bootstrap."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 264.94,
+            "end": 266.94,
+            "text": " I have copied navbar."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 266.94,
+            "end": 268.94,
+            "text": " I have made this button."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 268.94,
+            "end": 272.94,
+            "text": " I will write generate nav."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 272.94,
+            "end": 274.94,
+            "text": " I have written generate nav."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 274.94,
+            "end": 277.94,
+            "text": " I will reload it."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 277.94,
+            "end": 280.94,
+            "text": " I will click generate nav."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 280.94,
+            "end": 282.94,
+            "text": " There are many other components."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 282.94,
+            "end": 288.94,
+            "text": " Accordion, Badges, Bratcrum."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 288.94,
+            "end": 290.94,
+            "text": " You can use all these."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 290.94,
+            "end": 294.94,
+            "text": " You can also use card."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 294.94,
+            "end": 296.94,
+            "text": " Search on Google."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 296.94,
+            "end": 300.94,
+            "text": " You will find slider in bootstrap 5."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 300.94,
+            "end": 303.94,
+            "text": " You will get many more."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 303.94,
+            "end": 306.94,
+            "text": " You will get many more components."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 306.94,
+            "end": 310.94,
+            "text": " You can use this button."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 310.94,
+            "end": 312.94,
+            "text": " I am telling you very quickly."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 312.94,
+            "end": 315.94,
+            "text": " I know some of you will be annoyed."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 315.94,
+            "end": 317.94,
+            "text": " Why did you start learning bootstrap?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 317.94,
+            "end": 321.94,
+            "text": " If you put images here, you can put images link here."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 321.94,
+            "end": 323.94,
+            "text": " I have made a simple work."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 323.94,
+            "end": 325.94,
+            "text": " I have put images here."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 325.94,
+            "end": 328.94,
+            "text": " I know it can be made better."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 328.94,
+            "end": 330.94,
+            "text": " But the problem is not today."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 330.94,
+            "end": 332.94,
+            "text": " Click generate nav."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 332.94,
+            "end": 334.94,
+            "text": " This is the problem."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 334.94,
+            "end": 343.94,
+            "text": " I will write a script tag."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 343.94,
+            "end": 346.94,
+            "text": " I will write in script tag."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 346.94,
+            "end": 352.94,
+            "text": " I will write in document.queryselector."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 352.94,
+            "end": 358.94,
+            "text": " I will write in container."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 358.94,
+            "end": 362.94,
+            "text": " Click add event listener."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 362.94,
+            "end": 366.94,
+            "text": " I will create an arrow function."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 396.94,
+            "end": 400.94,
+            "text": " I have added image src to this slider"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 400.94,
+            "end": 404.94,
+            "text": " I will change the width of 100"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 404.94,
+            "end": 410.94,
+            "text": " and I will do width is equal to 23"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 410.94,
+            "end": 414.94,
+            "text": " and height is equal to 133"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 414.94,
+            "end": 418.94,
+            "text": " I know it's not looking good"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 418.94,
+            "end": 422.94,
+            "text": " I will increase the height"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 422.94,
+            "end": 426.94,
+            "text": " I know it's not looking good"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 426.94,
+            "end": 430.94,
+            "text": " but there are ways to fix it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 430.94,
+            "end": 434.94,
+            "text": " I will use fetch API"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 434.94,
+            "end": 438.94,
+            "text": " and I will say let is equal to fetch"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 438.94,
+            "end": 442.94,
+            "text": " and what to do"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 442.94,
+            "end": 446.94,
+            "text": " you will generate"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 446.94,
+            "end": 450.94,
+            "text": " a get request"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 450.94,
+            "end": 454.94,
+            "text": " and what to do"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 454.94,
+            "end": 458.94,
+            "text": " let is equal to await"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 458.94,
+            "end": 462.94,
+            "text": " and what to do"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 462.94,
+            "end": 466.94,
+            "text": " I will make it async function"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 466.94,
+            "end": 470.94,
+            "text": " and I will call it async"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 470.94,
+            "end": 474.94,
+            "text": " and here we will call it console.log"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 474.94,
+            "end": 478.94,
+            "text": " and we will come to main.js"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 478.94,
+            "end": 482.94,
+            "text": " and after that"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 482.94,
+            "end": 486.94,
+            "text": " we will make another route"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 486.94,
+            "end": 490.94,
+            "text": " and what to do"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 490.94,
+            "end": 494.94,
+            "text": " and what to do"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 494.94,
+            "end": 498.94,
+            "text": " and now logic will come"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 498.94,
+            "end": 502.94,
+            "text": " generate random data"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 502.94,
+            "end": 506.94,
+            "text": " so I will use mongus.connect"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 506.94,
+            "end": 510.94,
+            "text": " and I will click on start"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 510.94,
+            "end": 514.94,
+            "text": " and I will connect with mongus"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 514.94,
+            "end": 518.94,
+            "text": " and we will use request and taxi"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 518.94,
+            "end": 522.94,
+            "text": " and we will use mongus"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 522.94,
+            "end": 526.94,
+            "text": " and what to do"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 526.94,
+            "end": 530.94,
+            "text": " localhost slash database"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 530.94,
+            "end": 534.94,
+            "text": " and what to do"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 534.94,
+            "end": 538.94,
+            "text": " and what to do"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 538.94,
+            "end": 542.94,
+            "text": " we will make a model"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 542.94,
+            "end": 546.94,
+            "text": " we can make it directly"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 546.94,
+            "end": 550.94,
+            "text": " or we can make it in models folder"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 550.94,
+            "end": 554.94,
+            "text": " I will recommend you to make it in models folder"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 554.94,
+            "end": 558.94,
+            "text": " and I will use mongus.schema"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 558.94,
+            "end": 562.94,
+            "text": " so I will take some boilerplate code"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 562.94,
+            "end": 566.94,
+            "text": " and we will make it async"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 566.94,
+            "end": 570.94,
+            "text": " and if you are a learner"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 570.94,
+            "end": 574.94,
+            "text": " then use it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 574.94,
+            "end": 578.94,
+            "text": " and I will write export default"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 578.94,
+            "end": 582.94,
+            "text": " and I will name it as employee"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 582.94,
+            "end": 586.94,
+            "text": " and where I have written this kitten"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 586.94,
+            "end": 590.94,
+            "text": " I will call it as employee"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 590.94,
+            "end": 594.94,
+            "text": " and I will copy it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 594.94,
+            "end": 598.94,
+            "text": " and I will do it uncomment"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 598.94,
+            "end": 602.94,
+            "text": " and I will put string"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 602.94,
+            "end": 606.94,
+            "text": " and after that I will put number"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 606.94,
+            "end": 610.94,
+            "text": " and after that I will put string"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 610.94,
+            "end": 614.94,
+            "text": " and after that I will put string"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 614.94,
+            "end": 618.94,
+            "text": " and after that I will put boolean"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 618.94,
+            "end": 622.94,
+            "text": " and after that I will call it as employee"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 622.94,
+            "end": 626.94,
+            "text": " and what I can say here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 626.94,
+            "end": 630.94,
+            "text": " import is not important"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 630.94,
+            "end": 634.94,
+            "text": " const employee is equal to require"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 634.94,
+            "end": 638.94,
+            "text": " and I will write module dot exports"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 638.94,
+            "end": 642.94,
+            "text": " and here I will write module dot exports"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 642.94,
+            "end": 646.94,
+            "text": " and after that"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 646.94,
+            "end": 650.94,
+            "text": " and after that"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 650.94,
+            "end": 654.94,
+            "text": " const employee is equal to model employee"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 654.94,
+            "end": 658.94,
+            "text": " and after that I will make it as employee"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 658.94,
+            "end": 662.94,
+            "text": " and we will use this employee to generate random data"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 662.94,
+            "end": 666.94,
+            "text": " so I can say for loop"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 666.94,
+            "end": 670.94,
+            "text": " how many times should I run for loop"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 670.94,
+            "end": 674.94,
+            "text": " you can run for loop 10 times"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 674.94,
+            "end": 678.94,
+            "text": " and we will do this 10 times"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 678.94,
+            "end": 682.94,
+            "text": " and after that I will say"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 682.94,
+            "end": 686.94,
+            "text": " let E is equal to"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 686.94,
+            "end": 690.94,
+            "text": " and I will say employee dot create"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 690.94,
+            "end": 694.94,
+            "text": " and after that I will create a new employee"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 694.94,
+            "end": 698.94,
+            "text": " and I will create this same employee"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 698.94,
+            "end": 702.94,
+            "text": " and we will see what we can do"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 702.94,
+            "end": 706.94,
+            "text": " and after that"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 706.94,
+            "end": 710.94,
+            "text": " and after that"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 710.94,
+            "end": 714.94,
+            "text": " format document is equal to this"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 714.94,
+            "end": 718.94,
+            "text": " and after that I will write"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 718.94,
+            "end": 722.94,
+            "text": " await E dot save"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 722.94,
+            "end": 726.94,
+            "text": " and we will make it as a case function"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 726.94,
+            "end": 730.94,
+            "text": " let's see"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 730.94,
+            "end": 734.94,
+            "text": " what is this"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 734.94,
+            "end": 738.94,
+            "text": " server crashed"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 738.94,
+            "end": 742.94,
+            "text": " and this is saying"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 742.94,
+            "end": 746.94,
+            "text": " await is only valid in async function"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 746.94,
+            "end": 750.94,
+            "text": " and what is this"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 750.94,
+            "end": 754.94,
+            "text": " and I have put it wrong"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 754.94,
+            "end": 758.94,
+            "text": " and after that"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 758.94,
+            "end": 762.94,
+            "text": " wait let me refresh"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 762.94,
+            "end": 766.94,
+            "text": " server crashed and"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 766.94,
+            "end": 770.94,
+            "text": " Mongoose is not defined"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 770.94,
+            "end": 774.94,
+            "text": " so I didn't do NPMI Mongoose"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 774.94,
+            "end": 778.94,
+            "text": " so I will have to import Mongoose"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 778.94,
+            "end": 782.94,
+            "text": " so I am writing it by myself"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 782.94,
+            "end": 786.94,
+            "text": " and it is very useful to generate boilerplate code"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 786.94,
+            "end": 790.94,
+            "text": " and after that it is crushed"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 790.94,
+            "end": 794.94,
+            "text": " and what we have to do is create function"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 794.94,
+            "end": 798.94,
+            "text": " and I can wait here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 798.94,
+            "end": 802.94,
+            "text": " and I will see if there is any action in MongoDB"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 802.94,
+            "end": 806.94,
+            "text": " and I will see if there is any company name"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 806.94,
+            "end": 810.94,
+            "text": " and if there is any document"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 810.94,
+            "end": 814.94,
+            "text": " but we can wait when we create"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 814.94,
+            "end": 818.94,
+            "text": " and if I do console.log"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 818.94,
+            "end": 822.94,
+            "text": " I will open it in new tab"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 822.94,
+            "end": 826.94,
+            "text": " and now I will do it again"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 826.94,
+            "end": 830.94,
+            "text": " and as soon as I click generate now"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 830.94,
+            "end": 834.94,
+            "text": " it gave me this"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 834.94,
+            "end": 838.94,
+            "text": " and it gave me 10 times"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 838.94,
+            "end": 842.94,
+            "text": " and it is 10 times"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 842.94,
+            "end": 846.94,
+            "text": " and it should be 10 times"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 846.94,
+            "end": 850.94,
+            "text": " and it is 21"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 850.94,
+            "end": 854.94,
+            "text": " and if you do console.log"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 854.94,
+            "end": 858.94,
+            "text": " you will have to do it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 858.94,
+            "end": 862.94,
+            "text": " and if you do console.log"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 862.94,
+            "end": 866.94,
+            "text": " you will have to do it every time"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 866.94,
+            "end": 870.94,
+            "text": " and I will make some arrays here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 870.94,
+            "end": 885.82,
+            "text": " If for example无"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 885.82,
+            "end": 889.82,
+            "text": " and I am not sure what error is here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 889.82,
+            "end": 893.82,
+            "text": " but if you are RaiseIt then you will see"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 893.82,
+            "end": 896.86,
+            "text": " what is衝"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 896.86,
+            "end": 900.86,
+            "text": " Mysore and Kolkata"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 900.86,
+            "end": 903.86,
+            "text": " and all these are random cities"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 903.86,
+            "end": 904.86,
+            "text": " they don't have names"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 904.86,
+            "end": 907.86,
+            "text": " and in the name I will do Rohan"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 907.86,
+            "end": 910.86,
+            "text": " and one will do Sohan"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 910.86,
+            "end": 913.86,
+            "text": " and one will do Mohan"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 913.86,
+            "end": 916.86,
+            "text": " and one will do Sobhan"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 916.86,
+            "end": 917.86,
+            "text": " okay, Sobhan"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 917.86,
+            "end": 919.86,
+            "text": " it's not like that"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 919.86,
+            "end": 921.86,
+            "text": " rhyming words, I'm not out of rhyming words"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 921.86,
+            "end": 922.86,
+            "text": " remember this"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 922.86,
+            "end": 923.86,
+            "text": " Python"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 923.86,
+            "end": 925.86,
+            "text": " then JS"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 925.86,
+            "end": 927.86,
+            "text": " JS and after that"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 927.86,
+            "end": 929.86,
+            "text": " what we will do"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 929.86,
+            "end": 931.86,
+            "text": " C++"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 931.86,
+            "end": 933.86,
+            "text": " okay, now let's do Java"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 933.86,
+            "end": 935.86,
+            "text": " when I have done this"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 935.86,
+            "end": 938.86,
+            "text": " and I will make a utility function"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 938.86,
+            "end": 940.86,
+            "text": " and I will write"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 940.86,
+            "end": 942.86,
+            "text": " cost get random"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 942.86,
+            "end": 945.86,
+            "text": " get random is equal to"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 945.86,
+            "end": 947.86,
+            "text": " an arrow function"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 947.86,
+            "end": 949.86,
+            "text": " which takes an array"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 949.86,
+            "end": 952.86,
+            "text": " and gives a random value in that array"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 952.86,
+            "end": 954.86,
+            "text": " so what I will do here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 954.86,
+            "end": 955.86,
+            "text": " let R number"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 955.86,
+            "end": 957.86,
+            "text": " any random number is equal to"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 957.86,
+            "end": 959.86,
+            "text": " mat.random"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 959.86,
+            "end": 961.86,
+            "text": " multiply by 0"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 961.86,
+            "end": 963.86,
+            "text": " and plus"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 963.86,
+            "end": 967.86,
+            "text": " so I am generating random number from 0 to that number"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 967.86,
+            "end": 969.86,
+            "text": " and then what I will do after this"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 969.86,
+            "end": 971.86,
+            "text": " mat.random"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 971.86,
+            "end": 973.86,
+            "text": " into ARR"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 973.86,
+            "end": 975.86,
+            "text": " dot length minus 1"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 975.86,
+            "end": 979.86,
+            "text": " so I will generate random number from 0 to that number"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 979.86,
+            "end": 981.86,
+            "text": " and I will floor mat."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 981.86,
+            "end": 983.86,
+            "text": " and then I will return"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 983.86,
+            "end": 985.86,
+            "text": " okay, and after that"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 985.86,
+            "end": 987.86,
+            "text": " I will return"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 987.86,
+            "end": 989.86,
+            "text": " ARR number"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 989.86,
+            "end": 991.86,
+            "text": " okay, so I returned ARR number"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 991.86,
+            "end": 993.86,
+            "text": " now what I will do here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 993.86,
+            "end": 995.86,
+            "text": " I will use get random function"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 995.86,
+            "end": 997.86,
+            "text": " see, it's useful to make function"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 997.86,
+            "end": 999.86,
+            "text": " and I will do random names here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 999.86,
+            "end": 1001.86,
+            "text": " and then in salary here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1001.86,
+            "end": 1003.86,
+            "text": " I will add any salary"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1003.86,
+            "end": 1005.86,
+            "text": " in random, mat.random"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1005.86,
+            "end": 1007.86,
+            "text": " from 0 to 2200"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1007.86,
+            "end": 1009.86,
+            "text": " give any salary"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1009.86,
+            "end": 1013.86,
+            "text": " and if I want to make integer here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1013.86,
+            "end": 1015.86,
+            "text": " I will floor mat."
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1015.86,
+            "end": 1017.86,
+            "text": " and then in language I will write random"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1017.86,
+            "end": 1019.86,
+            "text": " and write the code for languages"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1019.86,
+            "end": 1021.86,
+            "text": " and here I will write the code for cities"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1021.86,
+            "end": 1025.8600000000001,
+            "text": " and here I can do true and false"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1025.8600000000001,
+            "end": 1027.8600000000001,
+            "text": " so I will use a small syntax here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1027.8600000000001,
+            "end": 1029.8600000000001,
+            "text": " I will say mat.random"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1029.8600000000001,
+            "end": 1031.8600000000001,
+            "text": " that if"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1031.8600000000001,
+            "end": 1033.8600000000001,
+            "text": " greater than 0 is"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1033.8600000000001,
+            "end": 1034.8600000000001,
+            "text": " so what to do?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1034.8600000000001,
+            "end": 1036.8600000000001,
+            "text": " so true"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1036.8600000000001,
+            "end": 1038.8600000000001,
+            "text": " otherwise false"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1038.86,
+            "end": 1040.86,
+            "text": " and this is single line"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1040.86,
+            "end": 1042.86,
+            "text": " what problem is here?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1042.86,
+            "end": 1044.86,
+            "text": " I did mat.random"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1044.86,
+            "end": 1046.86,
+            "text": " if this condition is true"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1046.86,
+            "end": 1048.86,
+            "text": " then return"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1048.86,
+            "end": 1050.86,
+            "text": " true"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1050.86,
+            "end": 1052.86,
+            "text": " otherwise return false"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1052.86,
+            "end": 1054.86,
+            "text": " okay, I have put double code here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1054.86,
+            "end": 1056.86,
+            "text": " now this should be fine"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1056.86,
+            "end": 1058.86,
+            "text": " random city"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1058.86,
+            "end": 1060.86,
+            "text": " random cities"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1060.86,
+            "end": 1062.86,
+            "text": " random languages"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1062.86,
+            "end": 1064.86,
+            "text": " I don't know how this is going to turn out"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1064.86,
+            "end": 1066.86,
+            "text": " let's find out"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1066.86,
+            "end": 1068.86,
+            "text": " we will click on generate now"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1068.86,
+            "end": 1070.86,
+            "text": " and we will see what is the function"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1070.86,
+            "end": 1072.86,
+            "text": " close all this"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1072.86,
+            "end": 1074.86,
+            "text": " and"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1074.86,
+            "end": 1076.86,
+            "text": " come here on the note"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1076.86,
+            "end": 1078.86,
+            "text": " see, it is working or not"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1078.86,
+            "end": 1080.86,
+            "text": " it is working, it is crash-crush"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1080.86,
+            "end": 1082.86,
+            "text": " but sometimes"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1082.86,
+            "end": 1084.86,
+            "text": " is this invalid or unexpected token"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1084.86,
+            "end": 1086.86,
+            "text": " no, it is working"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1086.86,
+            "end": 1088.86,
+            "text": " look, salary is 0"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1088.86,
+            "end": 1090.86,
+            "text": " why is salary 0?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1090.86,
+            "end": 1092.86,
+            "text": " what is the problem?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1092.86,
+            "end": 1094.86,
+            "text": " mat.floor"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1094.86,
+            "end": 1096.86,
+            "text": " mat.random"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1096.86,
+            "end": 1098.86,
+            "text": " multiply by 0 to 22000"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1098.86,
+            "end": 1100.86,
+            "text": " we can't do this"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1100.86,
+            "end": 1102.86,
+            "text": " mat.random"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1102.86,
+            "end": 1104.86,
+            "text": " multiply by 22000"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1104.86,
+            "end": 1106.86,
+            "text": " multiply by 22000"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1106.86,
+            "end": 1108.86,
+            "text": " multiply by 22000"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1108.86,
+            "end": 1110.86,
+            "text": " okay, now everything will be fine"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1110.86,
+            "end": 1112.86,
+            "text": " so"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1112.86,
+            "end": 1114.86,
+            "text": " nothing will happen, it will be generated"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1114.86,
+            "end": 1116.86,
+            "text": " sometimes it will be Rohan, sometimes it will be language js"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1116.86,
+            "end": 1118.86,
+            "text": " now this manager"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1118.86,
+            "end": 1120.86,
+            "text": " why is it always true?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1120.86,
+            "end": 1122.86,
+            "text": " why is it not false?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1122.86,
+            "end": 1124.86,
+            "text": " mat.random is greater than 0"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1124.86,
+            "end": 1126.86,
+            "text": " so it will be greater than 0"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1126.86,
+            "end": 1128.86,
+            "text": " so it will be greater than 0"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1128.86,
+            "end": 1130.86,
+            "text": " now it will be generated"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1130.86,
+            "end": 1132.86,
+            "text": " but before generating"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1132.86,
+            "end": 1134.86,
+            "text": " random data"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1134.86,
+            "end": 1136.86,
+            "text": " the collection will be cleared"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1136.86,
+            "end": 1138.86,
+            "text": " so what I will do here is"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1138.86,
+            "end": 1140.86,
+            "text": " clear the collection"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1140.86,
+            "end": 1142.86,
+            "text": " employee"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1142.86,
+            "end": 1144.86,
+            "text": " so what I will do here is"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1144.86,
+            "end": 1146.86,
+            "text": " I am not deleting employees.delead"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1146.86,
+            "end": 1148.86,
+            "text": " and I am giving an empty object here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1148.86,
+            "end": 1150.86,
+            "text": " which will delete everything"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1150.86,
+            "end": 1152.86,
+            "text": " so I will open it and close it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1152.86,
+            "end": 1154.86,
+            "text": " what did I do?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1154.86,
+            "end": 1156.86,
+            "text": " I don't know why"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1156.86,
+            "end": 1158.86,
+            "text": " I closed it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1158.86,
+            "end": 1160.86,
+            "text": " so I will reload it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1160.86,
+            "end": 1162.86,
+            "text": " so there are 41 collections here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1162.86,
+            "end": 1164.86,
+            "text": " but why didn't delete it?"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1164.86,
+            "end": 1166.86,
+            "text": " I didn't delete employees.delead"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1166.86,
+            "end": 1168.86,
+            "text": " and we will also await it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1168.86,
+            "end": 1170.86,
+            "text": " wait employee.delead"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1170.86,
+            "end": 1172.86,
+            "text": " and after doing this"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1172.86,
+            "end": 1174.86,
+            "text": " let's see if it is possible to generate now"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1174.86,
+            "end": 1176.86,
+            "text": " so whenever I will generate now"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1176.86,
+            "end": 1178.86,
+            "text": " the first thing is that it will be empty"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1178.86,
+            "end": 1180.86,
+            "text": " so there will be 10 documents"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1180.86,
+            "end": 1182.86,
+            "text": " and their IDs will be changed"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1182.86,
+            "end": 1184.86,
+            "text": " if I will not generate again"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1184.86,
+            "end": 1186.86,
+            "text": " I will refresh it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1186.86,
+            "end": 1188.86,
+            "text": " and my data points"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1188.86,
+            "end": 1190.86,
+            "text": " are here"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1190.86,
+            "end": 1192.86,
+            "text": " so this is how you generate data"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1192.86,
+            "end": 1194.86,
+            "text": " and the question should always be read again"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1194.86,
+            "end": 1196.86,
+            "text": " that we have to do 10 such records"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1196.86,
+            "end": 1198.86,
+            "text": " we have to make expressive, we have to make mongoose"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1198.86,
+            "end": 1200.86,
+            "text": " every time the button is lit"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1200.86,
+            "end": 1202.86,
+            "text": " you should layer the collection"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1202.86,
+            "end": 1204.86,
+            "text": " so our question is solved"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1204.86,
+            "end": 1206.86,
+            "text": " I hope it was fun to do this"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1206.86,
+            "end": 1208.86,
+            "text": " and I hope you solved it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1208.86,
+            "end": 1210.86,
+            "text": " so it is time to give shoutouts"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1210.86,
+            "end": 1212.86,
+            "text": " and sadly I don't know"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1212.86,
+            "end": 1214.86,
+            "text": " but it is very easy to scroll"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1214.86,
+            "end": 1216.86,
+            "text": " because few people have commented"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1216.86,
+            "end": 1218.86,
+            "text": " and scroll"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1218.86,
+            "end": 1220.86,
+            "text": " will be complete"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1220.86,
+            "end": 1222.86,
+            "text": " at one time it was impossible to scroll"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1222.86,
+            "end": 1224.86,
+            "text": " and here you see"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1224.86,
+            "end": 1226.86,
+            "text": " I give a shoutout from below"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1226.86,
+            "end": 1228.86,
+            "text": " game rafters shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1228.86,
+            "end": 1230.86,
+            "text": " let's turn off the camera"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1230.86,
+            "end": 1232.86,
+            "text": " so that people can see the shoutouts"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1232.86,
+            "end": 1234.86,
+            "text": " see the name"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1234.86,
+            "end": 1236.86,
+            "text": " if you are a billionaire, give some money"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1236.86,
+            "end": 1238.86,
+            "text": " complete gaming shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1238.86,
+            "end": 1240.86,
+            "text": " game rafters shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1240.86,
+            "end": 1242.86,
+            "text": " roshan kumar shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1242.86,
+            "end": 1244.86,
+            "text": " again billionaire afzal ansari"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1244.86,
+            "end": 1246.86,
+            "text": " complete gaming shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1246.86,
+            "end": 1248.86,
+            "text": " code with udham shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1248.86,
+            "end": 1250.86,
+            "text": " then tech gr official shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1250.86,
+            "end": 1252.86,
+            "text": " astronaut game shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1252.86,
+            "end": 1254.86,
+            "text": " web shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1254.86,
+            "end": 1256.86,
+            "text": " anas shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1256.86,
+            "end": 1258.86,
+            "text": " aniruddhya shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1258.86,
+            "end": 1260.86,
+            "text": " prahar shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1260.86,
+            "end": 1262.86,
+            "text": " chetan shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1262.86,
+            "end": 1264.86,
+            "text": " let's see the question"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1264.86,
+            "end": 1266.86,
+            "text": " someone solved it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1266.86,
+            "end": 1268.86,
+            "text": " just shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1268.86,
+            "end": 1270.86,
+            "text": " and no one has solved it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1270.86,
+            "end": 1272.86,
+            "text": " no one has solved it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1272.86,
+            "end": 1274.86,
+            "text": " no one has solved it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1274.86,
+            "end": 1276.86,
+            "text": " so I still haven't got any solution"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1276.86,
+            "end": 1278.86,
+            "text": " so"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1278.86,
+            "end": 1280.86,
+            "text": " yes, I got this solution"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1280.86,
+            "end": 1282.86,
+            "text": " kabeer big shoutout to kabeer"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1282.86,
+            "end": 1284.86,
+            "text": " and kabeer"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1284.86,
+            "end": 1286.86,
+            "text": " has used transforms"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1286.86,
+            "end": 1288.86,
+            "text": " I don't know why he used"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1288.86,
+            "end": 1290.86,
+            "text": " keyframes"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1290.86,
+            "end": 1292.86,
+            "text": " he wrote a good express code"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1292.86,
+            "end": 1294.86,
+            "text": " and it's good"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1294.86,
+            "end": 1296.86,
+            "text": " he has done a good job"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1296.86,
+            "end": 1298.86,
+            "text": " amazing man"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1298.86,
+            "end": 1300.86,
+            "text": " love it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1300.86,
+            "end": 1302.86,
+            "text": " big shoutout to kabeer"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1302.86,
+            "end": 1304.86,
+            "text": " he has done it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1304.86,
+            "end": 1306.86,
+            "text": " he generated random numbers"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1306.86,
+            "end": 1308.86,
+            "text": " and did a good job"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1308.86,
+            "end": 1310.86,
+            "text": " so that was the shoutout"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1310.86,
+            "end": 1312.86,
+            "text": " I hope you are learning"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1312.86,
+            "end": 1314.86,
+            "text": " you are enjoying"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1314.86,
+            "end": 1316.86,
+            "text": " if you haven't accessed sikma's playlist"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1316.86,
+            "end": 1318.86,
+            "text": " then do it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1318.86,
+            "end": 1320.86,
+            "text": " and give me 5 stars"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1320.86,
+            "end": 1322.86,
+            "text": " because you are the one"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1322.86,
+            "end": 1324.86,
+            "text": " who watched the course"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1324.86,
+            "end": 1326.86,
+            "text": " till 97-98 videos"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1326.86,
+            "end": 1328.86,
+            "text": " so no one can tell you"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1328.86,
+            "end": 1330.86,
+            "text": " how this course is"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1330.86,
+            "end": 1332.86,
+            "text": " so if you are watching this video"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1332.86,
+            "end": 1334.86,
+            "text": " then go and watch it"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1334.86,
+            "end": 1336.86,
+            "text": " and I will be happy to have 5 stars"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1336.86,
+            "end": 1338.86,
+            "text": " that's all for now"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1338.86,
+            "end": 1340.86,
+            "text": " thanks for watching"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1340.86,
+            "end": 1342.86,
+            "text": " and I will see you next time"
+        },
+        {
+            "number": "99",
+            "title": "Exercise 16 & Solution & Shoutouts",
+            "start": 1348.86,
+            "end": 1350.86,
+            "text": " subscribe to our channel"
+        }
+    ],
+    "text": " Guys, I had given you a problem where you had to generate dummy data. In today's video, I will tell you the solution to the problem first. And then, I will give a shoutout to all those who have solved it. If you like this video and write a sigma batch in the comment section, Let's go to the computer screen. Let's roll the intro. So guys, I had told you to solve this question in video number 87. And you have solved it for some people. But let me show you my solution and then we will move on. So what will I do here? First of all, I will do npm in 8-y. Okay, after doing npm in 8-y, I will do npm i express at 4. By the way, the 5th version of express is released when you are watching this video. So use it and put it with it. But I want you to follow along. So install the 4 version only for course course. When your understanding is built, you can use version 5. But what I am going to do here is that I will do one thing first. I will transfer the question in md. So that things are clean. I have not done much work here. I have shifted the question here. And let it stay like this for a minute. And what will I do here? I will bring the boilerplate app of express. So I am going to bring the boilerplate app of express. I am on the way. I am here. I have put the boilerplate app of express. Now I just want to render an ejs template. And what will I do here? I will write npm i ejs. And the ejs will be installed. And after installing the ejs, I will render the template. So how to use ejs? ejs with express. I have given you the link of the GitHub. You can also bookmark it. Bookmarking things is good. So install npm ejs. We have to make a views folder. And we have to write something like this. And nothing else. It is simple. We have to make a view folder. We have to make a view folder. And I will add index.html. And to make it quick, I will use bootstrap. People call bootstrap bad. They say bootstrap is bad. But to be honest, bootstrap is a good thing. Because the advantage is that using bootstrap, things get quick. And I love the fact that you can use many components by doing this. I love the fact that this is a possibility. So after doing this, we have to do this. So I forgot. So I will do res.render. And after doing this, this is the right way. I will do npmimongus. npmimongus And here I will do nodemon main.js. After this, I will do nodemon main.js. Nodemon Main.js and my server will start. So you can do nodemon. Give it everything. My bank account password. But you run this app. Now what we will do here? We will go to localhost3000. What is he saying? Hey, Lord. Hey, Lord. Hey, Lord. Hey, Lord. Hey, Lord. Hey, Lord. Hey, Lord. Hey, Lord. Hey, Lord. Hey, Lord. Lord. Hey, Lord, sleep. Oh my. I am so full now. Il you know. We are in this world because I will use this button to generate the nav. I will create a Dev.container. I am giving a shape to my app. You can learn how to use bootstrap. I have copied navbar. I have made this button. I will write generate nav. I have written generate nav. I will reload it. I will click generate nav. There are many other components. Accordion, Badges, Bratcrum. You can use all these. You can also use card. Search on Google. You will find slider in bootstrap 5. You will get many more. You will get many more components. You can use this button. I am telling you very quickly. I know some of you will be annoyed. Why did you start learning bootstrap? If you put images here, you can put images link here. I have made a simple work. I have put images here. I know it can be made better. But the problem is not today. Click generate nav. This is the problem. I will write a script tag. I will write in script tag. I will write in document.queryselector. I will write in container. Click add event listener. I will create an arrow function. I have added image src to this slider I will change the width of 100 and I will do width is equal to 23 and height is equal to 133 I know it's not looking good I will increase the height I know it's not looking good but there are ways to fix it I will use fetch API and I will say let is equal to fetch and what to do you will generate a get request and what to do let is equal to await and what to do I will make it async function and I will call it async and here we will call it console.log and we will come to main.js and after that we will make another route and what to do and what to do and now logic will come generate random data so I will use mongus.connect and I will click on start and I will connect with mongus and we will use request and taxi and we will use mongus and what to do localhost slash database and what to do and what to do we will make a model we can make it directly or we can make it in models folder I will recommend you to make it in models folder and I will use mongus.schema so I will take some boilerplate code and we will make it async and if you are a learner then use it and I will write export default and I will name it as employee and where I have written this kitten I will call it as employee and I will copy it and I will do it uncomment and I will put string and after that I will put number and after that I will put string and after that I will put string and after that I will put boolean and after that I will call it as employee and what I can say here import is not important const employee is equal to require and I will write module dot exports and here I will write module dot exports and after that and after that const employee is equal to model employee and after that I will make it as employee and we will use this employee to generate random data so I can say for loop how many times should I run for loop you can run for loop 10 times and we will do this 10 times and after that I will say let E is equal to and I will say employee dot create and after that I will create a new employee and I will create this same employee and we will see what we can do and after that and after that format document is equal to this and after that I will write await E dot save and we will make it as a case function let's see what is this server crashed and this is saying await is only valid in async function and what is this and I have put it wrong and after that wait let me refresh server crashed and Mongoose is not defined so I didn't do NPMI Mongoose so I will have to import Mongoose so I am writing it by myself and it is very useful to generate boilerplate code and after that it is crushed and what we have to do is create function and I can wait here and I will see if there is any action in MongoDB and I will see if there is any company name and if there is any document but we can wait when we create and if I do console.log I will open it in new tab and now I will do it again and as soon as I click generate now it gave me this and it gave me 10 times and it is 10 times and it should be 10 times and it is 21 and if you do console.log you will have to do it and if you do console.log you will have to do it every time and I will make some arrays here If for example无 and I am not sure what error is here but if you are RaiseIt then you will see what is衝 Mysore and Kolkata and all these are random cities they don't have names and in the name I will do Rohan and one will do Sohan and one will do Mohan and one will do Sobhan okay, Sobhan it's not like that rhyming words, I'm not out of rhyming words remember this Python then JS JS and after that what we will do C++ okay, now let's do Java when I have done this and I will make a utility function and I will write cost get random get random is equal to an arrow function which takes an array and gives a random value in that array so what I will do here let R number any random number is equal to mat.random multiply by 0 and plus so I am generating random number from 0 to that number and then what I will do after this mat.random into ARR dot length minus 1 so I will generate random number from 0 to that number and I will floor mat. and then I will return okay, and after that I will return ARR number okay, so I returned ARR number now what I will do here I will use get random function see, it's useful to make function and I will do random names here and then in salary here I will add any salary in random, mat.random from 0 to 2200 give any salary and if I want to make integer here I will floor mat. and then in language I will write random and write the code for languages and here I will write the code for cities and here I can do true and false so I will use a small syntax here I will say mat.random that if greater than 0 is so what to do? so true otherwise false and this is single line what problem is here? I did mat.random if this condition is true then return true otherwise return false okay, I have put double code here now this should be fine random city random cities random languages I don't know how this is going to turn out let's find out we will click on generate now and we will see what is the function close all this and come here on the note see, it is working or not it is working, it is crash-crush but sometimes is this invalid or unexpected token no, it is working look, salary is 0 why is salary 0? what is the problem? mat.floor mat.random multiply by 0 to 22000 we can't do this mat.random multiply by 22000 multiply by 22000 multiply by 22000 okay, now everything will be fine so nothing will happen, it will be generated sometimes it will be Rohan, sometimes it will be language js now this manager why is it always true? why is it not false? mat.random is greater than 0 so it will be greater than 0 so it will be greater than 0 now it will be generated but before generating random data the collection will be cleared so what I will do here is clear the collection employee so what I will do here is I am not deleting employees.delead and I am giving an empty object here which will delete everything so I will open it and close it what did I do? I don't know why I closed it so I will reload it so there are 41 collections here but why didn't delete it? I didn't delete employees.delead and we will also await it wait employee.delead and after doing this let's see if it is possible to generate now so whenever I will generate now the first thing is that it will be empty so there will be 10 documents and their IDs will be changed if I will not generate again I will refresh it and my data points are here so this is how you generate data and the question should always be read again that we have to do 10 such records we have to make expressive, we have to make mongoose every time the button is lit you should layer the collection so our question is solved I hope it was fun to do this and I hope you solved it so it is time to give shoutouts and sadly I don't know but it is very easy to scroll because few people have commented and scroll will be complete at one time it was impossible to scroll and here you see I give a shoutout from below game rafters shoutout let's turn off the camera so that people can see the shoutouts see the name if you are a billionaire, give some money complete gaming shoutout game rafters shoutout roshan kumar shoutout again billionaire afzal ansari complete gaming shoutout code with udham shoutout then tech gr official shoutout astronaut game shoutout web shoutout anas shoutout aniruddhya shoutout prahar shoutout chetan shoutout let's see the question someone solved it just shoutout and no one has solved it no one has solved it no one has solved it so I still haven't got any solution so yes, I got this solution kabeer big shoutout to kabeer and kabeer has used transforms I don't know why he used keyframes he wrote a good express code and it's good he has done a good job amazing man love it big shoutout to kabeer he has done it he generated random numbers and did a good job so that was the shoutout I hope you are learning you are enjoying if you haven't accessed sikma's playlist then do it and give me 5 stars because you are the one who watched the course till 97-98 videos so no one can tell you how this course is so if you are watching this video then go and watch it and I will be happy to have 5 stars that's all for now thanks for watching and I will see you next time subscribe to our channel"
+}

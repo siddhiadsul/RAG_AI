@@ -1,0 +1,481 @@
+{
+    "chunks": [
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 0.0,
+            "end": 16.0,
+            "text": " Javascript has some concepts that are very useful for you.  For example, there is a concept of destructuring that will be very useful.  There is a spread operator that is very useful.  Javascript has IIFE, a concept of hosting.  I am going to tell you all this."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 16.0,
+            "end": 39.0,
+            "text": " Like this video and write a sigma patch in the comment section.  See you in the middle screen. Let's solve the intro.  I have come to my computer screen.  I have made an index.html and a script.js.  I am going to make it."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 39.0,
+            "end": 53.0,
+            "text": " What I am going to tell you today is very important.  That is our advanced javascript.  Let's go. We are going to learn advanced javascript.  What is the most important topic in advanced javascript?  That is spread operator."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 53.0,
+            "end": 76.0,
+            "text": " After that I want to tell you about destructuring.  After that I want to tell you about other things.  I am referring to these notes because I have written only as much as you want for projects.  With that said, this is our chapter of advanced javascript.  I want to tell you all."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 76.0,
+            "end": 92.0,
+            "text": " The first concept is IIFE.  If you have seen it, many times we try to do async.  I know I have an async function.  It is a second time sleep.  I am going to tell you that this will return new promise."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 92.0,
+            "end": 110.0,
+            "text": " Resolve and reject.  I will make it like this.  There will be nothing in it.  We have to set timeout.  We have to set timeout for 1000 seconds."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 110.0,
+            "end": 121.0,
+            "text": " We have set timeout.  We will return it.  We will resolve it.  We will write 45.  After one second."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 121.0,
+            "end": 136.0,
+            "text": " Let A is equal to sleep.  I am waiting for sleep.  I am waiting for sleep.  I will make a mistake here.  I will delete this script."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 136.0,
+            "end": 162.0,
+            "text": " We will make a mistake here.  The error is that you have to make an async function.  We don't want to use async function.  The reason is that we want to do all the work there.  We use IIFE."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 162.0,
+            "end": 181.0,
+            "text": " IIFE is to make a function and invoke it immediately.  I will make a function instead of saying main.  I will say it is a function.  We will name it main.  This function will go into the function."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 181.0,
+            "end": 194.0,
+            "text": " It will be invoked immediately.  This function will be a case-sync function.  We have made it an invoked function.  This is an invoked function.  We will call it IIFE."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 194.0,
+            "end": 205.0,
+            "text": " This is an invoked function.  This is an invoked function.  The error will not come.  If I do console.log here.  I will do console.log A here."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 205.0,
+            "end": 217.0,
+            "text": " And here I will do console.log B.  So console.log A, console.log B.  And here we have got 45.  We are not getting error here.  We were getting error earlier."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 217.0,
+            "end": 227.0,
+            "text": " This was our IIFE.  The first concept is destructuring.  I will tell you about destructuring.  I have a query.  Let xy is equal to..."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 227.0,
+            "end": 240.0,
+            "text": " I will do it this way.  Let x,y is equal to...  I will write 1,5.  If I write console.log here.  And I will write x or y."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 240.0,
+            "end": 254.0,
+            "text": " Will I get 1 or 5?  The answer is no.  I will get 1 or 5 later.  But if I say that I will get x and 5.  Then I will have to write an error here."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 254.0,
+            "end": 265.0,
+            "text": " So I will say that x and 5 are equal to 1 and 5.  So you will understand.  Yes, it is x1 and y is 5.  If I write 157 here.  So what will happen?"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 265.0,
+            "end": 276.0,
+            "text": " The x will be 1 and y will be 5.  And after that 7 will not be assigned.  So what will x and y do?  It will assign 1 and 5.  So what will happen?"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 276.0,
+            "end": 286.0,
+            "text": " Now what I want to do?  Let x be 1 and 7.  After 20, I will write some numbers.  I want to keep it in some third area.  So I will write 10x and 3."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 286.0,
+            "end": 296.0,
+            "text": " And write rest.  I will do this.  I will write x,y and 3.  And write rest.  Or you can write rest."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 296.0,
+            "end": 306.0,
+            "text": " The rest is variable.  And I will write 7,8,9,10,10.  And I will write rest.  And I will write 7,8,9,10.  So I will write x,y and rest."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 306.0,
+            "end": 316.0,
+            "text": " And what will happen?  I will write x,y, 5.  And I will write rest from 7 to 10.  So x,y will be 1 and 5.  And from 7 to 10."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 316.0,
+            "end": 326.0,
+            "text": " And this will be 7,8,9,10.  So you should know this.  How is it working?  So we have seen this.  Now what will we stark?"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 326.0,
+            "end": 342.0,
+            "text": " Now what we will do?  We have already taken rest.  This is destructuring, if I don't put it here, only write rest, then what would have happened?  So nothing happens, 7 comes on rest and the rest is ignored, you can see here, 15 or 7 came.  It is a very simple thing, it will be easier if you read the notes."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 342.0,
+            "end": 366.0,
+            "text": " Many people comment asking me why are you showing notes, show slides.  But yeah, I have written notes with my hands, I think I am doing well in conveying, and you are also understanding,  there is no problem as long as things are going well, so there is no problem.  So here I have written x, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y descending.  Similarly, we can destructuring in objects."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 366.0,
+            "end": 393.0,
+            "text": " If I have this object here, I will show you by doing a1, so I will comment on it.  And I will make an object here, let obj is equal to, nothing is there, a1 is b2, and c is our 3.  Now I want to remove the value of a and b from this object.  So what I will do is, I will put this object here and put it in the curly bracket.  This means that a and b should be removed from this object."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 393.0,
+            "end": 414.0,
+            "text": " So 1 and 2 will come in a and b.  And here I will lock console.log a and b, so I will be able to see 1 and 2 here.  Now you can say that we did this because of its need.  Sometimes we have a very big object, out of which we just need 3-4 things.  So we can pull out them from the object and it will be variable from a and b."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 414.0,
+            "end": 430.0,
+            "text": " We need to do this in a practical project.  And when you learn the React, when we will come to this course and make projects,  then maybe I will be able to tell you this in a better way, what is its need.  And why is it needed?  Now here is the spread syntax."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 430.0,
+            "end": 444.0,
+            "text": " Spread syntax is a very simple thing.  What can we do here?  For example, I have a function here.  I will make a function here and I will make a function here, sum.  And I will write a, b and c here."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 444.0,
+            "end": 457.0,
+            "text": " So these 3 numbers are the sum and it is returning a plus b plus c.  Okay, plus c.  And I want to use this.  I have some of the numbers of my array.  I have 1, 4 and 6 and I want to sum these 3."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 457.0,
+            "end": 474.0,
+            "text": " So how will you sum them?  Now you will say sum is ar0 plus ar1 and plus ar2.  Okay.  And 0, 1 and 2 are here.  Ar0, ar1, ar2."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 474.0,
+            "end": 485.0,
+            "text": " So here 1, 4 and 6 will be summed.  We will get 11.  And no surprises here.  But, is there a simple way to do this?  There was an easy way."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 485.0,
+            "end": 496.0,
+            "text": " Yes, there was.  I will say console.lockSum.  And what will I do here?  I will open ar.  And I can give this sum to this thing."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 496.0,
+            "end": 507.0,
+            "text": " Okay, I am confused as per this.  So I will tell you that I can use some function too.  I will use some function.  But I can take 11 by doing this.  This and these are identical."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 507.0,
+            "end": 519.0,
+            "text": " What is this function doing?  Sum is giving ar0, 1 and 2 by doing this.  What is this function doing?  When I write triple dot ar, I say open ar.  And this is called spread operator."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 519.0,
+            "end": 528.0,
+            "text": " So, spread its value.  So, this will give its value to sum of 1, 4 and 6.  So, see, both will be 11.  This is 11, this is 11.  So, spread operator does this."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 528.0,
+            "end": 537.0,
+            "text": " It opens the value.  We have a special case here.  We have made a krr here.  And if we do obj is equal to ar,  then it makes some kind of object."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 537.0,
+            "end": 548.0,
+            "text": " 0, 1, 1, 7, 2, 11.  That is, it maps the first value of array from 0.  It maps the second value from 1.  It maps the third value from 2.  So, this is basically index colon value."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 548.0,
+            "end": 557.0,
+            "text": " So, if you want to do index colon value,  then you can do it.  Then here you see,  I have shown you the same thing.  And I have given a quick quiz."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 557.0,
+            "end": 568.0,
+            "text": " Which you can see.  After this, in JavaScript,  the letters and constants that are given to the block levels,  that is, if you have made a block,  then only the letters will remain inside it."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 568.0,
+            "end": 578.0,
+            "text": " If you have written in a function,  let is equal to 27, then it will be outside.  But if you have written let a,  if you have updated the value inside it,  then the same value will be updated."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 578.0,
+            "end": 588.0,
+            "text": " If you don't understand me again,  then do the video.  And variable declared within a JavaScript function  becomes local to the function.  So, you should know this."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 588.0,
+            "end": 598.0,
+            "text": " And variable declared outside a function becomes global.  So, this should be very clear to you.  Then, the concept of hosting comes.  What is hosting?  Hosting refers to the process"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 598.0,
+            "end": 608.0,
+            "text": " whereby the interpreter appears to move the declarations  to the top of the code before execution.  Now, what happens if you are defining  any variable using var?  This is not in the letter const."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 608.0,
+            "end": 618.0,
+            "text": " I will tell you.  Using var, if you are doing it through the var,  then if you have written here  console.log a,  let me write console.log a1."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 618.0,
+            "end": 628.0,
+            "text": " And here I will write  var a1 is equal to  5.  Or I will write 6.  So, you can see that"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 628.0,
+            "end": 638.0,
+            "text": " console.log a1 is  undefined.  But if I let it here,  it will say  what is this?"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 638.0,
+            "end": 648.0,
+            "text": " a1 is nothing.  Now, you have seen that I did not get to see 6.  I got to see undefined.  So, whenever we write var a1 is equal to  6, then this var a1 part"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 648.0,
+            "end": 658.0,
+            "text": " is shown on top.  That is, what will it do?  It will not do this literally.  I will tell you. But, if you write var a1,  it will let a1 be here and"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 658.0,
+            "end": 668.0,
+            "text": " it will let a1 do it.  That is, the declarations will go at the top.  And you will not get to see the error  that what is a1? If you have  declared it from the var, but I"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 668.0,
+            "end": 678.0,
+            "text": " recommend that you use the letter const.  So, the concept of hosting is asked a lot.  And there is nothing to be hosted.  Hosting is just the same. If you have written  var a1 is equal to 6, then you can use"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 678.0,
+            "end": 688.0,
+            "text": " the var on top. But it will be undefined.  Because only var a1 will go up.  A1 is equal to 6. This will not go up.  This will stay here. So, var a1  will keep the JavaScript interpreter here."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 688.0,
+            "end": 698.0,
+            "text": " Now, I want to tell you that  this a1 will be hosted at the top  of the block. In which the block is here.  That is, if I write here console.log a1  then I will get to see the error."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 698.0,
+            "end": 708.0,
+            "text": " Because this a1 is in this function  in the local variable. So, a1 is equal to 6.  So, a1 is just in this function.  I will still get to see the error here.  a1 is not defined."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 708.0,
+            "end": 718.0,
+            "text": " But, if I  remove this a1,  then I will get to see a1 undefined.  So, this is hosting.  So, I will explain the hosting again."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 718.0,
+            "end": 728.0,
+            "text": " So, hosting refers to the process  whereby the interpreter appears to move  the declarations to the top of the code  before execution. Variables can thus be referenced  before they are declared in JavaScript."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 728.0,
+            "end": 738.0,
+            "text": " So, here you see that I  have run hello, harry here.  If I am making a function at the bottom,  then it works. Because the function is hosted at the top.  So, if you have made a function at the bottom"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 738.0,
+            "end": 748.0,
+            "text": " then you can use it.  But if you have made a function  at the bottom, then you cannot do it.  So, I will show you this.  So, if I lower this function"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 748.0,
+            "end": 758.0,
+            "text": " and I have to use the semicolon here  because I am using IIF.  So, you will see that it works.  Yes, it is undefined and all this is working.  But, the moment I make this function"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 758.0,
+            "end": 768.0,
+            "text": " in some way,  I make it a constsleep  is equal to this way.  And I write async here.  And I make a function like this."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 768.0,
+            "end": 778.0,
+            "text": " And I make it in some way.  So, will this work?  Will this work? And I will do the same here.  I will sum here the place of sleep.  I will sum here the place of sleep."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 778.0,
+            "end": 788.0,
+            "text": " And  I will do this and here  I will cut this and sum this.  So, actually  we are not using this."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 788.0,
+            "end": 798.0,
+            "text": " We  do not use sleep because I have commented  out the code. But will this work?  The answer is yes.  I cannot access some before initialization"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 798.0,
+            "end": 808.0,
+            "text": " because in Let and const,  there is no hosting.  So, this is a simple concept.  You should come.  And this is the advanced JavaScript."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 808.0,
+            "end": 818.0,
+            "text": " I will recommend you to read the notes  by downloading them.  In the upcoming videos, we will make projects  and will see the backend.  And things are going to be interesting."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 818.0,
+            "end": 828.0,
+            "text": " But, I will tell you the exercises in the notes.  You can solve them.  Before watching the next video,  I want to say that you should  practice it yourself."
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 828.0,
+            "end": 838.0,
+            "text": " I will update the source code.  And in the upcoming videos,  there will be great projects.  So, be ready for them.  Access the playlist. Thank you so much"
+        },
+        {
+            "number": "82",
+            "title": "Advanced JavaScript",
+            "start": 838.0,
+            "end": 857.0,
+            "text": " for watching this video. And I will see you  next time.  ."
+        }
+    ],
+    "text": " Javascript has some concepts that are very useful for you. For example, there is a concept of destructuring that will be very useful. There is a spread operator that is very useful. Javascript has IIFE, a concept of hosting. I am going to tell you all this. Like this video and write a sigma patch in the comment section. See you in the middle screen. Let's solve the intro. I have come to my computer screen. I have made an index.html and a script.js. I am going to make it. What I am going to tell you today is very important. That is our advanced javascript. Let's go. We are going to learn advanced javascript. What is the most important topic in advanced javascript? That is spread operator. After that I want to tell you about destructuring. After that I want to tell you about other things. I am referring to these notes because I have written only as much as you want for projects. With that said, this is our chapter of advanced javascript. I want to tell you all. The first concept is IIFE. If you have seen it, many times we try to do async. I know I have an async function. It is a second time sleep. I am going to tell you that this will return new promise. Resolve and reject. I will make it like this. There will be nothing in it. We have to set timeout. We have to set timeout for 1000 seconds. We have set timeout. We will return it. We will resolve it. We will write 45. After one second. Let A is equal to sleep. I am waiting for sleep. I am waiting for sleep. I will make a mistake here. I will delete this script. We will make a mistake here. The error is that you have to make an async function. We don't want to use async function. The reason is that we want to do all the work there. We use IIFE. IIFE is to make a function and invoke it immediately. I will make a function instead of saying main. I will say it is a function. We will name it main. This function will go into the function. It will be invoked immediately. This function will be a case-sync function. We have made it an invoked function. This is an invoked function. We will call it IIFE. This is an invoked function. This is an invoked function. The error will not come. If I do console.log here. I will do console.log A here. And here I will do console.log B. So console.log A, console.log B. And here we have got 45. We are not getting error here. We were getting error earlier. This was our IIFE. The first concept is destructuring. I will tell you about destructuring. I have a query. Let xy is equal to... I will do it this way. Let x,y is equal to... I will write 1,5. If I write console.log here. And I will write x or y. Will I get 1 or 5? The answer is no. I will get 1 or 5 later. But if I say that I will get x and 5. Then I will have to write an error here. So I will say that x and 5 are equal to 1 and 5. So you will understand. Yes, it is x1 and y is 5. If I write 157 here. So what will happen? The x will be 1 and y will be 5. And after that 7 will not be assigned. So what will x and y do? It will assign 1 and 5. So what will happen? Now what I want to do? Let x be 1 and 7. After 20, I will write some numbers. I want to keep it in some third area. So I will write 10x and 3. And write rest. I will do this. I will write x,y and 3. And write rest. Or you can write rest. The rest is variable. And I will write 7,8,9,10,10. And I will write rest. And I will write 7,8,9,10. So I will write x,y and rest. And what will happen? I will write x,y, 5. And I will write rest from 7 to 10. So x,y will be 1 and 5. And from 7 to 10. And this will be 7,8,9,10. So you should know this. How is it working? So we have seen this. Now what will we stark? Now what we will do? We have already taken rest. This is destructuring, if I don't put it here, only write rest, then what would have happened? So nothing happens, 7 comes on rest and the rest is ignored, you can see here, 15 or 7 came. It is a very simple thing, it will be easier if you read the notes. Many people comment asking me why are you showing notes, show slides. But yeah, I have written notes with my hands, I think I am doing well in conveying, and you are also understanding, there is no problem as long as things are going well, so there is no problem. So here I have written x, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y, y descending. Similarly, we can destructuring in objects. If I have this object here, I will show you by doing a1, so I will comment on it. And I will make an object here, let obj is equal to, nothing is there, a1 is b2, and c is our 3. Now I want to remove the value of a and b from this object. So what I will do is, I will put this object here and put it in the curly bracket. This means that a and b should be removed from this object. So 1 and 2 will come in a and b. And here I will lock console.log a and b, so I will be able to see 1 and 2 here. Now you can say that we did this because of its need. Sometimes we have a very big object, out of which we just need 3-4 things. So we can pull out them from the object and it will be variable from a and b. We need to do this in a practical project. And when you learn the React, when we will come to this course and make projects, then maybe I will be able to tell you this in a better way, what is its need. And why is it needed? Now here is the spread syntax. Spread syntax is a very simple thing. What can we do here? For example, I have a function here. I will make a function here and I will make a function here, sum. And I will write a, b and c here. So these 3 numbers are the sum and it is returning a plus b plus c. Okay, plus c. And I want to use this. I have some of the numbers of my array. I have 1, 4 and 6 and I want to sum these 3. So how will you sum them? Now you will say sum is ar0 plus ar1 and plus ar2. Okay. And 0, 1 and 2 are here. Ar0, ar1, ar2. So here 1, 4 and 6 will be summed. We will get 11. And no surprises here. But, is there a simple way to do this? There was an easy way. Yes, there was. I will say console.lockSum. And what will I do here? I will open ar. And I can give this sum to this thing. Okay, I am confused as per this. So I will tell you that I can use some function too. I will use some function. But I can take 11 by doing this. This and these are identical. What is this function doing? Sum is giving ar0, 1 and 2 by doing this. What is this function doing? When I write triple dot ar, I say open ar. And this is called spread operator. So, spread its value. So, this will give its value to sum of 1, 4 and 6. So, see, both will be 11. This is 11, this is 11. So, spread operator does this. It opens the value. We have a special case here. We have made a krr here. And if we do obj is equal to ar, then it makes some kind of object. 0, 1, 1, 7, 2, 11. That is, it maps the first value of array from 0. It maps the second value from 1. It maps the third value from 2. So, this is basically index colon value. So, if you want to do index colon value, then you can do it. Then here you see, I have shown you the same thing. And I have given a quick quiz. Which you can see. After this, in JavaScript, the letters and constants that are given to the block levels, that is, if you have made a block, then only the letters will remain inside it. If you have written in a function, let is equal to 27, then it will be outside. But if you have written let a, if you have updated the value inside it, then the same value will be updated. If you don't understand me again, then do the video. And variable declared within a JavaScript function becomes local to the function. So, you should know this. And variable declared outside a function becomes global. So, this should be very clear to you. Then, the concept of hosting comes. What is hosting? Hosting refers to the process whereby the interpreter appears to move the declarations to the top of the code before execution. Now, what happens if you are defining any variable using var? This is not in the letter const. I will tell you. Using var, if you are doing it through the var, then if you have written here console.log a, let me write console.log a1. And here I will write var a1 is equal to 5. Or I will write 6. So, you can see that console.log a1 is undefined. But if I let it here, it will say what is this? a1 is nothing. Now, you have seen that I did not get to see 6. I got to see undefined. So, whenever we write var a1 is equal to 6, then this var a1 part is shown on top. That is, what will it do? It will not do this literally. I will tell you. But, if you write var a1, it will let a1 be here and it will let a1 do it. That is, the declarations will go at the top. And you will not get to see the error that what is a1? If you have declared it from the var, but I recommend that you use the letter const. So, the concept of hosting is asked a lot. And there is nothing to be hosted. Hosting is just the same. If you have written var a1 is equal to 6, then you can use the var on top. But it will be undefined. Because only var a1 will go up. A1 is equal to 6. This will not go up. This will stay here. So, var a1 will keep the JavaScript interpreter here. Now, I want to tell you that this a1 will be hosted at the top of the block. In which the block is here. That is, if I write here console.log a1 then I will get to see the error. Because this a1 is in this function in the local variable. So, a1 is equal to 6. So, a1 is just in this function. I will still get to see the error here. a1 is not defined. But, if I remove this a1, then I will get to see a1 undefined. So, this is hosting. So, I will explain the hosting again. So, hosting refers to the process whereby the interpreter appears to move the declarations to the top of the code before execution. Variables can thus be referenced before they are declared in JavaScript. So, here you see that I have run hello, harry here. If I am making a function at the bottom, then it works. Because the function is hosted at the top. So, if you have made a function at the bottom then you can use it. But if you have made a function at the bottom, then you cannot do it. So, I will show you this. So, if I lower this function and I have to use the semicolon here because I am using IIF. So, you will see that it works. Yes, it is undefined and all this is working. But, the moment I make this function in some way, I make it a constsleep is equal to this way. And I write async here. And I make a function like this. And I make it in some way. So, will this work? Will this work? And I will do the same here. I will sum here the place of sleep. I will sum here the place of sleep. And I will do this and here I will cut this and sum this. So, actually we are not using this. We do not use sleep because I have commented out the code. But will this work? The answer is yes. I cannot access some before initialization because in Let and const, there is no hosting. So, this is a simple concept. You should come. And this is the advanced JavaScript. I will recommend you to read the notes by downloading them. In the upcoming videos, we will make projects and will see the backend. And things are going to be interesting. But, I will tell you the exercises in the notes. You can solve them. Before watching the next video, I want to say that you should practice it yourself. I will update the source code. And in the upcoming videos, there will be great projects. So, be ready for them. Access the playlist. Thank you so much for watching this video. And I will see you next time. ."
+}

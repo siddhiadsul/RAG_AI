@@ -1,0 +1,1188 @@
+{
+    "chunks": [
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 0.0,
+            "end": 3.16,
+            "text": " In today's video, we will see what is the benefit of"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 3.16,
+            "end": 5.96,
+            "text": " representing things in the tree-like structure"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 5.96,
+            "end": 8.96,
+            "text": " through the Javascript Bomb and Document Object Model."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 8.96,
+            "end": 12.44,
+            "text": " Do like this video and write your Javascript"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 12.44,
+            "end": 15.44,
+            "text": " in the comments section. Let's go to the computer screen."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 15.44,
+            "end": 16.44,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 24.94,
+            "end": 27.94,
+            "text": " So guys, I have come to my computer screen."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 27.94,
+            "end": 30.94,
+            "text": " The first thing I am going to do is to make a folder."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 30.94,
+            "end": 33.94,
+            "text": " This is a constant trend in this course."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 33.94,
+            "end": 36.94,
+            "text": " No matter how much you go, don't make a folder."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 36.94,
+            "end": 39.94,
+            "text": " But I will make a folder and open it with code."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 39.94,
+            "end": 42.94,
+            "text": " And here is an index.html"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 42.94,
+            "end": 45.94,
+            "text": " and here is a boilerplate code."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 45.94,
+            "end": 48.94,
+            "text": " I will put the script in my own."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 48.94,
+            "end": 51.94,
+            "text": " And I am going to write the script here."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 51.94,
+            "end": 54.94,
+            "text": " And I am going to tell you that"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 54.94,
+            "end": 57.94,
+            "text": " I am writing the Javascript DOM in this case."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 57.94,
+            "end": 60.94,
+            "text": " What is this DOM? DOM stands for Document Object Model."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 60.94,
+            "end": 63.94,
+            "text": " Now what happens is, if I have written it in the name of"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 63.94,
+            "end": 66.94,
+            "text": " Javascript DOM, you can see this."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 66.94,
+            "end": 69.94,
+            "text": " In this page, there will be a body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 69.94,
+            "end": 72.94,
+            "text": " We can see the content of the body here."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 72.94,
+            "end": 74.94,
+            "text": " This page will be titled."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 74.94,
+            "end": 77.94,
+            "text": " Like you see, this is the title of this course."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 77.94,
+            "end": 80.94,
+            "text": " So you will have title,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 80.94,
+            "end": 83.94,
+            "text": " and along with that, you will get Metatags,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 83.94,
+            "end": 86.94,
+            "text": " along with that, body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 86.94,
+            "end": 89.94,
+            "text": " Now I will run this."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 89.94,
+            "end": 92.94,
+            "text": " I will click here and show you the content."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 92.94,
+            "end": 95.94,
+            "text": " And as soon as I write in the script,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 95.94,
+            "end": 98.94,
+            "text": " Document.title is equal to,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 98.94,
+            "end": 101.94,
+            "text": " I have written Document.title is equal to"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 101.94,
+            "end": 104.94,
+            "text": " Harry is good."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 104.94,
+            "end": 107.94,
+            "text": " So basically as soon as I reload it,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 107.94,
+            "end": 110.94,
+            "text": " the title will be this."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 110.94,
+            "end": 113.94,
+            "text": " But as soon as this Javascript execute,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 113.94,
+            "end": 116.94,
+            "text": " the title will be this. Document Object Model is used"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 116.94,
+            "end": 119.94,
+            "text": " so that you can map the entire HTML"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 119.94,
+            "end": 122.94,
+            "text": " as a Document Tree."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 122.94,
+            "end": 125.94,
+            "text": " Now if I write here console.log.document.title,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 125.94,
+            "end": 128.94,
+            "text": " you will get title."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 128.94,
+            "end": 131.94,
+            "text": " And if I write here document.body,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 131.94,
+            "end": 134.94,
+            "text": " you will get the page to see the body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 134.94,
+            "end": 137.94,
+            "text": " So if I reload it and show you here,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 137.94,
+            "end": 140.94,
+            "text": " you will get to see the body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 140.94,
+            "end": 143.94,
+            "text": " Now you will get to see the things"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 143.94,
+            "end": 146.94,
+            "text": " inside this document.body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 146.94,
+            "end": 149.94,
+            "text": " If I put it in the body,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 149.94,
+            "end": 152.94,
+            "text": " I will put it in the box."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 152.94,
+            "end": 155.94,
+            "text": " And I will put this in the box."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 155.94,
+            "end": 158.94,
+            "text": " So you will get to see this."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 158.94,
+            "end": 161.94,
+            "text": " So what is this? In a tree like structure,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 161.94,
+            "end": 164.94,
+            "text": " you can write document.body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 164.94,
+            "end": 167.94,
+            "text": " And this is used to change any element."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 167.94,
+            "end": 170.94,
+            "text": " Or if I want to change any element,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 170.94,
+            "end": 173.94,
+            "text": " I can change that text."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 173.94,
+            "end": 176.94,
+            "text": " So this is called Document Object Model."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 176.94,
+            "end": 179.94,
+            "text": " I can say that if I want to change"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 179.94,
+            "end": 182.94,
+            "text": " a particular element style, I will say document.body.style."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 182.94,
+            "end": 185.94,
+            "text": " background is equal to green."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 185.94,
+            "end": 188.94,
+            "text": " So my document will turn green."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 188.94,
+            "end": 191.94,
+            "text": " So document.body.style."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 191.94,
+            "end": 194.94,
+            "text": " And I will write background color."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 194.94,
+            "end": 197.94,
+            "text": " Here the CSS properties,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 197.94,
+            "end": 200.94,
+            "text": " will be written as background color."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 200.94,
+            "end": 203.94,
+            "text": " And if I write green,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 203.94,
+            "end": 206.94,
+            "text": " you will get to see inline CSS."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 206.94,
+            "end": 209.94,
+            "text": " So with the help of inline CSS,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 209.94,
+            "end": 212.94,
+            "text": " the background color is given in green."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 212.94,
+            "end": 215.94,
+            "text": " So you can inject it with inline CSS."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 215.94,
+            "end": 218.94,
+            "text": " So this is our Document Object Model."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 218.94,
+            "end": 221.94,
+            "text": " Now it is called a BOM, Browser Object Model."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 221.94,
+            "end": 224.94,
+            "text": " Now you will not get to know about BOM and DOM."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 224.94,
+            "end": 227.94,
+            "text": " But in the interview, you will get to know."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 227.94,
+            "end": 230.94,
+            "text": " Document Object Model is the mapping of the entire document."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 230.94,
+            "end": 233.94,
+            "text": " The entire object."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 233.94,
+            "end": 236.94,
+            "text": " And the BOM is Browser Object Model."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 236.94,
+            "end": 239.94,
+            "text": " Now except for document, if you want to work with someone,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 239.94,
+            "end": 242.94,
+            "text": " then the browser provides you with some additional objects."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 242.94,
+            "end": 245.94,
+            "text": " It is called BOM."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 245.94,
+            "end": 248.94,
+            "text": " Like location.href is provided to you."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 248.94,
+            "end": 251.94,
+            "text": " So you can redirect it to another URL."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 251.94,
+            "end": 254.94,
+            "text": " If I write window object,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 254.94,
+            "end": 257.94,
+            "text": " then there is a window object in which you have document."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 257.94,
+            "end": 260.94,
+            "text": " And if I write window.document."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 260.94,
+            "end": 263.94,
+            "text": " window.document."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 263.94,
+            "end": 266.94,
+            "text": " Then you get document."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 266.94,
+            "end": 269.94,
+            "text": " If you write window.document.body, then you get body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 269.94,
+            "end": 272.94,
+            "text": " Now window is a global object."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 272.94,
+            "end": 275.94,
+            "text": " And you need to write window.document.body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 275.94,
+            "end": 278.94,
+            "text": " Then your work will be done."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 278.94,
+            "end": 281.94,
+            "text": " So window object comes in your DOM, BOM, and JavaScript code."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 281.94,
+            "end": 284.94,
+            "text": " This is a global object."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 284.94,
+            "end": 287.94,
+            "text": " You can write without even writing window.document."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 287.94,
+            "end": 290.94,
+            "text": " Now why are we reading all these things?"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 290.94,
+            "end": 293.94,
+            "text": " I will tell you this quickly."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 293.94,
+            "end": 296.94,
+            "text": " We are reading all these things so that we can target elements"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 296.94,
+            "end": 299.94,
+            "text": " that we are going to see in the upcoming videos."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 299.94,
+            "end": 302.94,
+            "text": " So how we will target elements."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 302.94,
+            "end": 305.94,
+            "text": " For example, I want this particular element,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 305.94,
+            "end": 308.94,
+            "text": " this color green, then I can target it."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 308.94,
+            "end": 311.94,
+            "text": " In one thing, I want to tell you that you are on any browser."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 311.94,
+            "end": 314.94,
+            "text": " So you can write it right."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 314.94,
+            "end": 317.94,
+            "text": " As soon as you click on inspect, then you see this element."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 317.94,
+            "end": 320.94,
+            "text": " If I have selected this element, then this element is selected."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 320.94,
+            "end": 323.94,
+            "text": " Or if I want to select this particular element or select this whole div,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 323.94,
+            "end": 326.94,
+            "text": " then you see that it is written equal to equal to dollar 0."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 326.94,
+            "end": 329.94,
+            "text": " Now listen to this trick carefully, it will work for life."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 329.94,
+            "end": 332.94,
+            "text": " I can use the dollar 0 to refer this object."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 332.94,
+            "end": 335.94,
+            "text": " So if I write dollar 0 here, then you see that this element is coming."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 335.94,
+            "end": 338.94,
+            "text": " So you see that this element is coming."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 338.94,
+            "end": 341.94,
+            "text": " So whatever is selected, it becomes dollar 0."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 341.94,
+            "end": 344.94,
+            "text": " Now if I write dot style dot background color,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 344.94,
+            "end": 347.94,
+            "text": " and I write equals to green,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 347.94,
+            "end": 350.94,
+            "text": " then I can green its background color."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 350.94,
+            "end": 353.94,
+            "text": " So what is dollar 0?"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 353.94,
+            "end": 356.94,
+            "text": " The element you have selected is dollar 0."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 356.94,
+            "end": 359.94,
+            "text": " The one you have clicked here is dollar 0."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 359.94,
+            "end": 362.94,
+            "text": " Now if I want to make it dollar 0, then I will inspect it correctly."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 362.94,
+            "end": 365.94,
+            "text": " And the element I will click here is dollar 0."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 365.94,
+            "end": 368.94,
+            "text": " The thumbnail section is dollar 0."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 368.94,
+            "end": 371.94,
+            "text": " Here this container is dollar 0."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 371.94,
+            "end": 374.94,
+            "text": " So if I run dollar 0 style dot background color green, then this one will be green."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 374.94,
+            "end": 377.94,
+            "text": " So dollar 0 is in the browser."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 377.94,
+            "end": 380.94,
+            "text": " So you can select a particular element and add styles."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 380.94,
+            "end": 383.94,
+            "text": " So this is our document object model."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 383.94,
+            "end": 386.94,
+            "text": " Now I want to show you this image which will represent DOM well."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 386.94,
+            "end": 389.94,
+            "text": " And you will understand what is DOM exactly."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 389.94,
+            "end": 392.94,
+            "text": " So in the document, there is our HTML."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 392.94,
+            "end": 395.94,
+            "text": " In which there is head and body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 395.94,
+            "end": 398.94,
+            "text": " In the body, there is what we see."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 398.94,
+            "end": 401.94,
+            "text": " And here you can see that every element has a leaf node."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 401.94,
+            "end": 404.94,
+            "text": " It is either text or an empty element."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 404.94,
+            "end": 408.94,
+            "text": " So what you have to do is"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 408.94,
+            "end": 411.94,
+            "text": " to select any element, you have to go through DOM."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 411.94,
+            "end": 414.94,
+            "text": " You may want to search through a particular node."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 414.94,
+            "end": 417.94,
+            "text": " I want to find any div in the body."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 417.94,
+            "end": 420.94,
+            "text": " So that is the function."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 420.94,
+            "end": 423.94,
+            "text": " If you want to select a given class element in the body,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 423.94,
+            "end": 426.94,
+            "text": " you can select multiple elements."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 426.94,
+            "end": 429.94,
+            "text": " You can do that."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 429.94,
+            "end": 432.94,
+            "text": " In all these things, this facility provides you with a selection."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 432.94,
+            "end": 435.94,
+            "text": " You can use any complex query to select different elements."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 435.94,
+            "end": 438.94,
+            "text": " You can use CSS selectors within JavaScript."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 438.94,
+            "end": 441.94,
+            "text": " If you want to use multiple nodes with a particular CSS selector,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 441.94,
+            "end": 444.94,
+            "text": " you can use CSS selectors within JavaScript."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 444.94,
+            "end": 447.94,
+            "text": " So I hope you have understood about DOM."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 447.94,
+            "end": 450.94,
+            "text": " If you want to learn more about DOM,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 450.94,
+            "end": 453.94,
+            "text": " then this is an MDN page in which it is mentioned that"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 453.94,
+            "end": 456.94,
+            "text": " DOM represents a logical tree."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 456.94,
+            "end": 459.94,
+            "text": " Every branch ends in a node."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 459.94,
+            "end": 462.94,
+            "text": " It is an object representation."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 462.94,
+            "end": 465.94,
+            "text": " So until we do this,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 465.94,
+            "end": 468.94,
+            "text": " you will not understand this."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 468.94,
+            "end": 471.94,
+            "text": " So what we will do is,"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 471.94,
+            "end": 474.94,
+            "text": " I will show you in the upcoming videos"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 474.94,
+            "end": 477.94,
+            "text": " how elements are targeted."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 477.94,
+            "end": 480.94,
+            "text": " I have shown you a small example here."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 480.94,
+            "end": 483.94,
+            "text": " In the upcoming videos, we will do more complex things."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 483.94,
+            "end": 486.94,
+            "text": " You will understand how JavaScript targets"
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 486.94,
+            "end": 489.94,
+            "text": " elements and changes their CSS."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 489.94,
+            "end": 492.94,
+            "text": " Or you can add them to DOM."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 492.94,
+            "end": 495.94,
+            "text": " I hope you liked this video."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 495.94,
+            "end": 498.94,
+            "text": " You are getting to learn more about DOM."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 498.94,
+            "end": 501.94,
+            "text": " That's all for this video."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 501.94,
+            "end": 504.94,
+            "text": " If you haven't done the playlist, then do it."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 504.94,
+            "end": 507.94,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 507.94,
+            "end": 510.94,
+            "text": " I will see you next time."
+        },
+        {
+            "number": "66",
+            "title": "Document Object Model in JavaScript",
+            "start": 516.94,
+            "end": 519.94,
+            "text": " Bye."
+        }
+    ],
+    "text": " In today's video, we will see what is the benefit of representing things in the tree-like structure through the Javascript Bomb and Document Object Model. Do like this video and write your Javascript in the comments section. Let's go to the computer screen. Let's roll the intro. So guys, I have come to my computer screen. The first thing I am going to do is to make a folder. This is a constant trend in this course. No matter how much you go, don't make a folder. But I will make a folder and open it with code. And here is an index.html and here is a boilerplate code. I will put the script in my own. And I am going to write the script here. And I am going to tell you that I am writing the Javascript DOM in this case. What is this DOM? DOM stands for Document Object Model. Now what happens is, if I have written it in the name of Javascript DOM, you can see this. In this page, there will be a body. We can see the content of the body here. This page will be titled. Like you see, this is the title of this course. So you will have title, and along with that, you will get Metatags, along with that, body. Now I will run this. I will click here and show you the content. And as soon as I write in the script, Document.title is equal to, I have written Document.title is equal to Harry is good. So basically as soon as I reload it, the title will be this. But as soon as this Javascript execute, the title will be this. Document Object Model is used so that you can map the entire HTML as a Document Tree. Now if I write here console.log.document.title, you will get title. And if I write here document.body, you will get the page to see the body. So if I reload it and show you here, you will get to see the body. Now you will get to see the things inside this document.body. If I put it in the body, I will put it in the box. And I will put this in the box. So you will get to see this. So what is this? In a tree like structure, you can write document.body. And this is used to change any element. Or if I want to change any element, I can change that text. So this is called Document Object Model. I can say that if I want to change a particular element style, I will say document.body.style. background is equal to green. So my document will turn green. So document.body.style. And I will write background color. Here the CSS properties, will be written as background color. And if I write green, you will get to see inline CSS. So with the help of inline CSS, the background color is given in green. So you can inject it with inline CSS. So this is our Document Object Model. Now it is called a BOM, Browser Object Model. Now you will not get to know about BOM and DOM. But in the interview, you will get to know. Document Object Model is the mapping of the entire document. The entire object. And the BOM is Browser Object Model. Now except for document, if you want to work with someone, then the browser provides you with some additional objects. It is called BOM. Like location.href is provided to you. So you can redirect it to another URL. If I write window object, then there is a window object in which you have document. And if I write window.document. window.document. Then you get document. If you write window.document.body, then you get body. Now window is a global object. And you need to write window.document.body. Then your work will be done. So window object comes in your DOM, BOM, and JavaScript code. This is a global object. You can write without even writing window.document. Now why are we reading all these things? I will tell you this quickly. We are reading all these things so that we can target elements that we are going to see in the upcoming videos. So how we will target elements. For example, I want this particular element, this color green, then I can target it. In one thing, I want to tell you that you are on any browser. So you can write it right. As soon as you click on inspect, then you see this element. If I have selected this element, then this element is selected. Or if I want to select this particular element or select this whole div, then you see that it is written equal to equal to dollar 0. Now listen to this trick carefully, it will work for life. I can use the dollar 0 to refer this object. So if I write dollar 0 here, then you see that this element is coming. So you see that this element is coming. So whatever is selected, it becomes dollar 0. Now if I write dot style dot background color, and I write equals to green, then I can green its background color. So what is dollar 0? The element you have selected is dollar 0. The one you have clicked here is dollar 0. Now if I want to make it dollar 0, then I will inspect it correctly. And the element I will click here is dollar 0. The thumbnail section is dollar 0. Here this container is dollar 0. So if I run dollar 0 style dot background color green, then this one will be green. So dollar 0 is in the browser. So you can select a particular element and add styles. So this is our document object model. Now I want to show you this image which will represent DOM well. And you will understand what is DOM exactly. So in the document, there is our HTML. In which there is head and body. In the body, there is what we see. And here you can see that every element has a leaf node. It is either text or an empty element. So what you have to do is to select any element, you have to go through DOM. You may want to search through a particular node. I want to find any div in the body. So that is the function. If you want to select a given class element in the body, you can select multiple elements. You can do that. In all these things, this facility provides you with a selection. You can use any complex query to select different elements. You can use CSS selectors within JavaScript. If you want to use multiple nodes with a particular CSS selector, you can use CSS selectors within JavaScript. So I hope you have understood about DOM. If you want to learn more about DOM, then this is an MDN page in which it is mentioned that DOM represents a logical tree. Every branch ends in a node. It is an object representation. So until we do this, you will not understand this. So what we will do is, I will show you in the upcoming videos how elements are targeted. I have shown you a small example here. In the upcoming videos, we will do more complex things. You will understand how JavaScript targets elements and changes their CSS. Or you can add them to DOM. I hope you liked this video. You are getting to learn more about DOM. That's all for this video. If you haven't done the playlist, then do it. Thank you so much for watching this video. I will see you next time. Bye."
+}

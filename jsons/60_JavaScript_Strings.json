@@ -1,0 +1,3211 @@
+{
+    "chunks": [
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 0.0,
+            "end": 3.2,
+            "text": " We learned to make strings in JavaScript in double code."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 3.2,
+            "end": 6.0,
+            "text": " You will put characters in this string in JavaScript."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 6.0,
+            "end": 9.0,
+            "text": " But how can you get the third character of the string?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 9.0,
+            "end": 11.700000000000001,
+            "text": " How can you convert a string into an upper case?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 11.700000000000001,
+            "end": 14.5,
+            "text": " How can you convert a string into a lower case?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 14.5,
+            "end": 18.0,
+            "text": " And how can you find a particular occurrence in the string?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 18.0,
+            "end": 20.5,
+            "text": " We will understand all these things in this video."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 20.5,
+            "end": 24.0,
+            "text": " Like the video and write a sigma batch in the comment section."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 24.0,
+            "end": 27.0,
+            "text": " If you are enjoying it, let's go to the computer screen."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 27.0,
+            "end": 29.0,
+            "text": " Let's solve the intro."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 30.0,
+            "end": 33.0,
+            "text": " How to convert a string into a lower case?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 33.0,
+            "end": 36.0,
+            "text": " How to convert a string into a lower case?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 36.0,
+            "end": 39.0,
+            "text": " First of all, if you haven't access the notes,"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 39.0,
+            "end": 42.0,
+            "text": " then go to codevidery.com and click on the notes."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 42.0,
+            "end": 47.0,
+            "text": " Now I am going to tell you how to use strings."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 47.0,
+            "end": 49.0,
+            "text": " What do strings actually mean?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 49.0,
+            "end": 52.0,
+            "text": " I want to tell you about strings a little bit closely."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 52.0,
+            "end": 54.0,
+            "text": " What is string?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 54.0,
+            "end": 58.0,
+            "text": " It is used to manipulate and store the text."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 58.0,
+            "end": 61.0,
+            "text": " The string can be created using the following syntax."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 61.0,
+            "end": 64.0,
+            "text": " I have already told you that you can use let."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 64.0,
+            "end": 67.0,
+            "text": " Take a name and put it in double code."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 67.0,
+            "end": 71.0,
+            "text": " So what we will do here is, we will make a folder named video60."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 71.0,
+            "end": 76.0,
+            "text": " We will open a vscode workspace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 76.0,
+            "end": 78.0,
+            "text": " Actually, it is called workspace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 78.0,
+            "end": 81.0,
+            "text": " We will open vscode workspace and close the old video workspace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 81.0,
+            "end": 87.0,
+            "text": " And here I will do toggle word wrap index.js."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 87.0,
+            "end": 91.0,
+            "text": " I am making a js file because I want you to learn how to run it from the node."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 91.0,
+            "end": 96.0,
+            "text": " Just so that you can see some things, I will toggle the screencast mode."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 96.0,
+            "end": 98.0,
+            "text": " And you will know what I am writing."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 98.0,
+            "end": 106.0,
+            "text": " If I write console.log and I write this is strings tutorial."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 106.0,
+            "end": 110.0,
+            "text": " I will run it and obviously this will be written as strings tutorial."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 110.0,
+            "end": 114.0,
+            "text": " Now let A is equal to Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 114.0,
+            "end": 118.0,
+            "text": " If you write it as A is equal to Harry, you will get to see it here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 118.0,
+            "end": 124.0,
+            "text": " If you write console.log A, you will get to see Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 124.0,
+            "end": 126.0,
+            "text": " No surprises there."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 126.0,
+            "end": 128.0,
+            "text": " So here you will see Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 128.0,
+            "end": 131.0,
+            "text": " Now we want to access this character."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 131.0,
+            "end": 134.0,
+            "text": " So we can do console.log A0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 134.0,
+            "end": 140.0,
+            "text": " If I do not do A0, you will get to see the first character that we are able to access."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 140.0,
+            "end": 143.0,
+            "text": " And we can access the rest of the characters."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 143.0,
+            "end": 145.0,
+            "text": " I can do A1, I can do A2."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 145.0,
+            "end": 149.0,
+            "text": " So this starts from 0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 149.0,
+            "end": 151.0,
+            "text": " And I will run it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 151.0,
+            "end": 154.0,
+            "text": " This will be the way Harry will print the character."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 154.0,
+            "end": 159.0,
+            "text": " Now if I do A5 and try to run it, it will be undefined."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 159.0,
+            "end": 161.0,
+            "text": " JavaScript tries to throw the least amount of error."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 161.0,
+            "end": 164.0,
+            "text": " That is why JavaScript is called a forgiving language."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 164.0,
+            "end": 166.0,
+            "text": " JavaScript is very forgiving."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 166.0,
+            "end": 168.0,
+            "text": " And it is called by design forgiving."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 168.0,
+            "end": 172.0,
+            "text": " Because whenever you are doing anything, it is in your browser."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 172.0,
+            "end": 176.0,
+            "text": " Initially, JavaScript was made to run in the browser."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 176.0,
+            "end": 178.0,
+            "text": " And because it was made to run in the browser,"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 178.0,
+            "end": 182.0,
+            "text": " that is why it was made to throw the least amount of error."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 182.0,
+            "end": 184.0,
+            "text": " So it tries not to throw the error."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 184.0,
+            "end": 186.0,
+            "text": " If you were doing this in C language,"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 186.0,
+            "end": 189.0,
+            "text": " if you did not use the semicolour, you would have seen 50 errors."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 189.0,
+            "end": 194.0,
+            "text": " And along with that, you would have been thinking that there are not many lines in my code."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 194.0,
+            "end": 197.0,
+            "text": " So here you see Harry and undefined here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 197.0,
+            "end": 199.0,
+            "text": " And I have printed A5."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 199.0,
+            "end": 202.0,
+            "text": " So I will not print it here because it is undefined."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 202.0,
+            "end": 204.0,
+            "text": " There are only 5 characters in it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 204.0,
+            "end": 206.0,
+            "text": " So it will go from 0 to 4."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 206.0,
+            "end": 208.0,
+            "text": " If we start from 0, then it will go from 4 to 5 characters."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 208.0,
+            "end": 210.0,
+            "text": " It starts from index 0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 210.0,
+            "end": 211.0,
+            "text": " But it does not start from 1."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 211.0,
+            "end": 212.0,
+            "text": " It is like a normal count."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 212.0,
+            "end": 214.0,
+            "text": " That is why there are many jokes on programmers."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 214.0,
+            "end": 217.0,
+            "text": " The programmers start from 0 and count."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 217.0,
+            "end": 221.0,
+            "text": " My friends sometimes tell me that I have counted from 0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 221.0,
+            "end": 223.0,
+            "text": " No, I do programming."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 223.0,
+            "end": 224.0,
+            "text": " I know that I am programming."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 224.0,
+            "end": 226.0,
+            "text": " I will troll them."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 226.0,
+            "end": 230.0,
+            "text": " So what happens now is that you can know how much string is this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 230.0,
+            "end": 232.0,
+            "text": " You can log console."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 232.0,
+            "end": 236.0,
+            "text": " So A.Length is the length of the array."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 236.0,
+            "end": 237.0,
+            "text": " It tells you the length of the array."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 237.0,
+            "end": 239.0,
+            "text": " As you can see here, I got 5."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 239.0,
+            "end": 240.0,
+            "text": " This is the length of the array."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 240.0,
+            "end": 242.0,
+            "text": " So I got to see the length of the array."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 242.0,
+            "end": 245.0,
+            "text": " Now what is the syntax of template literal in JavaScript?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 245.0,
+            "end": 250.0,
+            "text": " Suppose I wrote here that name is equal to Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 250.0,
+            "end": 252.0,
+            "text": " And I entered control."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 252.0,
+            "end": 254.0,
+            "text": " And I will write let name is equal to Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 254.0,
+            "end": 258.0,
+            "text": " And I will write let friend is equal to Rohan."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 258.0,
+            "end": 260.0,
+            "text": " I am entering control."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 260.0,
+            "end": 264.0,
+            "text": " And now I will write console.log string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 264.0,
+            "end": 269.0,
+            "text": " And I want to write his name is..."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 269.0,
+            "end": 271.0,
+            "text": " And I will write plus here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 271.0,
+            "end": 274.0,
+            "text": " And then I will write name, then plus."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 274.0,
+            "end": 276.0,
+            "text": " Then I will press space here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " And then I will write by looking at space."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 278.0,
+            "end": 282.0,
+            "text": " His name is Harry and his friend's name is..."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 282.0,
+            "end": 284.0,
+            "text": " And then I will write plus here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 284.0,
+            "end": 286.0,
+            "text": " And then this process becomes a little hectic."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 286.0,
+            "end": 288.0,
+            "text": " Suppose I will write friend."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 288.0,
+            "end": 289.0,
+            "text": " And I will run it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 289.0,
+            "end": 293.0,
+            "text": " So you can see that his name is Harry and his friend's name is Rohan."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 293.0,
+            "end": 295.0,
+            "text": " Here you can ignore the cross."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 295.0,
+            "end": 299.0,
+            "text": " I will name it real underscore."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 299.0,
+            "end": 302.0,
+            "text": " And it comes because it is a global name."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 302.0,
+            "end": 305.0,
+            "text": " I will run it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 305.0,
+            "end": 308.0,
+            "text": " So his name is Harry and his friend's name is Rohan."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 308.0,
+            "end": 312.0,
+            "text": " So sometimes when there are many variables and we have to make a template for this string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 312.0,
+            "end": 315.0,
+            "text": " So we can use template literal syntax."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 315.0,
+            "end": 318.0,
+            "text": " And this is what we have made for the development of life."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 318.0,
+            "end": 321.0,
+            "text": " How to work in template literal syntax, I will tell you."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 321.0,
+            "end": 327.0,
+            "text": " So first of all, you have to do something like this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 327.0,
+            "end": 331.0,
+            "text": " Write console.log and use the back tick."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 331.0,
+            "end": 334.0,
+            "text": " Back tick is above your tab and it is below your escape."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 334.0,
+            "end": 336.0,
+            "text": " So I used back tick syntax here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 336.0,
+            "end": 338.0,
+            "text": " And his name is..."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 338.0,
+            "end": 340.0,
+            "text": " And his friend's name is R.I."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 340.0,
+            "end": 342.0,
+            "text": " I will write here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 342.0,
+            "end": 344.0,
+            "text": " I will write the whole thing like this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 344.0,
+            "end": 346.0,
+            "text": " I will give his name and space."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 346.0,
+            "end": 348.0,
+            "text": " And I will use dollar here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " And I can put such a variable."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " So I will write real name."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 352.0,
+            "end": 354.0,
+            "text": " And his friend's name is..."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " And I will put dollar here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " And write friend here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 358.0,
+            "end": 361.0,
+            "text": " So I have written the variable conveniently in one line."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 361.0,
+            "end": 363.0,
+            "text": " I have written the variable by inserting it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 363.0,
+            "end": 366.0,
+            "text": " But his name is real name and his friend's name is friend."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " So this is how I have written."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 368.0,
+            "end": 370.0,
+            "text": " This is Harry and his friend's name is Rohan."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 370.0,
+            "end": 372.0,
+            "text": " So this is called template literals."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 372.0,
+            "end": 374.0,
+            "text": " And why is template literals made?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 374.0,
+            "end": 377.0,
+            "text": " To make our developers' life easier."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 377.0,
+            "end": 379.0,
+            "text": " So with the help of template literals,"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 379.0,
+            "end": 383.0,
+            "text": " it is possible to use both single as well as double quotes inside a string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 383.0,
+            "end": 385.0,
+            "text": " Like you can see here, with the help of back tick,"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 385.0,
+            "end": 387.0,
+            "text": " you can use double quotes inside."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 387.0,
+            "end": 389.0,
+            "text": " This is another benefit."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 389.0,
+            "end": 391.0,
+            "text": " You can also insert variables."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 391.0,
+            "end": 394.0,
+            "text": " When we insert variables in a back tick string,"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 394.0,
+            "end": 396.0,
+            "text": " we call it string interpolation."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 396.0,
+            "end": 398.0,
+            "text": " And this is called string interpolation."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 398.0,
+            "end": 401.0,
+            "text": " Now I want to tell you about escape sequence characters."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 401.0,
+            "end": 405.0,
+            "text": " There are some special characters that you can use in your strings."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 405.0,
+            "end": 407.0,
+            "text": " For example,"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 407.0,
+            "end": 409.0,
+            "text": " one more thing I want to tell you is that"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 409.0,
+            "end": 411.0,
+            "text": " you can come to any page."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 411.0,
+            "end": 415.0,
+            "text": " Right click on inspect and click on the Javascript."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 415.0,
+            "end": 417.0,
+            "text": " Or I will click on clear."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 417.0,
+            "end": 419.0,
+            "text": " You can also write Javascript."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 419.0,
+            "end": 421.0,
+            "text": " If I write a is equal to Harry,"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 421.0,
+            "end": 423.0,
+            "text": " then this is Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 423.0,
+            "end": 425.0,
+            "text": " Here is a rappel."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 425.0,
+            "end": 427.0,
+            "text": " You can write Javascript on this page."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 427.0,
+            "end": 429.0,
+            "text": " And you can manipulate this page by writing Javascript."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 429.0,
+            "end": 431.0,
+            "text": " You should know this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 431.0,
+            "end": 433.0,
+            "text": " I will show you something like this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 433.0,
+            "end": 435.0,
+            "text": " So that you can see."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 435.0,
+            "end": 437.0,
+            "text": " A is equal to Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 437.0,
+            "end": 439.0,
+            "text": " And here, as I have fired A is equal to Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 439.0,
+            "end": 441.0,
+            "text": " This is how I wrote it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 441.0,
+            "end": 443.0,
+            "text": " So if I write B is equal to Rohan."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 443.0,
+            "end": 445.0,
+            "text": " So here, Rohan is written."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 445.0,
+            "end": 449.0,
+            "text": " You can write Javascript and manipulate this page."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 449.0,
+            "end": 451.0,
+            "text": " Now I want to tell you that"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 451.0,
+            "end": 453.0,
+            "text": " if you write B is equal to Rohan."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 453.0,
+            "end": 459.0,
+            "text": " You can write Rohan and H is equal to H."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 459.0,
+            "end": 461.0,
+            "text": " So if you enter, then this is done."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 461.0,
+            "end": 465.0,
+            "text": " But I want to put double quotes instead of single quotes."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 465.0,
+            "end": 467.0,
+            "text": " So I will enter and you will see the syntax is done."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 467.0,
+            "end": 469.0,
+            "text": " Because it is not known that the string is over."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 469.0,
+            "end": 473.0,
+            "text": " But actually I want to put this R, H, double quotes, A, N."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 473.0,
+            "end": 475.0,
+            "text": " I want to put this in B."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 475.0,
+            "end": 477.0,
+            "text": " One way is to use the template tree."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 477.0,
+            "end": 479.0,
+            "text": " That is to put double quotes like this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 479.0,
+            "end": 481.0,
+            "text": " That is the most convenient."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 481.0,
+            "end": 483.0,
+            "text": " And in most of the cases, we will use the same."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 483.0,
+            "end": 485.0,
+            "text": " Because it is easy."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 485.0,
+            "end": 487.0,
+            "text": " But if I am on a insistence and I want to do this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 487.0,
+            "end": 491.0,
+            "text": " So we can use the escape sequence character."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 491.0,
+            "end": 493.0,
+            "text": " Which is written like this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 493.0,
+            "end": 495.0,
+            "text": " This means that this is an escape sequence character."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 495.0,
+            "end": 497.0,
+            "text": " So you have to write backslash double quotes."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 497.0,
+            "end": 499.0,
+            "text": " Because it is already in double quotes."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 499.0,
+            "end": 501.0,
+            "text": " If I enter backslash N,"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 501.0,
+            "end": 503.0,
+            "text": " then it is added."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 503.0,
+            "end": 505.0,
+            "text": " So this is the way to add a new line."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 505.0,
+            "end": 507.0,
+            "text": " So I have done this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 507.0,
+            "end": 509.0,
+            "text": " So this is the new line added by backslash N."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 509.0,
+            "end": 511.0,
+            "text": " So if I tell you in a very short form what is the escape sequence character."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 511.0,
+            "end": 513.0,
+            "text": " So basically, there was one character."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 513.0,
+            "end": 515.0,
+            "text": " But it is seen with two characters."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 515.0,
+            "end": 517.0,
+            "text": " There is a backslash and a character."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 517.0,
+            "end": 521.0,
+            "text": " And we use this character to introduce the string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 521.0,
+            "end": 523.0,
+            "text": " How much does web development use?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 523.0,
+            "end": 525.0,
+            "text": " I will say very less."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 525.0,
+            "end": 527.0,
+            "text": " It is very less used in real world projects."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 527.0,
+            "end": 529.0,
+            "text": " But you should know this is a program."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 529.0,
+            "end": 531.0,
+            "text": " There are some properties of string and some methods."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 531.0,
+            "end": 533.0,
+            "text": " Like if I show you here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 533.0,
+            "end": 539.0,
+            "text": " Suppose I have made a string named Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 539.0,
+            "end": 541.0,
+            "text": " So I have made a string named A is equal to Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 541.0,
+            "end": 543.0,
+            "text": " I will do one thing."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 543.0,
+            "end": 545.0,
+            "text": " I will write a new string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 545.0,
+            "end": 547.0,
+            "text": " I will write let B is equal to."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 547.0,
+            "end": 549.0,
+            "text": " And I will write Shivam."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 549.0,
+            "end": 551.0,
+            "text": " So I have written A is equal to Shivam."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 551.0,
+            "end": 553.0,
+            "text": " Now I will go here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 553.0,
+            "end": 557.0,
+            "text": " I will case this whole string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 557.0,
+            "end": 559.0,
+            "text": " So I will lock console."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 559.0,
+            "end": 561.0,
+            "text": " And I will uppercase B."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 561.0,
+            "end": 563.0,
+            "text": " This is how two uppercase functions work."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 563.0,
+            "end": 565.0,
+            "text": " I will run this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 565.0,
+            "end": 567.0,
+            "text": " So this will be converted to uppercase."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 567.0,
+            "end": 569.0,
+            "text": " Similarly, there is a function to convert this to lower case."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 569.0,
+            "end": 571.0,
+            "text": " In fact, you will write B."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 571.0,
+            "end": 573.0,
+            "text": " Something like this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 573.0,
+            "end": 575.0,
+            "text": " So you will get to see many functions."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 575.0,
+            "end": 577.0,
+            "text": " Which you can use."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 577.0,
+            "end": 579.0,
+            "text": " Now you see here that I can do two lower cases."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 579.0,
+            "end": 581.0,
+            "text": " And as I did two lower cases."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 581.0,
+            "end": 583.0,
+            "text": " This will be converted to lower case."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 583.0,
+            "end": 585.0,
+            "text": " And if you forget which function this function is."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 585.0,
+            "end": 587.0,
+            "text": " Now I have done uppercase."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 587.0,
+            "end": 589.0,
+            "text": " And then I have done lower case."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 589.0,
+            "end": 591.0,
+            "text": " I will run this again."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 591.0,
+            "end": 593.0,
+            "text": " Shivam and this is small."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 593.0,
+            "end": 595.0,
+            "text": " So uppercase and lower case."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 595.0,
+            "end": 597.0,
+            "text": " If I will do dot length."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 597.0,
+            "end": 599.0,
+            "text": " I will do B."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 599.0,
+            "end": 601.0,
+            "text": " So I don't need function."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 601.0,
+            "end": 603.0,
+            "text": " I will write this length."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 603.0,
+            "end": 605.0,
+            "text": " This is a property."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 605.0,
+            "end": 607.0,
+            "text": " This is a function."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 607.0,
+            "end": 609.0,
+            "text": " So to run this function."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 609.0,
+            "end": 611.0,
+            "text": " You have to run brackets."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 611.0,
+            "end": 613.0,
+            "text": " And if I want to get a value."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 613.0,
+            "end": 615.0,
+            "text": " I will have to remember that."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 615.0,
+            "end": 617.0,
+            "text": " If you want length."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 617.0,
+            "end": 619.0,
+            "text": " You don't need parenthesis here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 619.0,
+            "end": 621.0,
+            "text": " But if you want to run two uppercase and two lower case."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 621.0,
+            "end": 623.0,
+            "text": " You need parenthesis."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 623.0,
+            "end": 625.0,
+            "text": " So this is it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 625.0,
+            "end": 627.0,
+            "text": " Now we will see."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 627.0,
+            "end": 629.0,
+            "text": " How you can slice this string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 629.0,
+            "end": 631.0,
+            "text": " If I want to get all characters from 2 to 4."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 631.0,
+            "end": 633.0,
+            "text": " And if I don't have four included."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 633.0,
+            "end": 635.0,
+            "text": " So I can use dot slice method."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 635.0,
+            "end": 637.0,
+            "text": " This is something that you are going to use a lot."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 637.0,
+            "end": 639.0,
+            "text": " So I will say B."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 639.0,
+            "end": 641.0,
+            "text": " So I will say B."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 641.0,
+            "end": 643.0,
+            "text": " So I will say 1.5."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 643.0,
+            "end": 645.0,
+            "text": " Or 1.4."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 645.0,
+            "end": 647.0,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 647.0,
+            "end": 649.0,
+            "text": " You can mark it from 0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 649.0,
+            "end": 651.0,
+            "text": " It is 0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 651.0,
+            "end": 653.0,
+            "text": " It is 2."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 653.0,
+            "end": 655.0,
+            "text": " It is 4."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 655.0,
+            "end": 657.0,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 657.0,
+            "end": 659.0,
+            "text": " That hiv will get output."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 659.0,
+            "end": 661.0,
+            "text": " So you see this output is here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 661.0,
+            "end": 663.0,
+            "text": " If I do it up to 1 to 5."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 663.0,
+            "end": 665.0,
+            "text": " So."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 665.0,
+            "end": 667.0,
+            "text": " hiv will get output."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 667.0,
+            "end": 669.0,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 669.0,
+            "end": 671.0,
+            "text": " So this is what you should know."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 671.0,
+            "end": 673.0,
+            "text": " Now you see here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 673.0,
+            "end": 675.0,
+            "text": " If I give only one number."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 675.0,
+            "end": 677.0,
+            "text": " Then it will take the whole string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 677.0,
+            "end": 679.0,
+            "text": " If I say dot slice."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 679.0,
+            "end": 681.0,
+            "text": " And give it 1 to 1.5."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 681.0,
+            "end": 683.0,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 683.0,
+            "end": 685.0,
+            "text": " It will give all characters from 1 to 1."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 685.0,
+            "end": 687.0,
+            "text": " 1 here is index."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 687.0,
+            "end": 689.0,
+            "text": " So from 1 index to 5."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 689.0,
+            "end": 691.0,
+            "text": " It will take all characters."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 691.0,
+            "end": 693.0,
+            "text": " Like you saw."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 693.0,
+            "end": 695.0,
+            "text": " I will write name is equal to Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 695.0,
+            "end": 697.0,
+            "text": " And after this I want to replace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 697.0,
+            "end": 699.0,
+            "text": " So I can do it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 699.0,
+            "end": 701.0,
+            "text": " Or if I want to replace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 701.0,
+            "end": 703.0,
+            "text": " I will say console.log."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 703.0,
+            "end": 705.0,
+            "text": " And I will say replace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 705.0,
+            "end": 707.0,
+            "text": " And I want to replace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 707.0,
+            "end": 709.0,
+            "text": " SH."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 709.0,
+            "end": 711.0,
+            "text": " And I want to replace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 711.0,
+            "end": 713.0,
+            "text": " 7.7."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 713.0,
+            "end": 715.0,
+            "text": " I want to replace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 715.0,
+            "end": 717.0,
+            "text": " So you see print."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 717.0,
+            "end": 719.0,
+            "text": " 7.7 IVAM."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 719.0,
+            "end": 721.0,
+            "text": " So whatever I want to replace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 721.0,
+            "end": 723.0,
+            "text": " It will be replaced."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 723.0,
+            "end": 725.0,
+            "text": " Now I will show you one thing."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 725.0,
+            "end": 727.0,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 727.0,
+            "end": 729.0,
+            "text": " So if there are two occurrences."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 729.0,
+            "end": 731.0,
+            "text": " Then first occurrence will be replaced."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 731.0,
+            "end": 733.0,
+            "text": " You have to remember this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 733.0,
+            "end": 735.0,
+            "text": " First occurrence will be replaced."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 735.0,
+            "end": 737.0,
+            "text": " Both occurrences are not replaced."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 737.0,
+            "end": 739.0,
+            "text": " So you have to remember this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 739.0,
+            "end": 741.0,
+            "text": " Then you can concatenate the two strings."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 741.0,
+            "end": 743.0,
+            "text": " You can say make a new string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 743.0,
+            "end": 745.0,
+            "text": " The name 1 and name 2 concat."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 745.0,
+            "end": 747.0,
+            "text": " You can add more strings."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 747.0,
+            "end": 749.0,
+            "text": " So here you see."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 749.0,
+            "end": 751.0,
+            "text": " If I write console.log."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 751.0,
+            "end": 753.0,
+            "text": " And I say"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 753.0,
+            "end": 755.0,
+            "text": " b.concat"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 755.0,
+            "end": 757.0,
+            "text": " And I say a."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 757.0,
+            "end": 759.0,
+            "text": " So I will do this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 759.0,
+            "end": 761.0,
+            "text": " And if I run it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 761.0,
+            "end": 763.0,
+            "text": " SH."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 763.0,
+            "end": 765.0,
+            "text": " So both concatenate."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 765.0,
+            "end": 767.0,
+            "text": " I want to concatenate with a."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 767.0,
+            "end": 769.0,
+            "text": " And I want to write"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 769.0,
+            "end": 771.0,
+            "text": " Aswarya."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 771.0,
+            "end": 773.0,
+            "text": " If I write Aswarya."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 773.0,
+            "end": 775.0,
+            "text": " Then you see here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 775.0,
+            "end": 777.0,
+            "text": " And whatever you want to add."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 777.0,
+            "end": 779.0,
+            "text": " It will be added."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 779.0,
+            "end": 781.0,
+            "text": " So if you want to add someone else."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 781.0,
+            "end": 783.0,
+            "text": " You can do it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 783.0,
+            "end": 785.0,
+            "text": " I will do Rahul."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 785.0,
+            "end": 787.0,
+            "text": " And I will do Priya."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 787.0,
+            "end": 789.0,
+            "text": " And now you see here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 789.0,
+            "end": 791.0,
+            "text": " Shivam, SH, Harry, Aswarya, Rahul"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 791.0,
+            "end": 793.0,
+            "text": " And Priya are added."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 793.0,
+            "end": 795.0,
+            "text": " So concatenate like this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 795.0,
+            "end": 797.0,
+            "text": " And give as many strings as you want."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 797.0,
+            "end": 799.0,
+            "text": " And all of them will be concatenated."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 799.0,
+            "end": 801.0,
+            "text": " You can use plus to do this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 801.0,
+            "end": 803.0,
+            "text": " But according to me."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 803.0,
+            "end": 805.0,
+            "text": " This is more convenient."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 805.0,
+            "end": 807.0,
+            "text": " Sometimes when you want to make a new string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 807.0,
+            "end": 809.0,
+            "text": " And you can use plus."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 809.0,
+            "end": 811.0,
+            "text": " You can use plus to do this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 811.0,
+            "end": 813.0,
+            "text": " You can use plus to do this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 813.0,
+            "end": 815.0,
+            "text": " Now if you want to remove white spaces."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 815.0,
+            "end": 817.0,
+            "text": " With some strings."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 817.0,
+            "end": 819.0,
+            "text": " You will make a new string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 819.0,
+            "end": 821.0,
+            "text": " And write name.term."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 821.0,
+            "end": 823.0,
+            "text": " So it will remove white spaces."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 823.0,
+            "end": 825.0,
+            "text": " So this is one thing."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 825.0,
+            "end": 827.0,
+            "text": " Now a very important thing."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 827.0,
+            "end": 829.0,
+            "text": " The string is immutable."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 829.0,
+            "end": 831.0,
+            "text": " So whatever I have told you."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 831.0,
+            "end": 833.0,
+            "text": " I am making a new string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 833.0,
+            "end": 835.0,
+            "text": " You see the same string will not change."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 835.0,
+            "end": 837.0,
+            "text": " After doing so much."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 837.0,
+            "end": 839.0,
+            "text": " If I do console.log"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 839.0,
+            "end": 841.0,
+            "text": " Again B"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 841.0,
+            "end": 843.0,
+            "text": " Then it will be the same."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 843.0,
+            "end": 845.0,
+            "text": " That was my initial Shivam."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 845.0,
+            "end": 847.0,
+            "text": " If I remove it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 847.0,
+            "end": 849.0,
+            "text": " Then it will be same."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 849.0,
+            "end": 851.0,
+            "text": " And if I do SH here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 851.0,
+            "end": 853.0,
+            "text": " Once you have made a string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 853.0,
+            "end": 855.0,
+            "text": " And the allocation is done."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 855.0,
+            "end": 857.0,
+            "text": " After that you can not change the string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 857.0,
+            "end": 859.0,
+            "text": " You can make a new string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 859.0,
+            "end": 861.0,
+            "text": " By using this kind of functions."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 861.0,
+            "end": 863.0,
+            "text": " This is a new string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 863.0,
+            "end": 865.0,
+            "text": " Make a new string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 865.0,
+            "end": 867.0,
+            "text": " B dot lower case."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 867.0,
+            "end": 869.0,
+            "text": " Make a lower case string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 869.0,
+            "end": 871.0,
+            "text": " B."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 871.0,
+            "end": 873.0,
+            "text": " But you cannot change B."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 873.0,
+            "end": 875.0,
+            "text": " So it is called immutability."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 875.0,
+            "end": 877.0,
+            "text": " You cannot change the string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 877.0,
+            "end": 879.0,
+            "text": " String are immutable."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 879.0,
+            "end": 881.0,
+            "text": " In order to access the character."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 881.0,
+            "end": 883.0,
+            "text": " We use the following syntax."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 883.0,
+            "end": 885.0,
+            "text": " I have already told you."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 885.0,
+            "end": 887.0,
+            "text": " And your string topic."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 887.0,
+            "end": 889.0,
+            "text": " It is a very simple topic."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 889.0,
+            "end": 891.0,
+            "text": " There are many other methods."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 891.0,
+            "end": 893.0,
+            "text": " I want you to explore."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 893.0,
+            "end": 895.0,
+            "text": " You can come to any web page."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 895.0,
+            "end": 897.0,
+            "text": " You can write B is equal to Rohan."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 897.0,
+            "end": 899.0,
+            "text": " I write normal Rohan."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 899.0,
+            "end": 901.0,
+            "text": " If I write B dot."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 901.0,
+            "end": 903.0,
+            "text": " You can see all these functions."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 903.0,
+            "end": 905.0,
+            "text": " Carr at function."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 905.0,
+            "end": 907.0,
+            "text": " If I write 0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 907.0,
+            "end": 909.0,
+            "text": " What it does?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 909.0,
+            "end": 911.0,
+            "text": " Which character it is."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 911.0,
+            "end": 913.0,
+            "text": " It tells."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 913.0,
+            "end": 915.0,
+            "text": " If I write Carr at 1 1 0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 915.0,
+            "end": 917.0,
+            "text": " It is blanking me."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 917.0,
+            "end": 919.0,
+            "text": " It means there is no character on 1 1 0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 919.0,
+            "end": 921.0,
+            "text": " There are many other functions."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 921.0,
+            "end": 923.0,
+            "text": " You can explore."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 923.0,
+            "end": 925.0,
+            "text": " Like this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 925.0,
+            "end": 927.0,
+            "text": " This is an index of function."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 927.0,
+            "end": 929.0,
+            "text": " Now I want you to tell me the index of HA."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 929.0,
+            "end": 931.0,
+            "text": " I want to ask this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 931.0,
+            "end": 933.0,
+            "text": " So HA index is 2."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 933.0,
+            "end": 935.0,
+            "text": " So here you see 0 1 2."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 935.0,
+            "end": 937.0,
+            "text": " It starts with 2 HA."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 937.0,
+            "end": 939.0,
+            "text": " So it will tell you the index of HA."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 939.0,
+            "end": 941.0,
+            "text": " So if this is not there."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 941.0,
+            "end": 943.0,
+            "text": " Like here Z Z."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 943.0,
+            "end": 945.0,
+            "text": " Which is not in this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 945.0,
+            "end": 947.0,
+            "text": " It returns minus 1."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 947.0,
+            "end": 949.0,
+            "text": " So there are many functions."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 949.0,
+            "end": 951.0,
+            "text": " Which you can find out."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 951.0,
+            "end": 953.0,
+            "text": " By doting."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 953.0,
+            "end": 955.0,
+            "text": " Or you will google."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 955.0,
+            "end": 957.0,
+            "text": " Like you want to know."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 957.0,
+            "end": 961.0,
+            "text": " How to replace a character in a string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 961.0,
+            "end": 963.0,
+            "text": " You will get this replace function on stack overflow."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 963.0,
+            "end": 965.0,
+            "text": " Then you will remember."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 965.0,
+            "end": 967.0,
+            "text": " I used this function."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 967.0,
+            "end": 969.0,
+            "text": " So you will simply hit B dot in your VS code."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 969.0,
+            "end": 971.0,
+            "text": " And you will see which one was which one."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 971.0,
+            "end": 973.0,
+            "text": " Which one was which one."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 973.0,
+            "end": 975.0,
+            "text": " Ends width."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 975.0,
+            "end": 977.0,
+            "text": " Like you can understand in the end."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 977.0,
+            "end": 979.0,
+            "text": " Or not."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 979.0,
+            "end": 981.0,
+            "text": " So it starts with."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 981.0,
+            "end": 983.0,
+            "text": " So I want to know."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 983.0,
+            "end": 985.0,
+            "text": " What is B."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 985.0,
+            "end": 987.0,
+            "text": " It starts with."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 987.0,
+            "end": 989.0,
+            "text": " It starts with."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 989.0,
+            "end": 991.0,
+            "text": " It starts with."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 991.0,
+            "end": 993.0,
+            "text": " I will tap it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 993.0,
+            "end": 995.0,
+            "text": " And I want to see."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 995.0,
+            "end": 997.0,
+            "text": " Is it starting with RO."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 997.0,
+            "end": 999.0,
+            "text": " So it is true."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 999.0,
+            "end": 1001.0,
+            "text": " And if I write."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1001.0,
+            "end": 1003.0,
+            "text": " Is it starting with AN or false."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1003.0,
+            "end": 1005.0,
+            "text": " But if I say ends."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1005.0,
+            "end": 1007.0,
+            "text": " Then it is true."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1007.0,
+            "end": 1009.0,
+            "text": " Because this string ends with AN."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1009.0,
+            "end": 1011.0,
+            "text": " So there are many functions."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1011.0,
+            "end": 1013.0,
+            "text": " Which you can use."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1013.0,
+            "end": 1015.0,
+            "text": " Do you need to remember all functions."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1015.0,
+            "end": 1017.0,
+            "text": " No."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1017.0,
+            "end": 1019.0,
+            "text": " Never."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1019.0,
+            "end": 1021.0,
+            "text": " Practice."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1021.0,
+            "end": 1023.0,
+            "text": " Do so much work."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1023.0,
+            "end": 1025.0,
+            "text": " Make money."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1025.0,
+            "end": 1027.0,
+            "text": " And in that process you will learn."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1027.0,
+            "end": 1029.0,
+            "text": " Or you will make more money."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1029.0,
+            "end": 1031.0,
+            "text": " Because you will get this in RTA."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1031.0,
+            "end": 1033.0,
+            "text": " Where a junior developer."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1033.0,
+            "end": 1035.0,
+            "text": " You will know how to do it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1035.0,
+            "end": 1037.0,
+            "text": " You will know how to do it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1037.0,
+            "end": 1039.0,
+            "text": " You will be lazy."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1039.0,
+            "end": 1041.0,
+            "text": " But you will know how to do it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1041.0,
+            "end": 1043.0,
+            "text": " So be human."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1043.0,
+            "end": 1045.0,
+            "text": " And you will enjoy life."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1045.0,
+            "end": 1047.0,
+            "text": " With that said."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1047.0,
+            "end": 1049.0,
+            "text": " If you have not done this playlist."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1049.0,
+            "end": 1051.0,
+            "text": " Then do access it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1051.0,
+            "end": 1053.0,
+            "text": " Or click on the book."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1053.0,
+            "end": 1055.0,
+            "text": " Or click on the save."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1055.0,
+            "end": 1057.0,
+            "text": " And I will update the code."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1057.0,
+            "end": 1059.0,
+            "text": " That is all for this video."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1059.0,
+            "end": 1061.0,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1061.0,
+            "end": 1063.0,
+            "text": " Please subscribe to this channel."
+        }
+    ],
+    "text": " We learned to make strings in JavaScript in double code. You will put characters in this string in JavaScript. But how can you get the third character of the string? How can you convert a string into an upper case? How can you convert a string into a lower case? And how can you find a particular occurrence in the string? We will understand all these things in this video. Like the video and write a sigma batch in the comment section. If you are enjoying it, let's go to the computer screen. Let's solve the intro. How to convert a string into a lower case? How to convert a string into a lower case? First of all, if you haven't access the notes, then go to codevidery.com and click on the notes. Now I am going to tell you how to use strings. What do strings actually mean? I want to tell you about strings a little bit closely. What is string? It is used to manipulate and store the text. The string can be created using the following syntax. I have already told you that you can use let. Take a name and put it in double code. So what we will do here is, we will make a folder named video60. We will open a vscode workspace. Actually, it is called workspace. We will open vscode workspace and close the old video workspace. And here I will do toggle word wrap index.js. I am making a js file because I want you to learn how to run it from the node. Just so that you can see some things, I will toggle the screencast mode. And you will know what I am writing. If I write console.log and I write this is strings tutorial. I will run it and obviously this will be written as strings tutorial. Now let A is equal to Harry. If you write it as A is equal to Harry, you will get to see it here. If you write console.log A, you will get to see Harry. No surprises there. So here you will see Harry. Now we want to access this character. So we can do console.log A0. If I do not do A0, you will get to see the first character that we are able to access. And we can access the rest of the characters. I can do A1, I can do A2. So this starts from 0. And I will run it. This will be the way Harry will print the character. Now if I do A5 and try to run it, it will be undefined. JavaScript tries to throw the least amount of error. That is why JavaScript is called a forgiving language. JavaScript is very forgiving. And it is called by design forgiving. Because whenever you are doing anything, it is in your browser. Initially, JavaScript was made to run in the browser. And because it was made to run in the browser, that is why it was made to throw the least amount of error. So it tries not to throw the error. If you were doing this in C language, if you did not use the semicolour, you would have seen 50 errors. And along with that, you would have been thinking that there are not many lines in my code. So here you see Harry and undefined here. And I have printed A5. So I will not print it here because it is undefined. There are only 5 characters in it. So it will go from 0 to 4. If we start from 0, then it will go from 4 to 5 characters. It starts from index 0. But it does not start from 1. It is like a normal count. That is why there are many jokes on programmers. The programmers start from 0 and count. My friends sometimes tell me that I have counted from 0. No, I do programming. I know that I am programming. I will troll them. So what happens now is that you can know how much string is this. You can log console. So A.Length is the length of the array. It tells you the length of the array. As you can see here, I got 5. This is the length of the array. So I got to see the length of the array. Now what is the syntax of template literal in JavaScript? Suppose I wrote here that name is equal to Harry. And I entered control. And I will write let name is equal to Harry. And I will write let friend is equal to Rohan. I am entering control. And now I will write console.log string. And I want to write his name is... And I will write plus here. And then I will write name, then plus. Then I will press space here. And then I will write by looking at space. His name is Harry and his friend's name is... And then I will write plus here. And then this process becomes a little hectic. Suppose I will write friend. And I will run it. So you can see that his name is Harry and his friend's name is Rohan. Here you can ignore the cross. I will name it real underscore. And it comes because it is a global name. I will run it. So his name is Harry and his friend's name is Rohan. So sometimes when there are many variables and we have to make a template for this string. So we can use template literal syntax. And this is what we have made for the development of life. How to work in template literal syntax, I will tell you. So first of all, you have to do something like this. Write console.log and use the back tick. Back tick is above your tab and it is below your escape. So I used back tick syntax here. And his name is... And his friend's name is R.I. I will write here. I will write the whole thing like this. I will give his name and space. And I will use dollar here. And I can put such a variable. So I will write real name. And his friend's name is... And I will put dollar here. And write friend here. So I have written the variable conveniently in one line. I have written the variable by inserting it. But his name is real name and his friend's name is friend. So this is how I have written. This is Harry and his friend's name is Rohan. So this is called template literals. And why is template literals made? To make our developers' life easier. So with the help of template literals, it is possible to use both single as well as double quotes inside a string. Like you can see here, with the help of back tick, you can use double quotes inside. This is another benefit. You can also insert variables. When we insert variables in a back tick string, we call it string interpolation. And this is called string interpolation. Now I want to tell you about escape sequence characters. There are some special characters that you can use in your strings. For example, one more thing I want to tell you is that you can come to any page. Right click on inspect and click on the Javascript. Or I will click on clear. You can also write Javascript. If I write a is equal to Harry, then this is Harry. Here is a rappel. You can write Javascript on this page. And you can manipulate this page by writing Javascript. You should know this. I will show you something like this. So that you can see. A is equal to Harry. And here, as I have fired A is equal to Harry. This is how I wrote it. So if I write B is equal to Rohan. So here, Rohan is written. You can write Javascript and manipulate this page. Now I want to tell you that if you write B is equal to Rohan. You can write Rohan and H is equal to H. So if you enter, then this is done. But I want to put double quotes instead of single quotes. So I will enter and you will see the syntax is done. Because it is not known that the string is over. But actually I want to put this R, H, double quotes, A, N. I want to put this in B. One way is to use the template tree. That is to put double quotes like this. That is the most convenient. And in most of the cases, we will use the same. Because it is easy. But if I am on a insistence and I want to do this. So we can use the escape sequence character. Which is written like this. This means that this is an escape sequence character. So you have to write backslash double quotes. Because it is already in double quotes. If I enter backslash N, then it is added. So this is the way to add a new line. So I have done this. So this is the new line added by backslash N. So if I tell you in a very short form what is the escape sequence character. So basically, there was one character. But it is seen with two characters. There is a backslash and a character. And we use this character to introduce the string. How much does web development use? I will say very less. It is very less used in real world projects. But you should know this is a program. There are some properties of string and some methods. Like if I show you here. Suppose I have made a string named Harry. So I have made a string named A is equal to Harry. I will do one thing. I will write a new string. I will write let B is equal to. And I will write Shivam. So I have written A is equal to Shivam. Now I will go here. I will case this whole string. So I will lock console. And I will uppercase B. This is how two uppercase functions work. I will run this. So this will be converted to uppercase. Similarly, there is a function to convert this to lower case. In fact, you will write B. Something like this. So you will get to see many functions. Which you can use. Now you see here that I can do two lower cases. And as I did two lower cases. This will be converted to lower case. And if you forget which function this function is. Now I have done uppercase. And then I have done lower case. I will run this again. Shivam and this is small. So uppercase and lower case. If I will do dot length. I will do B. So I don't need function. I will write this length. This is a property. This is a function. So to run this function. You have to run brackets. And if I want to get a value. I will have to remember that. If you want length. You don't need parenthesis here. But if you want to run two uppercase and two lower case. You need parenthesis. So this is it. Now we will see. How you can slice this string. If I want to get all characters from 2 to 4. And if I don't have four included. So I can use dot slice method. This is something that you are going to use a lot. So I will say B. So I will say B. So I will say 1.5. Or 1.4. So what will happen? You can mark it from 0. It is 0. It is 2. It is 4. So what will happen? That hiv will get output. So you see this output is here. If I do it up to 1 to 5. So. hiv will get output. So what will happen? So this is what you should know. Now you see here. If I give only one number. Then it will take the whole string. If I say dot slice. And give it 1 to 1.5. So what will happen? It will give all characters from 1 to 1. 1 here is index. So from 1 index to 5. It will take all characters. Like you saw. I will write name is equal to Harry. And after this I want to replace. So I can do it. Or if I want to replace. I will say console.log. And I will say replace. And I want to replace. SH. And I want to replace. 7.7. I want to replace. So you see print. 7.7 IVAM. So whatever I want to replace. It will be replaced. Now I will show you one thing. So what will happen? So if there are two occurrences. Then first occurrence will be replaced. You have to remember this. First occurrence will be replaced. Both occurrences are not replaced. So you have to remember this. Then you can concatenate the two strings. You can say make a new string. The name 1 and name 2 concat. You can add more strings. So here you see. If I write console.log. And I say b.concat And I say a. So I will do this. And if I run it. SH. So both concatenate. I want to concatenate with a. And I want to write Aswarya. If I write Aswarya. Then you see here. And whatever you want to add. It will be added. So if you want to add someone else. You can do it. I will do Rahul. And I will do Priya. And now you see here. Shivam, SH, Harry, Aswarya, Rahul And Priya are added. So concatenate like this. And give as many strings as you want. And all of them will be concatenated. You can use plus to do this. But according to me. This is more convenient. Sometimes when you want to make a new string. And you can use plus. You can use plus to do this. You can use plus to do this. Now if you want to remove white spaces. With some strings. You will make a new string. And write name.term. So it will remove white spaces. So this is one thing. Now a very important thing. The string is immutable. So whatever I have told you. I am making a new string. You see the same string will not change. After doing so much. If I do console.log Again B Then it will be the same. That was my initial Shivam. If I remove it. Then it will be same. And if I do SH here. Once you have made a string. And the allocation is done. After that you can not change the string. You can make a new string. By using this kind of functions. This is a new string. Make a new string. B dot lower case. Make a lower case string. B. But you cannot change B. So it is called immutability. You cannot change the string. String are immutable. In order to access the character. We use the following syntax. I have already told you. And your string topic. It is a very simple topic. There are many other methods. I want you to explore. You can come to any web page. You can write B is equal to Rohan. I write normal Rohan. If I write B dot. You can see all these functions. Carr at function. If I write 0. What it does? Which character it is. It tells. If I write Carr at 1 1 0. It is blanking me. It means there is no character on 1 1 0. There are many other functions. You can explore. Like this. This is an index of function. Now I want you to tell me the index of HA. I want to ask this. So HA index is 2. So here you see 0 1 2. It starts with 2 HA. So it will tell you the index of HA. So if this is not there. Like here Z Z. Which is not in this. It returns minus 1. So there are many functions. Which you can find out. By doting. Or you will google. Like you want to know. How to replace a character in a string. You will get this replace function on stack overflow. Then you will remember. I used this function. So you will simply hit B dot in your VS code. And you will see which one was which one. Which one was which one. Ends width. Like you can understand in the end. Or not. So it starts with. So I want to know. What is B. It starts with. It starts with. It starts with. I will tap it. And I want to see. Is it starting with RO. So it is true. And if I write. Is it starting with AN or false. But if I say ends. Then it is true. Because this string ends with AN. So there are many functions. Which you can use. Do you need to remember all functions. No. Never. Practice. Do so much work. Make money. And in that process you will learn. Or you will make more money. Because you will get this in RTA. Where a junior developer. You will know how to do it. You will know how to do it. You will be lazy. But you will know how to do it. So be human. And you will enjoy life. With that said. If you have not done this playlist. Then do access it. Or click on the book. Or click on the save. And I will update the code. That is all for this video. Thank you so much for watching this video. Please subscribe to this channel."
+}

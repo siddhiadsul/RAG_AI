@@ -1,0 +1,1104 @@
+{
+    "chunks": [
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 0.0,
+            "end": 20.900000000000002,
+            "text": " In today's video, I will tell you about Javascript's events.  Javascript has many events like you can take the mouse inside any element or take it out from there.  You can click on any element and double click on it.  We will see all these events in this video.  Like this video and write in the comment section below."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 20.900000000000002,
+            "end": 40.9,
+            "text": " If you are enjoying in Javascript, let's go to the computer screen.  Let's go to the intro.  I am here in the computer screen.  I will make videos 74 here.  And today I will talk about events."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 40.9,
+            "end": 66.8,
+            "text": " Why events are very important and why you will want to use them so much.  Make an index.html and put boilerplate and use script colon src.  I will waste some time.  I will tell you about some events that we need.  I have told you very clearly in the notes that browser events are a signal that something happened."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 66.8,
+            "end": 84.10000000000001,
+            "text": " You can make custom events but there are many events that you can see built in in Javascript.  You can listen to events and there are different events that you can see from MDN.  I will start here very quickly.  I will make a button here.  I will make a container."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 84.10000000000001,
+            "end": 96.60000000000001,
+            "text": " I will make a box in the container.  I will make a box.  I will write here.  After that I will write a button.  I will write here."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 96.60000000000001,
+            "end": 118.89999999999999,
+            "text": " I will write change content.  I will give this button an id in the name of btn.  I will write btn is equal to document.getElementsById.  I will write btn.  I will write btn id in the name of btn."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 118.89999999999999,
+            "end": 141.0,
+            "text": " I will write btn in the name of btn.  I will write button.addEventListener.  The first argument is that which event you want to listen to.  The second argument is that function will run once you listen to the event.  If you feel this is a bit overwhelming, then I will explain that this is a function."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 141.0,
+            "end": 151.0,
+            "text": " First I have taken the element here.  I want a button.  Now I am saying that when you click on that button, then click on this event.  This event can be something else.  It can be double click."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 151.0,
+            "end": 168.1,
+            "text": " This event can be mouse over.  I mean I can take the mouse to that button.  And then I will say here that as soon as you click on it, you will change this content.  I will write document.  I can do anything on it's click."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 168.1,
+            "end": 187.1,
+            "text": " I can write an alert.  I will write alert and I will say I was clicked.  I know I have written this.  And as soon as I will run it, I will click on it and it will say I was clicked.  This means that the listener who clicks is working."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 187.1,
+            "end": 203.2,
+            "text": " And he is working well.  Alright.  Now I want to show you that I can do anything I want.  I can say document.getElementByClassName.  And I will say, I will use query selector."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 203.2,
+            "end": 216.29999999999998,
+            "text": " Whenever I have to select one element, I will say .box.  This is the class box.  This element will be selected.  And I will say that I will take its innerhtm.  And click on it."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 216.29999999999998,
+            "end": 229.29999999999998,
+            "text": " This is your clicked.  Alright.  Enjoy your click.  I have written this.  So what will happen?"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 229.29999999999998,
+            "end": 240.29999999999998,
+            "text": " As soon as I will click on this button, its content will change.  I will show you.  I clicked this.  I will reload it.  Things will be normal."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 240.29999999999998,
+            "end": 252.4,
+            "text": " I will click on change content again.  This is your clicked.  Enjoy your click.  So this way we can listen to the events.  If I write browser events MDN,"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 252.4,
+            "end": 266.40000000000003,
+            "text": " I will get reference of events.  And the reference of events will tell me which events are there.  Now there are many types of events related to mouse.  If I want to see all the events,  I will open mouse events."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 266.40000000000003,
+            "end": 278.5,
+            "text": " And here I got this page.  I will copy this page.  I will copy this page and paste it here.  So that you can easily get all the events.  I will comment here."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 278.5,
+            "end": 288.5,
+            "text": " And I will write here.  List of all mouse events.  This will give you list of all mouse events.  And it will be easy for you.  Now I want you to read all these methods."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 288.5,
+            "end": 298.5,
+            "text": " You can do it on double click.  You can read all these methods.  This is an event named dbl click.  You can do anything you want.  If you want to double click,"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 298.6,
+            "end": 308.6,
+            "text": " you can do it on internet.  You can search for an event  where you can double click and listen.  If it happens, you will know.  Yes it happens."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 308.6,
+            "end": 318.6,
+            "text": " I will do one thing.  Index.html is running.  If I click on this,  I have not clicked anything.  I have not clicked anything."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 318.6,
+            "end": 328.70000000000005,
+            "text": " I have clicked twice.  This means I am listening to double click.  I can listen to double click.  Sometimes I want to make windows clone.  I can do it by double clicking and opening folder."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 328.70000000000005,
+            "end": 338.70000000000005,
+            "text": " I can listen to double click.  Then mouse down.  When you press mouse button.  When you press mouse button.  And after that mouse leave."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 338.70000000000005,
+            "end": 348.70000000000005,
+            "text": " When the pointer of a pointing device is moved out of an element.  When the pointer of a pointing device is moved out of an element.  That has a listener attached to it.  That means the arrow of mouse is taken.  When you press mouse down."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 348.70000000000005,
+            "end": 358.8,
+            "text": " When you press mouse down,  the way you press mouse,  the mouse enters mouse leave.  The way you remove the mouse.  What does mouse out mean?"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 358.8,
+            "end": 368.8,
+            "text": " When you turn off the mouse.  To which the listener is attached.  Or off one of its children.  Or if you turn off the mouse.  So all these events need to be kept."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 368.8,
+            "end": 378.8,
+            "text": " To be honest, I am not sure what all these events are.  No.  I don't want to lie.  You should not be kept.  While doing work,"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 378.8,
+            "end": 388.8,
+            "text": " While doing trial and error,  things will come.  The context menu opens.  The right click is opened.  Then this event will open."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 388.8,
+            "end": 398.8,
+            "text": " It will fire when you right click.  If I want the context menu.  I will show you.  One more copy of the mouse.  I will say."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 398.8,
+            "end": 408.8,
+            "text": " When the context menu is opened.  Then alert.  Then tell.  Right click please.  Write."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 408.8,
+            "end": 418.8,
+            "text": " Right click please.  I will write.  Don't.  Hack us by right click please.  I did this."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 418.8,
+            "end": 428.8,
+            "text": " I will write.  I will reload it.  I did it.  I don't know why it didn't work.  I will write."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 428.8,
+            "end": 438.8,
+            "text": " Don't hack us by right click please.  I will write.  Don't hack us by right click please.  I will write.  I will write."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 438.8,
+            "end": 448.8,
+            "text": " You can use this kind of events.  Keyboard events.  Keydown.  Keyboard events.  Keydown."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 448.8,
+            "end": 458.8,
+            "text": " Keypress.  Keydown.  Keypress.  Keydown.  Keydown."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 458.8,
+            "end": 468.8,
+            "text": " Keydown.  Keydown.  Keyboard events.  All events are enumerated on this page.  You can see it."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 468.8,
+            "end": 478.8,
+            "text": " Keydown.  Keypress.  Keyup.  I will show you a key down.  I will show you a key down."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 478.8,
+            "end": 488.8,
+            "text": " If I say key down.  Key down.  I will click one minute.  The second argument is  Event object."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 488.8,
+            "end": 498.8,
+            "text": " It is called event object.  I will show you by console lock.  You can see the event object.  It is printed.  I will inspect."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 498.8,
+            "end": 508.8,
+            "text": " As soon as I press any button  I will press G.  I pressed G.  Nothing happened.  Key down."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 508.8,
+            "end": 518.8,
+            "text": " I will take my mouse here.  I have put this event on this.  If I press D.  I will click on this.  I will press any key."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 518.8,
+            "end": 528.8,
+            "text": " I will reload.  I will click on this.  I will click on this.  I will show you.  I want to do this event."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 528.8,
+            "end": 538.8,
+            "text": " I will put this on document.  I will press any key.  I will press H.  I will press A.  I will press R."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 538.8,
+            "end": 548.8,
+            "text": " I will show you.  I will show you the key code.  I can say print E.key.  Print E.key code.  I can print E.key code."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 548.8,
+            "end": 558.8,
+            "text": " Print E.key code.  I am pressing any key.  This is key code.  Key code is not available.  We can buy key code as a number."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 558.8,
+            "end": 568.8,
+            "text": " We can buy it.  I want to make a game.  I want Mario to jump here.  I want to jump here.  I want to jump here."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 568.8,
+            "end": 578.8,
+            "text": " I want to jump here.  I want to jump here.  I want to jump here.  This is 30K.  Key code is cut."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 578.8,
+            "end": 588.8,
+            "text": " This property is deprecated.  We don't want to use it.  We want to use the key code.  We don't want to use the key code.  I will check the key code."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 588.8,
+            "end": 598.8,
+            "text": " I pressed arrow up.  It is intuitive to see the code.  You can use these things.  You can see here.  Keyboard events."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 598.8,
+            "end": 608.8,
+            "text": " Document events.  You can use these things.  You can check the events.  You can check the events.  You can check the events."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 608.8,
+            "end": 618.8,
+            "text": " You can check the events.  I will search for form.  I hope I get the form.  I am searching for the form.  I am searching for the form."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 618.8,
+            "end": 628.8,
+            "text": " Focus in.  Focus out.  I think this is an input.  This is an input.  I am going to teach you the concept."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 628.8,
+            "end": 640.06,
+            "text": " It is very important.  and for that I will make a whole file  and its name is Event Bubbling  what is Event Bubbling?  it is asked in interviews"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 640.06,
+            "end": 654.2199999999999,
+            "text": " listen carefully  so I will do the work  that here I will write Event Bubbling  and I want you to see what I am doing here  so that you can clearly see the post"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 654.22,
+            "end": 671.22,
+            "text": " so what I will do is  here I will write Div.container  I will make it and I will write it as container1  I will do the work  Div.container"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 671.22,
+            "end": 684.22,
+            "text": " and Div.childcontainer  after that I will write Div.  and then I will span it  and you will know why I am doing it  to go to the container"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 684.22,
+            "end": 699.22,
+            "text": " and then I will add Div.child  and I will write I am a child  and that is it  that is all I have done here  now you will understand this"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 699.22,
+            "end": 708.22,
+            "text": " it is a very important concept  I am saying it again and again  I know it but it is a very important concept  I will add a script here  script,src,src not just script"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 709.22,
+            "end": 723.22,
+            "text": " and what I will do here  I will say whenever someone click on child  then what should happen  you will be alert that child is clicked  this type of thing"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 723.22,
+            "end": 740.22,
+            "text": " so nothing much  I will say document.getElement by  or querySelector  and I will say .child.addEventListener  I will copy the code"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 740.22,
+            "end": 751.22,
+            "text": " I will not waste time  I will copy it straight  and I will say click on it  .addEventListener  I am writing a single line"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 751.22,
+            "end": 763.22,
+            "text": " I will say click on it  then what I will do is  child was clicked  and I will document it  so that it looks good"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 763.22,
+            "end": 771.22,
+            "text": " so child was clicked here  then what I will do is  I will add another event listener  and this time I am going to add this  .childContainer"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 771.22,
+            "end": 787.22,
+            "text": " I will say child container  I will write child container was clicked  same thing I am going to do  on which container  and I will say container was clicked"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 787.22,
+            "end": 798.22,
+            "text": " it is simple  and I will click here  I will not click on this context menu  so the first argument is click  .addEventListener"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 798.22,
+            "end": 805.22,
+            "text": " I will do word wrap  so you will see here  what I did is  I have put an event listener  on child container"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 805.22,
+            "end": 813.22,
+            "text": " on container  now look  child container is in container  and child container is child  so when I click on child"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 813.22,
+            "end": 827.22,
+            "text": " then automatically this event will bubble  this means JavaScript is right  you clicked on child  now if you are in UP  then you automatically live in India"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 827.22,
+            "end": 836.22,
+            "text": " you live in Asia automatically  and if you live in this world  then the answer is yes  so JavaScript says  if you click on child"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 836.22,
+            "end": 847.22,
+            "text": " then technically you clicked on child container  because child is in child container  and you clicked on container  because container is complete  this is complete container"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 847.22,
+            "end": 857.22,
+            "text": " so technically you clicked on container  so this is why  event bubble up  this means event bubbling  this means"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 857.22,
+            "end": 866.22,
+            "text": " click event was on this  but it was on this  then you clicked on body  then you clicked on HTML  so I will show you"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 866.22,
+            "end": 875.22,
+            "text": " I will give some styling on child  no need to do this  but I will give styling  I will say that the dot child  background"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 875.22,
+            "end": 883.22,
+            "text": " Alice blue and I  border  2 pixels  black  padding 34 pixels"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 883.22,
+            "end": 894.22,
+            "text": " margin 34 pixels  and if I run this page  then child clicked on child  child was clicked  I will show you ok"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 894.22,
+            "end": 904.22,
+            "text": " child container was clicked  container was clicked  but I clicked on child  I will put cursor pointer on child  so you can see child is where"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 904.22,
+            "end": 912.22,
+            "text": " cursor pointer  ok  so if I click child  child was clicked  ok child container was clicked"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 912.22,
+            "end": 921.22,
+            "text": " container was clicked  everything was clicked  if I work outside  that I give padding  I give child container"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 921.22,
+            "end": 932.22,
+            "text": " child dot child container  and I will give background  something else  I will give beach  and I will put margin padding"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 932.22,
+            "end": 940.22,
+            "text": " and I will do same  container  so I will say  do this in container  and this time"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 940.22,
+            "end": 949.22,
+            "text": " I want to change color  I will yellow color  and I will make it 14-14  I gave margin padding  margin padding"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 949.22,
+            "end": 957.22,
+            "text": " so 14-14  and we will make it 14  ok  so I did this  and now you can see"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 957.22,
+            "end": 966.22,
+            "text": " here  this is our child container  there is container in child container  and I have put a span  I will do it"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 966.22,
+            "end": 973.22,
+            "text": " I will do it  because span is an inline element  or I will section it  so it will be a little easier  look this is child"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 973.22,
+            "end": 979.22,
+            "text": " this is our parent  this is his parent  so if I click here  I am child  you saw that three of them were fired"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 979.22,
+            "end": 986.22,
+            "text": " if I click here  child container was clicked  and container was also clicked  but if I click here  only container was clicked"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 986.22,
+            "end": 992.22,
+            "text": " ok  ok I have put these three events  by the way  if you are thinking why the body was not clicked  because there are three events"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 992.22,
+            "end": 997.22,
+            "text": " listeners are on  ok  all the confusion  I am answering your questions  ok"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 997.22,
+            "end": 1003.22,
+            "text": " now you are saying  I don't want this  I click on child container  then I only want child container  why is it happening"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1003.22,
+            "end": 1009.22,
+            "text": " I want bubbling  JavaScript says  we will do body fold bubbling  because technically  things are better"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1009.22,
+            "end": 1014.22,
+            "text": " look brother  you clicked on this  and did this  and did this  you are saying yes"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1014.22,
+            "end": 1019.22,
+            "text": " but I don't want it  please forgive me  so JavaScript says  if you don't want it  then stop the propagation"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1019.22,
+            "end": 1026.22,
+            "text": " what do you mean  stop the propagation  what does it mean  let me tell you what happens  I told you"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1026.22,
+            "end": 1032.22,
+            "text": " any event listener  if you are using  you can take an event object  and with that event  which is fired"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1032.22,
+            "end": 1037.22,
+            "text": " you can play  so you say  e.stopppropagation  e.stoppropagation  and what will this method do"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1037.22,
+            "end": 1042.22,
+            "text": " that it will stop the propagation  that means bubbling  will not happen  and then  it will stop the propagation"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1042.22,
+            "end": 1048.22,
+            "text": " and then  it will stop the propagation  that means bubbling will not happen  this behavior  this will not happen"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1048.22,
+            "end": 1055.22,
+            "text": " so you see  when I click  on this child  then only child will see  here"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1055.22,
+            "end": 1060.22,
+            "text": " I will comment on this once  I have stopped the propagation  on child  if I click on child  then child was clicked"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1060.22,
+            "end": 1065.22,
+            "text": " and that's it  that's it  the propagation stopped  the event did not propagate  it did not happen"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1065.22,
+            "end": 1070.22,
+            "text": " it was not like that  it was on child  it was on parent  it was on parent  it was on parent"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1070.22,
+            "end": 1076.22,
+            "text": " it was on her father  it was on her father  no  it will not happen  it was only on child"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1076.22,
+            "end": 1083.22,
+            "text": " because I have stopped the propagation  I said  handle the event on child  it is just right  after that"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1083.22,
+            "end": 1088.22,
+            "text": " I do not want the propagation  from this  okay  hmm  good"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1088.22,
+            "end": 1093.22,
+            "text": " so this  I am a child  here  it came  okay"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1093.22,
+            "end": 1098.22,
+            "text": " very good  but if I click on it outside  child container was clicked  yes I clicked  container was also clicked"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1098.22,
+            "end": 1107.22,
+            "text": " it was okay  so I will stop the propagation  so from this event  from all the elements  the event will not fire"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1107.22,
+            "end": 1112.22,
+            "text": " that's why  they say  stop the event bubbling  so the question is asked  in interviews"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1112.22,
+            "end": 1120.22,
+            "text": " what is event bubbling  now if you  listen to any event on any element  then  its listener will be activated"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1120.22,
+            "end": 1128.22,
+            "text": " but its parent will also be activated  because you are clicking on any element  so technically  you are clicking on its parent  if you"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1128.22,
+            "end": 1136.22,
+            "text": " are dance in your room number  your room number 4  you dance in your home  so you produce  are dancing in your city"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1136.22,
+            "end": 1143.22,
+            "text": " and you  do your dance in your street  are dancing even in this country  doing dance in this world  are doing dance in the solar system"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1143.22,
+            "end": 1149.7,
+            "text": " so technically  you know  Do you get developments  Instagram  if you see the"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1149.7,
+            "end": 1157.32,
+            "text": " on any plane  then it says \u0bbes is dancing on the earth  not its said ofere number 4  it says it is dancing on the earth"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1187.32,
+            "end": 1204.32,
+            "text": " we can remove the event listener as well.  Like add event listener is used to assign multiple handler to an event.  Along with that, the remove event listener,  you can also remove the same function object  by giving the same function."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1204.32,
+            "end": 1219.32,
+            "text": " So you can make a variable, you can say  const handle is equal to an arrow function.  And by giving the handler, you can add the event listener.  And if you want to remove it, you can also use the same variable  to remove it."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1219.32,
+            "end": 1232.32,
+            "text": " So that event listener will be removed.  I have already told you about the event object.  Event dot type, event dot current target,  event dot client x, client y,  your coordinate cursor, mouse event case."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1232.32,
+            "end": 1246.32,
+            "text": " So you can do all these properties of event.  By the way, why don't you do one thing?  I have done a key, so here see event x event,  sorry event key and event key code I have printed.  So why don't you print the event and see the object yourself."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1246.32,
+            "end": 1260.32,
+            "text": " So if I have printed a key, see what happened.  The event was printed.  And if you want to see what is in this event,  you can see what is in it.  Key code allocation, meta key, repeat, return, value shift,"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1260.32,
+            "end": 1271.32,
+            "text": " I don't know what is it.  You can see bubbles true or false,  Alt key is false.  So all these things are here.  If you press alt and do something, then alt key is false."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1271.32,
+            "end": 1284.32,
+            "text": " If you press alt key, then it will be true.  Now I want to see if something is done by control c,  then you can see control key and alt key is not pressed.  So you can do all these things.  It is a very simple and straightforward thing."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1284.32,
+            "end": 1298.32,
+            "text": " And I have written it with more beauty in the notes.  There are practice sets in it that you can solve.  But I have covered pretty much everything here.  Now you can handle events through HTML attribute.  Like you can write onclick is equal to this."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1298.32,
+            "end": 1311.32,
+            "text": " You can run a JavaScript function like this.  Or you can do it like this.  Element.onclick is equal to this.  Function invoke.  You saw in the notes and you have to do it."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1311.32,
+            "end": 1322.32,
+            "text": " But the traditional method is this.  Mostly used method is this.  What will you do?  You will use an element.addEventListener.  You will write the name of the event and add the function."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1322.32,
+            "end": 1334.32,
+            "text": " You will say run this function.  If this event is fire.  Then it is fine.  So we have talked about all these things here.  Now there is one thing that I want to tell you."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1334.32,
+            "end": 1346.32,
+            "text": " It is setTimeout and setInterval.  I want to cover that in this video.  I don't want to make more videos with this.  This is a very straightforward thing.  If I want something to happen."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1346.32,
+            "end": 1356.32,
+            "text": " Okay, it keeps happening.  So what will I do?  I will do it in this page.  I want something to happen repeatedly.  Every 2 seconds."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1356.32,
+            "end": 1366.32,
+            "text": " So I can use setInterval.  SetInterval is a function.  It takes a function.  It takes a function and it takes time.  It takes a lot of time."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1366.32,
+            "end": 1376.32,
+            "text": " So if I write 3000.  So it means every 3000.  Sorry, every 3 seconds.  You will get to see.  Whatever is happening in it."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1376.32,
+            "end": 1386.32,
+            "text": " Suppose I say.  Every 3 seconds.  What you do?  Change the color of the child container.  The child container.style.background."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1386.32,
+            "end": 1396.32,
+            "text": " is equal to up.  Mallow.  Red.  Okay.  Every 3 seconds."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1396.32,
+            "end": 1406.32,
+            "text": " I want to generate a random color.  So what can I do?  I will do it in a way.  I will do it in a random color generator.  I made it in the last video."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1406.32,
+            "end": 1416.32,
+            "text": " I don't want to do it again and again.  In 72.  I will do it in a random color generator.  So open with code.  And this was our random color generator."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1416.32,
+            "end": 1426.32,
+            "text": " I will delete this.  Because I have done the solution.  I will copy the getRandomColor function from here.  I will copy the getRandomColor function from here.  I will copy the getRandomColor function from here."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1426.32,
+            "end": 1436.32,
+            "text": " And I will take it in my script.  Because I don't want to take too much time.  I will document the format.  And what I will do here is getRandomColor.  Simple."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1436.32,
+            "end": 1446.32,
+            "text": " I will get a random color.  I will show you the page.  Look at the page.  The color is changing every 3 seconds.  If you want to do the disk."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1446.32,
+            "end": 1456.32,
+            "text": " Change the color so fast.  What can you do?  Simply, you can do it in 3 seconds.  You can do it in 1 second.  It will change in every second."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1456.32,
+            "end": 1466.32,
+            "text": " The color is changing in every second.  So what will the set interval do?  That you will  Repeat one thing  repeatedly."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1466.32,
+            "end": 1476.32,
+            "text": " If you want to run some set of code in every second.  If you want to run some set of code in every second.  Then you can do it through the set interval.  Then there is a clear interval.  If I say let A is equal to this."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1476.32,
+            "end": 1486.32,
+            "text": " or console.logA  Then what will it give me?  I will reload it.  What will it give me?  Oops."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1486.32,
+            "end": 1496.32,
+            "text": " I want to inspect.  I want to open the console.  It gave me 1.  I can say clear interval.  If I say 1."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1496.32,
+            "end": 1506.32,
+            "text": " Then it will stop.  I will enter.  So this interval is clear.  You can use the number return.  You can use the number return."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1506.32,
+            "end": 1516.32,
+            "text": " And the set interval  will stop.  It is very simple.  Now I will tell you the same thing.  I will tell you the same thing."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1516.32,
+            "end": 1526.32,
+            "text": " I will tell you the same thing.  I am making the same copy.  Because the syntax is exactly the same.  Set time out.  Set time out only runs once"
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1526.32,
+            "end": 1536.32,
+            "text": " after a certain period of time.  I said  after 5 seconds.  or change the color after 1 second.  I will reload it."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1536.32,
+            "end": 1546.32,
+            "text": " If I change the color after 1 second.  Just once.  If I want to work for a second.  I can use set time out.  So A is equal to set time out."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1546.32,
+            "end": 1556.32,
+            "text": " If I set time out.  After 1 second.  The color changed.  And I can clear the set time out.  I will tell you."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1556.32,
+            "end": 1566.32,
+            "text": " I want to change the color after 5 seconds.  Ok.  I will reload it.  You count 5 seconds.  The color will change after 5 seconds."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1566.32,
+            "end": 1576.32,
+            "text": " 5 seconds is the color change.  I will reload it.  And if I want to change the color.  I will write clear time out.  I will keep it as a copy."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1576.32,
+            "end": 1586.32,
+            "text": " Before it goes.  If I write clear time out.  See the color is this.  If I run clear time out.  Then it is clear time out."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1586.32,
+            "end": 1596.32,
+            "text": " I changed my mind.  I will not change the color after 5 seconds.  So after 5 seconds.  This function will not run.  Because I have done clear time out."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1596.32,
+            "end": 1606.32,
+            "text": " So to cancel the set interval.  We use clear interval.  To cancel the set time out.  We use clear time out.  It is very simple."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1606.32,
+            "end": 1616.32,
+            "text": " I have covered the notes.  It is very important to access the notes.  Because you will remember all the things  which you have done on the Sigma course.  Then MDN reference is there."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1616.32,
+            "end": 1626.32,
+            "text": " You are paying 400 rupees a month.  Tell me in the comment section.  I hope you understand  how important it is to download the notes.  And you understand all the concepts."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1626.32,
+            "end": 1636.32,
+            "text": " You are doing one thing.  You go to the first video and review this course.  Give me 5 stars.  I am not giving you any compulsion.  But if you do."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1636.32,
+            "end": 1646.32,
+            "text": " It will be very helpful for the people who are joining this course.  They will know if they have to do this course.  That is all for now.  Thank you so much for watching this video.  And I will see you next time."
+        },
+        {
+            "number": "74",
+            "title": "Events, Event Bubbling, setInterval & setTimeout",
+            "start": 1664.32,
+            "end": 1666.32,
+            "text": " Thank you."
+        }
+    ],
+    "text": " In today's video, I will tell you about Javascript's events. Javascript has many events like you can take the mouse inside any element or take it out from there. You can click on any element and double click on it. We will see all these events in this video. Like this video and write in the comment section below. If you are enjoying in Javascript, let's go to the computer screen. Let's go to the intro. I am here in the computer screen. I will make videos 74 here. And today I will talk about events. Why events are very important and why you will want to use them so much. Make an index.html and put boilerplate and use script colon src. I will waste some time. I will tell you about some events that we need. I have told you very clearly in the notes that browser events are a signal that something happened. You can make custom events but there are many events that you can see built in in Javascript. You can listen to events and there are different events that you can see from MDN. I will start here very quickly. I will make a button here. I will make a container. I will make a box in the container. I will make a box. I will write here. After that I will write a button. I will write here. I will write change content. I will give this button an id in the name of btn. I will write btn is equal to document.getElementsById. I will write btn. I will write btn id in the name of btn. I will write btn in the name of btn. I will write button.addEventListener. The first argument is that which event you want to listen to. The second argument is that function will run once you listen to the event. If you feel this is a bit overwhelming, then I will explain that this is a function. First I have taken the element here. I want a button. Now I am saying that when you click on that button, then click on this event. This event can be something else. It can be double click. This event can be mouse over. I mean I can take the mouse to that button. And then I will say here that as soon as you click on it, you will change this content. I will write document. I can do anything on it's click. I can write an alert. I will write alert and I will say I was clicked. I know I have written this. And as soon as I will run it, I will click on it and it will say I was clicked. This means that the listener who clicks is working. And he is working well. Alright. Now I want to show you that I can do anything I want. I can say document.getElementByClassName. And I will say, I will use query selector. Whenever I have to select one element, I will say .box. This is the class box. This element will be selected. And I will say that I will take its innerhtm. And click on it. This is your clicked. Alright. Enjoy your click. I have written this. So what will happen? As soon as I will click on this button, its content will change. I will show you. I clicked this. I will reload it. Things will be normal. I will click on change content again. This is your clicked. Enjoy your click. So this way we can listen to the events. If I write browser events MDN, I will get reference of events. And the reference of events will tell me which events are there. Now there are many types of events related to mouse. If I want to see all the events, I will open mouse events. And here I got this page. I will copy this page. I will copy this page and paste it here. So that you can easily get all the events. I will comment here. And I will write here. List of all mouse events. This will give you list of all mouse events. And it will be easy for you. Now I want you to read all these methods. You can do it on double click. You can read all these methods. This is an event named dbl click. You can do anything you want. If you want to double click, you can do it on internet. You can search for an event where you can double click and listen. If it happens, you will know. Yes it happens. I will do one thing. Index.html is running. If I click on this, I have not clicked anything. I have not clicked anything. I have clicked twice. This means I am listening to double click. I can listen to double click. Sometimes I want to make windows clone. I can do it by double clicking and opening folder. I can listen to double click. Then mouse down. When you press mouse button. When you press mouse button. And after that mouse leave. When the pointer of a pointing device is moved out of an element. When the pointer of a pointing device is moved out of an element. That has a listener attached to it. That means the arrow of mouse is taken. When you press mouse down. When you press mouse down, the way you press mouse, the mouse enters mouse leave. The way you remove the mouse. What does mouse out mean? When you turn off the mouse. To which the listener is attached. Or off one of its children. Or if you turn off the mouse. So all these events need to be kept. To be honest, I am not sure what all these events are. No. I don't want to lie. You should not be kept. While doing work, While doing trial and error, things will come. The context menu opens. The right click is opened. Then this event will open. It will fire when you right click. If I want the context menu. I will show you. One more copy of the mouse. I will say. When the context menu is opened. Then alert. Then tell. Right click please. Write. Right click please. I will write. Don't. Hack us by right click please. I did this. I will write. I will reload it. I did it. I don't know why it didn't work. I will write. Don't hack us by right click please. I will write. Don't hack us by right click please. I will write. I will write. You can use this kind of events. Keyboard events. Keydown. Keyboard events. Keydown. Keypress. Keydown. Keypress. Keydown. Keydown. Keydown. Keydown. Keyboard events. All events are enumerated on this page. You can see it. Keydown. Keypress. Keyup. I will show you a key down. I will show you a key down. If I say key down. Key down. I will click one minute. The second argument is Event object. It is called event object. I will show you by console lock. You can see the event object. It is printed. I will inspect. As soon as I press any button I will press G. I pressed G. Nothing happened. Key down. I will take my mouse here. I have put this event on this. If I press D. I will click on this. I will press any key. I will reload. I will click on this. I will click on this. I will show you. I want to do this event. I will put this on document. I will press any key. I will press H. I will press A. I will press R. I will show you. I will show you the key code. I can say print E.key. Print E.key code. I can print E.key code. Print E.key code. I am pressing any key. This is key code. Key code is not available. We can buy key code as a number. We can buy it. I want to make a game. I want Mario to jump here. I want to jump here. I want to jump here. I want to jump here. I want to jump here. I want to jump here. This is 30K. Key code is cut. This property is deprecated. We don't want to use it. We want to use the key code. We don't want to use the key code. I will check the key code. I pressed arrow up. It is intuitive to see the code. You can use these things. You can see here. Keyboard events. Document events. You can use these things. You can check the events. You can check the events. You can check the events. You can check the events. I will search for form. I hope I get the form. I am searching for the form. I am searching for the form. Focus in. Focus out. I think this is an input. This is an input. I am going to teach you the concept. It is very important. and for that I will make a whole file and its name is Event Bubbling what is Event Bubbling? it is asked in interviews listen carefully so I will do the work that here I will write Event Bubbling and I want you to see what I am doing here so that you can clearly see the post so what I will do is here I will write Div.container I will make it and I will write it as container1 I will do the work Div.container and Div.childcontainer after that I will write Div. and then I will span it and you will know why I am doing it to go to the container and then I will add Div.child and I will write I am a child and that is it that is all I have done here now you will understand this it is a very important concept I am saying it again and again I know it but it is a very important concept I will add a script here script,src,src not just script and what I will do here I will say whenever someone click on child then what should happen you will be alert that child is clicked this type of thing so nothing much I will say document.getElement by or querySelector and I will say .child.addEventListener I will copy the code I will not waste time I will copy it straight and I will say click on it .addEventListener I am writing a single line I will say click on it then what I will do is child was clicked and I will document it so that it looks good so child was clicked here then what I will do is I will add another event listener and this time I am going to add this .childContainer I will say child container I will write child container was clicked same thing I am going to do on which container and I will say container was clicked it is simple and I will click here I will not click on this context menu so the first argument is click .addEventListener I will do word wrap so you will see here what I did is I have put an event listener on child container on container now look child container is in container and child container is child so when I click on child then automatically this event will bubble this means JavaScript is right you clicked on child now if you are in UP then you automatically live in India you live in Asia automatically and if you live in this world then the answer is yes so JavaScript says if you click on child then technically you clicked on child container because child is in child container and you clicked on container because container is complete this is complete container so technically you clicked on container so this is why event bubble up this means event bubbling this means click event was on this but it was on this then you clicked on body then you clicked on HTML so I will show you I will give some styling on child no need to do this but I will give styling I will say that the dot child background Alice blue and I border 2 pixels black padding 34 pixels margin 34 pixels and if I run this page then child clicked on child child was clicked I will show you ok child container was clicked container was clicked but I clicked on child I will put cursor pointer on child so you can see child is where cursor pointer ok so if I click child child was clicked ok child container was clicked container was clicked everything was clicked if I work outside that I give padding I give child container child dot child container and I will give background something else I will give beach and I will put margin padding and I will do same container so I will say do this in container and this time I want to change color I will yellow color and I will make it 14-14 I gave margin padding margin padding so 14-14 and we will make it 14 ok so I did this and now you can see here this is our child container there is container in child container and I have put a span I will do it I will do it because span is an inline element or I will section it so it will be a little easier look this is child this is our parent this is his parent so if I click here I am child you saw that three of them were fired if I click here child container was clicked and container was also clicked but if I click here only container was clicked ok ok I have put these three events by the way if you are thinking why the body was not clicked because there are three events listeners are on ok all the confusion I am answering your questions ok now you are saying I don't want this I click on child container then I only want child container why is it happening I want bubbling JavaScript says we will do body fold bubbling because technically things are better look brother you clicked on this and did this and did this you are saying yes but I don't want it please forgive me so JavaScript says if you don't want it then stop the propagation what do you mean stop the propagation what does it mean let me tell you what happens I told you any event listener if you are using you can take an event object and with that event which is fired you can play so you say e.stopppropagation e.stoppropagation and what will this method do that it will stop the propagation that means bubbling will not happen and then it will stop the propagation and then it will stop the propagation that means bubbling will not happen this behavior this will not happen so you see when I click on this child then only child will see here I will comment on this once I have stopped the propagation on child if I click on child then child was clicked and that's it that's it the propagation stopped the event did not propagate it did not happen it was not like that it was on child it was on parent it was on parent it was on parent it was on her father it was on her father no it will not happen it was only on child because I have stopped the propagation I said handle the event on child it is just right after that I do not want the propagation from this okay hmm good so this I am a child here it came okay very good but if I click on it outside child container was clicked yes I clicked container was also clicked it was okay so I will stop the propagation so from this event from all the elements the event will not fire that's why they say stop the event bubbling so the question is asked in interviews what is event bubbling now if you listen to any event on any element then its listener will be activated but its parent will also be activated because you are clicking on any element so technically you are clicking on its parent if you are dance in your room number your room number 4 you dance in your home so you produce are dancing in your city and you do your dance in your street are dancing even in this country doing dance in this world are doing dance in the solar system so technically you know Do you get developments Instagram if you see the on any plane then it says\u0bbes is dancing on the earth not its said ofere number 4 it says it is dancing on the earth we can remove the event listener as well. Like add event listener is used to assign multiple handler to an event. Along with that, the remove event listener, you can also remove the same function object by giving the same function. So you can make a variable, you can say const handle is equal to an arrow function. And by giving the handler, you can add the event listener. And if you want to remove it, you can also use the same variable to remove it. So that event listener will be removed. I have already told you about the event object. Event dot type, event dot current target, event dot client x, client y, your coordinate cursor, mouse event case. So you can do all these properties of event. By the way, why don't you do one thing? I have done a key, so here see event x event, sorry event key and event key code I have printed. So why don't you print the event and see the object yourself. So if I have printed a key, see what happened. The event was printed. And if you want to see what is in this event, you can see what is in it. Key code allocation, meta key, repeat, return, value shift, I don't know what is it. You can see bubbles true or false, Alt key is false. So all these things are here. If you press alt and do something, then alt key is false. If you press alt key, then it will be true. Now I want to see if something is done by control c, then you can see control key and alt key is not pressed. So you can do all these things. It is a very simple and straightforward thing. And I have written it with more beauty in the notes. There are practice sets in it that you can solve. But I have covered pretty much everything here. Now you can handle events through HTML attribute. Like you can write onclick is equal to this. You can run a JavaScript function like this. Or you can do it like this. Element.onclick is equal to this. Function invoke. You saw in the notes and you have to do it. But the traditional method is this. Mostly used method is this. What will you do? You will use an element.addEventListener. You will write the name of the event and add the function. You will say run this function. If this event is fire. Then it is fine. So we have talked about all these things here. Now there is one thing that I want to tell you. It is setTimeout and setInterval. I want to cover that in this video. I don't want to make more videos with this. This is a very straightforward thing. If I want something to happen. Okay, it keeps happening. So what will I do? I will do it in this page. I want something to happen repeatedly. Every 2 seconds. So I can use setInterval. SetInterval is a function. It takes a function. It takes a function and it takes time. It takes a lot of time. So if I write 3000. So it means every 3000. Sorry, every 3 seconds. You will get to see. Whatever is happening in it. Suppose I say. Every 3 seconds. What you do? Change the color of the child container. The child container.style.background. is equal to up. Mallow. Red. Okay. Every 3 seconds. I want to generate a random color. So what can I do? I will do it in a way. I will do it in a random color generator. I made it in the last video. I don't want to do it again and again. In 72. I will do it in a random color generator. So open with code. And this was our random color generator. I will delete this. Because I have done the solution. I will copy the getRandomColor function from here. I will copy the getRandomColor function from here. I will copy the getRandomColor function from here. And I will take it in my script. Because I don't want to take too much time. I will document the format. And what I will do here is getRandomColor. Simple. I will get a random color. I will show you the page. Look at the page. The color is changing every 3 seconds. If you want to do the disk. Change the color so fast. What can you do? Simply, you can do it in 3 seconds. You can do it in 1 second. It will change in every second. The color is changing in every second. So what will the set interval do? That you will Repeat one thing repeatedly. If you want to run some set of code in every second. If you want to run some set of code in every second. Then you can do it through the set interval. Then there is a clear interval. If I say let A is equal to this. or console.logA Then what will it give me? I will reload it. What will it give me? Oops. I want to inspect. I want to open the console. It gave me 1. I can say clear interval. If I say 1. Then it will stop. I will enter. So this interval is clear. You can use the number return. You can use the number return. And the set interval will stop. It is very simple. Now I will tell you the same thing. I will tell you the same thing. I will tell you the same thing. I am making the same copy. Because the syntax is exactly the same. Set time out. Set time out only runs once after a certain period of time. I said after 5 seconds. or change the color after 1 second. I will reload it. If I change the color after 1 second. Just once. If I want to work for a second. I can use set time out. So A is equal to set time out. If I set time out. After 1 second. The color changed. And I can clear the set time out. I will tell you. I want to change the color after 5 seconds. Ok. I will reload it. You count 5 seconds. The color will change after 5 seconds. 5 seconds is the color change. I will reload it. And if I want to change the color. I will write clear time out. I will keep it as a copy. Before it goes. If I write clear time out. See the color is this. If I run clear time out. Then it is clear time out. I changed my mind. I will not change the color after 5 seconds. So after 5 seconds. This function will not run. Because I have done clear time out. So to cancel the set interval. We use clear interval. To cancel the set time out. We use clear time out. It is very simple. I have covered the notes. It is very important to access the notes. Because you will remember all the things which you have done on the Sigma course. Then MDN reference is there. You are paying 400 rupees a month. Tell me in the comment section. I hope you understand how important it is to download the notes. And you understand all the concepts. You are doing one thing. You go to the first video and review this course. Give me 5 stars. I am not giving you any compulsion. But if you do. It will be very helpful for the people who are joining this course. They will know if they have to do this course. That is all for now. Thank you so much for watching this video. And I will see you next time. Thank you."
+}

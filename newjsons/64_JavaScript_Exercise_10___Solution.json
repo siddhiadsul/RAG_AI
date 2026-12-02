@@ -1,0 +1,376 @@
+{
+    "chunks": [
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 0.0,
+            "end": 17.0,
+            "text": " Exercise number 10, I gave you a question on a business name generator.  And some of you solved it. Now I will tell you its solution.  And after that we will see all those people who solved this question.  Let's go to the computer screen.  Like this video and write a 4 script on the comment section."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 17.0,
+            "end": 38.5,
+            "text": " Let's roll the intro.  Exercise number 10, I gave you a question on a video number 602.  So guys, I will tell you the solution of the exercise for the business generator.  And after that we will give shout out to all those who solved it.  So here you see I have made video number 64."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 38.5,
+            "end": 60.5,
+            "text": " And the question I gave you was video number 62.  So I will make an index.html and solve it with the traditional script tag method.  And why don't I write JavaScript here?  Because we are making the same file, so I write JavaScript directly in the script tag.  We can do that."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 60.5,
+            "end": 78.5,
+            "text": " So right now I will go to video number 62 and open this index.js.  So I gave you three adjectives.  I gave you three shop names and three other words.  I said that you will choose one of these three.  So what will I do?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 78.5,
+            "end": 100.5,
+            "text": " I will generate a random number.  So I will write let rand is equal to mat.random.  And this will generate a random number between 0 and 1.  Now I will say that if my random number is less than 0.33.  See what will happen when we talk about 30%."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 100.5,
+            "end": 129.5,
+            "text": " If I divide 100 from 1 to 100, then how will I divide 100 into 3?  From 0 to 0.33 to 0.66 and from 0.66 to 100.  Now how do I know how to break it into 3?  So I did 1 by 3, 1 by 3, 1 by 3.  Because 0.33 is 1 times 1 by 3 and 1 times 2 by 3."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 129.5,
+            "end": 146.5,
+            "text": " So this is 0 to 100, not 0 to 1.  Now you generate any number, it will be in this range.  Or it will be in this range.  And these three differences are equal to the gap in both the numbers.  So I have broken the interval between 0 and 1 in these three."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 146.5,
+            "end": 166.5,
+            "text": " So I have done this and after doing this I will say that if it reaches 0 to 0.33.  So what to do?  So you simply choose the first one.  So if this is the first one, then let first is equal to 2.  Or let's do one thing, we divide the name into three parts."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 166.5,
+            "end": 186.5,
+            "text": " Let first, second and third.  I say that my business name is made up of first, second and third.  If the random number is less than 0.33, then what will happen if the first is equal to 2?  That will be our crazy.  So I will say that first is equal to crazy."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 186.5,
+            "end": 205.5,
+            "text": " Or else what will happen?  I will break it up like this.  Or else what will happen?  Else if rand lies between, rand is less than 0.66 and rand is greater than or equal to 0.33.  Then what will we do?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 205.5,
+            "end": 231.5,
+            "text": " When we are doing this in this range between 0.33 and 0.66, then we will say update the first one to the second one.  And that is our amazing.  Or else we will do first.  And I know that this is a lengthy program, but I had given you a challenge, you can't use it first.  So we can't use it from that point of view."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 231.5,
+            "end": 241.5,
+            "text": " So I have generated first.  Similarly I will generate second.  So what will I do?  I will press alt shift and down arrow.  I will turn on the screencast mode so that you know what I am pressing."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 241.5,
+            "end": 255.5,
+            "text": " Alt shift and down arrow.  And it has been duplicated.  And I will write here let's generate the second word.  Here I will do c control.  Or I will do c control and say let's generate the first word."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 255.5,
+            "end": 272.5,
+            "text": " So here I have generated the first word.  And here let's generate the second word.  And let's generate the third word here.  T-H-I-R-D.  So here where I was first I will do second."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 272.5,
+            "end": 284.5,
+            "text": " So I will copy it and do second here.  And oops.  And the word that has been changed to second has been engine.  Food has been changed.  So this engine will come here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 284.5,
+            "end": 299.5,
+            "text": " Food will come here.  And the government will come here.  And after this I will do the same thing for bros limited and hub.  Bros limited and hub.  Bros came here."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 299.5,
+            "end": 311.5,
+            "text": " This is limited.  And this is hub.  So I copied this hub and pasted here.  And here I will do third.  And what will be our final word?"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 311.5,
+            "end": 320.5,
+            "text": " It will be first plus second plus third.  So I will do console.log.  And I will use back tick.  And what will be our first word?  First we will do dollar."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 320.5,
+            "end": 329.5,
+            "text": " First we will use dollar.  Then we will do space.  And then we will do second.  Then we will do space.  Third."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 329.5,
+            "end": 341.5,
+            "text": " First second third.  So as soon as I will preview it in browser and open console.  So you see it will generate a name for me.  Crazy engine pros.  I will reload another name."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 341.5,
+            "end": 351.5,
+            "text": " And it is amazing foods limited.  I will close it.  I will reload.  Amazing foods limited.  Then I will do crazy engine bros."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 351.5,
+            "end": 361.5,
+            "text": " Then I will do amazing foods limited.  Amazing foods limited.  I have given fire garments hub.  Amazing foods limited.  Crazy engine bros."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 361.5,
+            "end": 371.5,
+            "text": " Crazy engine bros.  Fire garments hub.  So why is this amazing foods limited and fire garments hub?  So I will have to check this.  Okay I got it."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 371.5,
+            "end": 381.5,
+            "text": " So now I will have to update this random number.  Because I will generate one random number.  To choose my first.  Then I will generate one random number.  To generate my second."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 381.5,
+            "end": 391.5,
+            "text": " So I will generate this.  Let's generate the.  If there are 3 different matches.  Then there will be different tosses.  You will do all the same tosses."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 391.5,
+            "end": 401.5,
+            "text": " So I am doing this in different tosses.  And now you will see it will be fun.  Now I will reload.  Amazing foods limited.  And amazing garments hub."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 401.5,
+            "end": 411.5,
+            "text": " Fire garments hub. Crazy engine limited.  So see this.  So many names are generated.  Fire garments bros.  And you can do all the matches."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 411.5,
+            "end": 421.5,
+            "text": " If I take all these combinations.  I took 3 3.  Adjective shop name and 3 3.  If I took more.  Then maybe I could generate more unique names."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 421.5,
+            "end": 431.5,
+            "text": " So how did you like this solution.  Do let me know in the comment section.  Now I will give you a shout out.  And let's see who solved this question.  I will turn off the camera."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 431.5,
+            "end": 441.5,
+            "text": " So that you can give a shout out.  So here I am going to open this video.  The first one is the business name generator.  And after opening it.  I will scroll down."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 441.5,
+            "end": 451.5,
+            "text": " And I will sort it here.  Also our 5 million subscribers are completed.  So in the comment section below.  Congratulations for everyone.  And there are many people in this."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 451.5,
+            "end": 461.5,
+            "text": " Because when we started the Sigma Web Development Code.  So there were very few people.  And now.  People's number has increased.  So I will quickly scroll it down."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 461.5,
+            "end": 471.5,
+            "text": " So as you can see here.  Shout out to Amazon.  Shout out to Ankit Sahu.  Let me see. I haven't used the arrays.  Ankit Sahu's solution is amazing."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 471.5,
+            "end": 481.5,
+            "text": " I love it. It is a shortcut.  But I love it. Why do I love it.  Because they have used these objects.  By making 3 objects.  As random numbers."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 481.5,
+            "end": 491.5,
+            "text": " So their RAN1, RAN2 and RAN3.  Random numbers.  From 1 to 3.  And they have used this object.  To infer the key."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 491.5,
+            "end": 501.5,
+            "text": " So randomly this will pick one of these.  And this will pick one of these.  And finally.  In a console log.  They have generated this solution."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 501.5,
+            "end": 511.5,
+            "text": " Big shout out. Huge shout out to Ankit Sahu.  A very good solution.  I will tell everyone.  To refer to Ankit's solution.  I will tell you. The solution I have given you."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 511.5,
+            "end": 521.5,
+            "text": " Big shout out to him.  And then to Ankit Sahu.  And here.  Ashish Badboy.  I told him."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 521.5,
+            "end": 531.5,
+            "text": " I don't want to use arrays.  I want to see it.  I really love it.  So Ashish shout out.  Word of math shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 531.5,
+            "end": 541.5,
+            "text": " Mughal shout out.  Agarwal shout out.  Subaik shout out.  Shiva shout out.  Raj shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 541.5,
+            "end": 551.5,
+            "text": " Nehki shout out.  Nikhil shout out.  Agarwal shout out.  Aditya shout out.  Sandeep shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 551.5,
+            "end": 561.5,
+            "text": " Word of animate shout out.  Adilraza.  Subedi shout out.  Adheeraj shout out.  Nehki shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 561.5,
+            "end": 571.5,
+            "text": " Sehf Ansari shout out.  Khizer shout out.  Saksham Singh shout out.  Prugam Raksha shout out.  Ankit Sahu shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 571.5,
+            "end": 581.5,
+            "text": " Mart and Mishra shout out.  Harshit Dagar shout out.  Rahul Kumar shout out.  Kodvesh Sari shout out.  User PX shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 581.5,
+            "end": 591.5,
+            "text": " Bilal Hasan shout out.  Shiva Narwade shout out.  Dipta Tanukundu shout out.  Coding Navigator shout out.  Adhanu Sharma shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 591.5,
+            "end": 601.5,
+            "text": " Camracer shout out.  Usman Mustafa shout out.  Lost Gamer shout out.  Vinay shout out.  Aftab shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 601.5,
+            "end": 611.5,
+            "text": " Deep Jyoti shout out.  Kodvedrahid shout out.  Arrays customer has not done it.  They did it the same way.  But I am not sure that they have generated"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 611.5,
+            "end": 621.5,
+            "text": " one random number.  They have done it the same way.  They have taken 10 combinations.  But this is not a good approach.  If I increase the number"
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 621.5,
+            "end": 631.5,
+            "text": " instead of ABC  then you will face problems.  So refer to the first solution  of Ankit Sao.  Rohit you should have a good clarity."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 631.5,
+            "end": 641.5,
+            "text": " But I am glad that you have attempted.  And you have attempted well.  Then Chetan shout out.  Habibali shout out.  Harsh shout out."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 641.5,
+            "end": 651.5,
+            "text": " And with this I will wrap up the shout outs.  And in the coming exercise  more people will be given shout outs.  So I hope you have enjoyed this question.  And you have seen the solution."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 651.5,
+            "end": 661.5,
+            "text": " So from here you will get stronger.  And when we will make projects  then you will get better.  So I hope you have played this.  You have access to all this."
+        },
+        {
+            "number": "64",
+            "title": "JavaScript Exercise 10 & Solution",
+            "start": 661.5,
+            "end": 683.5,
+            "text": " Don't forget to click on the bookmark.  Thank you so much guys for watching this video.  And I will see you next time.  Thank you."
+        }
+    ],
+    "text": " Exercise number 10, I gave you a question on a business name generator. And some of you solved it. Now I will tell you its solution. And after that we will see all those people who solved this question. Let's go to the computer screen. Like this video and write a 4 script on the comment section. Let's roll the intro. Exercise number 10, I gave you a question on a video number 602. So guys, I will tell you the solution of the exercise for the business generator. And after that we will give shout out to all those who solved it. So here you see I have made video number 64. And the question I gave you was video number 62. So I will make an index.html and solve it with the traditional script tag method. And why don't I write JavaScript here? Because we are making the same file, so I write JavaScript directly in the script tag. We can do that. So right now I will go to video number 62 and open this index.js. So I gave you three adjectives. I gave you three shop names and three other words. I said that you will choose one of these three. So what will I do? I will generate a random number. So I will write let rand is equal to mat.random. And this will generate a random number between 0 and 1. Now I will say that if my random number is less than 0.33. See what will happen when we talk about 30%. If I divide 100 from 1 to 100, then how will I divide 100 into 3? From 0 to 0.33 to 0.66 and from 0.66 to 100. Now how do I know how to break it into 3? So I did 1 by 3, 1 by 3, 1 by 3. Because 0.33 is 1 times 1 by 3 and 1 times 2 by 3. So this is 0 to 100, not 0 to 1. Now you generate any number, it will be in this range. Or it will be in this range. And these three differences are equal to the gap in both the numbers. So I have broken the interval between 0 and 1 in these three. So I have done this and after doing this I will say that if it reaches 0 to 0.33. So what to do? So you simply choose the first one. So if this is the first one, then let first is equal to 2. Or let's do one thing, we divide the name into three parts. Let first, second and third. I say that my business name is made up of first, second and third. If the random number is less than 0.33, then what will happen if the first is equal to 2? That will be our crazy. So I will say that first is equal to crazy. Or else what will happen? I will break it up like this. Or else what will happen? Else if rand lies between, rand is less than 0.66 and rand is greater than or equal to 0.33. Then what will we do? When we are doing this in this range between 0.33 and 0.66, then we will say update the first one to the second one. And that is our amazing. Or else we will do first. And I know that this is a lengthy program, but I had given you a challenge, you can't use it first. So we can't use it from that point of view. So I have generated first. Similarly I will generate second. So what will I do? I will press alt shift and down arrow. I will turn on the screencast mode so that you know what I am pressing. Alt shift and down arrow. And it has been duplicated. And I will write here let's generate the second word. Here I will do c control. Or I will do c control and say let's generate the first word. So here I have generated the first word. And here let's generate the second word. And let's generate the third word here. T-H-I-R-D. So here where I was first I will do second. So I will copy it and do second here. And oops. And the word that has been changed to second has been engine. Food has been changed. So this engine will come here. Food will come here. And the government will come here. And after this I will do the same thing for bros limited and hub. Bros limited and hub. Bros came here. This is limited. And this is hub. So I copied this hub and pasted here. And here I will do third. And what will be our final word? It will be first plus second plus third. So I will do console.log. And I will use back tick. And what will be our first word? First we will do dollar. First we will use dollar. Then we will do space. And then we will do second. Then we will do space. Third. First second third. So as soon as I will preview it in browser and open console. So you see it will generate a name for me. Crazy engine pros. I will reload another name. And it is amazing foods limited. I will close it. I will reload. Amazing foods limited. Then I will do crazy engine bros. Then I will do amazing foods limited. Amazing foods limited. I have given fire garments hub. Amazing foods limited. Crazy engine bros. Crazy engine bros. Fire garments hub. So why is this amazing foods limited and fire garments hub? So I will have to check this. Okay I got it. So now I will have to update this random number. Because I will generate one random number. To choose my first. Then I will generate one random number. To generate my second. So I will generate this. Let's generate the. If there are 3 different matches. Then there will be different tosses. You will do all the same tosses. So I am doing this in different tosses. And now you will see it will be fun. Now I will reload. Amazing foods limited. And amazing garments hub. Fire garments hub. Crazy engine limited. So see this. So many names are generated. Fire garments bros. And you can do all the matches. If I take all these combinations. I took 3 3. Adjective shop name and 3 3. If I took more. Then maybe I could generate more unique names. So how did you like this solution. Do let me know in the comment section. Now I will give you a shout out. And let's see who solved this question. I will turn off the camera. So that you can give a shout out. So here I am going to open this video. The first one is the business name generator. And after opening it. I will scroll down. And I will sort it here. Also our 5 million subscribers are completed. So in the comment section below. Congratulations for everyone. And there are many people in this. Because when we started the Sigma Web Development Code. So there were very few people. And now. People's number has increased. So I will quickly scroll it down. So as you can see here. Shout out to Amazon. Shout out to Ankit Sahu. Let me see. I haven't used the arrays. Ankit Sahu's solution is amazing. I love it. It is a shortcut. But I love it. Why do I love it. Because they have used these objects. By making 3 objects. As random numbers. So their RAN1, RAN2 and RAN3. Random numbers. From 1 to 3. And they have used this object. To infer the key. So randomly this will pick one of these. And this will pick one of these. And finally. In a console log. They have generated this solution. Big shout out. Huge shout out to Ankit Sahu. A very good solution. I will tell everyone. To refer to Ankit's solution. I will tell you. The solution I have given you. Big shout out to him. And then to Ankit Sahu. And here. Ashish Badboy. I told him. I don't want to use arrays. I want to see it. I really love it. So Ashish shout out. Word of math shout out. Mughal shout out. Agarwal shout out. Subaik shout out. Shiva shout out. Raj shout out. Nehki shout out. Nikhil shout out. Agarwal shout out. Aditya shout out. Sandeep shout out. Word of animate shout out. Adilraza. Subedi shout out. Adheeraj shout out. Nehki shout out. Sehf Ansari shout out. Khizer shout out. Saksham Singh shout out. Prugam Raksha shout out. Ankit Sahu shout out. Mart and Mishra shout out. Harshit Dagar shout out. Rahul Kumar shout out. Kodvesh Sari shout out. User PX shout out. Bilal Hasan shout out. Shiva Narwade shout out. Dipta Tanukundu shout out. Coding Navigator shout out. Adhanu Sharma shout out. Camracer shout out. Usman Mustafa shout out. Lost Gamer shout out. Vinay shout out. Aftab shout out. Deep Jyoti shout out. Kodvedrahid shout out. Arrays customer has not done it. They did it the same way. But I am not sure that they have generated one random number. They have done it the same way. They have taken 10 combinations. But this is not a good approach. If I increase the number instead of ABC then you will face problems. So refer to the first solution of Ankit Sao. Rohit you should have a good clarity. But I am glad that you have attempted. And you have attempted well. Then Chetan shout out. Habibali shout out. Harsh shout out. And with this I will wrap up the shout outs. And in the coming exercise more people will be given shout outs. So I hope you have enjoyed this question. And you have seen the solution. So from here you will get stronger. And when we will make projects then you will get better. So I hope you have played this. You have access to all this. Don't forget to click on the bookmark. Thank you so much guys for watching this video. And I will see you next time. Thank you."
+}

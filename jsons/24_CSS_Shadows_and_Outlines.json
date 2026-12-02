@@ -1,0 +1,2903 @@
+{
+    "chunks": [
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 0.0,
+            "end": 3.2800000000000002,
+            "text": " Guys, we saw about the margin, we saw about the padding"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 3.2800000000000002,
+            "end": 6.76,
+            "text": " In today's video, I will tell you about the outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 6.76,
+            "end": 10.0,
+            "text": " And along with that, how you can add shadows in CSS"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 10.0,
+            "end": 11.32,
+            "text": " I will tell you about this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 11.32,
+            "end": 14.4,
+            "text": " We understood everything from the CSS box model"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 14.4,
+            "end": 16.56,
+            "text": " That the border is of the margin, the padding"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 16.56,
+            "end": 18.240000000000002,
+            "text": " And the actual content is the copper"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 18.240000000000002,
+            "end": 20.64,
+            "text": " In this video, we will explore the shadows and outlines"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 20.64,
+            "end": 22.44,
+            "text": " It's quite fun throughout the course"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 22.44,
+            "end": 25.68,
+            "text": " You guys keep writing in the comment section"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 25.68,
+            "end": 27.28,
+            "text": " Let's go in the video screen"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 27.28,
+            "end": 28.72,
+            "text": " Let's roll the intro"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 30.0,
+            "end": 37.2,
+            "text": " Music"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 37.2,
+            "end": 39.2,
+            "text": " So guys, I am here in my computer screen"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 39.2,
+            "end": 40.4,
+            "text": " As you can see"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 40.4,
+            "end": 41.76,
+            "text": " Here, I will do the same"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 41.76,
+            "end": 42.96,
+            "text": " What I am doing"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 42.96,
+            "end": 44.96,
+            "text": " From the last 23 videos"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 44.96,
+            "end": 47.44,
+            "text": " I will make a folder in the name of Video24"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 47.44,
+            "end": 50.16,
+            "text": " And open the things to organize in the VS Code"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 50.16,
+            "end": 53.36,
+            "text": " And the topic of today's video is Shadows"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 53.36,
+            "end": 55.2,
+            "text": " How do you give shadows?"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 55.2,
+            "end": 57.84,
+            "text": " You can give shadows to any element"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 57.84,
+            "end": 62.720000000000006,
+            "text": " I will quickly make an index.html here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 62.720000000000006,
+            "end": 64.88000000000001,
+            "text": " And along with that, you can also give outlines"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 64.88000000000001,
+            "end": 67.28,
+            "text": " What you will have to do to give outlines"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 67.28,
+            "end": 69.84,
+            "text": " That you will have to use the outline property"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 69.84,
+            "end": 72.56,
+            "text": " Now, how is this outline border different"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 72.56,
+            "end": 74.24000000000001,
+            "text": " Why we will use the outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 74.24000000000001,
+            "end": 76.08000000000001,
+            "text": " So let's start with the box shadows"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 76.08000000000001,
+            "end": 77.52000000000001,
+            "text": " First of all, we will talk about the shadows"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 77.52000000000001,
+            "end": 78.96000000000001,
+            "text": " What happens in CSS"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 78.96000000000001,
+            "end": 81.68,
+            "text": " In CSS, shadows are used"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 81.68,
+            "end": 84.48,
+            "text": " To visually give shadows to any element"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 84.48,
+            "end": 86.88,
+            "text": " So here, if I show you its example"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 86.96,
+            "end": 88.24,
+            "text": " It will look like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 88.24,
+            "end": 89.75999999999999,
+            "text": " I will just put a div here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 89.75999999999999,
+            "end": 91.44,
+            "text": " I will put div.box"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 92.39999999999999,
+            "end": 93.92,
+            "text": " And I will write in it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 93.92,
+            "end": 95.11999999999999,
+            "text": " I am a box"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 95.11999999999999,
+            "end": 99.11999999999999,
+            "text": " And here I will simply put style text"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 99.11999999999999,
+            "end": 100.96,
+            "text": " And here I will write .box"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 100.96,
+            "end": 103.28,
+            "text": " And I will write simply here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 103.28,
+            "end": 104.72,
+            "text": " Border 2px"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 105.84,
+            "end": 107.36,
+            "text": " Solid black letter"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 107.36,
+            "end": 109.03999999999999,
+            "text": " And that's about it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 109.03999999999999,
+            "end": 109.75999999999999,
+            "text": " Yeah, that's about it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 109.75999999999999,
+            "end": 111.52,
+            "text": " I will give a little padding"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 111.52,
+            "end": 112.47999999999999,
+            "text": " 34px"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 112.47999999999999,
+            "end": 116.8,
+            "text": " And here you can see that it will look like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 116.8,
+            "end": 119.11999999999999,
+            "text": " Where is my preview button"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 119.11999999999999,
+            "end": 120.88,
+            "text": " I will open it and browse it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 120.88,
+            "end": 122.39999999999999,
+            "text": " And see, it will look like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 122.39999999999999,
+            "end": 123.67999999999999,
+            "text": " No surprises whatsoever"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 123.67999999999999,
+            "end": 124.88,
+            "text": " That's all we did"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 124.88,
+            "end": 126.8,
+            "text": " And you all know about it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 126.8,
+            "end": 129.35999999999999,
+            "text": " Now if I want to give shadow in this box"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 129.35999999999999,
+            "end": 131.2,
+            "text": " So I will use box shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 131.2,
+            "end": 133.28,
+            "text": " And the syntax of box shadow is like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 133.28,
+            "end": 135.12,
+            "text": " Here you put horizontal offset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 135.12,
+            "end": 136.96,
+            "text": " Here you put vertical offset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 136.96,
+            "end": 138.64,
+            "text": " Here you put blur"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 138.64,
+            "end": 140.8,
+            "text": " Here you put spread"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 140.8,
+            "end": 142.32,
+            "text": " Then you put color"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 142.32,
+            "end": 143.76,
+            "text": " Then you put inset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 143.76,
+            "end": 144.72,
+            "text": " Now what is this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 144.72,
+            "end": 146.16,
+            "text": " Horizontal and vertical offset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 146.16,
+            "end": 148.16,
+            "text": " Means how far shadow will be"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 148.16,
+            "end": 149.04,
+            "text": " After that there is blur"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 149.04,
+            "end": 150.0,
+            "text": " What does blur do"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 150.0,
+            "end": 151.92,
+            "text": " The more value you give here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 151.92,
+            "end": 153.52,
+            "text": " The more blur will be"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 153.52,
+            "end": 156.07999999999998,
+            "text": " Then here you see"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 156.07999999999998,
+            "end": 158.07999999999998,
+            "text": " Expand and Strength shadow size"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 158.07999999999998,
+            "end": 159.12,
+            "text": " If you increase the spread"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 159.12,
+            "end": 162.16,
+            "text": " Then the size of your shadow will be big and small"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 162.16,
+            "end": 164.48,
+            "text": " Then you can define the color of shadow here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 164.48,
+            "end": 167.6,
+            "text": " And after that you want to put inside shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 167.6,
+            "end": 168.96,
+            "text": " That defines your inset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 168.96,
+            "end": 170.24,
+            "text": " So if I copy it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 170.24,
+            "end": 172.24,
+            "text": " And put it here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 172.24,
+            "end": 175.28,
+            "text": " I will put it here and show it to shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 176.24,
+            "end": 179.04,
+            "text": " So you can see here box shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 179.04,
+            "end": 180.88,
+            "text": " Box shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 180.88,
+            "end": 183.04,
+            "text": " You can see here 5 pixels"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 183.04,
+            "end": 184.08,
+            "text": " 15 pixels"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 184.08,
+            "end": 184.96,
+            "text": " 5 pixels"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 184.96,
+            "end": 186.72,
+            "text": " And I gave this color here to shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 186.72,
+            "end": 188.0,
+            "text": " If I turn this color red"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 188.0,
+            "end": 189.76,
+            "text": " Or let us say I make it green"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 189.76,
+            "end": 191.04,
+            "text": " Then it will become green box shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 191.04,
+            "end": 191.68,
+            "text": " Okay"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 191.68,
+            "end": 192.88,
+            "text": " If I show you here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 192.88,
+            "end": 194.56,
+            "text": " This box shadow looks like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 194.56,
+            "end": 195.76,
+            "text": " Now what I will do here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 195.76,
+            "end": 197.2,
+            "text": " And I will request you"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 197.2,
+            "end": 200.0,
+            "text": " If you ever want to preview changes in CSS"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 200.0,
+            "end": 200.88,
+            "text": " Then what should be done"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 200.88,
+            "end": 202.4,
+            "text": " That you should inspect"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 202.4,
+            "end": 203.68,
+            "text": " And directly here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 203.68,
+            "end": 206.4,
+            "text": " I will remove my face from here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 206.4,
+            "end": 208.24,
+            "text": " So that you can see this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 208.24,
+            "end": 209.84,
+            "text": " And focus here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 209.84,
+            "end": 213.44,
+            "text": " Now you can see in this particular element"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 213.44,
+            "end": 215.76000000000002,
+            "text": " That my box shadow I have given here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 215.76000000000002,
+            "end": 217.04000000000002,
+            "text": " I am handling it from someone"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 217.04000000000002,
+            "end": 218.32,
+            "text": " See here you will click"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 218.32,
+            "end": 219.84,
+            "text": " So you can see this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 219.84,
+            "end": 222.32,
+            "text": " Outset, inset, you can change all these values"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 222.32,
+            "end": 224.16,
+            "text": " And see they can change your shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 224.16,
+            "end": 225.68,
+            "text": " You can see here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 225.68,
+            "end": 227.52,
+            "text": " And here I have done"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 227.52,
+            "end": 230.0,
+            "text": " That its Y offset and X offset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 230.0,
+            "end": 231.92000000000002,
+            "text": " You see I will do it like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 231.92000000000002,
+            "end": 233.04000000000002,
+            "text": " Then it will go here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 233.12,
+            "end": 234.4,
+            "text": " I will do it like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 234.4,
+            "end": 237.2,
+            "text": " Now your wish is where you want to put your shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 237.2,
+            "end": 238.4,
+            "text": " Now when shadow is made"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 238.4,
+            "end": 239.92,
+            "text": " You tell me, when shadow is made"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 239.92,
+            "end": 242.0,
+            "text": " When our light is in one direction"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 242.0,
+            "end": 242.72,
+            "text": " It is read"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 242.72,
+            "end": 244.88,
+            "text": " That means if the source of light is here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 244.88,
+            "end": 246.64,
+            "text": " And this is my object"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 246.64,
+            "end": 248.07999999999998,
+            "text": " Then shadow will be made here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 248.07999999999998,
+            "end": 248.64,
+            "text": " Okay"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 248.64,
+            "end": 251.35999999999999,
+            "text": " So if you want something like that"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 251.35999999999999,
+            "end": 256.4,
+            "text": " Then you have to adjust these values to see shadow here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 256.4,
+            "end": 258.0,
+            "text": " You don't confuse shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 258.0,
+            "end": 258.71999999999997,
+            "text": " You are from the border"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 258.71999999999997,
+            "end": 260.71999999999997,
+            "text": " You will say I don't want it on all four sides"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 260.71999999999997,
+            "end": 262.32,
+            "text": " You keep it like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 262.64,
+            "end": 264.32,
+            "text": " You want to make it like shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 264.32,
+            "end": 265.59999999999997,
+            "text": " Shadow means shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 265.59999999999997,
+            "end": 267.12,
+            "text": " I hope you are getting clear"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 267.12,
+            "end": 269.12,
+            "text": " Now if you come here on inset value"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 269.12,
+            "end": 270.8,
+            "text": " You can change the inset value too"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 270.8,
+            "end": 272.71999999999997,
+            "text": " If you want inside shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 272.71999999999997,
+            "end": 275.52,
+            "text": " You can do it like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 275.52,
+            "end": 277.28,
+            "text": " Now you will see how you will do it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 277.28,
+            "end": 279.28,
+            "text": " The syntax will change"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 279.28,
+            "end": 280.48,
+            "text": " You wrote inset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 280.48,
+            "end": 282.8,
+            "text": " 10px, 8px, 5px"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 282.8,
+            "end": 283.92,
+            "text": " And this color will be shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 283.92,
+            "end": 287.92,
+            "text": " So usually you can increase or decrease the blur here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 287.92,
+            "end": 289.6,
+            "text": " And this syntax will change"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 289.6,
+            "end": 290.8,
+            "text": " And what will happen if you increase the spread"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 290.8,
+            "end": 292.8,
+            "text": " The more you spread"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 292.8,
+            "end": 295.52000000000004,
+            "text": " Ideally you will want to decrease the spread"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 295.52000000000004,
+            "end": 297.92,
+            "text": " Because the shadow doesn't look natural"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 297.92,
+            "end": 301.44,
+            "text": " If you have made this spread unnatural"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 301.44,
+            "end": 303.2,
+            "text": " You don't need to write this syntax here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 303.2,
+            "end": 304.32,
+            "text": " You can see here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 304.32,
+            "end": 306.40000000000003,
+            "text": " That our syntax"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 306.40000000000003,
+            "end": 308.24,
+            "text": " Horizontal offset, vertical offset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 308.24,
+            "end": 310.0,
+            "text": " Then blur, spread, color and inset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 310.0,
+            "end": 311.28000000000003,
+            "text": " So this was about box shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 311.28000000000003,
+            "end": 313.44,
+            "text": " You can write this syntax like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 313.44,
+            "end": 315.12,
+            "text": " Okay, this is the way to write the syntax"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 315.12,
+            "end": 316.96000000000004,
+            "text": " Now along with box shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 316.96000000000004,
+            "end": 318.56,
+            "text": " You can also give text shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 318.56,
+            "end": 320.24,
+            "text": " The way you have given box shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 320.32,
+            "end": 322.24,
+            "text": " You can also give text shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 322.24,
+            "end": 326.88,
+            "text": " And here if I copy text shadow in any text element"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 326.88,
+            "end": 329.28000000000003,
+            "text": " And in fact I will copy this whole CSS"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 329.28000000000003,
+            "end": 330.40000000000003,
+            "text": " And here I will show you"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 330.40000000000003,
+            "end": 332.24,
+            "text": " Suppose I have a paragraph"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 332.24,
+            "end": 334.40000000000003,
+            "text": " And I say text shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 334.40000000000003,
+            "end": 337.6,
+            "text": " Okay, I will write loram34"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 337.6,
+            "end": 340.08,
+            "text": " And I will write this CSS here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 340.08,
+            "end": 341.2,
+            "text": " So what will happen here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 341.2,
+            "end": 342.08,
+            "text": " Text shadow will come here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 342.08,
+            "end": 343.76,
+            "text": " So text-shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 343.76,
+            "end": 345.12,
+            "text": " I have made a class"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 345.12,
+            "end": 346.8,
+            "text": " I had to make a class with the name text element"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 346.8,
+            "end": 348.08,
+            "text": " I made it with the name text shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 348.08,
+            "end": 349.92,
+            "text": " No problem, I will fix it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 349.92,
+            "end": 351.92,
+            "text": " And here look, text shadow has come"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 351.92,
+            "end": 353.12,
+            "text": " I will red this color"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 353.12,
+            "end": 355.36,
+            "text": " So that you know what happens with text shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 355.36,
+            "end": 357.36,
+            "text": " Look, our text shadow has come"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 357.36,
+            "end": 360.8,
+            "text": " Sometimes visually we want our shadow to come in text"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 360.8,
+            "end": 362.96000000000004,
+            "text": " And definitely if you want to change it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 362.96000000000004,
+            "end": 364.32,
+            "text": " Then you can change it from here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 364.32,
+            "end": 366.24,
+            "text": " And then you can put it back in your syntax"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 366.24,
+            "end": 369.6,
+            "text": " For example, if I want my text shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 369.6,
+            "end": 371.36,
+            "text": " That is a little purple type"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 371.36,
+            "end": 372.8,
+            "text": " Hit purple shade"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 372.8,
+            "end": 374.64,
+            "text": " And with that I want to assume"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 374.64,
+            "end": 377.04,
+            "text": " That along with hitting purple shade"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 377.12,
+            "end": 381.04,
+            "text": " My text shadow has come a little down"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 381.04,
+            "end": 382.0,
+            "text": " Like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 382.0,
+            "end": 385.04,
+            "text": " You can see it looks exactly like shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 385.04,
+            "end": 387.44,
+            "text": " And I want to increase its blur"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 387.44,
+            "end": 388.64000000000004,
+            "text": " Or I want to keep the blur so much"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 388.64000000000004,
+            "end": 390.72,
+            "text": " That it doesn't look too much"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 390.72,
+            "end": 392.48,
+            "text": " So I can set it from here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 392.48,
+            "end": 394.40000000000003,
+            "text": " And I will take back whatever syntax"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 394.40000000000003,
+            "end": 396.40000000000003,
+            "text": " Will generate here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 396.40000000000003,
+            "end": 397.20000000000005,
+            "text": " By copying"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 397.20000000000005,
+            "end": 399.76,
+            "text": " Look, I am not focusing on the root"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 399.76,
+            "end": 401.36,
+            "text": " Nor have I ever done it myself"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 401.36,
+            "end": 402.8,
+            "text": " I want to say this to you"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 402.8,
+            "end": 405.04,
+            "text": " There are Google Chrome tools"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 405.04,
+            "end": 406.40000000000003,
+            "text": " In the coming time"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 406.40000000000003,
+            "end": 408.40000000000003,
+            "text": " Whatever tools you use"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 408.40000000000003,
+            "end": 409.76000000000005,
+            "text": " Will be a good web developer"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 409.76000000000005,
+            "end": 411.76000000000005,
+            "text": " Whether it is chat, gbdo, github, co-pilot"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 411.76000000000005,
+            "end": 413.6,
+            "text": " Or any A.I of the rap plate"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 413.6,
+            "end": 417.12,
+            "text": " You should know when to use which tool"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 417.12,
+            "end": 420.0,
+            "text": " And how to do it in the least amount of time"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 420.0,
+            "end": 421.6,
+            "text": " It will define your value"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 421.6,
+            "end": 423.12,
+            "text": " A.I will never replace it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 423.12,
+            "end": 425.12,
+            "text": " Many people ask if A.I will replace it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 425.12,
+            "end": 426.32000000000005,
+            "text": " Will not do it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 426.32000000000005,
+            "end": 427.92,
+            "text": " A.I will replace it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 427.92,
+            "end": 430.40000000000003,
+            "text": " Which doesn't know tools"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 430.40000000000003,
+            "end": 433.28000000000003,
+            "text": " Use it and indirectly replace A.I"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 433.35999999999996,
+            "end": 435.52,
+            "text": " I want to end this debate"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 435.52,
+            "end": 437.52,
+            "text": " A.I will not directly replace"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 437.52,
+            "end": 438.79999999999995,
+            "text": " Will indirectly do it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 438.79999999999995,
+            "end": 440.15999999999997,
+            "text": " Through smart people"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 440.15999999999997,
+            "end": 442.47999999999996,
+            "text": " A.I will help smart people"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 442.47999999999996,
+            "end": 444.32,
+            "text": " That who are not smart"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 444.32,
+            "end": 446.79999999999995,
+            "text": " Their work will be done"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 446.79999999999995,
+            "end": 449.28,
+            "text": " I am just telling you the reality"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 449.28,
+            "end": 450.47999999999996,
+            "text": " Who is, so is"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 450.47999999999996,
+            "end": 452.08,
+            "text": " A.I will not replace anyone"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 452.08,
+            "end": 453.11999999999995,
+            "text": " A.I is not human"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 453.11999999999995,
+            "end": 454.23999999999995,
+            "text": " A.I will roam around"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 454.23999999999995,
+            "end": 455.91999999999996,
+            "text": " This has not happened yet"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 455.91999999999996,
+            "end": 456.47999999999996,
+            "text": " It will happen"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 456.47999999999996,
+            "end": 457.76,
+            "text": " You will see"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 457.76,
+            "end": 458.47999999999996,
+            "text": " Look here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 458.47999999999996,
+            "end": 459.76,
+            "text": " Lorem Epsom Dollar Sit"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 459.76,
+            "end": 460.15999999999997,
+            "text": " Amat"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 460.15999999999997,
+            "end": 461.76,
+            "text": " It has taxed in this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 461.84,
+            "end": 464.71999999999997,
+            "text": " If I want to generate the text shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 464.71999999999997,
+            "end": 466.71999999999997,
+            "text": " Because I did it with purple color"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 466.71999999999997,
+            "end": 467.28,
+            "text": " If it comes"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 467.28,
+            "end": 468.96,
+            "text": " I can do it like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 468.96,
+            "end": 469.68,
+            "text": " That's it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 469.68,
+            "end": 471.76,
+            "text": " And here the syntax generated"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 471.76,
+            "end": 472.64,
+            "text": " I can use it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 472.64,
+            "end": 475.76,
+            "text": " Here if I want to increase it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 475.76,
+            "end": 477.76,
+            "text": " And increase the blur"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 477.76,
+            "end": 478.71999999999997,
+            "text": " I can do it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 478.71999999999997,
+            "end": 479.59999999999997,
+            "text": " Text shadow"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 479.59999999999997,
+            "end": 480.48,
+            "text": " To be very honest"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 480.48,
+            "end": 481.92,
+            "text": " It is not used that much"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 481.92,
+            "end": 482.64,
+            "text": " Yes, I have seen"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 482.64,
+            "end": 484.0,
+            "text": " Sometimes people use"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 484.0,
+            "end": 485.36,
+            "text": " Visually looks a little good"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 485.36,
+            "end": 486.0,
+            "text": " Modern looks"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 486.0,
+            "end": 487.2,
+            "text": " The website is a little bit"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 487.2,
+            "end": 487.84,
+            "text": " But yes"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 487.84,
+            "end": 490.0,
+            "text": " I have not seen so much of usage"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 490.0,
+            "end": 490.8,
+            "text": " In simple website"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 490.8,
+            "end": 491.92,
+            "text": " To be very honest"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 491.92,
+            "end": 493.68,
+            "text": " But you should know about this property"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 493.68,
+            "end": 494.40000000000003,
+            "text": " Now after this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 494.40000000000003,
+            "end": 495.52000000000004,
+            "text": " Last but not the least"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 495.52000000000004,
+            "end": 496.0,
+            "text": " Outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 496.0,
+            "end": 497.2,
+            "text": " Outline means"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 497.2,
+            "end": 498.16,
+            "text": " You add width"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 498.16,
+            "end": 499.12,
+            "text": " You add style"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 499.12,
+            "end": 499.92,
+            "text": " You add color"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 499.92,
+            "end": 501.28000000000003,
+            "text": " Just like we say"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 501.28000000000003,
+            "end": 502.56,
+            "text": " To make border"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 502.56,
+            "end": 503.84000000000003,
+            "text": " Two pixels solid red"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 503.84000000000003,
+            "end": 505.52000000000004,
+            "text": " You give outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 505.52000000000004,
+            "end": 507.76,
+            "text": " Now what is the difference between outline and border"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 507.76,
+            "end": 509.28000000000003,
+            "text": " Suppose this is my element"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 509.28000000000003,
+            "end": 510.72,
+            "text": " I give outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 510.72,
+            "end": 512.08,
+            "text": " I say outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 512.08,
+            "end": 514.24,
+            "text": " Two pixels solid black"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 514.24,
+            "end": 515.6800000000001,
+            "text": " So it came like a border"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 515.6800000000001,
+            "end": 516.8,
+            "text": " What is this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 516.8,
+            "end": 517.92,
+            "text": " What is going on"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 517.92,
+            "end": 519.12,
+            "text": " I put the border"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 519.12,
+            "end": 521.12,
+            "text": " Two pixels solid green"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 521.12,
+            "end": 522.64,
+            "text": " So look"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 522.64,
+            "end": 525.04,
+            "text": " The border will be outside the outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 525.04,
+            "end": 528.24,
+            "text": " There is a lot of basic difference between border and outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 528.24,
+            "end": 529.28,
+            "text": " What is that"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 529.28,
+            "end": 532.24,
+            "text": " Outline does not take your space"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 532.24,
+            "end": 534.24,
+            "text": " That is, it does not have the box model"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 534.24,
+            "end": 536.24,
+            "text": " But the border here is"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 536.24,
+            "end": 537.04,
+            "text": " After this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 537.04,
+            "end": 539.44,
+            "text": " You can use the outline offset property"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 539.44,
+            "end": 541.44,
+            "text": " Outline offset"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 541.44,
+            "end": 543.6800000000001,
+            "text": " Okay, what can you do like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 543.6800000000001,
+            "end": 546.64,
+            "text": " You can increase the offset of the outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 546.64,
+            "end": 547.6800000000001,
+            "text": " Like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 547.76,
+            "end": 549.92,
+            "text": " The distance of the outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 549.92,
+            "end": 551.1999999999999,
+            "text": " Will increase"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 551.1999999999999,
+            "end": 553.68,
+            "text": " But you cannot directly increase the distance of the border"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 553.68,
+            "end": 554.8,
+            "text": " Yes, there is margin"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 554.8,
+            "end": 555.68,
+            "text": " There is padding"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 555.68,
+            "end": 558.4799999999999,
+            "text": " That will put an effect on the box model of the element"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 558.4799999999999,
+            "end": 559.3599999999999,
+            "text": " But like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 559.3599999999999,
+            "end": 560.64,
+            "text": " With the outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 560.64,
+            "end": 562.2399999999999,
+            "text": " Like I am playing"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 562.2399999999999,
+            "end": 563.8399999999999,
+            "text": " You cannot play with the border"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 563.8399999999999,
+            "end": 565.8399999999999,
+            "text": " You cannot do it like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 565.8399999999999,
+            "end": 567.52,
+            "text": " You cannot go out"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 567.52,
+            "end": 570.0799999999999,
+            "text": " You can go out from the outline here"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 570.0799999999999,
+            "end": 571.04,
+            "text": " Okay, so this is"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 571.04,
+            "end": 575.52,
+            "text": " Sometimes you have to use the outline to cover an element"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 575.52,
+            "end": 577.04,
+            "text": " So these are the basic differences"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 577.12,
+            "end": 579.04,
+            "text": " Outline is given as an extra"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 579.04,
+            "end": 581.5999999999999,
+            "text": " If you have put the border, your set is everything"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 581.5999999999999,
+            "end": 585.04,
+            "text": " Now after that, you need an outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 585.04,
+            "end": 587.1999999999999,
+            "text": " So you can use the outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 587.1999999999999,
+            "end": 590.16,
+            "text": " Then here the borders can have varying widths on different sizes"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 590.16,
+            "end": 591.76,
+            "text": " Outlines have uniform width"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 591.76,
+            "end": 593.5999999999999,
+            "text": " You cannot change the width of the outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 593.5999999999999,
+            "end": 594.48,
+            "text": " Then with this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 594.48,
+            "end": 597.04,
+            "text": " You can put border radius in the border"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 597.04,
+            "end": 599.92,
+            "text": " Like if I use the border radius property in this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 599.92,
+            "end": 601.1999999999999,
+            "text": " Which is a property"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 602.16,
+            "end": 603.04,
+            "text": " Border radius"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 603.04,
+            "end": 604.24,
+            "text": " I know"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 604.24,
+            "end": 605.1999999999999,
+            "text": " If I do 34 pixels"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 605.2,
+            "end": 608.08,
+            "text": " You can see here the border radius as I put it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 608.08,
+            "end": 609.6800000000001,
+            "text": " This is the curve"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 609.6800000000001,
+            "end": 611.6800000000001,
+            "text": " You can see the borders are curved"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 611.6800000000001,
+            "end": 613.6800000000001,
+            "text": " You cannot directly curve the outlines"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 613.6800000000001,
+            "end": 615.2,
+            "text": " The outline will follow the border"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 615.2,
+            "end": 617.0400000000001,
+            "text": " Like if you put border radius"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 617.0400000000001,
+            "end": 619.6,
+            "text": " The outline will also take the curve"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 619.6,
+            "end": 620.24,
+            "text": " Okay"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 620.24,
+            "end": 622.1600000000001,
+            "text": " So I hope you understood this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 622.1600000000001,
+            "end": 624.5600000000001,
+            "text": " It was a very basic concept"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 624.5600000000001,
+            "end": 627.2,
+            "text": " The outline of the box, text and outline"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 627.2,
+            "end": 628.8000000000001,
+            "text": " I hope you understood"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 628.8000000000001,
+            "end": 632.32,
+            "text": " If you have not yet accessed the Sigma web development playlist"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 632.32,
+            "end": 634.32,
+            "text": " Then you should definitely access it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 634.32,
+            "end": 637.6,
+            "text": " And if you do not access the source code with it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 637.6,
+            "end": 639.36,
+            "text": " I will recommend you"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 639.36,
+            "end": 642.24,
+            "text": " That if you are coding together with the class"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 642.24,
+            "end": 643.9200000000001,
+            "text": " Nothing can be better than that"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 643.9200000000001,
+            "end": 646.6400000000001,
+            "text": " But if you need code or anything"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 646.6400000000001,
+            "end": 648.88,
+            "text": " Then definitely you can visit this repository"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 648.88,
+            "end": 650.4000000000001,
+            "text": " And it will be very helpful for you"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 650.4000000000001,
+            "end": 652.0,
+            "text": " You know, since I started this course"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 652.0,
+            "end": 654.5600000000001,
+            "text": " Since then, many people from the industry"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 654.5600000000001,
+            "end": 655.36,
+            "text": " Which is"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 655.36,
+            "end": 656.72,
+            "text": " What should I say"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 656.72,
+            "end": 658.08,
+            "text": " They have felt bad"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 658.08,
+            "end": 659.5200000000001,
+            "text": " Many people approached me"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 659.5200000000001,
+            "end": 661.36,
+            "text": " That I should pay it from the middle"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 661.36,
+            "end": 662.5600000000001,
+            "text": " But I'm never going to do that"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 662.64,
+            "end": 664.4,
+            "text": " If Sigma course is free"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 664.4,
+            "end": 665.5999999999999,
+            "text": " Then there is no tension"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 665.5999999999999,
+            "end": 666.8,
+            "text": " Don't worry"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 666.8,
+            "end": 669.3599999999999,
+            "text": " But yes, one thing I want to tell you"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 669.3599999999999,
+            "end": 671.3599999999999,
+            "text": " That we are going to raise the bar like anything"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 671.3599999999999,
+            "end": 674.4,
+            "text": " And once we started the project"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 674.4,
+            "end": 676.4,
+            "text": " You will enjoy it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 676.4,
+            "end": 677.92,
+            "text": " And I can proudly say"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 677.92,
+            "end": 679.3599999999999,
+            "text": " Based off your feedback"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 679.3599999999999,
+            "end": 680.56,
+            "text": " And the people from the industry"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 680.56,
+            "end": 681.3599999999999,
+            "text": " Have also contacted me"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 681.3599999999999,
+            "end": 682.3199999999999,
+            "text": " That what have they made"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 682.3199999999999,
+            "end": 684.8,
+            "text": " Our victory was closing"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 684.8,
+            "end": 685.5999999999999,
+            "text": " That's it"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 685.5999999999999,
+            "end": 687.5999999999999,
+            "text": " Look, I am not against paid courses"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 687.5999999999999,
+            "end": 689.5999999999999,
+            "text": " If I am able to free this course"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 689.5999999999999,
+            "end": 691.3599999999999,
+            "text": " Then this is my 100%"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 691.36,
+            "end": 693.36,
+            "text": " And I will say that if anyone in the industry"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 693.36,
+            "end": 696.32,
+            "text": " Is paying 99% and is giving 1% free"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 696.32,
+            "end": 697.76,
+            "text": " Then respect them"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 697.76,
+            "end": 699.76,
+            "text": " I want to shout out to all of them"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 699.76,
+            "end": 701.76,
+            "text": " Whoever is a little bit of a quality education"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 701.76,
+            "end": 703.76,
+            "text": " If they are free or are available at affordable prices"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 703.76,
+            "end": 706.16,
+            "text": " You should actually be supportive"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 706.16,
+            "end": 707.36,
+            "text": " You should support them"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 707.36,
+            "end": 708.96,
+            "text": " Instead of saying that they are giving free"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 708.96,
+            "end": 710.0,
+            "text": " Then you also free them"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 710.0,
+            "end": 711.12,
+            "text": " Everything can't be free"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 711.12,
+            "end": 712.96,
+            "text": " We all will not understand this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 712.96,
+            "end": 714.96,
+            "text": " But Sigma Web Development course is still free"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 714.96,
+            "end": 716.96,
+            "text": " And we are going to raise the bar like anything"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 716.96,
+            "end": 718.4,
+            "text": " Dangerous projects are going to be made"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 718.4,
+            "end": 719.6,
+            "text": " And it will be completely free"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 719.6,
+            "end": 720.16,
+            "text": " This is my promise"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 720.16,
+            "end": 721.36,
+            "text": " I will not break my promise"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 721.36,
+            "end": 723.36,
+            "text": " Because I had promised from the first video"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 723.36,
+            "end": 724.9599999999999,
+            "text": " That this course is free"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 724.9599999999999,
+            "end": 726.16,
+            "text": " That is my promise"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 726.16,
+            "end": 727.36,
+            "text": " I can't break that promise"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 727.36,
+            "end": 728.56,
+            "text": " I will break that, it's wrong"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 728.56,
+            "end": 730.9599999999999,
+            "text": " But I am telling you again"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 730.9599999999999,
+            "end": 732.9599999999999,
+            "text": " If anyone is giving paid courses"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 732.9599999999999,
+            "end": 734.56,
+            "text": " Then nothing wrong in that"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 734.56,
+            "end": 735.76,
+            "text": " In my opinion"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 735.76,
+            "end": 737.76,
+            "text": " I hope you also think the same"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 737.76,
+            "end": 739.36,
+            "text": " So for now in this video"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 739.36,
+            "end": 740.56,
+            "text": " In the upcoming videos"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 740.56,
+            "end": 742.56,
+            "text": " We are going to see many more things"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 742.56,
+            "end": 744.56,
+            "text": " And the best is yet to come"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 744.56,
+            "end": 746.56,
+            "text": " We haven't raised our bar yet"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 746.56,
+            "end": 747.76,
+            "text": " We will make good projects"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 747.76,
+            "end": 749.36,
+            "text": " No, no, I will tell you the new things"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 749.36,
+            "end": 751.36,
+            "text": " Because I have learnt it from years of experience"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 751.36,
+            "end": 752.5600000000001,
+            "text": " I wish someone would tell me"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 752.5600000000001,
+            "end": 754.5600000000001,
+            "text": " I had to waste so many years"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 754.5600000000001,
+            "end": 755.76,
+            "text": " To learn it like this"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 755.76,
+            "end": 756.96,
+            "text": " I will tell you the same"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 756.96,
+            "end": 759.76,
+            "text": " How much time and effort will be left in this course"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 759.76,
+            "end": 761.76,
+            "text": " You can apply this as a proof"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 761.76,
+            "end": 763.76,
+            "text": " So that's all for now"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 763.76,
+            "end": 765.76,
+            "text": " Thank you so much for watching this video"
+        },
+        {
+            "number": "24",
+            "title": "CSS Shadows and Outlines",
+            "start": 765.76,
+            "end": 767.76,
+            "text": " And I will see you next time"
+        }
+    ],
+    "text": " Guys, we saw about the margin, we saw about the padding In today's video, I will tell you about the outline And along with that, how you can add shadows in CSS I will tell you about this We understood everything from the CSS box model That the border is of the margin, the padding And the actual content is the copper In this video, we will explore the shadows and outlines It's quite fun throughout the course You guys keep writing in the comment section Let's go in the video screen Let's roll the intro Music So guys, I am here in my computer screen As you can see Here, I will do the same What I am doing From the last 23 videos I will make a folder in the name of Video24 And open the things to organize in the VS Code And the topic of today's video is Shadows How do you give shadows? You can give shadows to any element I will quickly make an index.html here And along with that, you can also give outlines What you will have to do to give outlines That you will have to use the outline property Now, how is this outline border different Why we will use the outline So let's start with the box shadows First of all, we will talk about the shadows What happens in CSS In CSS, shadows are used To visually give shadows to any element So here, if I show you its example It will look like this I will just put a div here I will put div.box And I will write in it I am a box And here I will simply put style text And here I will write .box And I will write simply here Border 2px Solid black letter And that's about it Yeah, that's about it I will give a little padding 34px And here you can see that it will look like this Where is my preview button I will open it and browse it And see, it will look like this No surprises whatsoever That's all we did And you all know about it Now if I want to give shadow in this box So I will use box shadow And the syntax of box shadow is like this Here you put horizontal offset Here you put vertical offset Here you put blur Here you put spread Then you put color Then you put inset Now what is this Horizontal and vertical offset Means how far shadow will be After that there is blur What does blur do The more value you give here The more blur will be Then here you see Expand and Strength shadow size If you increase the spread Then the size of your shadow will be big and small Then you can define the color of shadow here And after that you want to put inside shadow That defines your inset So if I copy it And put it here I will put it here and show it to shadow So you can see here box shadow Box shadow You can see here 5 pixels 15 pixels 5 pixels And I gave this color here to shadow If I turn this color red Or let us say I make it green Then it will become green box shadow Okay If I show you here This box shadow looks like this Now what I will do here And I will request you If you ever want to preview changes in CSS Then what should be done That you should inspect And directly here I will remove my face from here So that you can see this And focus here Now you can see in this particular element That my box shadow I have given here I am handling it from someone See here you will click So you can see this Outset, inset, you can change all these values And see they can change your shadow You can see here And here I have done That its Y offset and X offset You see I will do it like this Then it will go here I will do it like this Now your wish is where you want to put your shadow Now when shadow is made You tell me, when shadow is made When our light is in one direction It is read That means if the source of light is here And this is my object Then shadow will be made here Okay So if you want something like that Then you have to adjust these values to see shadow here You don't confuse shadow You are from the border You will say I don't want it on all four sides You keep it like this You want to make it like shadow Shadow means shadow I hope you are getting clear Now if you come here on inset value You can change the inset value too If you want inside shadow You can do it like this Now you will see how you will do it The syntax will change You wrote inset 10px, 8px, 5px And this color will be shadow So usually you can increase or decrease the blur here And this syntax will change And what will happen if you increase the spread The more you spread Ideally you will want to decrease the spread Because the shadow doesn't look natural If you have made this spread unnatural You don't need to write this syntax here You can see here That our syntax Horizontal offset, vertical offset Then blur, spread, color and inset So this was about box shadow You can write this syntax like this Okay, this is the way to write the syntax Now along with box shadow You can also give text shadow The way you have given box shadow You can also give text shadow And here if I copy text shadow in any text element And in fact I will copy this whole CSS And here I will show you Suppose I have a paragraph And I say text shadow Okay, I will write loram34 And I will write this CSS here So what will happen here Text shadow will come here So text-shadow I have made a class I had to make a class with the name text element I made it with the name text shadow No problem, I will fix it And here look, text shadow has come I will red this color So that you know what happens with text shadow Look, our text shadow has come Sometimes visually we want our shadow to come in text And definitely if you want to change it Then you can change it from here And then you can put it back in your syntax For example, if I want my text shadow That is a little purple type Hit purple shade And with that I want to assume That along with hitting purple shade My text shadow has come a little down Like this You can see it looks exactly like shadow And I want to increase its blur Or I want to keep the blur so much That it doesn't look too much So I can set it from here And I will take back whatever syntax Will generate here By copying Look, I am not focusing on the root Nor have I ever done it myself I want to say this to you There are Google Chrome tools In the coming time Whatever tools you use Will be a good web developer Whether it is chat, gbdo, github, co-pilot Or any A.I of the rap plate You should know when to use which tool And how to do it in the least amount of time It will define your value A.I will never replace it Many people ask if A.I will replace it Will not do it A.I will replace it Which doesn't know tools Use it and indirectly replace A.I I want to end this debate A.I will not directly replace Will indirectly do it Through smart people A.I will help smart people That who are not smart Their work will be done I am just telling you the reality Who is, so is A.I will not replace anyone A.I is not human A.I will roam around This has not happened yet It will happen You will see Look here Lorem Epsom Dollar Sit Amat It has taxed in this If I want to generate the text shadow Because I did it with purple color If it comes I can do it like this That's it And here the syntax generated I can use it Here if I want to increase it And increase the blur I can do it Text shadow To be very honest It is not used that much Yes, I have seen Sometimes people use Visually looks a little good Modern looks The website is a little bit But yes I have not seen so much of usage In simple website To be very honest But you should know about this property Now after this Last but not the least Outline Outline means You add width You add style You add color Just like we say To make border Two pixels solid red You give outline Now what is the difference between outline and border Suppose this is my element I give outline I say outline Two pixels solid black So it came like a border What is this What is going on I put the border Two pixels solid green So look The border will be outside the outline There is a lot of basic difference between border and outline What is that Outline does not take your space That is, it does not have the box model But the border here is After this You can use the outline offset property Outline offset Okay, what can you do like this You can increase the offset of the outline Like this The distance of the outline Will increase But you cannot directly increase the distance of the border Yes, there is margin There is padding That will put an effect on the box model of the element But like this With the outline Like I am playing You cannot play with the border You cannot do it like this You cannot go out You can go out from the outline here Okay, so this is Sometimes you have to use the outline to cover an element So these are the basic differences Outline is given as an extra If you have put the border, your set is everything Now after that, you need an outline So you can use the outline Then here the borders can have varying widths on different sizes Outlines have uniform width You cannot change the width of the outline Then with this You can put border radius in the border Like if I use the border radius property in this Which is a property Border radius I know If I do 34 pixels You can see here the border radius as I put it This is the curve You can see the borders are curved You cannot directly curve the outlines The outline will follow the border Like if you put border radius The outline will also take the curve Okay So I hope you understood this It was a very basic concept The outline of the box, text and outline I hope you understood If you have not yet accessed the Sigma web development playlist Then you should definitely access it And if you do not access the source code with it I will recommend you That if you are coding together with the class Nothing can be better than that But if you need code or anything Then definitely you can visit this repository And it will be very helpful for you You know, since I started this course Since then, many people from the industry Which is What should I say They have felt bad Many people approached me That I should pay it from the middle But I'm never going to do that If Sigma course is free Then there is no tension Don't worry But yes, one thing I want to tell you That we are going to raise the bar like anything And once we started the project You will enjoy it And I can proudly say Based off your feedback And the people from the industry Have also contacted me That what have they made Our victory was closing That's it Look, I am not against paid courses If I am able to free this course Then this is my 100% And I will say that if anyone in the industry Is paying 99% and is giving 1% free Then respect them I want to shout out to all of them Whoever is a little bit of a quality education If they are free or are available at affordable prices You should actually be supportive You should support them Instead of saying that they are giving free Then you also free them Everything can't be free We all will not understand this But Sigma Web Development course is still free And we are going to raise the bar like anything Dangerous projects are going to be made And it will be completely free This is my promise I will not break my promise Because I had promised from the first video That this course is free That is my promise I can't break that promise I will break that, it's wrong But I am telling you again If anyone is giving paid courses Then nothing wrong in that In my opinion I hope you also think the same So for now in this video In the upcoming videos We are going to see many more things And the best is yet to come We haven't raised our bar yet We will make good projects No, no, I will tell you the new things Because I have learnt it from years of experience I wish someone would tell me I had to waste so many years To learn it like this I will tell you the same How much time and effort will be left in this course You can apply this as a proof So that's all for now Thank you so much for watching this video And I will see you next time"
+}

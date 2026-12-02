@@ -1,0 +1,649 @@
+{
+    "chunks": [
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 0.0,
+            "end": 14.5,
+            "text": " We learned to make strings in JavaScript in double code.  You will put characters in this string in JavaScript.  But how can you get the third character of the string?  How can you convert a string into an upper case?  How can you convert a string into a lower case?"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 14.5,
+            "end": 29.0,
+            "text": " And how can you find a particular occurrence in the string?  We will understand all these things in this video.  Like the video and write a sigma batch in the comment section.  If you are enjoying it, let's go to the computer screen.  Let's solve the intro."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 30.0,
+            "end": 47.0,
+            "text": " How to convert a string into a lower case?  How to convert a string into a lower case?  First of all, if you haven't access the notes,  then go to codevidery.com and click on the notes.  Now I am going to tell you how to use strings."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 47.0,
+            "end": 61.0,
+            "text": " What do strings actually mean?  I want to tell you about strings a little bit closely.  What is string?  It is used to manipulate and store the text.  The string can be created using the following syntax."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 61.0,
+            "end": 78.0,
+            "text": " I have already told you that you can use let.  Take a name and put it in double code.  So what we will do here is, we will make a folder named video60.  We will open a vscode workspace.  Actually, it is called workspace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 78.0,
+            "end": 98.0,
+            "text": " We will open vscode workspace and close the old video workspace.  And here I will do toggle word wrap index.js.  I am making a js file because I want you to learn how to run it from the node.  Just so that you can see some things, I will toggle the screencast mode.  And you will know what I am writing."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 98.0,
+            "end": 124.0,
+            "text": " If I write console.log and I write this is strings tutorial.  I will run it and obviously this will be written as strings tutorial.  Now let A is equal to Harry.  If you write it as A is equal to Harry, you will get to see it here.  If you write console.log A, you will get to see Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 124.0,
+            "end": 140.0,
+            "text": " No surprises there.  So here you will see Harry.  Now we want to access this character.  So we can do console.log A0.  If I do not do A0, you will get to see the first character that we are able to access."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 140.0,
+            "end": 154.0,
+            "text": " And we can access the rest of the characters.  I can do A1, I can do A2.  So this starts from 0.  And I will run it.  This will be the way Harry will print the character."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 154.0,
+            "end": 168.0,
+            "text": " Now if I do A5 and try to run it, it will be undefined.  JavaScript tries to throw the least amount of error.  That is why JavaScript is called a forgiving language.  JavaScript is very forgiving.  And it is called by design forgiving."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 168.0,
+            "end": 184.0,
+            "text": " Because whenever you are doing anything, it is in your browser.  Initially, JavaScript was made to run in the browser.  And because it was made to run in the browser,  that is why it was made to throw the least amount of error.  So it tries not to throw the error."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 184.0,
+            "end": 199.0,
+            "text": " If you were doing this in C language,  if you did not use the semicolour, you would have seen 50 errors.  And along with that, you would have been thinking that there are not many lines in my code.  So here you see Harry and undefined here.  And I have printed A5."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 199.0,
+            "end": 210.0,
+            "text": " So I will not print it here because it is undefined.  There are only 5 characters in it.  So it will go from 0 to 4.  If we start from 0, then it will go from 4 to 5 characters.  It starts from index 0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 210.0,
+            "end": 221.0,
+            "text": " But it does not start from 1.  It is like a normal count.  That is why there are many jokes on programmers.  The programmers start from 0 and count.  My friends sometimes tell me that I have counted from 0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 221.0,
+            "end": 232.0,
+            "text": " No, I do programming.  I know that I am programming.  I will troll them.  So what happens now is that you can know how much string is this.  You can log console."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 232.0,
+            "end": 242.0,
+            "text": " So A.Length is the length of the array.  It tells you the length of the array.  As you can see here, I got 5.  This is the length of the array.  So I got to see the length of the array."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 242.0,
+            "end": 258.0,
+            "text": " Now what is the syntax of template literal in JavaScript?  Suppose I wrote here that name is equal to Harry.  And I entered control.  And I will write let name is equal to Harry.  And I will write let friend is equal to Rohan."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 258.0,
+            "end": 274.0,
+            "text": " I am entering control.  And now I will write console.log string.  And I want to write his name is...  And I will write plus here.  And then I will write name, then plus."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 274.0,
+            "end": 286.0,
+            "text": " Then I will press space here.  And then I will write by looking at space.  His name is Harry and his friend's name is...  And then I will write plus here.  And then this process becomes a little hectic."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 286.0,
+            "end": 299.0,
+            "text": " Suppose I will write friend.  And I will run it.  So you can see that his name is Harry and his friend's name is Rohan.  Here you can ignore the cross.  I will name it real underscore."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 299.0,
+            "end": 315.0,
+            "text": " And it comes because it is a global name.  I will run it.  So his name is Harry and his friend's name is Rohan.  So sometimes when there are many variables and we have to make a template for this string.  So we can use template literal syntax."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 315.0,
+            "end": 334.0,
+            "text": " And this is what we have made for the development of life.  How to work in template literal syntax, I will tell you.  So first of all, you have to do something like this.  Write console.log and use the back tick.  Back tick is above your tab and it is below your escape."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 334.0,
+            "end": 344.0,
+            "text": " So I used back tick syntax here.  And his name is...  And his friend's name is R.I.  I will write here.  I will write the whole thing like this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 344.0,
+            "end": 354.0,
+            "text": " I will give his name and space.  And I will use dollar here.  And I can put such a variable.  So I will write real name.  And his friend's name is..."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 354.0,
+            "end": 366.0,
+            "text": " And I will put dollar here.  And write friend here.  So I have written the variable conveniently in one line.  I have written the variable by inserting it.  But his name is real name and his friend's name is friend."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 366.0,
+            "end": 377.0,
+            "text": " So this is how I have written.  This is Harry and his friend's name is Rohan.  So this is called template literals.  And why is template literals made?  To make our developers' life easier."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 377.0,
+            "end": 389.0,
+            "text": " So with the help of template literals,  it is possible to use both single as well as double quotes inside a string.  Like you can see here, with the help of back tick,  you can use double quotes inside.  This is another benefit."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 389.0,
+            "end": 401.0,
+            "text": " You can also insert variables.  When we insert variables in a back tick string,  we call it string interpolation.  And this is called string interpolation.  Now I want to tell you about escape sequence characters."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 401.0,
+            "end": 415.0,
+            "text": " There are some special characters that you can use in your strings.  For example,  one more thing I want to tell you is that  you can come to any page.  Right click on inspect and click on the Javascript."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 415.0,
+            "end": 425.0,
+            "text": " Or I will click on clear.  You can also write Javascript.  If I write a is equal to Harry,  then this is Harry.  Here is a rappel."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 425.0,
+            "end": 435.0,
+            "text": " You can write Javascript on this page.  And you can manipulate this page by writing Javascript.  You should know this.  I will show you something like this.  So that you can see."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 435.0,
+            "end": 445.0,
+            "text": " A is equal to Harry.  And here, as I have fired A is equal to Harry.  This is how I wrote it.  So if I write B is equal to Rohan.  So here, Rohan is written."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 445.0,
+            "end": 461.0,
+            "text": " You can write Javascript and manipulate this page.  Now I want to tell you that  if you write B is equal to Rohan.  You can write Rohan and H is equal to H.  So if you enter, then this is done."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 461.0,
+            "end": 475.0,
+            "text": " But I want to put double quotes instead of single quotes.  So I will enter and you will see the syntax is done.  Because it is not known that the string is over.  But actually I want to put this R, H, double quotes, A, N.  I want to put this in B."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 475.0,
+            "end": 485.0,
+            "text": " One way is to use the template tree.  That is to put double quotes like this.  That is the most convenient.  And in most of the cases, we will use the same.  Because it is easy."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 485.0,
+            "end": 497.0,
+            "text": " But if I am on a insistence and I want to do this.  So we can use the escape sequence character.  Which is written like this.  This means that this is an escape sequence character.  So you have to write backslash double quotes."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 497.0,
+            "end": 507.0,
+            "text": " Because it is already in double quotes.  If I enter backslash N,  then it is added.  So this is the way to add a new line.  So I have done this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 507.0,
+            "end": 517.0,
+            "text": " So this is the new line added by backslash N.  So if I tell you in a very short form what is the escape sequence character.  So basically, there was one character.  But it is seen with two characters.  There is a backslash and a character."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 517.0,
+            "end": 529.0,
+            "text": " And we use this character to introduce the string.  How much does web development use?  I will say very less.  It is very less used in real world projects.  But you should know this is a program."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 529.0,
+            "end": 543.0,
+            "text": " There are some properties of string and some methods.  Like if I show you here.  Suppose I have made a string named Harry.  So I have made a string named A is equal to Harry.  I will do one thing."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 543.0,
+            "end": 553.0,
+            "text": " I will write a new string.  I will write let B is equal to.  And I will write Shivam.  So I have written A is equal to Shivam.  Now I will go here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 553.0,
+            "end": 565.0,
+            "text": " I will case this whole string.  So I will lock console.  And I will uppercase B.  This is how two uppercase functions work.  I will run this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 565.0,
+            "end": 575.0,
+            "text": " So this will be converted to uppercase.  Similarly, there is a function to convert this to lower case.  In fact, you will write B.  Something like this.  So you will get to see many functions."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 575.0,
+            "end": 585.0,
+            "text": " Which you can use.  Now you see here that I can do two lower cases.  And as I did two lower cases.  This will be converted to lower case.  And if you forget which function this function is."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 585.0,
+            "end": 595.0,
+            "text": " Now I have done uppercase.  And then I have done lower case.  I will run this again.  Shivam and this is small.  So uppercase and lower case."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 595.0,
+            "end": 605.0,
+            "text": " If I will do dot length.  I will do B.  So I don't need function.  I will write this length.  This is a property."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 605.0,
+            "end": 615.0,
+            "text": " This is a function.  So to run this function.  You have to run brackets.  And if I want to get a value.  I will have to remember that."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 615.0,
+            "end": 625.0,
+            "text": " If you want length.  You don't need parenthesis here.  But if you want to run two uppercase and two lower case.  You need parenthesis.  So this is it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 625.0,
+            "end": 635.0,
+            "text": " Now we will see.  How you can slice this string.  If I want to get all characters from 2 to 4.  And if I don't have four included.  So I can use dot slice method."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 635.0,
+            "end": 645.0,
+            "text": " This is something that you are going to use a lot.  So I will say B.  So I will say B.  So I will say 1.5.  Or 1.4."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 645.0,
+            "end": 655.0,
+            "text": " So what will happen?  You can mark it from 0.  It is 0.  It is 2.  It is 4."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 655.0,
+            "end": 665.0,
+            "text": " So what will happen?  That hiv will get output.  So you see this output is here.  If I do it up to 1 to 5.  So."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 665.0,
+            "end": 675.0,
+            "text": " hiv will get output.  So what will happen?  So this is what you should know.  Now you see here.  If I give only one number."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 675.0,
+            "end": 685.0,
+            "text": " Then it will take the whole string.  If I say dot slice.  And give it 1 to 1.5.  So what will happen?  It will give all characters from 1 to 1."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 685.0,
+            "end": 695.0,
+            "text": " 1 here is index.  So from 1 index to 5.  It will take all characters.  Like you saw.  I will write name is equal to Harry."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 695.0,
+            "end": 705.0,
+            "text": " And after this I want to replace.  So I can do it.  Or if I want to replace.  I will say console.log.  And I will say replace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 705.0,
+            "end": 715.0,
+            "text": " And I want to replace.  SH.  And I want to replace.  7.7.  I want to replace."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 715.0,
+            "end": 725.0,
+            "text": " So you see print.  7.7 IVAM.  So whatever I want to replace.  It will be replaced.  Now I will show you one thing."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 725.0,
+            "end": 735.0,
+            "text": " So what will happen?  So if there are two occurrences.  Then first occurrence will be replaced.  You have to remember this.  First occurrence will be replaced."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 735.0,
+            "end": 745.0,
+            "text": " Both occurrences are not replaced.  So you have to remember this.  Then you can concatenate the two strings.  You can say make a new string.  The name 1 and name 2 concat."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 745.0,
+            "end": 755.0,
+            "text": " You can add more strings.  So here you see.  If I write console.log.  And I say  b.concat"
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 755.0,
+            "end": 765.0,
+            "text": " And I say a.  So I will do this.  And if I run it.  SH.  So both concatenate."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 765.0,
+            "end": 775.0,
+            "text": " I want to concatenate with a.  And I want to write  Aswarya.  If I write Aswarya.  Then you see here."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 775.0,
+            "end": 785.0,
+            "text": " And whatever you want to add.  It will be added.  So if you want to add someone else.  You can do it.  I will do Rahul."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 785.0,
+            "end": 795.0,
+            "text": " And I will do Priya.  And now you see here.  Shivam, SH, Harry, Aswarya, Rahul  And Priya are added.  So concatenate like this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 795.0,
+            "end": 805.0,
+            "text": " And give as many strings as you want.  And all of them will be concatenated.  You can use plus to do this.  But according to me.  This is more convenient."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 805.0,
+            "end": 815.0,
+            "text": " Sometimes when you want to make a new string.  And you can use plus.  You can use plus to do this.  You can use plus to do this.  Now if you want to remove white spaces."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 815.0,
+            "end": 825.0,
+            "text": " With some strings.  You will make a new string.  And write name.term.  So it will remove white spaces.  So this is one thing."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 825.0,
+            "end": 835.0,
+            "text": " Now a very important thing.  The string is immutable.  So whatever I have told you.  I am making a new string.  You see the same string will not change."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 835.0,
+            "end": 845.0,
+            "text": " After doing so much.  If I do console.log  Again B  Then it will be the same.  That was my initial Shivam."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 845.0,
+            "end": 855.0,
+            "text": " If I remove it.  Then it will be same.  And if I do SH here.  Once you have made a string.  And the allocation is done."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 855.0,
+            "end": 865.0,
+            "text": " After that you can not change the string.  You can make a new string.  By using this kind of functions.  This is a new string.  Make a new string."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 865.0,
+            "end": 875.0,
+            "text": " B dot lower case.  Make a lower case string.  B.  But you cannot change B.  So it is called immutability."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 875.0,
+            "end": 885.0,
+            "text": " You cannot change the string.  String are immutable.  In order to access the character.  We use the following syntax.  I have already told you."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 885.0,
+            "end": 895.0,
+            "text": " And your string topic.  It is a very simple topic.  There are many other methods.  I want you to explore.  You can come to any web page."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 895.0,
+            "end": 905.0,
+            "text": " You can write B is equal to Rohan.  I write normal Rohan.  If I write B dot.  You can see all these functions.  Carr at function."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 905.0,
+            "end": 915.0,
+            "text": " If I write 0.  What it does?  Which character it is.  It tells.  If I write Carr at 1 1 0."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 915.0,
+            "end": 925.0,
+            "text": " It is blanking me.  It means there is no character on 1 1 0.  There are many other functions.  You can explore.  Like this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 925.0,
+            "end": 935.0,
+            "text": " This is an index of function.  Now I want you to tell me the index of HA.  I want to ask this.  So HA index is 2.  So here you see 0 1 2."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 935.0,
+            "end": 945.0,
+            "text": " It starts with 2 HA.  So it will tell you the index of HA.  So if this is not there.  Like here Z Z.  Which is not in this."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 945.0,
+            "end": 955.0,
+            "text": " It returns minus 1.  So there are many functions.  Which you can find out.  By doting.  Or you will google."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 955.0,
+            "end": 967.0,
+            "text": " Like you want to know.  How to replace a character in a string.  You will get this replace function on stack overflow.  Then you will remember.  I used this function."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 967.0,
+            "end": 977.0,
+            "text": " So you will simply hit B dot in your VS code.  And you will see which one was which one.  Which one was which one.  Ends width.  Like you can understand in the end."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 977.0,
+            "end": 987.0,
+            "text": " Or not.  So it starts with.  So I want to know.  What is B.  It starts with."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 987.0,
+            "end": 997.0,
+            "text": " It starts with.  It starts with.  I will tap it.  And I want to see.  Is it starting with RO."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 997.0,
+            "end": 1007.0,
+            "text": " So it is true.  And if I write.  Is it starting with AN or false.  But if I say ends.  Then it is true."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1007.0,
+            "end": 1017.0,
+            "text": " Because this string ends with AN.  So there are many functions.  Which you can use.  Do you need to remember all functions.  No."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1017.0,
+            "end": 1027.0,
+            "text": " Never.  Practice.  Do so much work.  Make money.  And in that process you will learn."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1027.0,
+            "end": 1037.0,
+            "text": " Or you will make more money.  Because you will get this in RTA.  Where a junior developer.  You will know how to do it.  You will know how to do it."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1037.0,
+            "end": 1047.0,
+            "text": " You will be lazy.  But you will know how to do it.  So be human.  And you will enjoy life.  With that said."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1047.0,
+            "end": 1057.0,
+            "text": " If you have not done this playlist.  Then do access it.  Or click on the book.  Or click on the save.  And I will update the code."
+        },
+        {
+            "number": "60",
+            "title": "JavaScript Strings",
+            "start": 1057.0,
+            "end": 1063.0,
+            "text": " That is all for this video.  Thank you so much for watching this video.  Please subscribe to this channel."
+        }
+    ],
+    "text": " We learned to make strings in JavaScript in double code. You will put characters in this string in JavaScript. But how can you get the third character of the string? How can you convert a string into an upper case? How can you convert a string into a lower case? And how can you find a particular occurrence in the string? We will understand all these things in this video. Like the video and write a sigma batch in the comment section. If you are enjoying it, let's go to the computer screen. Let's solve the intro. How to convert a string into a lower case? How to convert a string into a lower case? First of all, if you haven't access the notes, then go to codevidery.com and click on the notes. Now I am going to tell you how to use strings. What do strings actually mean? I want to tell you about strings a little bit closely. What is string? It is used to manipulate and store the text. The string can be created using the following syntax. I have already told you that you can use let. Take a name and put it in double code. So what we will do here is, we will make a folder named video60. We will open a vscode workspace. Actually, it is called workspace. We will open vscode workspace and close the old video workspace. And here I will do toggle word wrap index.js. I am making a js file because I want you to learn how to run it from the node. Just so that you can see some things, I will toggle the screencast mode. And you will know what I am writing. If I write console.log and I write this is strings tutorial. I will run it and obviously this will be written as strings tutorial. Now let A is equal to Harry. If you write it as A is equal to Harry, you will get to see it here. If you write console.log A, you will get to see Harry. No surprises there. So here you will see Harry. Now we want to access this character. So we can do console.log A0. If I do not do A0, you will get to see the first character that we are able to access. And we can access the rest of the characters. I can do A1, I can do A2. So this starts from 0. And I will run it. This will be the way Harry will print the character. Now if I do A5 and try to run it, it will be undefined. JavaScript tries to throw the least amount of error. That is why JavaScript is called a forgiving language. JavaScript is very forgiving. And it is called by design forgiving. Because whenever you are doing anything, it is in your browser. Initially, JavaScript was made to run in the browser. And because it was made to run in the browser, that is why it was made to throw the least amount of error. So it tries not to throw the error. If you were doing this in C language, if you did not use the semicolour, you would have seen 50 errors. And along with that, you would have been thinking that there are not many lines in my code. So here you see Harry and undefined here. And I have printed A5. So I will not print it here because it is undefined. There are only 5 characters in it. So it will go from 0 to 4. If we start from 0, then it will go from 4 to 5 characters. It starts from index 0. But it does not start from 1. It is like a normal count. That is why there are many jokes on programmers. The programmers start from 0 and count. My friends sometimes tell me that I have counted from 0. No, I do programming. I know that I am programming. I will troll them. So what happens now is that you can know how much string is this. You can log console. So A.Length is the length of the array. It tells you the length of the array. As you can see here, I got 5. This is the length of the array. So I got to see the length of the array. Now what is the syntax of template literal in JavaScript? Suppose I wrote here that name is equal to Harry. And I entered control. And I will write let name is equal to Harry. And I will write let friend is equal to Rohan. I am entering control. And now I will write console.log string. And I want to write his name is... And I will write plus here. And then I will write name, then plus. Then I will press space here. And then I will write by looking at space. His name is Harry and his friend's name is... And then I will write plus here. And then this process becomes a little hectic. Suppose I will write friend. And I will run it. So you can see that his name is Harry and his friend's name is Rohan. Here you can ignore the cross. I will name it real underscore. And it comes because it is a global name. I will run it. So his name is Harry and his friend's name is Rohan. So sometimes when there are many variables and we have to make a template for this string. So we can use template literal syntax. And this is what we have made for the development of life. How to work in template literal syntax, I will tell you. So first of all, you have to do something like this. Write console.log and use the back tick. Back tick is above your tab and it is below your escape. So I used back tick syntax here. And his name is... And his friend's name is R.I. I will write here. I will write the whole thing like this. I will give his name and space. And I will use dollar here. And I can put such a variable. So I will write real name. And his friend's name is... And I will put dollar here. And write friend here. So I have written the variable conveniently in one line. I have written the variable by inserting it. But his name is real name and his friend's name is friend. So this is how I have written. This is Harry and his friend's name is Rohan. So this is called template literals. And why is template literals made? To make our developers' life easier. So with the help of template literals, it is possible to use both single as well as double quotes inside a string. Like you can see here, with the help of back tick, you can use double quotes inside. This is another benefit. You can also insert variables. When we insert variables in a back tick string, we call it string interpolation. And this is called string interpolation. Now I want to tell you about escape sequence characters. There are some special characters that you can use in your strings. For example, one more thing I want to tell you is that you can come to any page. Right click on inspect and click on the Javascript. Or I will click on clear. You can also write Javascript. If I write a is equal to Harry, then this is Harry. Here is a rappel. You can write Javascript on this page. And you can manipulate this page by writing Javascript. You should know this. I will show you something like this. So that you can see. A is equal to Harry. And here, as I have fired A is equal to Harry. This is how I wrote it. So if I write B is equal to Rohan. So here, Rohan is written. You can write Javascript and manipulate this page. Now I want to tell you that if you write B is equal to Rohan. You can write Rohan and H is equal to H. So if you enter, then this is done. But I want to put double quotes instead of single quotes. So I will enter and you will see the syntax is done. Because it is not known that the string is over. But actually I want to put this R, H, double quotes, A, N. I want to put this in B. One way is to use the template tree. That is to put double quotes like this. That is the most convenient. And in most of the cases, we will use the same. Because it is easy. But if I am on a insistence and I want to do this. So we can use the escape sequence character. Which is written like this. This means that this is an escape sequence character. So you have to write backslash double quotes. Because it is already in double quotes. If I enter backslash N, then it is added. So this is the way to add a new line. So I have done this. So this is the new line added by backslash N. So if I tell you in a very short form what is the escape sequence character. So basically, there was one character. But it is seen with two characters. There is a backslash and a character. And we use this character to introduce the string. How much does web development use? I will say very less. It is very less used in real world projects. But you should know this is a program. There are some properties of string and some methods. Like if I show you here. Suppose I have made a string named Harry. So I have made a string named A is equal to Harry. I will do one thing. I will write a new string. I will write let B is equal to. And I will write Shivam. So I have written A is equal to Shivam. Now I will go here. I will case this whole string. So I will lock console. And I will uppercase B. This is how two uppercase functions work. I will run this. So this will be converted to uppercase. Similarly, there is a function to convert this to lower case. In fact, you will write B. Something like this. So you will get to see many functions. Which you can use. Now you see here that I can do two lower cases. And as I did two lower cases. This will be converted to lower case. And if you forget which function this function is. Now I have done uppercase. And then I have done lower case. I will run this again. Shivam and this is small. So uppercase and lower case. If I will do dot length. I will do B. So I don't need function. I will write this length. This is a property. This is a function. So to run this function. You have to run brackets. And if I want to get a value. I will have to remember that. If you want length. You don't need parenthesis here. But if you want to run two uppercase and two lower case. You need parenthesis. So this is it. Now we will see. How you can slice this string. If I want to get all characters from 2 to 4. And if I don't have four included. So I can use dot slice method. This is something that you are going to use a lot. So I will say B. So I will say B. So I will say 1.5. Or 1.4. So what will happen? You can mark it from 0. It is 0. It is 2. It is 4. So what will happen? That hiv will get output. So you see this output is here. If I do it up to 1 to 5. So. hiv will get output. So what will happen? So this is what you should know. Now you see here. If I give only one number. Then it will take the whole string. If I say dot slice. And give it 1 to 1.5. So what will happen? It will give all characters from 1 to 1. 1 here is index. So from 1 index to 5. It will take all characters. Like you saw. I will write name is equal to Harry. And after this I want to replace. So I can do it. Or if I want to replace. I will say console.log. And I will say replace. And I want to replace. SH. And I want to replace. 7.7. I want to replace. So you see print. 7.7 IVAM. So whatever I want to replace. It will be replaced. Now I will show you one thing. So what will happen? So if there are two occurrences. Then first occurrence will be replaced. You have to remember this. First occurrence will be replaced. Both occurrences are not replaced. So you have to remember this. Then you can concatenate the two strings. You can say make a new string. The name 1 and name 2 concat. You can add more strings. So here you see. If I write console.log. And I say b.concat And I say a. So I will do this. And if I run it. SH. So both concatenate. I want to concatenate with a. And I want to write Aswarya. If I write Aswarya. Then you see here. And whatever you want to add. It will be added. So if you want to add someone else. You can do it. I will do Rahul. And I will do Priya. And now you see here. Shivam, SH, Harry, Aswarya, Rahul And Priya are added. So concatenate like this. And give as many strings as you want. And all of them will be concatenated. You can use plus to do this. But according to me. This is more convenient. Sometimes when you want to make a new string. And you can use plus. You can use plus to do this. You can use plus to do this. Now if you want to remove white spaces. With some strings. You will make a new string. And write name.term. So it will remove white spaces. So this is one thing. Now a very important thing. The string is immutable. So whatever I have told you. I am making a new string. You see the same string will not change. After doing so much. If I do console.log Again B Then it will be the same. That was my initial Shivam. If I remove it. Then it will be same. And if I do SH here. Once you have made a string. And the allocation is done. After that you can not change the string. You can make a new string. By using this kind of functions. This is a new string. Make a new string. B dot lower case. Make a lower case string. B. But you cannot change B. So it is called immutability. You cannot change the string. String are immutable. In order to access the character. We use the following syntax. I have already told you. And your string topic. It is a very simple topic. There are many other methods. I want you to explore. You can come to any web page. You can write B is equal to Rohan. I write normal Rohan. If I write B dot. You can see all these functions. Carr at function. If I write 0. What it does? Which character it is. It tells. If I write Carr at 1 1 0. It is blanking me. It means there is no character on 1 1 0. There are many other functions. You can explore. Like this. This is an index of function. Now I want you to tell me the index of HA. I want to ask this. So HA index is 2. So here you see 0 1 2. It starts with 2 HA. So it will tell you the index of HA. So if this is not there. Like here Z Z. Which is not in this. It returns minus 1. So there are many functions. Which you can find out. By doting. Or you will google. Like you want to know. How to replace a character in a string. You will get this replace function on stack overflow. Then you will remember. I used this function. So you will simply hit B dot in your VS code. And you will see which one was which one. Which one was which one. Ends width. Like you can understand in the end. Or not. So it starts with. So I want to know. What is B. It starts with. It starts with. It starts with. I will tap it. And I want to see. Is it starting with RO. So it is true. And if I write. Is it starting with AN or false. But if I say ends. Then it is true. Because this string ends with AN. So there are many functions. Which you can use. Do you need to remember all functions. No. Never. Practice. Do so much work. Make money. And in that process you will learn. Or you will make more money. Because you will get this in RTA. Where a junior developer. You will know how to do it. You will know how to do it. You will be lazy. But you will know how to do it. So be human. And you will enjoy life. With that said. If you have not done this playlist. Then do access it. Or click on the book. Or click on the save. And I will update the code. That is all for this video. Thank you so much for watching this video. Please subscribe to this channel."
+}

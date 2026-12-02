@@ -1,0 +1,439 @@
+{
+    "chunks": [
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 0.0,
+            "end": 28.6,
+            "text": " In today's video, I will show you guys the solution to exercise 15.  How to solve this problem and how to give a shout out to the one who solved it.  Let's go to the computer screen.  Let's roll the intro.  The first thing we are going to do is to understand the problem and then solve it."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 28.700000000000003,
+            "end": 60.0,
+            "text": " I will copy the 91 folder and show you how to make it.  You can also open the folder by clicking the shift right click and then open the vscode.  I told you that you have to make the extension of the files.  After that, you can make new files.  I have made this .pdf file."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 60.0,
+            "end": 85.0,
+            "text": " I know that this is not a valid image file.  I will send the file to the computer and then I will come back.  I have copied some files and basically I have to make a Node.js program.  First of all, I will use the FS model.  I will write import FS and first of all, let's make it NPA minute."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 85.0,
+            "end": 100.0,
+            "text": " It is a little better.  NPA minute minus Y is initialized by doing NPM project.  It is better.  I will make the type module in the package.json.  I will make the type module."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 100.0,
+            "end": 117.0,
+            "text": " I will not make the module common.  Common.js is default.  I will write the form of the import FS from the file.  I will write the form of the import FS slash promises.  I want to use the promises."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 117.0,
+            "end": 134.0,
+            "text": " I will write the form of the import FS.  Sometimes you will have to do something wrong.  You will write the name of the wrong function and import it wrong.  It is all up to me.  I have also imported the FS."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 134.0,
+            "end": 156.0,
+            "text": " Let files is equal to FS dot.  I am getting a lot of options here.  Open dir, read dir, read dir.  If I do read dir, I will say under underscore underscore der name.  Let's see what comes after the console.lock file."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 156.0,
+            "end": 180.0,
+            "text": " I don't remember all these functions.  I have just defined the defile as being treated.  When you make a module, you don't get the dir name.  I will give the directory.  If I leave it empty, it will be a string."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 180.0,
+            "end": 198.0,
+            "text": " I will have to give the entire path.  I will copy and give it.  I will use the multi cursor functionality.  I will make the double backslash.  I will run the program."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 198.0,
+            "end": 214.0,
+            "text": " I will wait for the pending.  I have found all the files.  I will write an array here.  I will write a for loop.  You can also write a for loop."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 214.0,
+            "end": 231.0,
+            "text": " You can also write an item of.  This is not an object.  This is not an object.  I will write an object of.  I will write an object for in loop."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 231.0,
+            "end": 250.0,
+            "text": " I will write an object of.  I will write an item of files.  I will write an item of.  I will run it.  The list of all the items has started."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 250.0,
+            "end": 272.0,
+            "text": " I will write let extensions is equal to.  I will write if.  If this directory does not exist.  I want to see if this directory exists or not.  I will google it."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 272.0,
+            "end": 288.0,
+            "text": " If directory exists fs module.  Is there any way to check if a directory exists in node.  Let's see.  We can use this.  fs.exists is not there."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 288.0,
+            "end": 307.0,
+            "text": " There is no method for fs promises.  Which is not a good news.  How to know if a directory exists or not.  fs from fs.  I will remove fs promises and import fs."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 307.0,
+            "end": 327.0,
+            "text": " import fs from fs.  I will write fsn.  I will write fs normal.  fsn.exist.sync.  Let extension is equal to."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 327.0,
+            "end": 346.0,
+            "text": " I will write item.split.  I will take the last item.  How to take last item array.  I will write item.split length minus 1.  I will write last item."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 346.0,
+            "end": 362.0,
+            "text": " I will write last item.  I will write console.log.  I will show you ext.  I will leave it like this.  And here psd,svg,pdf,a."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 362.0,
+            "end": 377.0,
+            "text": " If this directory exists.  If this directory exists.  If this directory exists.  You will not make it.  You will make fs.mkdir."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 377.0,
+            "end": 393.0,
+            "text": " You will make it.  If it does not exist.  Move the file to this directory.  I will run it.  It is not defined."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 393.0,
+            "end": 408.0,
+            "text": " What is this?  Exit ext.  Let's run and see.  If this directory exists.  I will move it."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 408.0,
+            "end": 423.0,
+            "text": " I will write fs.mkdir.  I will not copy it.  I will cut the file.  I will write fs.mkdir.  How do I move file in Node.js?"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 423.0,
+            "end": 438.0,
+            "text": " Here old path, new path, callback, fs.rename.  Here old path, new path, callback, fs.rename.  fs.rename is the function.  The first argument is old path.  What is going to happen?"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 438.0,
+            "end": 453.0,
+            "text": " Old path is going to happen.  Our file name is going to be .ext.  It is going to be an item.  What is our new path?  Let's import the path."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 453.0,
+            "end": 468.0,
+            "text": " I will write import path from path.  I will join the path.  The folder name is .ext.  The old path is  going to be in the extension folder."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 468.0,
+            "end": 483.0,
+            "text": " Let's run and see.  Here is the argument with the string.  I have said item of files.  I have said item.  I have said item."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 483.0,
+            "end": 498.0,
+            "text": " I will string it.  Let's do it.  Here is the path argument.  Let's see where is the issue.  Let's do one thing."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 498.0,
+            "end": 513.0,
+            "text": " I have said extension is equal to this.  I have said that this is the way.  Let me format this document.  I am saying this is the way.  Let me make a tab first."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 513.0,
+            "end": 528.0,
+            "text": " Let me tell you step by step.  First I have done file is equal to.  Let me write the program.  Base path is equal to.  This is my brother base path."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 528.0,
+            "end": 543.0,
+            "text": " This is my base path.  I will write base path.  I have locked the files.  I will remove the extensions.  I will say which file is the same."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 543.0,
+            "end": 558.0,
+            "text": " Give me all the files.  I will say extension is equal to.  I have taken extension.  I have printed extension.  I have printed extension."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 558.0,
+            "end": 573.0,
+            "text": " I have said if file is present.  If directory is present.  I will not do ext.  I will do path.join.  I will do base path and ext."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 573.0,
+            "end": 588.0,
+            "text": " I will do it same here.  I will rename it.  I will do base path, ext and path.  I will do it same here.  First base path."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 588.0,
+            "end": 603.0,
+            "text": " I will rename file.  I will do it.  I will do it same here.  I have wronged the spelling of base path.  What am I doing?"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 603.0,
+            "end": 618.0,
+            "text": " What is happening?  I am getting the error.  Path argument must be of type string.  Received an instance of object.  I have connected base path."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 618.0,
+            "end": 633.0,
+            "text": " I will connect it.  I have done it.  I have got another error.  What is the problem?  I have moved all the nodes."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 633.0,
+            "end": 648.0,
+            "text": " Let's open the folders.  I have got all the exe files.  I have to add JS exception.  I will not do JavaScript files.  I have my program in JavaScript."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 648.0,
+            "end": 663.0,
+            "text": " I will not do in JS exception.  Let's do it.  I will output this file.  I will not output JS or JS.  I will try to output JS."
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 663.0,
+            "end": 680.6,
+            "text": " I have to make sure JS and JS also move.  I will keep that in mind.  Here index.js is our index.js.  Here index.js is our index.js.  and here you can see index.js is correct"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 681.8,
+            "end": 710.74,
+            "text": " so here we will rename it only then move the file to the directory if it's not a json file  and here I will write if and and  ext is not equals to js  ext should not be equals to js  and ext should not be equals to json"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 710.74,
+            "end": 725.74,
+            "text": " now let's see if it works or not  and what is happening?  we can't rename it  okay I see  so we know what to do"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 725.74,
+            "end": 742.44,
+            "text": " we will not rename all the files  let me show you something  and here I will write running for  and here I will write item  so it is running for these folders"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 742.44,
+            "end": 757.44,
+            "text": " it says running for exe  and now when it runs for webp  now it says file already exists  which file already exists  file already exists"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 757.6400000000001,
+            "end": 774.6400000000001,
+            "text": " and here I will write one more check  and it says item.split.length should be greater than 1  it should not be a folder  and now I will write it  and what should I write?"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 774.6400000000001,
+            "end": 789.84,
+            "text": " so let me explain what I am doing  so I will write one more check  and it says extension should not be equals to json  length should not be greater than 1  and not a folder"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 789.84,
+            "end": 804.84,
+            "text": " if it is like this  then I can do one thing  if it is like this  then do this  so I will write item.console.log"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 804.84,
+            "end": 820.0400000000001,
+            "text": " and I will document it  and when all these conditions meet  now let's check if this folder is present  if this folder is present  then we will rename it"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 820.0400000000001,
+            "end": 835.0400000000001,
+            "text": " and if this folder is not present  then we will rename it  and this should definitely work  so I am happy that this is working  so here I will bring a lot of clatters"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 835.0400000000001,
+            "end": 850.24,
+            "text": " I have a lot of clatters  so I have brought some clatters  and I will delete this folder  and after deleting it  as soon as I will run it"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 850.24,
+            "end": 865.24,
+            "text": " it will run all the files  and it will clear this clatter  so all my files are arranged except my js files and json files  so my jpg files are all on one side  my mp4 files are all on one side"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 865.44,
+            "end": 880.44,
+            "text": " so this is how I arranged all my files  which is amazing  so this was the solution of our exercise  and let's see how much people have solved  so one thing is that"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 880.44,
+            "end": 895.6400000000001,
+            "text": " it takes a lot of time to scroll  and the other thing is that very few people write sigma batch OP  and very few people are taking interest  because the video of the ending is coming  but many people have accepted it"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 895.6400000000001,
+            "end": 910.6400000000001,
+            "text": " so I will turn off the camera  and now I will shoutout you  so best to shoutout Adi Raj  to shoutout Anshans Suhagia  to shoutout Sonu Baira"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 910.6400000000001,
+            "end": 925.84,
+            "text": " to shoutout Faxface  to shoutout Rakesh  to shoutout the people who will like this pushup  don't ask questions  to shoutout Narendra Mahato"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 925.84,
+            "end": 940.84,
+            "text": " to shoutout Amit Kumar  to shoutout Aditya Gopta  to shoutout Amit Kumar  to shoutout Shahid Rishi  to shoutout Kabir Sutar"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 940.84,
+            "end": 956.0400000000001,
+            "text": " I will only see the solution  and challenge accepted  ok no problem  random source dir  source folder"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 956.0400000000001,
+            "end": 971.0400000000001,
+            "text": " target dir  read file sync  part.join  stat sync.is file  extension"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 971.0400000000001,
+            "end": 984.24,
+            "text": " main dir path is equal to this  this looks good to me  amazing  Gautam Roy to shoutout  Saksham Singh to shoutout"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 984.24,
+            "end": 999.24,
+            "text": " Shivansh Mathur to shoutout  why do I feel he has put a copy on it  this is not good  but if you haven't done it  this is the solution"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 999.24,
+            "end": 1014.44,
+            "text": " I will conclude this video  if you haven't accessed the playlists  access the playlists of Sigma batch  and do one thing  go to the first video and give a review"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 1014.44,
+            "end": 1029.44,
+            "text": " and tell them  how is this course  those who take it lightly  or don't watch it for free  please give a review"
+        },
+        {
+            "number": "93",
+            "title": "Exercise 15 & Solution & Shoutouts",
+            "start": 1029.44,
+            "end": 1031.64,
+            "text": " next time"
+        }
+    ],
+    "text": " In today's video, I will show you guys the solution to exercise 15. How to solve this problem and how to give a shout out to the one who solved it. Let's go to the computer screen. Let's roll the intro. The first thing we are going to do is to understand the problem and then solve it. I will copy the 91 folder and show you how to make it. You can also open the folder by clicking the shift right click and then open the vscode. I told you that you have to make the extension of the files. After that, you can make new files. I have made this .pdf file. I know that this is not a valid image file. I will send the file to the computer and then I will come back. I have copied some files and basically I have to make a Node.js program. First of all, I will use the FS model. I will write import FS and first of all, let's make it NPA minute. It is a little better. NPA minute minus Y is initialized by doing NPM project. It is better. I will make the type module in the package.json. I will make the type module. I will not make the module common. Common.js is default. I will write the form of the import FS from the file. I will write the form of the import FS slash promises. I want to use the promises. I will write the form of the import FS. Sometimes you will have to do something wrong. You will write the name of the wrong function and import it wrong. It is all up to me. I have also imported the FS. Let files is equal to FS dot. I am getting a lot of options here. Open dir, read dir, read dir. If I do read dir, I will say under underscore underscore der name. Let's see what comes after the console.lock file. I don't remember all these functions. I have just defined the defile as being treated. When you make a module, you don't get the dir name. I will give the directory. If I leave it empty, it will be a string. I will have to give the entire path. I will copy and give it. I will use the multi cursor functionality. I will make the double backslash. I will run the program. I will wait for the pending. I have found all the files. I will write an array here. I will write a for loop. You can also write a for loop. You can also write an item of. This is not an object. This is not an object. I will write an object of. I will write an object for in loop. I will write an object of. I will write an item of files. I will write an item of. I will run it. The list of all the items has started. I will write let extensions is equal to. I will write if. If this directory does not exist. I want to see if this directory exists or not. I will google it. If directory exists fs module. Is there any way to check if a directory exists in node. Let's see. We can use this. fs.exists is not there. There is no method for fs promises. Which is not a good news. How to know if a directory exists or not. fs from fs. I will remove fs promises and import fs. import fs from fs. I will write fsn. I will write fs normal. fsn.exist.sync. Let extension is equal to. I will write item.split. I will take the last item. How to take last item array. I will write item.split length minus 1. I will write last item. I will write last item. I will write console.log. I will show you ext. I will leave it like this. And here psd,svg,pdf,a. If this directory exists. If this directory exists. If this directory exists. You will not make it. You will make fs.mkdir. You will make it. If it does not exist. Move the file to this directory. I will run it. It is not defined. What is this? Exit ext. Let's run and see. If this directory exists. I will move it. I will write fs.mkdir. I will not copy it. I will cut the file. I will write fs.mkdir. How do I move file in Node.js? Here old path, new path, callback, fs.rename. Here old path, new path, callback, fs.rename. fs.rename is the function. The first argument is old path. What is going to happen? Old path is going to happen. Our file name is going to be .ext. It is going to be an item. What is our new path? Let's import the path. I will write import path from path. I will join the path. The folder name is .ext. The old path is going to be in the extension folder. Let's run and see. Here is the argument with the string. I have said item of files. I have said item. I have said item. I will string it. Let's do it. Here is the path argument. Let's see where is the issue. Let's do one thing. I have said extension is equal to this. I have said that this is the way. Let me format this document. I am saying this is the way. Let me make a tab first. Let me tell you step by step. First I have done file is equal to. Let me write the program. Base path is equal to. This is my brother base path. This is my base path. I will write base path. I have locked the files. I will remove the extensions. I will say which file is the same. Give me all the files. I will say extension is equal to. I have taken extension. I have printed extension. I have printed extension. I have said if file is present. If directory is present. I will not do ext. I will do path.join. I will do base path and ext. I will do it same here. I will rename it. I will do base path, ext and path. I will do it same here. First base path. I will rename file. I will do it. I will do it same here. I have wronged the spelling of base path. What am I doing? What is happening? I am getting the error. Path argument must be of type string. Received an instance of object. I have connected base path. I will connect it. I have done it. I have got another error. What is the problem? I have moved all the nodes. Let's open the folders. I have got all the exe files. I have to add JS exception. I will not do JavaScript files. I have my program in JavaScript. I will not do in JS exception. Let's do it. I will output this file. I will not output JS or JS. I will try to output JS. I have to make sure JS and JS also move. I will keep that in mind. Here index.js is our index.js. Here index.js is our index.js. and here you can see index.js is correct so here we will rename it only then move the file to the directory if it's not a json file and here I will write if and and ext is not equals to js ext should not be equals to js and ext should not be equals to json now let's see if it works or not and what is happening? we can't rename it okay I see so we know what to do we will not rename all the files let me show you something and here I will write running for and here I will write item so it is running for these folders it says running for exe and now when it runs for webp now it says file already exists which file already exists file already exists and here I will write one more check and it says item.split.length should be greater than 1 it should not be a folder and now I will write it and what should I write? so let me explain what I am doing so I will write one more check and it says extension should not be equals to json length should not be greater than 1 and not a folder if it is like this then I can do one thing if it is like this then do this so I will write item.console.log and I will document it and when all these conditions meet now let's check if this folder is present if this folder is present then we will rename it and if this folder is not present then we will rename it and this should definitely work so I am happy that this is working so here I will bring a lot of clatters I have a lot of clatters so I have brought some clatters and I will delete this folder and after deleting it as soon as I will run it it will run all the files and it will clear this clatter so all my files are arranged except my js files and json files so my jpg files are all on one side my mp4 files are all on one side so this is how I arranged all my files which is amazing so this was the solution of our exercise and let's see how much people have solved so one thing is that it takes a lot of time to scroll and the other thing is that very few people write sigma batch OP and very few people are taking interest because the video of the ending is coming but many people have accepted it so I will turn off the camera and now I will shoutout you so best to shoutout Adi Raj to shoutout Anshans Suhagia to shoutout Sonu Baira to shoutout Faxface to shoutout Rakesh to shoutout the people who will like this pushup don't ask questions to shoutout Narendra Mahato to shoutout Amit Kumar to shoutout Aditya Gopta to shoutout Amit Kumar to shoutout Shahid Rishi to shoutout Kabir Sutar I will only see the solution and challenge accepted ok no problem random source dir source folder target dir read file sync part.join stat sync.is file extension main dir path is equal to this this looks good to me amazing Gautam Roy to shoutout Saksham Singh to shoutout Shivansh Mathur to shoutout why do I feel he has put a copy on it this is not good but if you haven't done it this is the solution I will conclude this video if you haven't accessed the playlists access the playlists of Sigma batch and do one thing go to the first video and give a review and tell them how is this course those who take it lightly or don't watch it for free please give a review next time"
+}

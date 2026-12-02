@@ -1,0 +1,369 @@
+{
+    "chunks": [
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 0.0,
+            "end": 18.88,
+            "text": " In this video, I will tell you what are the IDN classes.  The concept of IDN classes is one of the concepts that are very confusing.  In fact, when I was learning HTML in my early days, I was very confused in the IDN classes.  ID means unique identifier.  If you give an ID to an element, you will not give it to another element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 18.88,
+            "end": 41.84,
+            "text": " But the meaning of the class is that if you want to give a multiple element,  you will give it multiple classes.  For example, you can give a class called red, a div, and a form.  Similarly, you can give an article and a header tag of bg red.  Do like this video because we will go into the computer screen and we will see these things very closely."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 41.84,
+            "end": 68.52000000000001,
+            "text": " Let's roll the intro.  Alright guys, I am back.  If you have not accessed the Sigma Web Development course, then access the playlist.  Click here to save the file and the source code is also being uploaded.  Now I will come here quickly in the folder and make a folder of video number 9."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 68.52000000000001,
+            "end": 89.11999999999999,
+            "text": " I will make a folder of video 9.  I will write video 9 and after making the folder of video 9, I will try to click shift and open with code.  You can see that this is open in BS code.  I will write index.html here, I will put exclamation mark and enter.  Now I will tell you what are the ID and classes."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 89.11999999999999,
+            "end": 109.64,
+            "text": " You will have a basic card or not.  If you do not have any ID, then you will have no ID.  Do not write in the comments that I do not have ID.  Whenever you go to any place, you have to show ID to prove your identity.  Now if you want to understand ID and classes in the restaurant, then the ID is your identity."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 109.64,
+            "end": 120.32000000000001,
+            "text": " Okay, what is your identity?  So listen to the story here.  This is John and this is Harry.  They are very good friends.  They are very good friends."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 120.32000000000001,
+            "end": 144.72,
+            "text": " They do not share their lunch and the rest are good friends.  They are not in the matter of food and they are friends in other matters.  Now you can see that John and Harry have their own basic ID.  So this is my basic number and John's basic number looks like this.  So this is John's basic number and this is my basic number."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 144.72,
+            "end": 163.12,
+            "text": " Both of us can not have the same basic number.  Or if you think that our friendship is like this, then you can start with Tania and John.  So their basic number will also be different.  And this is Tania's basic number.  This is Tania's basic number."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 163.12,
+            "end": 180.76,
+            "text": " Now, each person will have different basic numbers.  So John and Harry were friends and John became friends.  This is Tania's basic number.  None of these four numbers are the same.  If you know any of these four basic numbers, then you will understand that I have 35, 34, 5."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 180.76,
+            "end": 204.84,
+            "text": " And if I say that John and Harry will understand that I am starting with the same number.  And if I say that John and Harry are together, then you will understand that Tania is talking.  So this basic number uniquely identifies Tania, Harry, Shruti and John.  So what is this?  This is their basic number, that is their ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 204.84,
+            "end": 222.0,
+            "text": " This is the basic number that no one else will get.  Along with that, John and Harry were childhood friends and they were in the same class.  And the name of that class was class 10th.  Both of them are in the 10th class.  So, let's say that they are in the 9th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 222.0,
+            "end": 234.0,
+            "text": " And Shruti is in the 9th class.  And Tania is in the 9th class.  So, both are in the 9th class.  Tania is in the 9th class and Shruti is in the 9th class.  So, what is the class of Shruti?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 234.0,
+            "end": 247.0,
+            "text": " It can't be 9th class.  In this class, Shruti will have to study alone.  Or Harry will have to study alone in the 10th class.  And children also study in the class.  So, the class means that in one class, Harry and John are."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 247.0,
+            "end": 259.0,
+            "text": " So, can a class be a multiple of one person?  A class can be a multiple of one person.  For example, Manlo, Harry is in the 10th class.  And this goes into a tuition where this class is in the 10th class.  Manlo is also in the 10th class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 259.0,
+            "end": 269.0,
+            "text": " So, there can be more than one class.  One is in the 10th class.  And this is in the 10th class.  And along with that, Manlo is wearing a red T-shirt.  So, his class is red too."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 269.0,
+            "end": 280.0,
+            "text": " So, the class doesn't mean that he is going to study.  The class means that he is classified in this class.  Now, come here.  Let's leave John, Harry and Shruti.  Delete this."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 280.0,
+            "end": 290.0,
+            "text": " I'll zoom out and delete it.  It doesn't mean anything here.  Now, come to index.htm and understand this.  Manlo, I made a div here.  And I gave it a class of red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 290.0,
+            "end": 300.0,
+            "text": " And I made a span.  And I gave it a class of red.  I can give different elements to different classes.  Or I can give the same class.  But if I want to add an ID in any element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 300.0,
+            "end": 310.0,
+            "text": " Manlo, I added an ID in the first div.  I can add anything in the ID.  So, this is not an ID for any other element.  Because this is the basis of this element.  If the second div is also there, then I can't add it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 310.0,
+            "end": 320.0,
+            "text": " Then I have to add something else.  I added the second div.  And I write the second and write the first.  So, this is the concept of ID and classes.  Personally, I understood this very late."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 320.0,
+            "end": 330.0,
+            "text": " When I was learning Manlo,  I didn't know that ID  unilindicated the element.  And the class  can also add multiple classes in one element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 330.0,
+            "end": 340.0,
+            "text": " So, I can add multiple classes in one element.  And I can add multiple classes in one element.  And I can add one class in multiple elements.  You understand?  If I give it a red class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 340.0,
+            "end": 350.0,
+            "text": " I can give it a BGLO class.  Okay, BGLO.  I can give it a class.  And if we give a class multiple elements.  Then we add space."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 350.0,
+            "end": 360.0,
+            "text": " If I want to add multiple classes in this element.  Then what I will do?  I will write red here.  Then I will write space and write BGLO.  So, I can give multiple classes in the same element."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 360.0,
+            "end": 370.0,
+            "text": " Can I give multiple ID in the same element?  Can you ever listen to someone's 2-Adhar cards?  I don't know if anyone is making this or that.  But, it's not like that.  It's not like that."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 370.0,
+            "end": 380.0,
+            "text": " One person has one Aadhar number.  And one Aadhar number.  It can't be the same as a different person.  Okay? One person can't have multiple.  It can't be the same as a different person."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 380.0,
+            "end": 390.0,
+            "text": " But, the class.  If I say, which color t-shirt you wear.  Or, you can wear a red t-shirt.  It's not a problem.  If you go on the road."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 390.0,
+            "end": 400.0,
+            "text": " And if you like the arm,  or the shoulder,  or the shoulder,  then consider it as banana class.  Or, it's in the grapes class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 400.0,
+            "end": 410.0,
+            "text": " In the mango class.  So, we can classify in one class.  And we can give one class to different elements.  So, I hope you understood this.  Now, I will write CSS here."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 410.0,
+            "end": 420.0,
+            "text": " And don't say that you are not studying CSS.  What I am writing in CSS right now.  I mean, you should understand it.  In the style.css.  But, I am trying to make a point."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 420.0,
+            "end": 430.0,
+            "text": " I will click here.  And here, the preview of this is seen in this way.  First and second.  I will show you one thing.  The class is in CSS. How do we target it?"
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 430.0,
+            "end": 440.0,
+            "text": " We will dot it.  And hash first div.  Hash means ID. Dot means class.  Okay?  If I say, the first div."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 440.0,
+            "end": 450.0,
+            "text": " Color the background of it red.  Okay? So, if you color the background red.  Then, it will be the background color red.  Okay? These are the selectors in CSS.  And now, I don't want to confuse you."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 450.0,
+            "end": 460.0,
+            "text": " And I can comment in CSS like this.  Okay? But, we will study all these things.  Now, what I will do after dot red.  I will write background color red here.  And along with that, what I will do in dot bglo."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 460.0,
+            "end": 470.0,
+            "text": " Dot bglo is my.  I have to dot.  Dot means class.  It means class bglo.  And I will yellow the background color."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 470.0,
+            "end": 480.0,
+            "text": " So, I will color it.  Dot red means color red.  Look, its color red.  And the background color yellow.  So, you can use it like this."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 480.0,
+            "end": 490.0,
+            "text": " In CSS.  I hope you understood it.  Now, one thing that you have to note here.  The important thing is that the class is an attribute of the element.  This is an attribute of the class."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 490.0,
+            "end": 500.0,
+            "text": " And this is a attribute of the class.  So, what are the class elements?  No, the attributes of the elements.  Now, one more use of the ID.  I will tell you what is the use of the ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 500.0,
+            "end": 510.0,
+            "text": " If I write the coding on Wikipedia.  So, this page of Wikipedia.  I will go to some other page.  On some other page.  So, when you go to any page on Wikipedia."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 510.0,
+            "end": 520.0,
+            "text": " What can you do?  You can take the link of that particular place.  I will show you how it happens.  I go to any other page.  I scroll down."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 520.0,
+            "end": 530.0,
+            "text": " And here I will inspect the ID.  This is the ID.  So, I will copy the ID.  And if I put here the hashtag.  And this is the ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 530.0,
+            "end": 540.0,
+            "text": " Now, I will enter.  I will take it here.  You see, if I put it in the incognito.  You can scroll me and show that particular ID.  You see, by scrolling."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 540.0,
+            "end": 550.0,
+            "text": " Instead of showing me this.  It has scrolled me.  Because it wants to bring me to this ID.  So, it works in linking.  So, it is an ID."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 550.0,
+            "end": 560.0,
+            "text": " You have to remember this.  You will know that you can generate links.  You can write any link.  Like this.  You can see that as soon as I enter."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 560.0,
+            "end": 570.0,
+            "text": " I might have wronged the ID.  But you got the point.  29.29  And I will enter it.  You see, I have come down."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 570.0,
+            "end": 580.0,
+            "text": " I will open incognito.  If I reload it.  I will scroll it.  And after that, I will open the new tab.  And I will scroll it."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 580.0,
+            "end": 590.0,
+            "text": " And it will bring me to the same page.  This is the ID.  The ID is like a half card.  Class means that one person's property.  Like he likes red."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 590.0,
+            "end": 600.0,
+            "text": " Or which class he is in.  One element can be given with multiple classes.  One element can be of red color.  And the other element can be of red and background yellow.  So, red class can be put on multiple elements."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 600.0,
+            "end": 610.0,
+            "text": " You can put red class on fake element.  And in one element you can put red class.  And you can put BG yellow class.  So, I hope you understood.  So, for now, this is the end of this video."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 610.0,
+            "end": 620.0,
+            "text": " I was reading captions.  I was laughing.  I said that I will do the same.  And I laughed 5-10 times.  It was very tasty."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 620.0,
+            "end": 630.0,
+            "text": " I said, access name your village.  So, on this, access the playlist.  Access the GitHub.  Like the video.  Write the hashtag sigma batch op in the comment section."
+        },
+        {
+            "number": "9",
+            "title": "Id & Classes in HTML",
+            "start": 630.0,
+            "end": 644.0,
+            "text": " Thank you so much for watching this video.  And I will see you next time.  Bye."
+        }
+    ],
+    "text": " In this video, I will tell you what are the IDN classes. The concept of IDN classes is one of the concepts that are very confusing. In fact, when I was learning HTML in my early days, I was very confused in the IDN classes. ID means unique identifier. If you give an ID to an element, you will not give it to another element. But the meaning of the class is that if you want to give a multiple element, you will give it multiple classes. For example, you can give a class called red, a div, and a form. Similarly, you can give an article and a header tag of bg red. Do like this video because we will go into the computer screen and we will see these things very closely. Let's roll the intro. Alright guys, I am back. If you have not accessed the Sigma Web Development course, then access the playlist. Click here to save the file and the source code is also being uploaded. Now I will come here quickly in the folder and make a folder of video number 9. I will make a folder of video 9. I will write video 9 and after making the folder of video 9, I will try to click shift and open with code. You can see that this is open in BS code. I will write index.html here, I will put exclamation mark and enter. Now I will tell you what are the ID and classes. You will have a basic card or not. If you do not have any ID, then you will have no ID. Do not write in the comments that I do not have ID. Whenever you go to any place, you have to show ID to prove your identity. Now if you want to understand ID and classes in the restaurant, then the ID is your identity. Okay, what is your identity? So listen to the story here. This is John and this is Harry. They are very good friends. They are very good friends. They do not share their lunch and the rest are good friends. They are not in the matter of food and they are friends in other matters. Now you can see that John and Harry have their own basic ID. So this is my basic number and John's basic number looks like this. So this is John's basic number and this is my basic number. Both of us can not have the same basic number. Or if you think that our friendship is like this, then you can start with Tania and John. So their basic number will also be different. And this is Tania's basic number. This is Tania's basic number. Now, each person will have different basic numbers. So John and Harry were friends and John became friends. This is Tania's basic number. None of these four numbers are the same. If you know any of these four basic numbers, then you will understand that I have 35, 34, 5. And if I say that John and Harry will understand that I am starting with the same number. And if I say that John and Harry are together, then you will understand that Tania is talking. So this basic number uniquely identifies Tania, Harry, Shruti and John. So what is this? This is their basic number, that is their ID. This is the basic number that no one else will get. Along with that, John and Harry were childhood friends and they were in the same class. And the name of that class was class 10th. Both of them are in the 10th class. So, let's say that they are in the 9th class. And Shruti is in the 9th class. And Tania is in the 9th class. So, both are in the 9th class. Tania is in the 9th class and Shruti is in the 9th class. So, what is the class of Shruti? It can't be 9th class. In this class, Shruti will have to study alone. Or Harry will have to study alone in the 10th class. And children also study in the class. So, the class means that in one class, Harry and John are. So, can a class be a multiple of one person? A class can be a multiple of one person. For example, Manlo, Harry is in the 10th class. And this goes into a tuition where this class is in the 10th class. Manlo is also in the 10th class. So, there can be more than one class. One is in the 10th class. And this is in the 10th class. And along with that, Manlo is wearing a red T-shirt. So, his class is red too. So, the class doesn't mean that he is going to study. The class means that he is classified in this class. Now, come here. Let's leave John, Harry and Shruti. Delete this. I'll zoom out and delete it. It doesn't mean anything here. Now, come to index.htm and understand this. Manlo, I made a div here. And I gave it a class of red. And I made a span. And I gave it a class of red. I can give different elements to different classes. Or I can give the same class. But if I want to add an ID in any element. Manlo, I added an ID in the first div. I can add anything in the ID. So, this is not an ID for any other element. Because this is the basis of this element. If the second div is also there, then I can't add it. Then I have to add something else. I added the second div. And I write the second and write the first. So, this is the concept of ID and classes. Personally, I understood this very late. When I was learning Manlo, I didn't know that ID unilindicated the element. And the class can also add multiple classes in one element. So, I can add multiple classes in one element. And I can add multiple classes in one element. And I can add one class in multiple elements. You understand? If I give it a red class. I can give it a BGLO class. Okay, BGLO. I can give it a class. And if we give a class multiple elements. Then we add space. If I want to add multiple classes in this element. Then what I will do? I will write red here. Then I will write space and write BGLO. So, I can give multiple classes in the same element. Can I give multiple ID in the same element? Can you ever listen to someone's 2-Adhar cards? I don't know if anyone is making this or that. But, it's not like that. It's not like that. One person has one Aadhar number. And one Aadhar number. It can't be the same as a different person. Okay? One person can't have multiple. It can't be the same as a different person. But, the class. If I say, which color t-shirt you wear. Or, you can wear a red t-shirt. It's not a problem. If you go on the road. And if you like the arm, or the shoulder, or the shoulder, then consider it as banana class. Or, it's in the grapes class. In the mango class. So, we can classify in one class. And we can give one class to different elements. So, I hope you understood this. Now, I will write CSS here. And don't say that you are not studying CSS. What I am writing in CSS right now. I mean, you should understand it. In the style.css. But, I am trying to make a point. I will click here. And here, the preview of this is seen in this way. First and second. I will show you one thing. The class is in CSS. How do we target it? We will dot it. And hash first div. Hash means ID. Dot means class. Okay? If I say, the first div. Color the background of it red. Okay? So, if you color the background red. Then, it will be the background color red. Okay? These are the selectors in CSS. And now, I don't want to confuse you. And I can comment in CSS like this. Okay? But, we will study all these things. Now, what I will do after dot red. I will write background color red here. And along with that, what I will do in dot bglo. Dot bglo is my. I have to dot. Dot means class. It means class bglo. And I will yellow the background color. So, I will color it. Dot red means color red. Look, its color red. And the background color yellow. So, you can use it like this. In CSS. I hope you understood it. Now, one thing that you have to note here. The important thing is that the class is an attribute of the element. This is an attribute of the class. And this is a attribute of the class. So, what are the class elements? No, the attributes of the elements. Now, one more use of the ID. I will tell you what is the use of the ID. If I write the coding on Wikipedia. So, this page of Wikipedia. I will go to some other page. On some other page. So, when you go to any page on Wikipedia. What can you do? You can take the link of that particular place. I will show you how it happens. I go to any other page. I scroll down. And here I will inspect the ID. This is the ID. So, I will copy the ID. And if I put here the hashtag. And this is the ID. Now, I will enter. I will take it here. You see, if I put it in the incognito. You can scroll me and show that particular ID. You see, by scrolling. Instead of showing me this. It has scrolled me. Because it wants to bring me to this ID. So, it works in linking. So, it is an ID. You have to remember this. You will know that you can generate links. You can write any link. Like this. You can see that as soon as I enter. I might have wronged the ID. But you got the point. 29.29 And I will enter it. You see, I have come down. I will open incognito. If I reload it. I will scroll it. And after that, I will open the new tab. And I will scroll it. And it will bring me to the same page. This is the ID. The ID is like a half card. Class means that one person's property. Like he likes red. Or which class he is in. One element can be given with multiple classes. One element can be of red color. And the other element can be of red and background yellow. So, red class can be put on multiple elements. You can put red class on fake element. And in one element you can put red class. And you can put BG yellow class. So, I hope you understood. So, for now, this is the end of this video. I was reading captions. I was laughing. I said that I will do the same. And I laughed 5-10 times. It was very tasty. I said, access name your village. So, on this, access the playlist. Access the GitHub. Like the video. Write the hashtag sigma batch op in the comment section. Thank you so much for watching this video. And I will see you next time. Bye."
+}

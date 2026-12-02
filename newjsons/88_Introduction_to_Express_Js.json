@@ -1,0 +1,957 @@
+{
+    "chunks": [
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 0.0,
+            "end": 15.0,
+            "text": " Guys, from today's video, we will learn to learn ExpressJS.  ExpressJS is a framework for web development with the help of NodeJS.  With the help of Express, you can make production level web applications.  We will see in this video.  Like this video."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 15.0,
+            "end": 35.0,
+            "text": " And write a Javascript O in the comment section.  Let's go to the computer screen.  Let's roll the intro.  So guys, I have made a folder here in the name of Video88.  And here I have opened it in NodeJS."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 35.0,
+            "end": 51.0,
+            "text": " Now, first of all, I will tell you the agenda of today's video.  So, first of all, we will see what Express is.  And most importantly, we will see why we should use Express.  Because if you are using anything, then you should know why you should use it.  We have made a basic server of NodeJS."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 51.0,
+            "end": 63.0,
+            "text": " We had seen it on NodeJS.dev.  We had said that we can make a server with the help of NodeJS.  We had said that there is a package named HTTP.  Which helps you in making a server.  It is very good."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 63.0,
+            "end": 76.0,
+            "text": " And here I will run it and click here.  So, you see that I am getting this file in the name of Hello World.  Why are you getting it?  Because in the code, it is written that  Start a server using HTTP module."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 76.0,
+            "end": 85.0,
+            "text": " And send Hello World.  Then we had said that if I do Hello World 2,  then it will not look like Hello World 2 here.  After reloading, see, it is not visible.  Why is it not visible?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 85.0,
+            "end": 97.0,
+            "text": " Because our server automatically restart.  Now, because our server automatically does not restart,  we have to manually do it.  Then we talked about why we will manually do it so many times.  We will be worried and then I have done Hello World 23."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 97.0,
+            "end": 105.0,
+            "text": " Then who will restart it again and again?  So, will we restart it?  Who solved this problem?  Nodemon.  So, we have run npm i"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 105.0,
+            "end": 119.0,
+            "text": " We have run minus minus global nodemon  which means globally, for all the projects,  we will get nodemon in any npm project.  Now, I will initialize this directory as an npm project.  I will write npm-y."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 119.0,
+            "end": 132.0,
+            "text": " npm-y does not ask questions and  fails some default values and quickly  makes a package.json from the root.  We also saw this.  And we saw that if we do nodemon main.js,"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 132.0,
+            "end": 143.0,
+            "text": " then the main.js will automatically restart.  Now, we will get the server.  Where did I go? Here.  So, I will restart and get server 23.  I will do score 231."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 143.0,
+            "end": 153.0,
+            "text": " I will restart whatever I do.  So, this was a very good thing.  Now, it is very good.  Why should we use Express?  We have to use Express."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 153.0,
+            "end": 165.0,
+            "text": " Even if we are working,  we will use html content.  We saw that we will use html content.  I will write h1 and h1 here.  You understand that we did not do it in the previous video."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 165.0,
+            "end": 175.0,
+            "text": " And I will do text.html.  So, here this html file will come.  So, why should we not use this?  Why should I go to express.js and  learn express.js?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 175.0,
+            "end": 188.0,
+            "text": " Express.js is a web framework.  It is made to make websites.  The capabilities of the HTTP package are limited.  Like you cannot serve static files.  You have to implement security from the beginning."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 188.0,
+            "end": 198.0,
+            "text": " How many times you will write code?  How will you manage things after making a server?  Get request, post request.  You have to write a custom code to handle all this.  Who will do this?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 198.0,
+            "end": 209.0,
+            "text": " That is why Express is made.  This is the framework.  So, you understood why we have to use Express.  So, we will install Express.  I want to install Express."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 209.0,
+            "end": 220.0,
+            "text": " So, I will simply write npmixpress.js.  Sorry, I will write express.  npmixpress.js.  I will write it like this.  Express will be installed."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 220.0,
+            "end": 230.0,
+            "text": " Express updates very quickly.  It will be updated in the 5th version.  The changes are minor.  Let me tell you.  There are minor changes."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 230.0,
+            "end": 240.0,
+            "text": " Like res.send.f, capital F.  Things are improved.  What are the changes?  You can come here and go to guide.  You can come to express.js."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 240.0,
+            "end": 251.0,
+            "text": " It is in beta.  But it will be the default version.  There are very small changes.  I want to use the stable version of Express 4.  There is no difference."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 251.0,
+            "end": 259.0,
+            "text": " Let me tell you.  Why there is no difference?  Because there are minor changes.  There are not major changes.  The concept is the same."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 259.0,
+            "end": 267.0,
+            "text": " But when you watch the video,  Express 5 is here.  Express 6 is here.  Express 7 is here.  Your grandson is watching this video."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 267.0,
+            "end": 278.0,
+            "text": " Grandpa used version 4.  We are using version 224.  The concept is the same.  What do you do here?  Write npm i express at the rate 4."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 278.0,
+            "end": 291.0,
+            "text": " When you write this,  you will install version 4.  Suppose I want to install version 3.  I will install npm i express at the rate 3.  And it will automatically find the third version of express."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 291.0,
+            "end": 301.0,
+            "text": " I will do it again.  So that it installs version 4 for me.  And it has installed 4.18.2.  This is a good thing.  My express is installed."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 301.0,
+            "end": 312.0,
+            "text": " I will delete this code.  And make the minimal application of express.  First of all, I want to tell you that  we are reading this kind of framework in our life.  We have to go to its documentation."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 312.0,
+            "end": 321.0,
+            "text": " We will never remember the code.  Or if any person is telling you like this,  that is not good.  Because everything is source.  I have also learnt from somewhere."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 321.0,
+            "end": 329.0,
+            "text": " And I also refer from somewhere.  So I will tell you directly.  It will be good for you.  So I started getting in Hello word.  So I got the code of Hello word."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 329.0,
+            "end": 335.0,
+            "text": " I will copy it here.  And paste it.  And I will run it.  I am not seeing anything.  I ran it directly."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 335.0,
+            "end": 346.0,
+            "text": " Localhost on 3000.  I got to see Hello word.  Which means my express is now running.  But what exactly is this code doing?  First of all, I imported express here."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 346.0,
+            "end": 354.0,
+            "text": " Express is a very big package.  It has no idea what is inside.  If you open the node module,  there are so many dependencies.  And if you check it,"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 354.0,
+            "end": 365.0,
+            "text": " this HTTP is using all these packages.  It is using all these packages.  Behind the hood is using all these packages.  You see, there are so many packages.  Behind the hood is using all these packages."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 365.0,
+            "end": 375.0,
+            "text": " So we imported this express package.  And then we said that the app is equal to express.  That means we defined an app.  We chose a port.  We can choose 3000 or 5000."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 375.0,
+            "end": 381.0,
+            "text": " You can choose 3000 only.  Keep things consistent.  Which I am using.  You can use it.  And here app.get."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 381.0,
+            "end": 391.0,
+            "text": " After slash, we write a handler.  So app.get is saying that  whenever there is a request on this path,  run this handler.  So syntax looks something like this."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 391.0,
+            "end": 400.0,
+            "text": " I want to show you.  app.get  and app.post  and app.put  Now I will tell you what is it."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 400.0,
+            "end": 412.0,
+            "text": " I will tell you in a while.  Delete, get, post, put and delete.  So I am saying that the first argument here  is path, second is handler.  So path and handler."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 412.0,
+            "end": 420.0,
+            "text": " This is a function.  This is an argument.  You can make it a function.  You can write an argument directly.  So we gave this function."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 420.0,
+            "end": 431.0,
+            "text": " This function takes a request and a response object.  And finally we said send the hello word.  As I told you.  I will use node mode.  So that my server will restart."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 431.0,
+            "end": 438.0,
+            "text": " As I change it.  I will do hello word 2.  So here hello word 2 will come.  So this is the basics.  The basics of express."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 438.0,
+            "end": 445.0,
+            "text": " You can run the app like this.  What is get request?  What is the post request?  See, get request is different.  Whenever you put anything in the browser."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 445.0,
+            "end": 460.0,
+            "text": " Like I will enter 127.0.0.13000.  So this is get request.  By default, get request is only done in the browser.  And if you want to hit the post request.  Then you can make an HTML file and hit the post request."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 460.0,
+            "end": 473.0,
+            "text": " Or you can use a tool like postman.  But I will show you the post request from the HTML file.  So that you will get a good idea.  So in the coming videos, we will do all these things.  For now, we will stick to the agenda."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 473.0,
+            "end": 482.0,
+            "text": " Next topic is wide node mode.  Which I covered.  The fourth version of express.  Which I have installed.  Now I will talk about request parameters and queries."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 482.0,
+            "end": 490.0,
+            "text": " So see, I am making an app.  I am making a blog from the letter.  So what will I do?  I will make some pages.  I will say app.get slash."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 490.0,
+            "end": 496.0,
+            "text": " There will be something on slash.  App.get slash about.  There will be about page.  App.get slash.  Contact."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 496.0,
+            "end": 512.0,
+            "text": " There will be contact page.  I will write contact and document the format.  Things will be beautified.  After this, I will write app.get and slash blog.  I will update the blog."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 512.0,
+            "end": 522.0,
+            "text": " I will write hello blog.  I have written hello blog.  I have written hello contact me.  I will write about us.  And look below."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 522.0,
+            "end": 530.0,
+            "text": " Look below.  This is restarting.  Why is it restarting?  Because it is using nodemon.  Nodemon is used in this world."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 530.0,
+            "end": 539.0,
+            "text": " So that it can restart the server.  We don't have to manually do it.  I will say hello again.  And I will show you all the endpoints.  So I will go to slash about."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 539.0,
+            "end": 547.0,
+            "text": " And you will see.  These endpoints will work.  So localhost slash about.  And look, about us.  I will contact slash."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 547.0,
+            "end": 552.0,
+            "text": " Hello contact me.  I will hurry.  I cannot get.  This error came.  What is this?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 552.0,
+            "end": 562.0,
+            "text": " You didn't tell me what to do.  You didn't tell me.  So this is it.  So I hope you understood something.  Now what is it?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 562.0,
+            "end": 575.0,
+            "text": " We will check the other endpoints.  And here there is nothing in blogs.  I have written hello blog.  So far everything is correct.  Now you will say."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 575.0,
+            "end": 581.0,
+            "text": " Tell me something.  I will write my blog.  Yes, I will write.  I agree with you.  You will write your blogs."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 581.0,
+            "end": 593.0,
+            "text": " So how will I write it?  I will write a blog.  I will write hello JavaScript.  I will write anything.  I will write hello intro to jse."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 593.0,
+            "end": 607.0,
+            "text": " Or I will write logic to fetch intro to jse.  From the DB.  Something like that.  Now I have written another blog.  I will not write one blog."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 607.0,
+            "end": 616.0,
+            "text": " When the blog is open.  So you will not write one.  I will write intro to python.  Write intro to python.  And you will write hello here."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 616.0,
+            "end": 628.0,
+            "text": " Here I will show python.  Or I will connect with database.  And show python.  Wait a minute.  What should I make such endpoints?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 628.0,
+            "end": 634.0,
+            "text": " In my file.  There will be 2300 lines.  I made blogs like this.  Plus.  Is this maintainable?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 634.0,
+            "end": 643.0,
+            "text": " Absolutely not.  Should there be data in source code?  No.  Should there be so many endpoints?  This is the reason to use express."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 643.0,
+            "end": 652.0,
+            "text": " Express gives you such good things.  It gives you such good utilities.  You will say it is fun.  You don't need to do so much.  Now see, no one will do anything."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 652.0,
+            "end": 662.0,
+            "text": " I will not do anything.  You will write slash blog slash intro to jse.  So hello intro to jse.  After this you will write intro to python.  Intro to python."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 662.0,
+            "end": 675.0,
+            "text": " If you know here for some reason.  You write intro to mongo.  I didn't make endpoints.  But I want when we are writing logic to fetch intro to python.  That means we are going to fetch from here."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 675.0,
+            "end": 683.0,
+            "text": " Block.  And we are putting this thing after hello.  So nothing can happen that it becomes a variable.  Understand.  It becomes a variable."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 683.0,
+            "end": 690.0,
+            "text": " And after it becomes a variable.  I can use it here.  Can't it be like this?  It can.  This is beauty."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 690.0,
+            "end": 700.0,
+            "text": " So do these two.  Bye bye.  Because it is here.  Let's present.  What do we present?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 700.0,
+            "end": 710.0,
+            "text": " colon.  Slug.  That means you can write parameters.  And you can get queries.  What does this mean?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 710.0,
+            "end": 718.0,
+            "text": " You can get parameters.  You can get queries.  What is this?  This is parameter.  And I will tell you what is query."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 718.0,
+            "end": 726.0,
+            "text": " So what I will do now.  I will put a back tick here.  And I will write here.  Hello dollar slug.  And you know the syntax."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 726.0,
+            "end": 733.0,
+            "text": " If you know the JavaScript syntax.  You know this.  Now what will I do here?  I have put colon slug.  Basically I am saying."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 733.0,
+            "end": 743.0,
+            "text": " I will write here.  Now I am basically saying that this is a comment tab.  Nothing is happening.  I am saying that whatever comes here.  It will come here."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 743.0,
+            "end": 750.0,
+            "text": " It is very good.  I can get all the endpoints in one bar.  I can get it out in one bar.  I will write the mango now.  It will work."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 750.0,
+            "end": 759.0,
+            "text": " Slug is not defined.  Let me see what the problem is.  So I have written here.  Slug slash block slash slug.  And hello dollar slug."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 759.0,
+            "end": 767.0,
+            "text": " Slug is not defined.  That is what it is saying.  So this way slug will not come out.  I will write request.params.slug.  So basically what is it?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 767.0,
+            "end": 774.0,
+            "text": " Before I write request.params.slug.  I will show you that this works.  Hello intro to mango.  I have come.  Introduce to Harry."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 774.0,
+            "end": 780.0,
+            "text": " Introduce to Rohan.  Write anything.  Write the name of your neighbor here.  Whatever your neighbor is.  That will also come here."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 780.0,
+            "end": 794.0,
+            "text": " So here I have made a slug name variable.  I can give multiple values here.  Let me second here.  Hello this.  And let me write request.params.second."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 794.0,
+            "end": 803.0,
+            "text": " So here the second will also come.  So if I add some endpoints.  I have written slash intro to the neighbor.  Slash intro to.  I have written intro to."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 803.0,
+            "end": 812.0,
+            "text": " So this intro to came here.  I can make any of the variables.  In a URL.  And I can get them by doing request.params.  Requires.params is an object."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 812.0,
+            "end": 822.0,
+            "text": " Which we get.  And what is that?  In that object.  All these variables you have made in your URL.  We call them parameters."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 822.0,
+            "end": 829.0,
+            "text": " URL parameters.  You get these.  So it is very good.  And we can make variable URL.  I will remove this."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 829.0,
+            "end": 835.0,
+            "text": " I don't want the second.  I was just showing you.  If you want one more.  You can make 10 more.  You can make any number."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 835.0,
+            "end": 845.0,
+            "text": " I will show you something.  I will show you console.lock.  And I will say request.params.  Or I will just request for now.  And I will save it."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 845.0,
+            "end": 854.0,
+            "text": " And I will show you console.  So you will see as soon as I hit.  And what is here.  So this is not intro to.  I removed the second parameter."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 854.0,
+            "end": 862.0,
+            "text": " It is just one parameter.  As soon as I hit.  See what a whole.  The whole of this is here.  He has brought the whole."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 862.0,
+            "end": 867.0,
+            "text": " He has brought the whole.  What is the whole?  Request object.  What is the whole?  There are many things."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 867.0,
+            "end": 874.0,
+            "text": " There are ro headers.  Everything.  If you do the control.  If you write parameters.  Params."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 874.0,
+            "end": 882.0,
+            "text": " If you write params.  You will get this.  And query object is showing me.  And this is in my eyes.  What is this?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 882.0,
+            "end": 889.0,
+            "text": " What is this query object?  See what I told you.  Params.  Where does this come?  This comes in your URL."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 889.0,
+            "end": 897.0,
+            "text": " As variable.  Now if you have seen any website.  In which I show you Google search.  I show you Google.  I write you."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 897.0,
+            "end": 902.0,
+            "text": " Hey.  Okay.  So you see here.  Question mark.  Q is equal to hey."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 902.0,
+            "end": 910.0,
+            "text": " That is query.  Hey.  And SCA ESV is equal to hey.  And source is equal to HP.  And EI is equal to this."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 910.0,
+            "end": 919.0,
+            "text": " These are internally Google search.  Which is using back end Google search.  What is this?  They say query parameters.  If you want to send me a small data."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 919.0,
+            "end": 925.0,
+            "text": " For example.  Mode is equal to dark.  For example.  I want to render my website in dark mode.  Mode is equal to dark."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 925.0,
+            "end": 935.0,
+            "text": " Or mode is equal to light.  I want this.  So I will do question mark.  And region is equal to IN.  If I want to pass these things."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 935.0,
+            "end": 940.0,
+            "text": " In URL.  So I can do it.  If you see YouTube.  YouTube also passes.  Such arguments."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 940.0,
+            "end": 947.0,
+            "text": " Whenever you have to do.  Like time stamp.  Question mark.  T is equal to 2 3 8 seconds.  This type of."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 947.0,
+            "end": 954.0,
+            "text": " Passes YouTube.  So if you want to do that.  You can do it.  So I will show you.  Like I will hit it."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 954.0,
+            "end": 961.0,
+            "text": " And I will come back.  And I will show you.  Param.  So the query under Param.  This is the whole object."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 961.0,
+            "end": 970.0,
+            "text": " You see here.  Mode dark region IN.  So what I will do here.  This is the logic to fetch.  I have written request.params."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 970.0,
+            "end": 978.0,
+            "text": " So what will output.  Will output.  What will output.  This will output.  This object will output."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 978.0,
+            "end": 985.0,
+            "text": " I am writing for you.  So that you will get this code.  So you are easy for.  So I have written here.  And I will write."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 985.0,
+            "end": 991.0,
+            "text": " And after this.  I will make this copy.  And I am telling you what I am doing.  You will know what I am doing.  And I will write the query here."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 991.0,
+            "end": 998.0,
+            "text": " So the query will output.  It will output.  For which URL.  I will tell you which URL.  First I will update this."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 998.0,
+            "end": 1005.0,
+            "text": " I pasted this.  And I am talking about this URL.  So I will write here.  Comment.  For URL."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1005.0,
+            "end": 1014.0,
+            "text": " This.  Console.log.request.params.  I will output this.  And I will output this.  I will show you."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1014.0,
+            "end": 1024.0,
+            "text": " So I will do this.  I will clear this.  Reload.  And see slug into to the neighbor.  And mode."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1024.0,
+            "end": 1031.0,
+            "text": " Okay.  So I have not updated this.  What did I do?  I have not pasted it correctly.  Okay."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1031.0,
+            "end": 1038.0,
+            "text": " So this will output.  And this will output.  So request.query.  Which thing is it?  Question mark."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1038.0,
+            "end": 1043.0,
+            "text": " Okay.  And request.params.  What is it?  The variables we made.  Like this colon slug."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1043.0,
+            "end": 1048.0,
+            "text": " We made.  So it will be introduced into slug.  So this is what I can do.  Then I can do processing.  I can click custom logic here."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1048.0,
+            "end": 1056.0,
+            "text": " So this was request parameters.  And query parameters.  Express.  Now let's talk about static files.  How will static files be served?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1056.0,
+            "end": 1064.0,
+            "text": " So what you have to do is.  Simply come here.  And there is a section of static files.  Getting started.  So what you have to do is."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1064.0,
+            "end": 1069.0,
+            "text": " Simply put this code.  Now what is it?  What does app.use do?  If you are in a hurry.  Then I will tell you."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1069.0,
+            "end": 1078.0,
+            "text": " App.use.  It is used to use middleware.  And express.static is a built-in middleware.  Which says to make public folder public.  If I don't write this."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1078.0,
+            "end": 1088.0,
+            "text": " Then what will happen?  By the way, I will show you something.  Suppose I want to give this file to everyone.  And I write this is a public file.  I am writing this is a public file."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1088.0,
+            "end": 1095.0,
+            "text": " This is a public file.  And my server is running.  So if I write here.  Harry.txt.  Cannot get Harry.txt."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1095.0,
+            "end": 1102.0,
+            "text": " Obviously yes.  It cannot get Harry.txt.  Because if you allow.  Express.  Then you will get this file."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1102.0,
+            "end": 1108.0,
+            "text": " People will get this file.  Everyone will get this file.  Everyone will get this file.  Everyone will get this file.  Who wants to show the source code of the backend."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1108.0,
+            "end": 1116.0,
+            "text": " If you show the source code of the backend.  This means it is your fault.  This means it is a blender.  This means you have made it wrong.  And that is why they say."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1116.0,
+            "end": 1125.0,
+            "text": " Use this HTTP package.  And don't take those websites.  Express is made for this.  Express is made to make your work easier.  It is made to make production websites."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1125.0,
+            "end": 1133.0,
+            "text": " So how to distribute your users.  Harry.txt.  Make a folder called public.  You can do anything.  But keep it public."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1133.0,
+            "end": 1141.0,
+            "text": " It is standard.  And whatever you write here.  Write the name of the folder here.  But we will use public.  And put it in public."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1141.0,
+            "end": 1148.0,
+            "text": " Harry.txt.  And look at the magic.  Harry.txt is in public.  And this is a static file.  This is a public file."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1148.0,
+            "end": 1157.0,
+            "text": " Now this file is getting served.  Is package.json also getting served?  Everyone write in the comment.  Will package.json be served?  Yes or no?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1157.0,
+            "end": 1164.0,
+            "text": " Just write as much as possible.  Two interactions are very important.  Everyone write.  Will package.json also be served?  Yes or no?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1164.0,
+            "end": 1169.0,
+            "text": " Everyone write as soon as possible.  And the answer is no.  Why is it done?  I don't have the source code.  I didn't put it in public."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1169.0,
+            "end": 1175.0,
+            "text": " Yes.  If I put it in public.  I will do the circus.  It will definitely be served.  And I will put the main.js in public."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1175.0,
+            "end": 1180.0,
+            "text": " It will also be served.  But I will put it.  Why?  I will not put it.  Because this is my code."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1180.0,
+            "end": 1185.0,
+            "text": " If I put it in public.  Everyone will see it.  My back end code.  Yes.  Good."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1185.0,
+            "end": 1192.0,
+            "text": " The concept is getting cleared.  I liked it.  Now if you have not accessed the playlist.  Then access it.  And how do we work in middleware?"
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1192.0,
+            "end": 1201.0,
+            "text": " We will see in the upcoming videos.  So don't be scared.  Now look here.  You can use multiple static asset directory.  If you want to access the public file."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1201.0,
+            "end": 1208.0,
+            "text": " You can access files.  You can do multiple.  Okay.  So it was fun.  Now that's all for this video."
+        },
+        {
+            "number": "88",
+            "title": "Introduction to Express Js",
+            "start": 1208.0,
+            "end": 1237.0,
+            "text": " Thank you so much for watching this video.  And I will see you next time.  Thank you."
+        }
+    ],
+    "text": " Guys, from today's video, we will learn to learn ExpressJS. ExpressJS is a framework for web development with the help of NodeJS. With the help of Express, you can make production level web applications. We will see in this video. Like this video. And write a Javascript O in the comment section. Let's go to the computer screen. Let's roll the intro. So guys, I have made a folder here in the name of Video88. And here I have opened it in NodeJS. Now, first of all, I will tell you the agenda of today's video. So, first of all, we will see what Express is. And most importantly, we will see why we should use Express. Because if you are using anything, then you should know why you should use it. We have made a basic server of NodeJS. We had seen it on NodeJS.dev. We had said that we can make a server with the help of NodeJS. We had said that there is a package named HTTP. Which helps you in making a server. It is very good. And here I will run it and click here. So, you see that I am getting this file in the name of Hello World. Why are you getting it? Because in the code, it is written that Start a server using HTTP module. And send Hello World. Then we had said that if I do Hello World 2, then it will not look like Hello World 2 here. After reloading, see, it is not visible. Why is it not visible? Because our server automatically restart. Now, because our server automatically does not restart, we have to manually do it. Then we talked about why we will manually do it so many times. We will be worried and then I have done Hello World 23. Then who will restart it again and again? So, will we restart it? Who solved this problem? Nodemon. So, we have run npm i We have run minus minus global nodemon which means globally, for all the projects, we will get nodemon in any npm project. Now, I will initialize this directory as an npm project. I will write npm-y. npm-y does not ask questions and fails some default values and quickly makes a package.json from the root. We also saw this. And we saw that if we do nodemon main.js, then the main.js will automatically restart. Now, we will get the server. Where did I go? Here. So, I will restart and get server 23. I will do score 231. I will restart whatever I do. So, this was a very good thing. Now, it is very good. Why should we use Express? We have to use Express. Even if we are working, we will use html content. We saw that we will use html content. I will write h1 and h1 here. You understand that we did not do it in the previous video. And I will do text.html. So, here this html file will come. So, why should we not use this? Why should I go to express.js and learn express.js? Express.js is a web framework. It is made to make websites. The capabilities of the HTTP package are limited. Like you cannot serve static files. You have to implement security from the beginning. How many times you will write code? How will you manage things after making a server? Get request, post request. You have to write a custom code to handle all this. Who will do this? That is why Express is made. This is the framework. So, you understood why we have to use Express. So, we will install Express. I want to install Express. So, I will simply write npmixpress.js. Sorry, I will write express. npmixpress.js. I will write it like this. Express will be installed. Express updates very quickly. It will be updated in the 5th version. The changes are minor. Let me tell you. There are minor changes. Like res.send.f, capital F. Things are improved. What are the changes? You can come here and go to guide. You can come to express.js. It is in beta. But it will be the default version. There are very small changes. I want to use the stable version of Express 4. There is no difference. Let me tell you. Why there is no difference? Because there are minor changes. There are not major changes. The concept is the same. But when you watch the video, Express 5 is here. Express 6 is here. Express 7 is here. Your grandson is watching this video. Grandpa used version 4. We are using version 224. The concept is the same. What do you do here? Write npm i express at the rate 4. When you write this, you will install version 4. Suppose I want to install version 3. I will install npm i express at the rate 3. And it will automatically find the third version of express. I will do it again. So that it installs version 4 for me. And it has installed 4.18.2. This is a good thing. My express is installed. I will delete this code. And make the minimal application of express. First of all, I want to tell you that we are reading this kind of framework in our life. We have to go to its documentation. We will never remember the code. Or if any person is telling you like this, that is not good. Because everything is source. I have also learnt from somewhere. And I also refer from somewhere. So I will tell you directly. It will be good for you. So I started getting in Hello word. So I got the code of Hello word. I will copy it here. And paste it. And I will run it. I am not seeing anything. I ran it directly. Localhost on 3000. I got to see Hello word. Which means my express is now running. But what exactly is this code doing? First of all, I imported express here. Express is a very big package. It has no idea what is inside. If you open the node module, there are so many dependencies. And if you check it, this HTTP is using all these packages. It is using all these packages. Behind the hood is using all these packages. You see, there are so many packages. Behind the hood is using all these packages. So we imported this express package. And then we said that the app is equal to express. That means we defined an app. We chose a port. We can choose 3000 or 5000. You can choose 3000 only. Keep things consistent. Which I am using. You can use it. And here app.get. After slash, we write a handler. So app.get is saying that whenever there is a request on this path, run this handler. So syntax looks something like this. I want to show you. app.get and app.post and app.put Now I will tell you what is it. I will tell you in a while. Delete, get, post, put and delete. So I am saying that the first argument here is path, second is handler. So path and handler. This is a function. This is an argument. You can make it a function. You can write an argument directly. So we gave this function. This function takes a request and a response object. And finally we said send the hello word. As I told you. I will use node mode. So that my server will restart. As I change it. I will do hello word 2. So here hello word 2 will come. So this is the basics. The basics of express. You can run the app like this. What is get request? What is the post request? See, get request is different. Whenever you put anything in the browser. Like I will enter 127.0.0.13000. So this is get request. By default, get request is only done in the browser. And if you want to hit the post request. Then you can make an HTML file and hit the post request. Or you can use a tool like postman. But I will show you the post request from the HTML file. So that you will get a good idea. So in the coming videos, we will do all these things. For now, we will stick to the agenda. Next topic is wide node mode. Which I covered. The fourth version of express. Which I have installed. Now I will talk about request parameters and queries. So see, I am making an app. I am making a blog from the letter. So what will I do? I will make some pages. I will say app.get slash. There will be something on slash. App.get slash about. There will be about page. App.get slash. Contact. There will be contact page. I will write contact and document the format. Things will be beautified. After this, I will write app.get and slash blog. I will update the blog. I will write hello blog. I have written hello blog. I have written hello contact me. I will write about us. And look below. Look below. This is restarting. Why is it restarting? Because it is using nodemon. Nodemon is used in this world. So that it can restart the server. We don't have to manually do it. I will say hello again. And I will show you all the endpoints. So I will go to slash about. And you will see. These endpoints will work. So localhost slash about. And look, about us. I will contact slash. Hello contact me. I will hurry. I cannot get. This error came. What is this? You didn't tell me what to do. You didn't tell me. So this is it. So I hope you understood something. Now what is it? We will check the other endpoints. And here there is nothing in blogs. I have written hello blog. So far everything is correct. Now you will say. Tell me something. I will write my blog. Yes, I will write. I agree with you. You will write your blogs. So how will I write it? I will write a blog. I will write hello JavaScript. I will write anything. I will write hello intro to jse. Or I will write logic to fetch intro to jse. From the DB. Something like that. Now I have written another blog. I will not write one blog. When the blog is open. So you will not write one. I will write intro to python. Write intro to python. And you will write hello here. Here I will show python. Or I will connect with database. And show python. Wait a minute. What should I make such endpoints? In my file. There will be 2300 lines. I made blogs like this. Plus. Is this maintainable? Absolutely not. Should there be data in source code? No. Should there be so many endpoints? This is the reason to use express. Express gives you such good things. It gives you such good utilities. You will say it is fun. You don't need to do so much. Now see, no one will do anything. I will not do anything. You will write slash blog slash intro to jse. So hello intro to jse. After this you will write intro to python. Intro to python. If you know here for some reason. You write intro to mongo. I didn't make endpoints. But I want when we are writing logic to fetch intro to python. That means we are going to fetch from here. Block. And we are putting this thing after hello. So nothing can happen that it becomes a variable. Understand. It becomes a variable. And after it becomes a variable. I can use it here. Can't it be like this? It can. This is beauty. So do these two. Bye bye. Because it is here. Let's present. What do we present? colon. Slug. That means you can write parameters. And you can get queries. What does this mean? You can get parameters. You can get queries. What is this? This is parameter. And I will tell you what is query. So what I will do now. I will put a back tick here. And I will write here. Hello dollar slug. And you know the syntax. If you know the JavaScript syntax. You know this. Now what will I do here? I have put colon slug. Basically I am saying. I will write here. Now I am basically saying that this is a comment tab. Nothing is happening. I am saying that whatever comes here. It will come here. It is very good. I can get all the endpoints in one bar. I can get it out in one bar. I will write the mango now. It will work. Slug is not defined. Let me see what the problem is. So I have written here. Slug slash block slash slug. And hello dollar slug. Slug is not defined. That is what it is saying. So this way slug will not come out. I will write request.params.slug. So basically what is it? Before I write request.params.slug. I will show you that this works. Hello intro to mango. I have come. Introduce to Harry. Introduce to Rohan. Write anything. Write the name of your neighbor here. Whatever your neighbor is. That will also come here. So here I have made a slug name variable. I can give multiple values here. Let me second here. Hello this. And let me write request.params.second. So here the second will also come. So if I add some endpoints. I have written slash intro to the neighbor. Slash intro to. I have written intro to. So this intro to came here. I can make any of the variables. In a URL. And I can get them by doing request.params. Requires.params is an object. Which we get. And what is that? In that object. All these variables you have made in your URL. We call them parameters. URL parameters. You get these. So it is very good. And we can make variable URL. I will remove this. I don't want the second. I was just showing you. If you want one more. You can make 10 more. You can make any number. I will show you something. I will show you console.lock. And I will say request.params. Or I will just request for now. And I will save it. And I will show you console. So you will see as soon as I hit. And what is here. So this is not intro to. I removed the second parameter. It is just one parameter. As soon as I hit. See what a whole. The whole of this is here. He has brought the whole. He has brought the whole. What is the whole? Request object. What is the whole? There are many things. There are ro headers. Everything. If you do the control. If you write parameters. Params. If you write params. You will get this. And query object is showing me. And this is in my eyes. What is this? What is this query object? See what I told you. Params. Where does this come? This comes in your URL. As variable. Now if you have seen any website. In which I show you Google search. I show you Google. I write you. Hey. Okay. So you see here. Question mark. Q is equal to hey. That is query. Hey. And SCA ESV is equal to hey. And source is equal to HP. And EI is equal to this. These are internally Google search. Which is using back end Google search. What is this? They say query parameters. If you want to send me a small data. For example. Mode is equal to dark. For example. I want to render my website in dark mode. Mode is equal to dark. Or mode is equal to light. I want this. So I will do question mark. And region is equal to IN. If I want to pass these things. In URL. So I can do it. If you see YouTube. YouTube also passes. Such arguments. Whenever you have to do. Like time stamp. Question mark. T is equal to 2 3 8 seconds. This type of. Passes YouTube. So if you want to do that. You can do it. So I will show you. Like I will hit it. And I will come back. And I will show you. Param. So the query under Param. This is the whole object. You see here. Mode dark region IN. So what I will do here. This is the logic to fetch. I have written request.params. So what will output. Will output. What will output. This will output. This object will output. I am writing for you. So that you will get this code. So you are easy for. So I have written here. And I will write. And after this. I will make this copy. And I am telling you what I am doing. You will know what I am doing. And I will write the query here. So the query will output. It will output. For which URL. I will tell you which URL. First I will update this. I pasted this. And I am talking about this URL. So I will write here. Comment. For URL. This. Console.log.request.params. I will output this. And I will output this. I will show you. So I will do this. I will clear this. Reload. And see slug into to the neighbor. And mode. Okay. So I have not updated this. What did I do? I have not pasted it correctly. Okay. So this will output. And this will output. So request.query. Which thing is it? Question mark. Okay. And request.params. What is it? The variables we made. Like this colon slug. We made. So it will be introduced into slug. So this is what I can do. Then I can do processing. I can click custom logic here. So this was request parameters. And query parameters. Express. Now let's talk about static files. How will static files be served? So what you have to do is. Simply come here. And there is a section of static files. Getting started. So what you have to do is. Simply put this code. Now what is it? What does app.use do? If you are in a hurry. Then I will tell you. App.use. It is used to use middleware. And express.static is a built-in middleware. Which says to make public folder public. If I don't write this. Then what will happen? By the way, I will show you something. Suppose I want to give this file to everyone. And I write this is a public file. I am writing this is a public file. This is a public file. And my server is running. So if I write here. Harry.txt. Cannot get Harry.txt. Obviously yes. It cannot get Harry.txt. Because if you allow. Express. Then you will get this file. People will get this file. Everyone will get this file. Everyone will get this file. Everyone will get this file. Who wants to show the source code of the backend. If you show the source code of the backend. This means it is your fault. This means it is a blender. This means you have made it wrong. And that is why they say. Use this HTTP package. And don't take those websites. Express is made for this. Express is made to make your work easier. It is made to make production websites. So how to distribute your users. Harry.txt. Make a folder called public. You can do anything. But keep it public. It is standard. And whatever you write here. Write the name of the folder here. But we will use public. And put it in public. Harry.txt. And look at the magic. Harry.txt is in public. And this is a static file. This is a public file. Now this file is getting served. Is package.json also getting served? Everyone write in the comment. Will package.json be served? Yes or no? Just write as much as possible. Two interactions are very important. Everyone write. Will package.json also be served? Yes or no? Everyone write as soon as possible. And the answer is no. Why is it done? I don't have the source code. I didn't put it in public. Yes. If I put it in public. I will do the circus. It will definitely be served. And I will put the main.js in public. It will also be served. But I will put it. Why? I will not put it. Because this is my code. If I put it in public. Everyone will see it. My back end code. Yes. Good. The concept is getting cleared. I liked it. Now if you have not accessed the playlist. Then access it. And how do we work in middleware? We will see in the upcoming videos. So don't be scared. Now look here. You can use multiple static asset directory. If you want to access the public file. You can access files. You can do multiple. Okay. So it was fun. Now that's all for this video. Thank you so much for watching this video. And I will see you next time. Thank you."
+}

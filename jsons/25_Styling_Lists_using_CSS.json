@@ -1,0 +1,1895 @@
+{
+    "chunks": [
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 0.0,
+            "end": 2.68,
+            "text": " We have read about different lists in HTML"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 2.68,
+            "end": 8.0,
+            "text": " We have seen that there is an ordered list, an unordered list, a definition list, and list items"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 8.0,
+            "end": 11.44,
+            "text": " If you are making a website, then navigation bar for example"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 11.44,
+            "end": 14.9,
+            "text": " You will have to put list items in an unordered list"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 14.9,
+            "end": 17.72,
+            "text": " There you have to change a lot of things"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 17.72,
+            "end": 20.84,
+            "text": " I will tell you in this video that on the list item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 20.84,
+            "end": 25.900000000000002,
+            "text": " And along with that, how can you change the CSS properties on their list"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 25.9,
+            "end": 30.9,
+            "text": " It is going to be fun, we are going to reach this course very quickly"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 30.9,
+            "end": 32.42,
+            "text": " By completing all these properties"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 32.42,
+            "end": 35.42,
+            "text": " So in the comment section below, do write down sigma batch OP"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 35.42,
+            "end": 36.92,
+            "text": " Let's go to the computer screen"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 36.92,
+            "end": 38.42,
+            "text": " Let's roll the intro"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 46.92,
+            "end": 49.42,
+            "text": " So guys, I have come to my computer screen"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 49.42,
+            "end": 51.12,
+            "text": " And I will do the first thing"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 51.12,
+            "end": 53.12,
+            "text": " I will make video 25"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 53.14,
+            "end": 55.14,
+            "text": " And by just writing shift right here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 55.14,
+            "end": 57.14,
+            "text": " I will open with code"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 57.14,
+            "end": 60.14,
+            "text": " Look, people celebrate the century"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 60.14,
+            "end": 62.14,
+            "text": " Celebrate the 50th and half century"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 62.14,
+            "end": 64.14,
+            "text": " I will celebrate the quarter century too"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 64.14,
+            "end": 66.14,
+            "text": " There are 25 videos, congratulations"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 66.14,
+            "end": 70.14,
+            "text": " Now here, while making index.html"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 70.14,
+            "end": 73.14,
+            "text": " I will tell you how to style a list"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 73.14,
+            "end": 76.14,
+            "text": " Look, the styling of the list is so important"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 76.14,
+            "end": 79.14,
+            "text": " If you want to make a new bar"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 79.16,
+            "end": 81.14,
+            "text": " You will use the list item in that"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 81.14,
+            "end": 83.14,
+            "text": " You will do it at 70-80% time"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 83.14,
+            "end": 87.14,
+            "text": " Now here, I will quickly toggle the word wrap"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 87.14,
+            "end": 89.14,
+            "text": " And let's turn on the screen card"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 89.14,
+            "end": 91.14,
+            "text": " So that you can see what I am doing"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 91.14,
+            "end": 93.14,
+            "text": " And I will write the CSS list"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 93.14,
+            "end": 95.14,
+            "text": " You know, I am making a new bar"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 95.14,
+            "end": 97.14,
+            "text": " I will start with a typical example"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 97.14,
+            "end": 99.14,
+            "text": " Which you will actually use"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 99.14,
+            "end": 101.14,
+            "text": " After writing the nav, I will say, make an unordered list"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 101.14,
+            "end": 103.14,
+            "text": " Make an ally, write there"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 103.14,
+            "end": 107.14,
+            "text": " And along with that, make some more allies"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 107.14,
+            "end": 109.14,
+            "text": " And write about here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 109.14,
+            "end": 111.14,
+            "text": " And write contact here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 111.14,
+            "end": 113.14,
+            "text": " So I have written about here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 113.14,
+            "end": 115.14,
+            "text": " And I have written contact here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 115.14,
+            "end": 117.14,
+            "text": " First of all, access your playlist"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 117.14,
+            "end": 119.14,
+            "text": " Or else I will come to your house"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 119.14,
+            "end": 121.14,
+            "text": " And I will take your computer and access it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 121.14,
+            "end": 123.14,
+            "text": " And I will bookmark it in your computer"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 123.14,
+            "end": 125.14,
+            "text": " You will like it, won't you?"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 125.14,
+            "end": 127.14,
+            "text": " So you do it yourself"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 127.14,
+            "end": 129.14,
+            "text": " Now here you can see"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 129.14,
+            "end": 131.14,
+            "text": " In kithab.com, slash code"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 131.14,
+            "end": 133.14,
+            "text": " In the web-dev course, I have given you all the source code"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 133.14,
+            "end": 135.14,
+            "text": " You can access it too"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 135.14,
+            "end": 137.14,
+            "text": " But you see, I will open it in the browser"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 137.14,
+            "end": 139.14,
+            "text": " And you can see here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 139.14,
+            "end": 141.14,
+            "text": " It is rendered like this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 141.14,
+            "end": 143.14,
+            "text": " Which is a default behavior"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 143.14,
+            "end": 145.14,
+            "text": " Now you can do some stylings in the list"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 145.14,
+            "end": 147.14,
+            "text": " Which is the biggest use"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 147.14,
+            "end": 149.14,
+            "text": " That you want to show it as a nav bar"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 149.14,
+            "end": 151.14,
+            "text": " Now see"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 151.14,
+            "end": 153.14,
+            "text": " Whenever a bi-deployed list is made"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 153.14,
+            "end": 155.14,
+            "text": " I am talking about this list"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 155.14,
+            "end": 157.14,
+            "text": " I will inspect it and hide it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 157.14,
+            "end": 159.14,
+            "text": " So that you can see below"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 159.14,
+            "end": 161.14,
+            "text": " What I am pointing at"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 161.14,
+            "end": 163.14,
+            "text": " Now see here, its display property"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 163.14,
+            "end": 165.14,
+            "text": " List item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 165.14,
+            "end": 167.14,
+            "text": " We have read about display block"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 167.14,
+            "end": 169.14,
+            "text": " We have read about display inline"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 169.14,
+            "end": 171.14,
+            "text": " We have read about display flex"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 171.14,
+            "end": 173.14,
+            "text": " And grade"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 173.14,
+            "end": 175.14,
+            "text": " Its display value is list item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 175.14,
+            "end": 177.14,
+            "text": " Which means"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 177.14,
+            "end": 179.14,
+            "text": " There will be a marker and an item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 179.14,
+            "end": 181.14,
+            "text": " Okay?"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 181.14,
+            "end": 183.14,
+            "text": " Now if you want to change its display"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 183.14,
+            "end": 185.14,
+            "text": " You can do it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 185.14,
+            "end": 187.14,
+            "text": " If I block its display"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 187.14,
+            "end": 189.14,
+            "text": " Then its display will be blocked"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 189.14,
+            "end": 191.14,
+            "text": " But that is not a good approach"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 191.14,
+            "end": 193.14,
+            "text": " If you want to remove its marker"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 193.14,
+            "end": 195.14,
+            "text": " Then how will you do it?"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 195.14,
+            "end": 197.14,
+            "text": " See, there is a marker in the li"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 197.14,
+            "end": 199.14,
+            "text": " And one which contains content"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 199.14,
+            "end": 201.14,
+            "text": " In the other li, there is a marker"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 201.14,
+            "end": 203.14,
+            "text": " And one is this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 203.14,
+            "end": 205.14,
+            "text": " So how does it get it?"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 205.14,
+            "end": 207.14,
+            "text": " Its display is a list item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 207.14,
+            "end": 209.14,
+            "text": " So you can get it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 209.14,
+            "end": 211.14,
+            "text": " There are two things in it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 211.14,
+            "end": 213.14,
+            "text": " It comprises of a marker and list item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 213.14,
+            "end": 215.14,
+            "text": " Now we will talk about some properties"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 215.14,
+            "end": 217.14,
+            "text": " The most important property"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 217.14,
+            "end": 219.14,
+            "text": " Is the list style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 219.14,
+            "end": 221.14,
+            "text": " If you will none the list style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 221.14,
+            "end": 223.14,
+            "text": " Then you will see that this marker will disappear"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 223.14,
+            "end": 225.14,
+            "text": " If you"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 225.14,
+            "end": 227.14,
+            "text": " Keep the list style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 227.14,
+            "end": 229.14,
+            "text": " Let us say"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 229.14,
+            "end": 231.14,
+            "text": " You keep any value from it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 231.14,
+            "end": 233.14,
+            "text": " See how it changes"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 233.14,
+            "end": 235.14,
+            "text": " See above, I will circle"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 235.14,
+            "end": 237.14,
+            "text": " Here you can use all the values"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 237.14,
+            "end": 239.14,
+            "text": " There is also a Dev Nagri"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 239.14,
+            "end": 241.14,
+            "text": " If you do this, you can do this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 241.14,
+            "end": 243.14,
+            "text": " But usually we do"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 243.14,
+            "end": 245.14,
+            "text": " That we target it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 245.14,
+            "end": 247.14,
+            "text": " Let us target this list item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 247.14,
+            "end": 249.14,
+            "text": " Here I will write style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 249.14,
+            "end": 251.14,
+            "text": " And in the nav, the li in the ul"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 251.14,
+            "end": 253.14,
+            "text": " What you do?"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 253.14,
+            "end": 255.14,
+            "text": " Do the list style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 255.14,
+            "end": 257.14,
+            "text": " List style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 257.14,
+            "end": 259.14,
+            "text": " See if I want to make a new bar"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 259.14,
+            "end": 261.14,
+            "text": " Then I will none the list style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 261.14,
+            "end": 263.14,
+            "text": " But I will just show you the Dev Nagri"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 263.14,
+            "end": 265.14,
+            "text": " Like I did it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 265.14,
+            "end": 267.14,
+            "text": " Dev Nagri"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 267.14,
+            "end": 269.14,
+            "text": " I think"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 269.14,
+            "end": 271.14,
+            "text": " Dev Nagri"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 271.14,
+            "end": 273.14,
+            "text": " I have done the spelling of Dev Nagri"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 273.14,
+            "end": 275.14,
+            "text": " And you see here, like I will do it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 275.14,
+            "end": 277.14,
+            "text": " Dev Nagri"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 277.14,
+            "end": 279.14,
+            "text": " Dev Nagri"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 279.14,
+            "end": 281.14,
+            "text": " Dev Nagri"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 281.14,
+            "end": 283.14,
+            "text": " Now you see here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 283.14,
+            "end": 285.14,
+            "text": " 1 2 3"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 285.14,
+            "end": 287.14,
+            "text": " You will get it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 287.14,
+            "end": 289.14,
+            "text": " You can change the list style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 289.14,
+            "end": 291.14,
+            "text": " By changing the property"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 291.14,
+            "end": 293.14,
+            "text": " Here you see the marker"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 293.14,
+            "end": 295.14,
+            "text": " And the content of it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 295.14,
+            "end": 297.14,
+            "text": " Now I will show you one thing"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 297.14,
+            "end": 299.14,
+            "text": " If I yellow the background"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 299.14,
+            "end": 301.14,
+            "text": " I say background color"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 301.14,
+            "end": 303.14,
+            "text": " Yellow"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 303.14,
+            "end": 305.14,
+            "text": " I have yellowed the background color"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 305.14,
+            "end": 307.14,
+            "text": " So you see the marker is left"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 307.14,
+            "end": 309.14,
+            "text": " The marker means the list item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 309.14,
+            "end": 311.14,
+            "text": " It is not in the list item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 311.14,
+            "end": 313.14,
+            "text": " But I want the marker to be in the list item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 313.14,
+            "end": 315.14,
+            "text": " How I will do it?"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 315.14,
+            "end": 317.14,
+            "text": " By using the list style position"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 317.14,
+            "end": 319.14,
+            "text": " So I will come here and say"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 319.14,
+            "end": 321.14,
+            "text": " The list style position"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 321.14,
+            "end": 323.14,
+            "text": " Inside it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 323.14,
+            "end": 325.14,
+            "text": " The marker should be inside"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 325.14,
+            "end": 327.14,
+            "text": " And now the marker is inside"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 327.14,
+            "end": 329.14,
+            "text": " That means any background"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 329.14,
+            "end": 331.14,
+            "text": " Should be on the border"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 331.14,
+            "end": 333.14,
+            "text": " I will show you the border"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 333.14,
+            "end": 335.14,
+            "text": " Yellow border"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 335.14,
+            "end": 337.14,
+            "text": " 2 pixels"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 337.14,
+            "end": 339.14,
+            "text": " Solid"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 339.14,
+            "end": 341.14,
+            "text": " Black"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 341.14,
+            "end": 343.14,
+            "text": " And here you see"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 343.14,
+            "end": 345.14,
+            "text": " As soon as I put the 2 pixels black border"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 345.14,
+            "end": 347.14,
+            "text": " Your marker is inside"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 347.14,
+            "end": 349.14,
+            "text": " Because I have inside the list style position"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 349.14,
+            "end": 351.14,
+            "text": " And whenever I will"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 351.14,
+            "end": 353.14,
+            "text": " Inside the list style position"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 353.14,
+            "end": 355.14,
+            "text": " That means the marker is inside my ally"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 355.14,
+            "end": 357.14,
+            "text": " Can I replace it with an image?"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 357.14,
+            "end": 359.14,
+            "text": " Yes I can"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 359.14,
+            "end": 361.14,
+            "text": " So I can use the list style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 361.14,
+            "end": 363.14,
+            "text": " Image property"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 363.14,
+            "end": 365.14,
+            "text": " And here I can"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 365.14,
+            "end": 367.14,
+            "text": " Put an image URL"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 367.14,
+            "end": 369.14,
+            "text": " URL"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 369.14,
+            "end": 371.14,
+            "text": " And here I can put an image URL"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 371.14,
+            "end": 373.14,
+            "text": " Let us say I am"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 373.14,
+            "end": 375.14,
+            "text": " An image URL"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 375.14,
+            "end": 377.14,
+            "text": " I want to show you"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 377.14,
+            "end": 379.14,
+            "text": " If I want to use it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 379.14,
+            "end": 381.14,
+            "text": " So here we have"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 381.14,
+            "end": 383.14,
+            "text": " Forbidden"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 383.14,
+            "end": 385.14,
+            "text": " Actually that image is not accessible"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 385.14,
+            "end": 387.14,
+            "text": " So I have used this image"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 387.14,
+            "end": 389.14,
+            "text": " And you can see"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 389.14,
+            "end": 391.14,
+            "text": " That this image is inside the marker"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 391.14,
+            "end": 393.14,
+            "text": " I will show you one more thing"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 393.14,
+            "end": 395.14,
+            "text": " I will comment it and it will go from here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 395.14,
+            "end": 397.14,
+            "text": " Obviously"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 397.14,
+            "end": 399.14,
+            "text": " What I can do here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 399.14,
+            "end": 401.14,
+            "text": " I have made the list style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 401.14,
+            "end": 403.14,
+            "text": " I can set an emoji"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 403.14,
+            "end": 405.14,
+            "text": " And suppose I set this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 405.14,
+            "end": 407.14,
+            "text": " The monkey emoji"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 407.14,
+            "end": 409.14,
+            "text": " And you see here the monkey is here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 409.14,
+            "end": 411.14,
+            "text": " So if you want to put this monkey"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 411.14,
+            "end": 413.14,
+            "text": " You can put this monkey"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 413.14,
+            "end": 415.14,
+            "text": " Now I want to tell you about a syntax"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 415.14,
+            "end": 417.14,
+            "text": " For example, I want to disk this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 417.14,
+            "end": 419.14,
+            "text": " And after that"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 419.14,
+            "end": 421.14,
+            "text": " I want to put the position"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 421.14,
+            "end": 423.14,
+            "text": " Inside"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 423.14,
+            "end": 425.14,
+            "text": " And I want to set this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 425.14,
+            "end": 427.14,
+            "text": " URL"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 427.14,
+            "end": 429.14,
+            "text": " I can do this together"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 429.14,
+            "end": 431.14,
+            "text": " You see here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 431.14,
+            "end": 433.14,
+            "text": " As I did this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 433.14,
+            "end": 435.14,
+            "text": " And I will comment it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 435.14,
+            "end": 437.14,
+            "text": " So you can see here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 437.14,
+            "end": 439.14,
+            "text": " If I remove this URL"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 439.14,
+            "end": 441.14,
+            "text": " Then only disk will come here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 441.14,
+            "end": 443.14,
+            "text": " And if I remove this disk"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 443.14,
+            "end": 445.14,
+            "text": " Then inside will come here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 445.14,
+            "end": 447.14,
+            "text": " If you want to use disk"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 447.14,
+            "end": 449.14,
+            "text": " Or you want to use URL"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 449.14,
+            "end": 451.14,
+            "text": " Obviously"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 451.14,
+            "end": 453.14,
+            "text": " You should know this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 453.14,
+            "end": 455.14,
+            "text": " But for the syntax sake"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 455.14,
+            "end": 457.14,
+            "text": " I will keep it like this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 457.14,
+            "end": 459.14,
+            "text": " Either you will use these two"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 459.14,
+            "end": 461.14,
+            "text": " Or these two"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 461.14,
+            "end": 463.14,
+            "text": " For obvious reasons"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 463.14,
+            "end": 465.14,
+            "text": " Or your image will be seen"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 465.14,
+            "end": 467.14,
+            "text": " I hope you understood this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 467.14,
+            "end": 469.14,
+            "text": " And you will understand the list style image"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 469.14,
+            "end": 471.14,
+            "text": " How to use the short end property"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 471.14,
+            "end": 473.14,
+            "text": " I will comment it"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 473.14,
+            "end": 475.14,
+            "text": " And I will let it be disk"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 475.14,
+            "end": 477.14,
+            "text": " In fact, I like this monkey"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 477.14,
+            "end": 479.14,
+            "text": " If I put a smiley"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 479.14,
+            "end": 481.14,
+            "text": " Or if I put fire"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 481.14,
+            "end": 483.14,
+            "text": " I can put fire too"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 483.14,
+            "end": 485.14,
+            "text": " It looks pretty good"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 485.14,
+            "end": 487.14,
+            "text": " The list is used a lot"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 487.14,
+            "end": 489.14,
+            "text": " For making a new bar"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 489.14,
+            "end": 491.14,
+            "text": " We usually do this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 491.14,
+            "end": 493.14,
+            "text": " I will show you"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 493.14,
+            "end": 495.14,
+            "text": " I will remove all the things"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 495.14,
+            "end": 497.14,
+            "text": " I have put on my li"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 497.14,
+            "end": 499.14,
+            "text": " And I will remove this border border"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 499.14,
+            "end": 501.14,
+            "text": " We do this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 501.14,
+            "end": 503.14,
+            "text": " In fact, I will do this in li"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 503.14,
+            "end": 505.14,
+            "text": " So that everything is applied"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 505.14,
+            "end": 507.14,
+            "text": " When you write something"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 507.14,
+            "end": 509.14,
+            "text": " In element.style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 509.14,
+            "end": 511.14,
+            "text": " As"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 511.14,
+            "end": 513.14,
+            "text": " I will close this video"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 513.14,
+            "end": 515.14,
+            "text": " Add as inline style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 515.14,
+            "end": 517.14,
+            "text": " You see, I will type whatever"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 517.14,
+            "end": 519.14,
+            "text": " I will add or remove"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 519.14,
+            "end": 521.14,
+            "text": " Whatever will be written in element.style"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 521.14,
+            "end": 523.14,
+            "text": " Will be added here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 523.14,
+            "end": 525.14,
+            "text": " As inline css"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 525.14,
+            "end": 527.14,
+            "text": " You should know this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 527.14,
+            "end": 529.14,
+            "text": " I will not write here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 529.14,
+            "end": 531.14,
+            "text": " I will write here"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 531.14,
+            "end": 533.14,
+            "text": " And you can see that the list style is gone"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 533.14,
+            "end": 535.14,
+            "text": " Then usually we flex the display"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 535.14,
+            "end": 537.14,
+            "text": " So that it becomes horizontal"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 537.14,
+            "end": 539.14,
+            "text": " And we do it on its container"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 539.14,
+            "end": 541.14,
+            "text": " On UL"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 541.14,
+            "end": 543.14,
+            "text": " So the display flexes on its container"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 543.14,
+            "end": 545.14,
+            "text": " So that all its items become flex"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 545.14,
+            "end": 547.14,
+            "text": " And the list item"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 547.14,
+            "end": 549.14,
+            "text": " What we usually do"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 549.14,
+            "end": 551.14,
+            "text": " The padding is set"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 551.14,
+            "end": 553.14,
+            "text": " I did not do it in 23 pixels"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 553.14,
+            "end": 555.14,
+            "text": " So our new bar is like this"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 555.14,
+            "end": 557.14,
+            "text": " In the next videos"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 557.14,
+            "end": 559.14,
+            "text": " We will make a great idea"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 559.14,
+            "end": 561.14,
+            "text": " Don't worry"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 561.14,
+            "end": 563.14,
+            "text": " Just access the playlist"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 563.14,
+            "end": 565.14,
+            "text": " Click here to bookmark"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 565.14,
+            "end": 567.14,
+            "text": " Click here to save"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 567.14,
+            "end": 569.14,
+            "text": " Thank you so much for watching this video"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 569.14,
+            "end": 571.14,
+            "text": " And I will see you next time"
+        },
+        {
+            "number": "25",
+            "title": "Styling Lists using CSS",
+            "start": 585.14,
+            "end": 587.14,
+            "text": " Thank you for watching"
+        }
+    ],
+    "text": " We have read about different lists in HTML We have seen that there is an ordered list, an unordered list, a definition list, and list items If you are making a website, then navigation bar for example You will have to put list items in an unordered list There you have to change a lot of things I will tell you in this video that on the list item And along with that, how can you change the CSS properties on their list It is going to be fun, we are going to reach this course very quickly By completing all these properties So in the comment section below, do write down sigma batch OP Let's go to the computer screen Let's roll the intro So guys, I have come to my computer screen And I will do the first thing I will make video 25 And by just writing shift right here I will open with code Look, people celebrate the century Celebrate the 50th and half century I will celebrate the quarter century too There are 25 videos, congratulations Now here, while making index.html I will tell you how to style a list Look, the styling of the list is so important If you want to make a new bar You will use the list item in that You will do it at 70-80% time Now here, I will quickly toggle the word wrap And let's turn on the screen card So that you can see what I am doing And I will write the CSS list You know, I am making a new bar I will start with a typical example Which you will actually use After writing the nav, I will say, make an unordered list Make an ally, write there And along with that, make some more allies And write about here And write contact here So I have written about here And I have written contact here First of all, access your playlist Or else I will come to your house And I will take your computer and access it And I will bookmark it in your computer You will like it, won't you? So you do it yourself Now here you can see In kithab.com, slash code In the web-dev course, I have given you all the source code You can access it too But you see, I will open it in the browser And you can see here It is rendered like this Which is a default behavior Now you can do some stylings in the list Which is the biggest use That you want to show it as a nav bar Now see Whenever a bi-deployed list is made I am talking about this list I will inspect it and hide it So that you can see below What I am pointing at Now see here, its display property List item We have read about display block We have read about display inline We have read about display flex And grade Its display value is list item Which means There will be a marker and an item Okay? Now if you want to change its display You can do it If I block its display Then its display will be blocked But that is not a good approach If you want to remove its marker Then how will you do it? See, there is a marker in the li And one which contains content In the other li, there is a marker And one is this So how does it get it? Its display is a list item So you can get it There are two things in it It comprises of a marker and list item Now we will talk about some properties The most important property Is the list style If you will none the list style Then you will see that this marker will disappear If you Keep the list style Let us say You keep any value from it See how it changes See above, I will circle Here you can use all the values There is also a Dev Nagri If you do this, you can do this But usually we do That we target it Let us target this list item Here I will write style And in the nav, the li in the ul What you do? Do the list style List style See if I want to make a new bar Then I will none the list style But I will just show you the Dev Nagri Like I did it Dev Nagri I think Dev Nagri I have done the spelling of Dev Nagri And you see here, like I will do it Dev Nagri Dev Nagri Dev Nagri Now you see here 1 2 3 You will get it You can change the list style By changing the property Here you see the marker And the content of it Now I will show you one thing If I yellow the background I say background color Yellow I have yellowed the background color So you see the marker is left The marker means the list item It is not in the list item But I want the marker to be in the list item How I will do it? By using the list style position So I will come here and say The list style position Inside it The marker should be inside And now the marker is inside That means any background Should be on the border I will show you the border Yellow border 2 pixels Solid Black And here you see As soon as I put the 2 pixels black border Your marker is inside Because I have inside the list style position And whenever I will Inside the list style position That means the marker is inside my ally Can I replace it with an image? Yes I can So I can use the list style Image property And here I can Put an image URL URL And here I can put an image URL Let us say I am An image URL I want to show you If I want to use it So here we have Forbidden Actually that image is not accessible So I have used this image And you can see That this image is inside the marker I will show you one more thing I will comment it and it will go from here Obviously What I can do here I have made the list style I can set an emoji And suppose I set this The monkey emoji And you see here the monkey is here So if you want to put this monkey You can put this monkey Now I want to tell you about a syntax For example, I want to disk this And after that I want to put the position Inside And I want to set this URL I can do this together You see here As I did this And I will comment it So you can see here If I remove this URL Then only disk will come here And if I remove this disk Then inside will come here If you want to use disk Or you want to use URL Obviously You should know this But for the syntax sake I will keep it like this Either you will use these two Or these two For obvious reasons Or your image will be seen I hope you understood this And you will understand the list style image How to use the short end property I will comment it And I will let it be disk In fact, I like this monkey If I put a smiley Or if I put fire I can put fire too It looks pretty good The list is used a lot For making a new bar We usually do this I will show you I will remove all the things I have put on my li And I will remove this border border We do this In fact, I will do this in li So that everything is applied When you write something In element.style As I will close this video Add as inline style You see, I will type whatever I will add or remove Whatever will be written in element.style Will be added here As inline css You should know this I will not write here I will write here And you can see that the list style is gone Then usually we flex the display So that it becomes horizontal And we do it on its container On UL So the display flexes on its container So that all its items become flex And the list item What we usually do The padding is set I did not do it in 23 pixels So our new bar is like this In the next videos We will make a great idea Don't worry Just access the playlist Click here to bookmark Click here to save Thank you so much for watching this video And I will see you next time Thank you for watching"
+}
